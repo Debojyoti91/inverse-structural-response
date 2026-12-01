@@ -1,0 +1,20 @@
+{
+ "variant": "A",
+ "geomeTRIC_converged": true,
+ "wall_s": 306.90351074999853,
+ "max_heavy_atom_shift_A": 2.954939999888495e-05,
+ "final_scf": {
+  "energy_Eh": -1460.2436523081738,
+  "converged": true,
+  "cycles": 16,
+  "orbital_gradient_norm": 1.097990198192381e-06,
+  "seconds": 187.25067712500095,
+  "nao": 630,
+  "cart": true,
+  "xc": "b3lypg",
+  "grid_level": 4,
+  "conv_tol": 1e-10
+ },
+ "max_abs_H_gradient_Eh_bohr": 0.00015688662781260243,
+ "rms_H_gradient_Eh_bohr": 2.6718912361748533e-05
+}

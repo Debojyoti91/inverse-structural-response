@@ -1,0 +1,18 @@
+{
+ "uid": "HS_T01_N2",
+ "kind": "hess",
+ "charge": 1,
+ "start": {
+  "from_unit": "T2_T01_N2_s1",
+  "from_dir": "stage31/run/pilot/units/T2_T01_N2_s1"
+ },
+ "candidate": "T01",
+ "family": "124triazine",
+ "actuator": [
+  0,
+  1,
+  2
+ ],
+ "actuator_kind": "angle",
+ "release": "R3-T3b"
+}

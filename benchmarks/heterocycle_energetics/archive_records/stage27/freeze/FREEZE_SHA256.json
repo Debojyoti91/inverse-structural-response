@@ -1,0 +1,13 @@
+{
+ "frozen": "2026-10-20T19:54:47",
+ "note": "written before any Stage-27 QM (smoke test on NH3/NH4+ ran in the session scratchpad, outside the ledger)",
+ "sha256": {
+  "STAGE27_CRITERIA.md": "39c1c090d056425b59300150428404772054a400e3f2e16df3d9fcd352e6c9c8",
+  "s27.py": "629000173402cbd0eb38dfbdfa164fd2512a0ec93377f2db78a4f74a3b5b40bc",
+  "s27_build.py": "a1e81a5195c5be59ee08dff499ba4e93785289ac22c71434c90a2ad526818a46",
+  "s27_gates.py": "e056c6e1767a2ae04ce04afed02543a914fc2dfa2caa0a4657b7c84f2a1ce3bb",
+  "s27_integrity.py": "9431ebfc38713abd5e5c624e76477bf591e90edf767d3ef132f4e19b83f7ffdf",
+  "freeze/STAGE26_SNAPSHOT_SHA256.json": "11d50fef0d7006642e7f4c94ad940d4026b3db885df0506bdd529b95dd8933cc",
+  "run/INTEGRITY.json": "fb2d7733e8572c50e626953d5b2ad0de5cb41cb347bdd080a1701f83340731c7"
+ }
+}

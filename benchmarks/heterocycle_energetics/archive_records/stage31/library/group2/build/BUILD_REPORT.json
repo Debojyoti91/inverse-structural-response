@@ -1,0 +1,1046 @@
+{
+ "rdkit": "2024.09.6",
+ "seed": 2026103001,
+ "library": "stage31/library/group2/library.csv",
+ "records": {
+  "Q00": {
+   "id": "Q00",
+   "group": "G2",
+   "family": "pyrimidine",
+   "smiles_mapped": "[n:1]1[cH:2][n:3][cH:4][cH:5][cH:6]1",
+   "smiles_canonical": "c1cncnc1",
+   "inchikey": "CZPWVGJYEJSRLH-UHFFFAOYSA-N",
+   "formula": "C4H4N2",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 6,
+   "sa_score": 2.0512767021323146,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group2/build/Q00/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "rigid",
+     "how": "ETKDG/MMFF94"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     9
+    ]
+   ],
+   "elements": [
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[cH:2][n:3][cH:4][cH:5][cH:6]1",
+     "valid": true
+    },
+    "N3": {
+     "smiles_mapped": "[n:1]1[cH:2][nH+:3][cH:4][cH:5][cH:6]1",
+     "valid": true
+    }
+   }
+  },
+  "Q01": {
+   "id": "Q01",
+   "group": "G2",
+   "family": "pyrimidine",
+   "smiles_mapped": "[n:1]1[cH:2][n:3][c:4](C)[cH:5][cH:6]1",
+   "smiles_canonical": "Cc1ccncn1",
+   "inchikey": "LVILGAOSPDLNRM-UHFFFAOYSA-N",
+   "formula": "C5H6N2",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 7,
+   "sa_score": 2.1294466634471547,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [
+    "C=C1C=CN=CN1",
+    "C=C1C=CNC=N1"
+   ],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group2/build/Q01/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@3:syn-2",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group2/build/Q01/neutral_start2.xyz",
+     "ff_rel_kcal": null,
+     "rotor_label": "6@3:syn-4",
+     "how": "rotor variant of start 1 (no FF re-optimisation)"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     12
+    ]
+   ],
+   "elements": [
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[cH:2][n:3][c:4](C)[cH:5][cH:6]1",
+     "valid": true
+    },
+    "N3": {
+     "smiles_mapped": "[n:1]1[cH:2][nH+:3][c:4](C)[cH:5][cH:6]1",
+     "valid": true
+    }
+   }
+  },
+  "Q02": {
+   "id": "Q02",
+   "group": "G2",
+   "family": "pyrimidine",
+   "smiles_mapped": "[n:1]1[cH:2][n:3][c:4](C(C)(C)C)[cH:5][cH:6]1",
+   "smiles_canonical": "CC(C)(C)c1ccncn1",
+   "inchikey": "MFTBXLQLZDEFDK-UHFFFAOYSA-N",
+   "formula": "C8H12N2",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 10,
+   "sa_score": 2.2944334692396158,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group2/build/Q02/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@3:syn-2",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group2/build/Q02/neutral_start2.xyz",
+     "ff_rel_kcal": 0.09947743536116782,
+     "rotor_label": "6@3:syn-4",
+     "how": "ETKDG/MMFF94"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     10
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     12
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     8,
+     17
+    ],
+    [
+     8,
+     18
+    ],
+    [
+     9,
+     19
+    ],
+    [
+     9,
+     20
+    ],
+    [
+     9,
+     21
+    ]
+   ],
+   "elements": [
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[cH:2][n:3][c:4](C(C)(C)C)[cH:5][cH:6]1",
+     "valid": true
+    },
+    "N3": {
+     "smiles_mapped": "[n:1]1[cH:2][nH+:3][c:4](C(C)(C)C)[cH:5][cH:6]1",
+     "valid": true
+    }
+   }
+  },
+  "Q03": {
+   "id": "Q03",
+   "group": "G2",
+   "family": "pyrimidine",
+   "smiles_mapped": "[n:1]1[cH:2][n:3][c:4]2CCC[c:5]2[cH:6]1",
+   "smiles_canonical": "c1ncc2c(n1)CCC2",
+   "inchikey": "BJUPTJXRJDXLHF-UHFFFAOYSA-N",
+   "formula": "C7H8N2",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 9,
+   "sa_score": 2.4443254431229917,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group2/build/Q03/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "rigid",
+     "how": "ETKDG/MMFF94"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     8,
+     16
+    ]
+   ],
+   "elements": [
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[cH:2][n:3][c:4]2CCC[c:5]2[cH:6]1",
+     "valid": true
+    },
+    "N3": {
+     "smiles_mapped": "[n:1]1[cH:2][nH+:3][c:4]2CCC[c:5]2[cH:6]1",
+     "valid": true
+    }
+   }
+  },
+  "Q04": {
+   "id": "Q04",
+   "group": "G2",
+   "family": "pyrimidine",
+   "smiles_mapped": "[n:1]1[cH:2][n:3][c:4]2CCCC[c:5]2[cH:6]1",
+   "smiles_canonical": "c1ncc2c(n1)CCCC2",
+   "inchikey": "SMSHIXOEBWOYJS-UHFFFAOYSA-N",
+   "formula": "C8H10N2",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 10,
+   "sa_score": 2.3735339820601293,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group2/build/Q04/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "rigid",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group2/build/Q04/neutral_start2.xyz",
+     "ff_rel_kcal": 4.02954114520071e-10,
+     "rotor_label": "rigid",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group2/build/Q04/neutral_start3.xyz",
+     "ff_rel_kcal": 4.668721985697865,
+     "rotor_label": "rigid",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group2/build/Q04/neutral_start4.xyz",
+     "ff_rel_kcal": 4.668721985808399,
+     "rotor_label": "rigid",
+     "how": "ETKDG/MMFF94"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     10
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     8,
+     17
+    ],
+    [
+     9,
+     18
+    ],
+    [
+     9,
+     19
+    ]
+   ],
+   "elements": [
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[cH:2][n:3][c:4]2CCCC[c:5]2[cH:6]1",
+     "valid": true
+    },
+    "N3": {
+     "smiles_mapped": "[n:1]1[cH:2][nH+:3][c:4]2CCCC[c:5]2[cH:6]1",
+     "valid": true
+    }
+   }
+  },
+  "Q05": {
+   "id": "Q05",
+   "group": "G2",
+   "family": "pyrimidine",
+   "smiles_mapped": "[n:1]1[cH:2][n:3][c:4](C(F)(F)F)[cH:5][cH:6]1",
+   "smiles_canonical": "FC(F)(F)c1ccncn1",
+   "inchikey": "BKDUWMJFLCNPKP-UHFFFAOYSA-N",
+   "formula": "C5H3F3N2",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 10,
+   "sa_score": 2.334551417957565,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group2/build/Q05/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@3:syn-2",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group2/build/Q05/neutral_start2.xyz",
+     "ff_rel_kcal": null,
+     "rotor_label": "6@3:syn-4",
+     "how": "rotor variant of start 1 (no FF re-optimisation)"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     10
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     12
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     9
+    ]
+   ],
+   "elements": [
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "F",
+    "F",
+    "F",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[cH:2][n:3][c:4](C(F)(F)F)[cH:5][cH:6]1",
+     "valid": true
+    },
+    "N3": {
+     "smiles_mapped": "[n:1]1[cH:2][nH+:3][c:4](C(F)(F)F)[cH:5][cH:6]1",
+     "valid": true
+    }
+   }
+  },
+  "Q06": {
+   "id": "Q06",
+   "group": "G2",
+   "family": "pyrimidine",
+   "smiles_mapped": "[n:1]1[cH:2][n:3][c:4](OC)[cH:5][cH:6]1",
+   "smiles_canonical": "COc1ccncn1",
+   "inchikey": "PENVYHXKYYCYML-UHFFFAOYSA-N",
+   "formula": "C5H6N2O",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 8,
+   "sa_score": 2.1176722099135823,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group2/build/Q06/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@3:syn-2",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group2/build/Q06/neutral_start2.xyz",
+     "ff_rel_kcal": null,
+     "rotor_label": "6@3:syn-4",
+     "how": "rotor variant of start 1 (no FF re-optimisation)"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     12
+    ],
+    [
+     7,
+     13
+    ]
+   ],
+   "elements": [
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "O",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[cH:2][n:3][c:4](OC)[cH:5][cH:6]1",
+     "valid": true
+    },
+    "N3": {
+     "smiles_mapped": "[n:1]1[cH:2][nH+:3][c:4](OC)[cH:5][cH:6]1",
+     "valid": true
+    }
+   }
+  },
+  "Q07": {
+   "id": "Q07",
+   "group": "G2",
+   "family": "pyrimidine",
+   "smiles_mapped": "[n:1]1[cH:2][n:3][c:4](C)[c:5](C)[cH:6]1",
+   "smiles_canonical": "Cc1cncnc1C",
+   "inchikey": "XPCYMUBTCGGWOH-UHFFFAOYSA-N",
+   "formula": "C6H8N2",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 8,
+   "sa_score": 2.3988985401051277,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [
+    "C=C1N=CNC=C1C",
+    "C=C1NC=NC=C1C"
+   ],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group2/build/Q07/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@3:syn-2|7@4:syn-5",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group2/build/Q07/neutral_start2.xyz",
+     "ff_rel_kcal": null,
+     "rotor_label": "6@3:syn-4|7@4:syn-5",
+     "how": "rotor variant of start 1 (no FF re-optimisation)"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     7,
+     15
+    ]
+   ],
+   "elements": [
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[cH:2][n:3][c:4](C)[c:5](C)[cH:6]1",
+     "valid": true
+    },
+    "N3": {
+     "smiles_mapped": "[n:1]1[cH:2][nH+:3][c:4](C)[c:5](C)[cH:6]1",
+     "valid": true
+    }
+   }
+  }
+ }
+}

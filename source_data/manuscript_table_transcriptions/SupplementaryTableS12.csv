@@ -1,0 +1,10 @@
+System,Functional,,,,,,Verdict
+21,B3LYP,9.33,7.58,0.37,17.28,0.540,"Geometry-dominated (validated), development"
+21,PBE0,9.41,7.75,0.64,17.80,0.529,—
+1,B3LYP,17.18,5.53,0.20,22.91,0.750,Geometry-dominated (validated)
+1,PBE0,17.35,5.51,0.83,23.69,0.732,—
+2,B3LYP,7.59,4.70,1.13,13.42,0.565,Geometry-dominated (validated)
+2,PBE0,7.65,5.22,1.47,14.34,0.533,—
+3,B3LYP,10.05,12.67,0.65,23.37,0.430,Not Geometry-dominated (geometric share below threshold)
+6,B3LYP,3.77,15.33,+3.65,15.46,0.244,decomposition INDETERMINATE
+12,B3LYP,0.96,+46.04,1.52,+43.56,0.022,Not geometry-dominated (FAIL)

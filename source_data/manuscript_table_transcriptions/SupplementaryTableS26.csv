@@ -1,0 +1,24 @@
+No.,Chemical identity (graph-based),Formula,Canonical SMILES
+1,"3-tert-butyl-1,2,4-triazine with a four-membered carbocyclic fused ring",C9H13N3,CC(C)(C)c1nnc2c(n1)CC2
+2,"3-isopropyl-1,2,4-triazine with a five-membered carbocyclic fused ring",C9H13N3,CC(C)c1nnc2c(n1)CCC2
+3,"3-tert-butyl-1,2,4-triazine with an oxygen-containing five-membered fused ring",C9H13N3O,CC(C)(C)c1nnc2c(n1)COC2
+4,"3-cyclopropyl-1,2,4-triazine with a five-membered carbocyclic fused ring",C9H11N3,C1Cc2nnc(C3CC3)nc2C1
+5,"3-methyl-1,2,4-triazine with a seven-membered carbocyclic fused ring",C9H13N3,Cc1nnc2c(n1)CCCCC2
+6,"3-methoxy-1,2,4-triazine with a five-membered carbocyclic fused ring",C7H9N3O,COc1nnc2c(n1)CCC2
+7,4-methylpyrimidine,C5H6N2,Cc1ccncn1
+8,4-tert-butylpyrimidine,C8H12N2,CC(C)(C)c1ccncn1
+9,Pyrimidine with a five-membered carbocyclic fused ring,C7H8N2,c1ncc2c(n1)CCC2
+10,Pyrimidine with a six-membered carbocyclic fused ring,C8H10N2,c1ncc2c(n1)CCCC2
+11,4-(trifluoromethyl)pyrimidine,C5H3F3N2,FC(F)(F)c1ccncn1
+12,4-methoxypyrimidine,C5H6N2O,COc1ccncn1
+13,"4,5-dimethylpyrimidine (matched reference)",C6H8N2,Cc1cncnc1C
+14,"1,2,4-triazine (parent)",C3H3N3,c1cnncn1
+15,"5,6-dimethyl-1,2,4-triazine",C5H7N3,Cc1ncnnc1C
+16,"1,2,4-triazine, five-membered carbocyclic fused ring",C6H7N3,c1nnc2c(n1)CCC2
+17,"1,2,4-triazine, six-membered carbocyclic fused ring",C7H9N3,c1nnc2c(n1)CCCC2
+18,"3-tert-butyl-1,2,4-triazine",C7H11N3,CC(C)(C)c1nccnn1
+19,"3-methoxy-1,2,4-triazine",C4H5N3O,COc1nccnn1
+20,"1,2,4-triazine with a four-membered carbocyclic fused ring",C5H5N3,c1nnc2c(n1)CC2
+21,"3-tert-butyltriazine, five-membered carbocyclic fused ring",C10H15N3,CC(C)(C)c1nnc2c(n1)CCC2
+22,"3-tert-butyl-5,6-dimethyl-1,2,4-triazine",C9H15N3,Cc1nnc(C(C)(C)C)nc1C
+23,Pyrimidine (parent),C4H4N2,c1cncnc1

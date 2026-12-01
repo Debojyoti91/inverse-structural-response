@@ -1,0 +1,293 @@
+{
+ "written": "2026-10-22T22:51:51",
+ "checks": {
+  "freeze_chain_latest_hashes_match": {
+   "pass": true,
+   "detail": {
+    "n_files": 89,
+    "manifests": [
+     "FREEZE_SHA256.json",
+     "FREEZE_SHA256_R1.json",
+     "FREEZE_SHA256_R1B2.json",
+     "FREEZE_SHA256_R2.json"
+    ],
+    "mismatch": [],
+    "by_manifest": {
+     "FREEZE_SHA256.json": 62,
+     "FREEZE_SHA256_R1.json": 4,
+     "FREEZE_SHA256_R1B2.json": 8,
+     "FREEZE_SHA256_R2.json": 15
+    }
+   }
+  },
+  "integrity31_verify": {
+   "pass": true,
+   "detail": "{\n \"verdict\": \"PASS\",\n \"stages_0_29\": {\n  \"n_baseline\": 288114,\n  \"changed\": 0,\n  \"missing\": 0,\n  \"added\": 0\n },\n \"stage30_changed\": 0,\n \"stage30_added\": 0,\n \"freezes\": [\n  [\n   \"g0/freeze/FREEZE_SHA256.json\",\n   146,\n   0\n  ],\n  [\n   \"p2/freeze/FREEZE_SHA256.json\",\n   11,\n   0\n  ],\n  [\n   \"p4/freeze/FREEZE_SHA256.json\",\n   21,\n   0\n  ],\n  [\n   \"p4/freeze/FREEZE_SHA256_A2.json\",\n   16,\n   0\n  ],\n  [\n   \"p4/freeze/FREEZE_SHA256_A3.json\",\n   9,\n   0\n  ],\n  [\n   \"p4/freeze/FREEZE_SHA256_A4.json\",\n   12,\n   0\n  ]\n ]\n}\n"
+  },
+  "R1_collect_script_runs": {
+   "pass": true,
+   "detail": "written /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage31/run/release2/preflight/r1_repro/r1_collect.json\n"
+  },
+  "R1_account_script_runs": {
+   "pass": true,
+   "detail": "cpu\": 0.02655723611111111,\n   \"wall_h\": 0.007263806859652201\n  },\n  \"T1:G1\": {\n   \"n\": 16,\n   \"alloc\": 12.357664238082037,\n   \"cpu\": 11.524787061944444,\n   \"wall_h\": 3.0894160595205094\n  },\n  \"T1SP:G1\": {\n   \"n\": 8,\n   \"alloc\": 1.9855035299725001,\n   \"cpu\": 1.9350232086111114,\n   \"wall_h\": 0.49637588249312503\n  },\n  \"T2:G2\": {\n   \"n\": 27,\n   \"alloc\": 12.500783438682555,\n   \"cpu\": 8.454890473333334,\n   \"wall_h\": 3.125195859670639\n  },\n  \"BENCH\": {\n   \"n\": 1,\n   \"alloc\": 0.07325617684258355,\n   \"cpu\": 0.07120042666666666,\n   \"wall_h\": 0.018314044210645888\n  },\n  \"T2:G1\": {\n   \"n\": 28,\n   \"alloc\": 31.40874965402815,\n   \"cpu\": 29.8841972861111,\n   \"wall_h\": 7.852187413507037\n  },\n  \"REF_isr_setup\": {\n   \"n\": 3,\n   \"alloc\": 2.71293121125963,\n   \"cpu\": 2.835558684166667,\n   \"wall_h\": 0.19889472689893511\n  }\n },\n \"total\": {\n  \"n\": 112,\n  \"alloc\": 65.89521828333537,\n  \"cpu\": 58.59759774749999,\n  \"wall_h\": 15.857562706006897\n },\n \"first_start\": \"2026-10-22T11:33:24\",\n \"last_end\": \"2026-10-22T20:34:50\",\n \"sleep_intervals_today\": [\n  [\n   \"2026-10-22T02:36:33\",\n   \"2026-10-22T02:36:34\"\n  ],\n  [\n   \"2026-10-22T02:53:02\",\n   \"2026-10-22T02:53:03\"\n  ],\n  [\n   \"2026-10-22T03:09:32\",\n   \"2026-10-22T03:09:34\"\n  ],\n  [\n   \"2026-10-22T04:51:41\",\n   \"2026-10-22T04:51:42\"\n  ],\n  [\n   \"2026-10-22T09:20:32\",\n   \"2026-10-22T09:20:34\"\n  ],\n  [\n   \"2026-10-22T09:34:20\",\n   \"2026-10-22T09:34:22\"\n  ],\n  [\n   \"2026-10-22T09:37:44\",\n   \"2026-10-22T09:37:46\"\n  ],\n  [\n   \"2026-10-22T09:38:44\",\n   \"2026-10-22T09:38:46\"\n  ],\n  [\n   \"2026-10-22T09:51:10\",\n   \"2026-10-22T09:51:11\"\n  ],\n  [\n   \"2026-10-22T09:51:38\",\n   \"2026-10-22T09:51:39\"\n  ],\n  [\n   \"2026-10-22T09:53:40\",\n   \"2026-10-22T09:53:42\"\n  ],\n  [\n   \"2026-10-22T09:55:14\",\n   \"2026-10-22T09:55:15\"\n  ],\n  [\n   \"2026-10-22T11:25:35\",\n   \"2026-10-22T11:25:37\"\n  ],\n  [\n   \"2026-10-22T15:46:34\",\n   \"2026-10-22T15:46:36\"\n  ],\n  [\n   \"2026-10-22T15:48:51\",\n   \"2026-10-22T15:48:52\"\n  ],\n  [\n   \"2026-10-22T15:53:05\",\n   \"2026-10-22T15:53:07\"\n  ],\n  [\n   \"2026-10-22T15:53:53\",\n   \"2026-10-22T15:53:54\"\n  ],\n  [\n   \"2026-10-22T15:57:55\",\n   \"2026-10-22T15:57:56\"\n  ],\n  [\n   \"2026-10-22T16:03:57\",\n   \"2026-10-22T16:03:59\"\n  ],\n  [\n   \"2026-10-22T16:12:26\",\n   \"2026-10-22T16:12:28\"\n  ],\n  [\n   \"2026-10-22T16:14:00\",\n   \"2026-10-22T16:14:01\"\n  ],\n  [\n   \"2026-10-22T16:15:18\",\n   \"2026-10-22T16:15:20\"\n  ],\n  [\n   \"2026-10-22T20:34:53\",\n   \"2026-10-22T20:34:54\"\n  ],\n  [\n   \"2026-10-22T21:17:07\",\n   \"2026-10-22T21:17:09\"\n  ]\n ],\n \"units_with_sleep_overlap\": [\n  [\n   \"T2_Q06_N3_s1\",\n   7.0,\n   0.8572360862408729\n  ],\n  [\n   \"T2_Q06_N1_s1\",\n   8.0,\n   0.8962645384000459\n  ],\n  [\n   \"T2N_Q07\",\n   7.0,\n   0.638225563907598\n  ],\n  [\n   \"T2_Q07_N3_s1\",\n   5.0,\n   1.50233692374819\n  ]\n ],\n \"low_cpu_over_wall\": [\n  [\n   \"T2_Q06_N3_s1\",\n   0.8572360862408729\n  ],\n  [\n   \"T2_Q06_N1_s1\",\n   0.8962645384000459\n  ],\n  [\n   \"T2N_Q07\",\n   0.638225563907598\n  ],\n  [\n   \"T2_Q07_N3_s1\",\n   1.50233692374819\n  ]\n ],\n \"battery_units\": [\n  \"T1_T04_s1\",\n  \"T1_T04_s2\",\n  \"T1_T04_s3\",\n  \"T1_T04_s4\",\n  \"T2_Q06_N3_s1\",\n  \"T2_Q06_N1_s1\",\n  \"T2N_Q07\",\n  \"T2_Q07_N3_s1\",\n  \"T2_Q07_N3_s2\"\n ],\n \"guard\": {\n  \"n\": 13,\n  \"ub_sum\": 42.449850705921534,\n  \"actual_sum\": 10.11944667922126,\n  \"max_actual_over_ub\": [\n   0.7719569517155406,\n   \"T2N_T06\"\n  ],\n  \"rows\": [\n   [\n    \"T2N_T04\",\n    0.675,\n    0.489\n   ],\n   [\n    \"T2_T04_N2_s1\",\n    2.63,\n    1.001\n   ],\n   [\n    \"T2_T04_N2_s2\",\n    2.63,\n    0.983\n   ],\n   [\n    \"T2_T04_N1_s1\",\n    2.63,\n    0.977\n   ],\n   [\n    \"T2N_T05\",\n    0.776,\n    0.564\n   ],\n   [\n    \"T2_T04_N1_s2\",\n    2.63,\n    0.981\n   ],\n   [\n    \"T2_T05_N2_s1\",\n    2.989,\n    1.145\n   ],\n   [\n    \"T2_T05_N1_s1\",\n    2.989,\n    1.196\n   ],\n   [\n    \"T2N_T06\",\n    0.471,\n    0.363\n   ],\n   [\n    \"T2_T06_N2_s1\",\n    6.007,\n    0.704\n   ],\n   [\n    \"T2_T06_N2_s2\",\n    6.007,\n    0.708\n   ],\n   [\n    \"T2_T06_N1_s1\",\n    6.007,\n    0.522\n   ],\n   [\n    \"T2_T06_N1_s2\",\n    6.007,\n    0.486\n   ]\n  ]\n },\n \"spent_all_ledgers\": 65.89521828333537\n}\n"
+  },
+  "R1_report_collect_reproduced": {
+   "pass": true,
+   "detail": ""
+  },
+  "R1_report_accounting_reproduced": {
+   "pass": true,
+   "detail": []
+  },
+  "R1_sleep_intervals_reproduced_by_ops2": {
+   "pass": true,
+   "detail": [
+    [
+     [
+      "2026-10-22T11:25:35",
+      "2026-10-22T11:32:29"
+     ],
+     [
+      "2026-10-22T15:46:34",
+      "2026-10-22T15:48:06"
+     ],
+     [
+      "2026-10-22T15:48:51",
+      "2026-10-22T15:52:20"
+     ],
+     [
+      "2026-10-22T15:53:05",
+      "2026-10-22T15:53:08"
+     ],
+     [
+      "2026-10-22T15:53:53",
+      "2026-10-22T15:57:10"
+     ],
+     [
+      "2026-10-22T15:57:55",
+      "2026-10-22T16:03:33"
+     ],
+     [
+      "2026-10-22T16:03:57",
+      "2026-10-22T16:11:41"
+     ],
+     [
+      "2026-10-22T16:12:26",
+      "2026-10-22T16:13:15"
+     ],
+     [
+      "2026-10-22T16:14:00",
+      "2026-10-22T16:14:34"
+     ],
+     [
+      "2026-10-22T16:15:18",
+      "2026-10-22T16:20:15"
+     ],
+     [
+      "2026-10-22T20:34:53",
+      "2026-10-22T20:51:40"
+     ]
+    ],
+    [
+     [
+      "2026-10-22T11:25:35",
+      "2026-10-22T11:32:29",
+      "Entering Sleep state due to 'Clamshell Sleep':TCPKeepAlive=active Usin"
+     ],
+     [
+      "2026-10-22T15:46:34",
+      "2026-10-22T15:48:06",
+      "Entering Sleep state due to 'Clamshell Sleep':TCPKeepAlive=active Usin"
+     ],
+     [
+      "2026-10-22T15:48:51",
+      "2026-10-22T15:52:20",
+      "Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Us"
+     ],
+     [
+      "2026-10-22T15:53:05",
+      "2026-10-22T15:53:08",
+      "Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Us"
+     ],
+     [
+      "2026-10-22T15:53:53",
+      "2026-10-22T15:57:10",
+      "Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Us"
+     ],
+     [
+      "2026-10-22T15:57:55",
+      "2026-10-22T16:03:33",
+      "Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Us"
+     ],
+     [
+      "2026-10-22T16:03:57",
+      "2026-10-22T16:11:41",
+      "Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Us"
+     ],
+     [
+      "2026-10-22T16:12:26",
+      "2026-10-22T16:13:15",
+      "Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Us"
+     ],
+     [
+      "2026-10-22T16:14:00",
+      "2026-10-22T16:14:34",
+      "Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Us"
+     ],
+     [
+      "2026-10-22T16:15:18",
+      "2026-10-22T16:20:15",
+      "Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Us"
+     ],
+     [
+      "2026-10-22T20:34:53",
+      "2026-10-22T20:51:40",
+      "Entering Sleep state due to 'Clamshell Sleep':TCPKeepAlive=active Usin"
+     ]
+    ]
+   ]
+  },
+  "R1_sleep_overlap_reproduced_by_ops2": {
+   "pass": true,
+   "detail": [
+    [
+     [
+      "T2_Q06_N3_s1",
+      839,
+      1150,
+      0.86,
+      1.278,
+      0.274
+     ],
+     [
+      "T2_Q06_N1_s1",
+      840,
+      1168,
+      0.9,
+      1.299,
+      0.291
+     ],
+     [
+      "T2N_Q07",
+      844,
+      1065,
+      0.64,
+      1.184,
+      0.189
+     ],
+     [
+      "T2_Q07_N3_s1",
+      380,
+      691,
+      1.5,
+      0.768,
+      0.289
+     ]
+    ],
+    3.2255555555555553,
+    3.2255555555555553
+   ]
+  },
+  "R1_report_headline_numbers": {
+   "pass": true,
+   "detail": {}
+  },
+  "suite_test_regression.py": {
+   "pass": true,
+   "detail": "PASS R1_s_B_central_difference \nPASS R1_ddelta_plus_-13.31 \nPASS R1_tau_is_frozen_half \nPASS R1_delta_rel_parent \nPASS R1_delta_s_parent_frozen_rounding \nPASS R1_reference_gate_passes_for_triazine \nPASS R2_actuator_is_N1N2C3 \nPASS R2_retention_0.796 \nPASS R2_dc_star_2.561 \nPASS R3_L21_dtheta_+1.691 \nPASS R3_L21_N_-17.28 \nPASS R3_L21_A_-9.33 \nPASS R3_L21_C_-7.58 \nPASS R3_L21_R_-0.37 \nPASS R3_L21_gamma_0.540 \nPASS R3_L21_gamma_PBE0_0.529 \nPASS R3_L21_identity_exact \nPASS R3_L21_physically_consistent \nPASS R3_L21_E1_PASS \nPASS R3_L21_V6_same_as_frozen \nPASS R4_P5_A_-5.30 \nPASS R4_P5_A_pred_-5.20 \nPASS R4_P5_N_-2.97 \nPASS R4_P5_rho_0.38_PARTIAL \nPASS R4_P5_Q2_AGREE_Q3_PARTIAL \nPASS R4_P5_verdict_GEOMETRIC_CONTRIBUTION_ONLY \nPASS R4_P5_C_R_not_identified \nPASS R5_P2_19_classes_flags_N_exact \nPASS R5_P2_E1_flag_0_E2_flag_7 \nPASS R6_one_distinct_N1H_minimum \nPASS R6_population_N_equals_lowest_conformer_N \nPASS R6_bogus_value_differs_by_RTln2 \nPASS R6_pipeline_never_reads_population_sensitivity \nPASS R6_exclusion_registered \nPASS R7_Lgeo_ranking_agrees_12_of_12 \nPASS R7_margin_3kJ_covers_small_gap_differences \nPASS R8_cost_model_median_10pct_each_20pct \nPASS R8_direct_scf_boundary \nPASS R9_constraint_text_identical \n39/39 PASS\n"
+  },
+  "suite_test_pipeline_dryrun.py": {
+   "pass": true,
+   "detail": "UN_BUDGET \nPASS D7_reference_gate_evaluated \nPASS D7_family_from_own_reference \nPASS D7_parent_symmetry_clause_in_gate \nPASS D7_candidates_ran_after_gate \nPASS D7_reference_molecules_not_in_tier3 \nPASS D8_gate_failure_stops_group2 \nPASS D9_reuse_zero_cost_no_qm \nPASS D10_sleep_interval_detected \nPASS D10_darkwake_on_AC_not_counted_as_sleep \nPASS D11_identity \nPASS D11_negative_clamp_cost_and_conformer_mix_flagged \nPASS D12_sigma_plus_E1_pass \nPASS D12_replica_over_0.05_fails_V7 \nPASS D12_missing_thermo_not_determinable \nPASS D13_weak_family_rejected \nPASS D14_exhaustive_cost_is_sum \nPASS D14_isr_pays_guidance \nPASS D14_budget_points_monotone \nPASS D15_policy_table \nPASS D15_parse_pmset \nPASS D16_low_battery_waits_recorded \nPASS D16_no_launch_below_floor \nPASS D16_resumes_and_abandons_nothing \nPASS D16_no_unit_marked_by_power \nPASS D17_running_units_never_signalled \nPASS D17_running_units_completed_during_low_battery \nPASS D17_later_launches_waited_for_recovery \nPASS D17_wait_logged_with_running_units \nPASS D17_scheduler_has_no_kill_path \nPASS D18_interrupt_simulated \nPASS D18_nothing_marked_during_wait \nPASS D18_restart_completes \nPASS D18_completed_results_untouched \nPASS D18_no_unit_repeated \nPASS D19_sleep_interval_parsed \nPASS D20_guard_waits_then_stops \nPASS D20_guard_reason_recorded \nPASS D20_guard_launches_after_running_finish \nPASS D21_committed_blocks_concurrent_launch \nPASS D22_live_unit_adopted_not_relaunched \nPASS D22_scheduler_waited_for_adopted_unit \n58/58 PASS\n"
+  },
+  "suite_test_release2.py": {
+   "pass": true,
+   "detail": "ASS P1_corrected_intervals \nPASS P1_durations_match_pmset_own_secs_field \nPASS P1_darkwake_entry_on_AC_not_a_sleep \nPASS P1_wake_requests_never_a_wake \nPASS P1_overlap \nPASS P2_policy_table \nPASS P2_live_power_and_lid_readable \nPASS P3_sleep_detected_only_on_gap \nPASS P3_uptime_clock_available \nPASS G1_all_done \nPASS G1_outstanding_commitments_delay_admission \nPASS G1_admission_commitments_recorded \nPASS G1m_mutation_detected \nPASS G2_stop_and_no_skip_ahead \nPASS G2_reason_recorded \nPASS G3_overrun_stops_unit_guard \nPASS G4_committed_grows_with_elapsed \nPASS G5_watchdog_terminates \nPASS G5_terminated_unit_charged_and_ceiling_held \nPASS G5_rest_not_run \nPASS R4_exit_without_result_failed_and_charged \nPASS R4_dependant_not_applicable_and_no_retry \nPASS R5_waits_recorded_battery_and_lid \nPASS R5_first_launch_only_on_AC \nPASS R5_running_units_never_signalled \nPASS R5_power_path_has_no_kill \nPASS R2_live_unit_adopted_not_relaunched \nPASS R1_interrupted_attempt_charged_once \nPASS R1_restart_charges_nothing_twice_and_relaunches_nothing \nPASS E1_specs_equal_frozen_t3c_specs \nPASS E1_seed_geometry_identical_to_frozen_source \nPASS E1_all_units_done \nPASS E1_partial_attempt_preserved_and_charged \nPASS E1_evaluate_identity \nPASS E1_controls_never_eligible_for_3b \nPASS E1_release1_directory_untouched \nPASS E1_rerun_repeats_nothing \nPASS S1_real_plan_27_units_frozen_specs \nPASS S2_no_Q06_sensitivity_unit_in_plan \nPASS S3_refuses_without_approval \nPASS S3_refuses_scope_mismatch \n42/42 PASS\n"
+  },
+  "R1_pilot_snapshot_matches": {
+   "pass": true,
+   "detail": "run/pilot differs from the snapshot"
+  },
+  "no_stage31_process_running": {
+   "pass": true,
+   "detail": []
+  },
+  "swap_unused": {
+   "pass": true,
+   "detail": "total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)"
+  },
+  "low_power_mode_off": {
+   "pass": true,
+   "detail": "0"
+  }
+ },
+ "freeze_chain": {
+  "n_files": 89,
+  "manifests": [
+   "FREEZE_SHA256.json",
+   "FREEZE_SHA256_R1.json",
+   "FREEZE_SHA256_R1B2.json",
+   "FREEZE_SHA256_R2.json"
+  ],
+  "mismatch": [],
+  "by_manifest": {
+   "FREEZE_SHA256.json": 62,
+   "FREEZE_SHA256_R1.json": 4,
+   "FREEZE_SHA256_R1B2.json": 8,
+   "FREEZE_SHA256_R2.json": 15
+  }
+ },
+ "release1": {
+  "alloc": 65.89521828333537,
+  "cpu": 58.597597747500004,
+  "rows": 112,
+  "sleep_alloc": 3.2255555555555553,
+  "heads": {
+   "alloc_65.895": true,
+   "cpu_58.598": true,
+   "ledger_rows_112": true,
+   "no_failed_or_not_run": true,
+   "sleep_charge_3.23": true,
+   "N_T01": true,
+   "N_T02": true,
+   "N_T03": true,
+   "N_T04": true,
+   "N_T05": true,
+   "N_T06": true,
+   "N_Q01": true,
+   "N_Q02": true,
+   "N_Q03": true,
+   "N_Q04": true,
+   "N_Q05": true,
+   "N_Q06": true,
+   "N_Q07": true
+  }
+ },
+ "suites": {
+  "test_regression.py": {
+   "rc": 0,
+   "result": "39/39 PASS"
+  },
+  "test_pipeline_dryrun.py": {
+   "rc": 0,
+   "result": "58/58 PASS"
+  },
+  "test_release2.py": {
+   "rc": 0,
+   "result": "42/42 PASS"
+  }
+ },
+ "machine": {
+  "power": {
+   "ok": true,
+   "ac": true,
+   "pct": 100,
+   "lid_closed": false
+  },
+  "swap": "total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)",
+  "stage31_processes": [],
+  "low_power_mode": "0"
+ },
+ "verdict": "PASS"
+}

@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "original_hessian_gates_pass": true,
+  "additional_raw_symmetry_gate_pass": true,
+  "input_id": "7ac50b8abf4b46ea2a5f5520831a532cbf152b3e3f8d2ae1d316ff98d74beb49",
+  "shape_full": [
+    62,
+    62,
+    3,
+    3
+  ],
+  "shape_mobile": [
+    147,
+    147
+  ],
+  "min_eigenvalue_Eh_bohr2": 0.00014190085543773658,
+  "negative_count": 0,
+  "lowest_10": [
+    0.00014190085543773658,
+    0.0005941114372360638,
+    0.0009241610137034653,
+    0.001244717769833346,
+    0.0015814146976550056,
+    0.001777355842977672,
+    0.00225484611564376,
+    0.0032438587702540746,
+    0.0038701852774438335,
+    0.00882423258198453
+  ],
+  "mobile_asymmetry": {
+    "max_abs": 6.381446482350839e-10,
+    "antisym_spectral_norm": 3.855655241654197e-10
+  },
+  "raw_mobile_asymmetry": {
+    "max_abs": 1.1621362908456612e-09,
+    "antisym_spectral_norm": 3.0433165464822485e-09
+  },
+  "raw_full_asymmetry": {
+    "max_abs": 1.7419862763639465e-09,
+    "antisym_spectral_norm": 4.640456889585446e-09
+  },
+  "partial_full_asymmetry": {
+    "max_abs": 3.552713678800501e-14,
+    "antisym_spectral_norm": 2.0721651755425104e-14
+  },
+  "response_full_asymmetry": {
+    "max_abs": 1.741986276580787e-09,
+    "antisym_spectral_norm": 4.6404564293001075e-09
+  },
+  "seconds_this_assembly_run": 4217.311519709008,
+  "grid_response_in_B3LYP_hessian": false,
+  "downstream": "NOT RUN: original hesscheck, finite-difference gradient/Hessian-vector checks, probe response, field gradient and ISR gates still required"
+}

@@ -1,0 +1,116 @@
+{
+ "frozen": "2026-10-22T10:34:11",
+ "group": "G1",
+ "family": "124triazine",
+ "frame": "parent (frozen Stage-30 E1 frame)",
+ "basis": "additive development components (Stages 28-30), no fitting; L21 functional common-mode excess (-3.596 kJ/mol) reported as a second variant",
+ "constants": {
+  "s_B": -5.3034,
+  "dc_star": 2.56143,
+  "tau": -6.66
+ },
+ "candidates": {
+  "T01": {
+   "dtheta_par": 3.1095,
+   "rho": 1.2139703212658555,
+   "A_pred": -16.4909223,
+   "N_additive": -18.47,
+   "rest_additive": -1.9790776999999977,
+   "gamma_pred": 0.8928490687601517,
+   "components": {
+    "tBu_synN4": "L02 (P2; syn-N4 rotamer only)",
+    "tBu_synN2": "L21 - P5 (kept syn-N2 rotamer; L23 - M gives 1.045)",
+    "cyclobuta": "L12"
+   },
+   "note": "strongest geometric lever; L12 remainder +4.5 is the risk",
+   "N_with_L21_common_mode": -22.066,
+   "gamma_with_common_mode": 0.7473453412489804,
+   "predicted_class_additive": "E1",
+   "predicted_class_with_common_mode": "E1"
+  },
+  "T02": {
+   "dtheta_par_range": [
+    1.3695,
+    1.6907999999999999
+   ],
+   "rho_range": [
+    0.5346622784928731,
+    0.6601000222531944
+   ],
+   "A_pred_range": [
+    -8.96698872,
+    -7.2630063
+   ],
+   "N_range": [
+    -13.682,
+    -8.544
+   ],
+   "predicted_class": "E1 if rho >= 0.5 (lower end of the range is 0.53); bracketed by Me (L01) and tBu (L02) components",
+   "note": "iPr never computed; prediction is a bracket, not a value"
+  },
+  "T03": {
+   "dtheta_par": 1.8405,
+   "rho": 0.718543938346939,
+   "A_pred": -9.7609077,
+   "N_additive": -18.97,
+   "rest_additive": -9.209092299999998,
+   "gamma_pred": 0.5145444227727992,
+   "components": {
+    "tBu_synN4": "L02 (P2; syn-N4 rotamer only)",
+    "tBu_synN2": "L21 - P5 (kept syn-N2 rotamer; L23 - M gives 1.045)",
+    "dihydrofuro": "L16"
+   },
+   "note": "on the E1/E2 boundary: cooperative L16 chemistry may push gamma below 0.5",
+   "N_with_L21_common_mode": -22.566,
+   "gamma_with_common_mode": 0.4325493086944962,
+   "predicted_class_additive": "E1",
+   "predicted_class_with_common_mode": "E2"
+  },
+  "T04": {
+   "dtheta_par_sign": null,
+   "predicted_class": null,
+   "note": "cyclopropyl ipso effect at a carbon flanked by two N is not predicted (open question); the P5 part contributes +0.62 deg"
+  },
+  "T05": {
+   "dtheta_par": 0.32,
+   "rho": 0.12493021476284731,
+   "A_pred": -1.697088,
+   "N_additive": -2.0220000000000002,
+   "rest_additive": -0.3249120000000003,
+   "gamma_pred": 0.8393115727002965,
+   "components": {
+    "Me": "L01",
+    "cyclohepta": "L13"
+   },
+   "note": "negative geometry control: rho about 0.13 (V1 fails), N about -2.0 (target not met): never E1",
+   "predicted_class_additive": "NOT_TARGET"
+  },
+  "T06": {
+   "dtheta_par": 0.7475,
+   "rho": 0.29182917354758864,
+   "A_pred": -3.9642915000000003,
+   "N_additive": -14.4222,
+   "rest_additive": -10.4579085,
+   "gamma_pred": 0.2748742563547864,
+   "components": {
+    "OMe": "L06 (through-space rotamer)",
+    "P5": "Stage 28"
+   },
+   "note": "negative chemistry control: target met by OMe through-space chemistry, gamma about 0.3 -> E2",
+   "predicted_class_additive": "E2"
+  }
+ },
+ "independent_validation_counts": {
+  "E1_candidates": [
+   "T01",
+   "T02",
+   "T03",
+   "T04"
+  ],
+  "controls_not_counted": [
+   "T05",
+   "T06"
+  ],
+  "control_failure_definition": "a certified E1 in T05 or T06 counts AGAINST the specificity of the design rule"
+ }
+}

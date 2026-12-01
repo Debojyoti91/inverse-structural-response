@@ -1,0 +1,21 @@
+{
+ "uid": "PB_T02_N2",
+ "kind": "sp",
+ "charge": 1,
+ "start": {
+  "from_unit": "T2_T02_N2_s2",
+  "from_dir": "stage31/run/pilot/units/T2_T02_N2_s2"
+ },
+ "candidate": "T02",
+ "family": "124triazine",
+ "actuator": [
+  0,
+  1,
+  2
+ ],
+ "actuator_kind": "angle",
+ "sp": [
+  "pbe0"
+ ],
+ "release": "R3-T3b"
+}

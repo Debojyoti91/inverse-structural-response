@@ -1,0 +1,8 @@
+{
+  "python": "3.11.17 (main, Oct  6 2026, 23:54:59) [Clang 21.1.8 ]",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "Pillow": "12.3.0",
+  "PDF_renderer": "macOS PDFKit/Quartz, Swift",
+  "font": "Arial"
+}

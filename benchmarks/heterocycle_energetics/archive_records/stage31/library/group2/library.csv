@@ -1,0 +1,9 @@
+id,group,family,name,smiles_mapped,role,lever_hypothesis,max_starts,tier3_negative_control
+Q00,G2,pyrimidine,pyrimidine (family parent),[n:1]1[cH:2][n:3][cH:4][cH:5][cH:6]1,reference,family parent: ISR setup + clamp ladder (not a candidate),1,no
+Q01,G2,pyrimidine,4-methylpyrimidine,[n:1]1[cH:2][n:3][c:4](C)[cH:5][cH:6]1,hypothesis,weak sigma donor ortho to the target N3,2,no
+Q02,G2,pyrimidine,4-tert-butylpyrimidine,[n:1]1[cH:2][n:3][c:4](C(C)(C)C)[cH:5][cH:6]1,hypothesis,strong sigma-donor ipso lever ortho to the target N3 (the triazine C3-tBu analogue),4,no
+Q03,G2,pyrimidine,"6,7-dihydro-5H-cyclopenta[d]pyrimidine",[n:1]1[cH:2][n:3][c:4]2CCC[c:5]2[cH:6]1,hypothesis,C4-C5 5-ring annulation adjacent to N3 (Mills-Nixon analogy predicts closing at N3),4,no
+Q04,G2,pyrimidine,"5,6,7,8-tetrahydroquinazoline",[n:1]1[cH:2][n:3][c:4]2CCCC[c:5]2[cH:6]1,negative_control_geometry,C4-C5 6-ring annulation (predicted near-zero lever; T6 analogue),4,no
+Q05,G2,pyrimidine,4-(trifluoromethyl)pyrimidine,[n:1]1[cH:2][n:3][c:4](C(F)(F)F)[cH:5][cH:6]1,negative_control_geometry,sigma-acceptor ortho to N3 (predicted closing; opposite direction),2,no
+Q06,G2,pyrimidine,4-methoxypyrimidine,[n:1]1[cH:2][n:3][c:4](OC)[cH:5][cH:6]1,negative_control_chemistry,OMe pi-donor / rotamer through-space chemistry (L06 lesson),4,yes
+Q07,G2,pyrimidine,"4,5-dimethylpyrimidine",[n:1]1[cH:2][n:3][c:4](C)[c:5](C)[cH:6]1,matched_reference,matched reference for the C4-C5 annulations Q03/Q04 (the M analogue),2,no

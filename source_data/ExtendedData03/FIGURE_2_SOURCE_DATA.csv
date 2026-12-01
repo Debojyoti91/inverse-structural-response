@@ -1,0 +1,9 @@
+figure,molecule,target_eV,ISR_choice,gradient_choice,ISR_abs_error_meV,gradient_abs_error_meV,ISR_success,gradient_success,outcome,method,primary_successes_of_4
+F2a,acrolein,-0.025,C1···C3,C2–C3,0.09602761695468726,4.181766348351344,1,0,ISR_ONLY_SUCCESS,,
+F2a,acrolein,0.025,C1···C3,C2–C3,0.5271015961273648,4.2791609146647165,1,0,ISR_ONLY_SUCCESS,,
+F2a,vinylacetylene,-0.025,C1=C2,C2–C3,0.008358801822795636,0.2464797138838279,1,1,BOTH_SUCCESS_TIE,,
+F2a,vinylacetylene,0.025,C1=C2,C2–C3,0.00036513713688041127,0.2382206621490482,1,1,BOTH_SUCCESS_TIE,,
+F2b,,,,,,,,,,ISR / compliance,4
+F2b,,,,,,,,,,Normalized gradient,2
+F2b,,,,,,,,,,"Chemistry (C=O, C≡C)",2
+F2b,,,,,,,,,,"Chemistry alt. (C=O, C=C)",2

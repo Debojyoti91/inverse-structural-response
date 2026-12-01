@@ -1,0 +1,24 @@
+{
+ "uid": "T2S_Q06_N1_s2",
+ "kind": "opt_full",
+ "charge": 1,
+ "start": {
+  "from_unit": "T1_Q06_s2",
+  "attach_site": 0,
+  "from_dir": "stage31/run/pilot/units/T1_Q06_s2"
+ },
+ "candidate": "Q06",
+ "family": "pyrimidine",
+ "actuator": [
+  0,
+  3
+ ],
+ "actuator_kind": "distance",
+ "site": 0,
+ "stability": true,
+ "sp": [
+  "b3lyp"
+ ],
+ "seed_neutral": "T1_Q06_s2",
+ "release": "Q06-SENS"
+}

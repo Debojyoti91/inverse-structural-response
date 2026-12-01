@@ -1,0 +1,17 @@
+{
+ "written_utc": "2026-11-29T18:45:44Z",
+ "written_before": "any field evaluation at s != 0 in the second-order study (only s = 0 fields and the s = +0.05 SCF density exist)",
+ "reason": "Mac idle/thermal sleep from 05:11 to ~12:40 (pmset log: 97 sleep entries) reduced 8 h wall time to ~54 min of computation; results were persisted only per completed geometry. The s = 0 study (70 evaluations) completed at 06:27 and is kept unchanged. The s = +0.05 SCF density (converged, E = -1460.24460160264 Eh) is kept and reused. About 15 min of unsaved s = +0.05 field evaluations were lost when the chain was stopped at 12:44 after the s = 0 record (already written at 06:27) was detected.",
+ "measured_cost_s_per_evaluation": {"20": 15.0, "40": 33.6, "80": 67.9, "warm_SCF": 31},
+ "s0_noise": {"orientation_sd_Ftot_MVcm": {"20": 0.482, "40": 0.311, "80": 0.218}, "mean_Ftot_MVcm": {"20": -64.692, "40": -64.682, "80": -64.791}, "reproduces_first_order_reference_MVcm": 2.2e-05},
+ "unchanged": "observable, method, coordinate, stencil points, derivative formulas, primary density 40, k/k2 selection rules, numerical acceptance thresholds, the original validation/verdict criteria, freezing before endpoints",
+ "changes": {
+   "persistence": "every field evaluation (row + charges) written immediately; SCF densities reused; no completed SCF or evaluation recomputed",
+   "sleep": "caffeinate -i -s -w <pid> for every compute process",
+   "density_study": "densities 20 (10 orientations) and 80 (10 orientations) only at s = 0 (already done with 30/10) and s = +/-0.05, i.e. exactly where the density-convergence criterion on k2(h=0.05) is defined; not at +/-0.03",
+   "primary_orientation_count": "two-stage, precision-only rule: stage 1 = 10 orientations (None,1..9) at s = +/-0.05, density 40; SE10 = SE of k2(0.05) over those orientations; target T = max(0.15*|k2(0.05)|, 25 MV/cm/A^2) (original precision criterion); N = min(30, max(10, ceil(1.5*10*(SE10/T)^2))); s = +/-0.05 extended to N and s = +/-0.03 evaluated with the same N orientations (paired). No endpoint information enters.",
+   "integration_grid_check": "grid level 5 at s = -0.05, 0, +0.05 with 5 orientations (paired with level 4) instead of 10",
+   "scf_tightness_check": "1e-12 reference with 5 orientations instead of 10",
+   "orientation_alignment": "all stencils use only orientations common to every geometry involved"
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "energy_Eh": -1460.2265590341558,
+  "max_gradient": 6.6114620436152904e-06,
+  "rms_gradient": 2.1956940727337775e-06,
+  "iterations": 218,
+  "unique_evaluations": 223,
+  "replayed_calls": 0,
+  "segments": [
+    {
+      "segment": 1,
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "energy_Eh": -1460.2265590341558,
+      "max_gradient": 6.6114620436152904e-06,
+      "iterations": 218,
+      "evaluations": 223
+    }
+  ],
+  "final_chk": "/Users/ddas/Desktop/SI_GEOMETRIES/Pyscf_calc_run/KSI_ISR_pilot/run_001/restart_hydrogen_01/logs/reference_222.chk",
+  "seconds": 42291.924523830414
+}

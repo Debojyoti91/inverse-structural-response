@@ -1,0 +1,130 @@
+{
+ "results": {
+  "identity:s27.mol_rks": {
+   "pass": true,
+   "detail": ""
+  },
+  "identity:s27.optimise": {
+   "pass": true,
+   "detail": ""
+  },
+  "identity:s27.single_point": {
+   "pass": true,
+   "detail": ""
+  },
+  "identity:s27.stability_lgeo": {
+   "pass": true,
+   "detail": ""
+  },
+  "identity:s27_build.write_xyz": {
+   "pass": true,
+   "detail": ""
+  },
+  "identity:s27_build.angle": {
+   "pass": true,
+   "detail": ""
+  },
+  "OPT_identical": {
+   "pass": true,
+   "detail": ""
+  },
+  "MAXMEM_identical": {
+   "pass": true,
+   "detail": ""
+  },
+  "angle_reproduces_tz": {
+   "pass": true,
+   "detail": "(118.4149553372768, 118.41495533453173)"
+  },
+  "planarity_tz": {
+   "pass": true,
+   "detail": "0.0"
+  },
+  "angle_reproduces_M": {
+   "pass": true,
+   "detail": "(118.05659942167705, 118.05659942041693)"
+  },
+  "planarity_M": {
+   "pass": true,
+   "detail": "1.5235650230205939e-05"
+  },
+  "angle_reproduces_P5": {
+   "pass": true,
+   "detail": "(119.03646880695672, 119.03646880197086)"
+  },
+  "planarity_P5": {
+   "pass": true,
+   "detail": "0.0022245631347018457"
+  },
+  "theta_refs": {
+   "pass": true,
+   "detail": ""
+  },
+  "E0_reg": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:D0_s1": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L05_s1": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L09_s1": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L09_imino_N2H": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L09_imino_N4H": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L12_s1": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L14_s1": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L02_s1": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L03_s1": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L04_s1": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L04_s2": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L13_s1": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_ok:L13_s2": {
+   "pass": true,
+   "detail": ""
+  },
+  "central_projection_fits_stop": {
+   "pass": true,
+   "detail": "4.862"
+  },
+  "probe_set_frozen": {
+   "pass": true,
+   "detail": ""
+  }
+ },
+ "passed": 31,
+ "total": 31
+}

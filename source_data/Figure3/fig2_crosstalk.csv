@@ -1,0 +1,6 @@
+quantity,IP_change_meV,status
+"QM, +0.010 e endpoint",-18.853661716752512,VERIFIED
+"QM, -0.010 e endpoint",5.261860271296825,VERIFIED
+first-order prediction J_IP.Q (+),-12.086682769247702,VERIFIED
+odd part (IP+ - IP-)/2,-12.057760994024669,VERIFIED
+even part (IP+ + IP-)/2,-6.795900722727843,VERIFIED

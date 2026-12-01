@@ -1,0 +1,134 @@
+{
+ "name": "pyrimidine",
+ "app": "C",
+ "symbols": [
+  "N",
+  "C",
+  "N",
+  "C",
+  "C",
+  "C",
+  "H",
+  "H",
+  "H",
+  "H"
+ ],
+ "E_neutral_Eh": -264.37193296668954,
+ "neutral_converged": true,
+ "neutral_stability": {
+  "internal_stable": true,
+  "external_stable": true
+ },
+ "frontier": {
+  "homo": 20,
+  "lumo": 21,
+  "e_homo_eV": -7.2442852400678035,
+  "e_lumo_eV": -1.6181778591342924,
+  "gap_eV": 5.626107380933512,
+  "homo_minus_homo1_eV": 0.9180106580287981,
+  "lumo1_minus_lumo_eV": 0.34569617199104313
+ },
+ "neutral_grad_rms_Eh_bohr": 2.522560248219248e-06,
+ "cation_states": {
+  "minao": {
+   "E_Eh": -264.0194606263284,
+   "converged": true,
+   "S2": 0.7591849321083011,
+   "hole_from_homo": 0,
+   "hole_beta_population": 6.718860705298463e-05
+  },
+  "koopmans_homo": {
+   "E_Eh": -264.01946062632817,
+   "converged": true,
+   "S2": 0.7591849468148659,
+   "hole_from_homo": 0,
+   "hole_beta_population": 6.718889994515214e-05
+  },
+  "mom_homo1": {
+   "E_Eh": -263.9867087204253,
+   "converged": true,
+   "S2": 0.7575833895801765,
+   "hole_from_homo": 1,
+   "hole_beta_population": 6.353636546930977e-06
+  }
+ },
+ "cation_errors": {},
+ "cation_ref": "minao",
+ "cation_state_gap_eV": 0.8912247618206703,
+ "cation_stability": {
+  "internal_stable": true
+ },
+ "ip0_eV": 9.59126099459449,
+ "cation_grad_converged": true,
+ "F_num": {
+  "gap": 1.1446655800995131e-07,
+  "ip": 4.640364678491778e-11,
+  "fminus": 1.0000000022492017e-08
+ },
+ "mwfn_r0": {
+  "qN": [
+   -0.16313002,
+   0.08358949,
+   -0.16312029,
+   0.04191873,
+   -0.04419025,
+   0.04191009,
+   0.04873703,
+   0.051354,
+   0.05200834,
+   0.05135649
+  ],
+  "qNm1": [
+   0.0453674,
+   0.17327057,
+   0.04537692,
+   0.12549803,
+   0.03191478,
+   0.12549391,
+   0.10626402,
+   0.1206027,
+   0.10570058,
+   0.12060528
+  ],
+  "fminus": [
+   0.20849742,
+   0.08968108000000001,
+   0.20849721,
+   0.08357930000000001,
+   0.07610502999999999,
+   0.08358381999999999,
+   0.05752699,
+   0.0692487,
+   0.05369224,
+   0.06924879
+  ],
+  "wall_s": 1.200409173965454,
+  "elements": [
+   "N",
+   "C",
+   "N",
+   "C",
+   "C",
+   "C",
+   "H",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "react_atom": 2,
+ "react_atom_label": "N3",
+ "react_margin_e": 2.1000000000048757e-07,
+ "fminus0": 0.20849721,
+ "fminus_finegrid_minus_default": 1.4990000000020265e-05,
+ "checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": true,
+  "S3_cation_reference": true,
+  "S4_cation_state_gap": true
+ },
+ "pass": true,
+ "react_atom_auto": 0,
+ "react_atom_label_auto": "N1",
+ "react_atom_override": "Stage-31 protocol: ISR target = target protonation site"
+}

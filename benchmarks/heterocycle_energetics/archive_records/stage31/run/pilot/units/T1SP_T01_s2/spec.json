@@ -1,0 +1,19 @@
+{
+ "uid": "T1SP_T01_s2",
+ "kind": "sp",
+ "charge": 0,
+ "start": {
+  "from_unit": "T1_T01_s2"
+ },
+ "candidate": "T01",
+ "family": "124triazine",
+ "actuator": [
+  0,
+  1,
+  2
+ ],
+ "actuator_kind": "angle",
+ "sp": [
+  "b3lyp"
+ ]
+}

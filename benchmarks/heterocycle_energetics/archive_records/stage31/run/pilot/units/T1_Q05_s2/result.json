@@ -1,0 +1,29 @@
+{
+ "uid": "T1_Q05_s2",
+ "kind": "opt_lgeo",
+ "backend": "frozen-stage30",
+ "maxmem_mb": 20000,
+ "threads": 4,
+ "charge": 0,
+ "site": null,
+ "candidate": "Q05",
+ "family": "pyrimidine",
+ "start_time": "2026-10-22T12:16:01",
+ "status": "DONE",
+ "E_Lgeo_Eh": -600.9350411783937,
+ "opt_steps": 13,
+ "actuator": 2.719052142151555,
+ "clamp": null,
+ "graph_preserved": true,
+ "ring_planarity_A": 9.186545971956086e-06,
+ "conformer": "6@3:syn-4",
+ "timing_s": {
+  "opt": 139.9461441040039
+ },
+ "wall_s": 140.51885890960693,
+ "cpu_s": 505.34146300000003,
+ "alloc_core_h": 0.15613206545511882,
+ "cpu_core_h": 0.14037262861111113,
+ "cpu_over_wall": 3.596253676704537,
+ "end_time": "2026-10-22T12:18:22"
+}

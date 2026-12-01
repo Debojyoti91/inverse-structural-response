@@ -1,0 +1,27 @@
+{
+ "uid": "HS_L02_neutral",
+ "threads": 4,
+ "status": "DONE",
+ "species_dir": "stage30/g0/run/units/L02_s1",
+ "charge": 0,
+ "thermo": {
+  "wall_s": 493.5174250602722,
+  "imag_cm1": [],
+  "lowest_real_cm1": [
+   35.12558586565875,
+   113.91457544972332,
+   216.18358324084738
+  ],
+  "n_freq": 57,
+  "sym_number": 1,
+  "ZPE_Eh": 0.17593933077040466,
+  "Hcorr_Eh": 0.1865118095749949,
+  "Gcorr_Eh": 0.14114480729000434,
+  "E0_Lgeo_Eh": -437.2991958248163
+ },
+ "minimum": "VERIFIED_MINIMUM",
+ "imag_gt_30i": [],
+ "wall_s": 506.090607881546,
+ "cpu_s": 1908.53944,
+ "alloc_core_h": 0.5623228976461623
+}

@@ -1,0 +1,22 @@
+Frozen evaluator synthetic tests (phase2/analysis/test_evaluate_results.py), run 2026-10-27T02:36:00Z in a hash-identical scratch mirror.
+502eac969293cd1467875995857d67b530254d5e419c50f09a0194d634ecc5a1  stage32_isr_comparative_benchmark/phase2/analysis/evaluate_results.py
+3d200e74cf7f0b73c880cae7755ac05811cf25a4f769c8832aabea1061d8299b  stage32_isr_comparative_benchmark/phase2/analysis/test_evaluate_results.py
+Synthetic data only; not QM evidence.
+
+test_adiabatic_geometry_mismatch_detected_from_raw_logs (test_evaluate_results.FrozenEvaluationTests.test_adiabatic_geometry_mismatch_detected_from_raw_logs) ... ok
+test_both_methods_succeed_is_primary_tie_despite_lower_ISR_energy (test_evaluate_results.FrozenEvaluationTests.test_both_methods_succeed_is_primary_tie_despite_lower_ISR_energy) ... ok
+test_consistent_replicated_failure_remains_informative_negative (test_evaluate_results.FrozenEvaluationTests.test_consistent_replicated_failure_remains_informative_negative) ... ok
+test_duplicate_and_unknown_units_rejected (test_evaluate_results.FrozenEvaluationTests.test_duplicate_and_unknown_units_rejected) ... ok
+test_low_energy_missed_target_is_failure (test_evaluate_results.FrozenEvaluationTests.test_low_energy_missed_target_is_failure) ... ok
+test_missing_campaign_cannot_be_interpreted_as_equivalence (test_evaluate_results.FrozenEvaluationTests.test_missing_campaign_cannot_be_interpreted_as_equivalence) ... ok
+test_missing_control_censors_oracle_without_changing_primary_success (test_evaluate_results.FrozenEvaluationTests.test_missing_control_censors_oracle_without_changing_primary_success) ... ok
+test_nonconvergence_stays_in_denominator_and_cost (test_evaluate_results.FrozenEvaluationTests.test_nonconvergence_stays_in_denominator_and_cost) ... ok
+test_reference_drift_not_used_to_recenter_targets (test_evaluate_results.FrozenEvaluationTests.test_reference_drift_not_used_to_recenter_targets) ... ok
+test_unbalanced_replica_failure_invalidates_common_QC (test_evaluate_results.FrozenEvaluationTests.test_unbalanced_replica_failure_invalidates_common_QC) ... ok
+test_wrong_hole_integer_and_spin_are_not_success (test_evaluate_results.FrozenEvaluationTests.test_wrong_hole_integer_and_spin_are_not_success) ... ok
+test_wrong_property_configuration_rejected (test_evaluate_results.FrozenEvaluationTests.test_wrong_property_configuration_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.085s
+
+OK

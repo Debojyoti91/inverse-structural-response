@@ -1,0 +1,49 @@
+
+
+******** <class 'pyscf.dft.rks.RKS'> ********
+method = RKS
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-11
+SCF conv_tol_grad = 3.162277660168379e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /var/folders/pr/my_tw50x33n52vp_0r898ryw0000gp/T/tmp6fvu7fsf
+max_memory 60000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lypg
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+small_rho_cutoff = 0
+init E= -1460.24388012344
+  HOMO = -0.189029047027899  LUMO = -0.0991850952430777  gap/eV = 2.44478
+cycle= 1 E= -1460.24284376708  delta_E= 0.00104  |g|= 0.00682  |ddm|= 0.0333
+  HOMO = -0.188826174185201  LUMO = -0.0992528394237873  gap/eV = 2.43741
+cycle= 2 E= -1460.24282435493  delta_E= 1.94e-05  |g|= 0.012  |ddm|= 0.0177
+  HOMO = -0.188895358188654  LUMO = -0.0993378801746303  gap/eV = 2.43698
+cycle= 3 E= -1460.24285289206  delta_E= -2.85e-05  |g|= 0.0013  |ddm|= 0.0113
+  HOMO = -0.188888429319316  LUMO = -0.0993180683041155  gap/eV = 2.43733
+cycle= 4 E= -1460.24285325998  delta_E= -3.68e-07  |g|= 0.000478  |ddm|= 0.00168
+  HOMO = -0.18889406676344  LUMO = -0.0993205621673718  gap/eV = 2.43742
+cycle= 5 E= -1460.24285330134  delta_E= -4.14e-08  |g|= 0.000168  |ddm|= 0.000513
+  HOMO = -0.188893504784638  LUMO = -0.0993171278360405  gap/eV = 2.43750
+cycle= 6 E= -1460.24285330707  delta_E= -5.73e-09  |g|= 4.61e-05  |ddm|= 0.000187
+  HOMO = -0.188893121714073  LUMO = -0.0993175952042602  gap/eV = 2.43747
+cycle= 7 E= -1460.2428533075  delta_E= -4.36e-10  |g|= 2.04e-05  |ddm|= 6.31e-05
+  HOMO = -0.188893177092854  LUMO = -0.0993180425404203  gap/eV = 2.43746
+cycle= 8 E= -1460.2428533076  delta_E= -1e-10  |g|= 4.52e-06  |ddm|= 2.29e-05
+  HOMO = -0.188893161792699  LUMO = -0.0993180497529664  gap/eV = 2.43746
+cycle= 9 E= -1460.24285330761  delta_E= -2.73e-12  |g|= 2.1e-06  |ddm|= 5.59e-06
+  HOMO = -0.188893174395425  LUMO = -0.099318048220657  gap/eV = 2.43746
+cycle= 10 E= -1460.24285330761  delta_E= -9.09e-13  |g|= 7.97e-07  |ddm|= 2.5e-06
+  HOMO = -0.188893170471132  LUMO = -0.0993180451837299  gap/eV = 2.43746
+cycle= 11 E= -1460.2428533076  delta_E= 7.28e-12  |g|= 2.98e-07  |ddm|= 9.35e-07
+  HOMO = -0.188893168209216  LUMO = -0.0993180541430654  gap/eV = 2.43746
+Extra cycle  E= -1460.24285330761  delta_E= -1.09e-11  |g|= 5.26e-07  |ddm|= 7.04e-07
+converged SCF energy = -1460.24285330761

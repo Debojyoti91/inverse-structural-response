@@ -1,0 +1,35 @@
+{
+ "uid": "CS_T02_N1",
+ "kind": "opt_clamped",
+ "charge": 1,
+ "start": {
+  "from_unit": "T1_T02_s1",
+  "attach_site": 0,
+  "from_dir": "stage31/run/pilot/units/T1_T02_s1"
+ },
+ "candidate": "T02",
+ "family": "124triazine",
+ "actuator": [
+  0,
+  1,
+  2
+ ],
+ "actuator_kind": "angle",
+ "site": 0,
+ "clamp": {
+  "atoms": [
+   0,
+   1,
+   2
+  ],
+  "kind": "angle",
+  "value": 119.78055928735563
+ },
+ "stability": true,
+ "sp": [
+  "b3lyp",
+  "pbe0"
+ ],
+ "expected_conformer": "6@2:syn-3|9@4:syn-5|11@5:syn-4",
+ "release": "R2-T3a"
+}

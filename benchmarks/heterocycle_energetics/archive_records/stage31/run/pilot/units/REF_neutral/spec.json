@@ -1,0 +1,20 @@
+{
+ "uid": "REF_neutral",
+ "kind": "opt_full",
+ "charge": 0,
+ "start": {
+  "xyz": "stage31/library/group2/build/Q00/neutral_start1.xyz"
+ },
+ "candidate": "parent",
+ "family": "pyrimidine",
+ "actuator": [
+  0,
+  3
+ ],
+ "actuator_kind": "distance",
+ "stability": true,
+ "sp": [
+  "b3lyp",
+  "pbe0"
+ ]
+}

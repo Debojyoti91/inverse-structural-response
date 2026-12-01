@@ -1,0 +1,21 @@
+{
+ "copied_sources_checked": 3042,
+ "copied_sources_changed": [],
+ "snapshot_files": 311001,
+ "snapshot_dirs": [
+  "ISR_Figure1_Exact_Reproduction",
+  "ISR_Figure1_Final",
+  "ISR_Figure1_Redesign",
+  "ISR_Figure1_Schematic_Final",
+  "ISR_Figure6_KSI_Benchmark_Final",
+  "ISR_KSI_Release",
+  "ISR_Publication_Figures",
+  "Pyscf_calc_run",
+  "manuscript_chemical_identity"
+ ],
+ "snapshot_modified": [],
+ "snapshot_missing": [],
+ "snapshot_new_files": [],
+ "snapshot_new_file_count": 0,
+ "unchanged": true
+}

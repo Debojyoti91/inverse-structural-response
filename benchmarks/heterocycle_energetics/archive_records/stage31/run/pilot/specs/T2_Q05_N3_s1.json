@@ -1,0 +1,22 @@
+{
+ "uid": "T2_Q05_N3_s1",
+ "kind": "opt_full",
+ "charge": 1,
+ "start": {
+  "from_unit": "T1_Q05_s2",
+  "attach_site": 2
+ },
+ "candidate": "Q05",
+ "family": "pyrimidine",
+ "actuator": [
+  0,
+  3
+ ],
+ "actuator_kind": "distance",
+ "site": 2,
+ "stability": true,
+ "sp": [
+  "b3lyp"
+ ],
+ "seed_neutral": "T1_Q05_s2"
+}

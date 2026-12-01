@@ -1,0 +1,75 @@
+{
+ "app": "A",
+ "route": "cco",
+ "rows": [
+  "omega",
+  "eta"
+ ],
+ "targets": [
+  -0.025,
+  0.0
+ ],
+ "achieved_delta": {
+  "omega": -0.02497142088066573,
+  "eta": -6.939004449790787e-05
+ },
+ "closure_error": {
+  "omega": 2.857911933427243e-05,
+  "eta": -6.939004449790787e-05
+ },
+ "dE_QM_Eh": 0.0005550374648919387,
+ "dE_harm_Eh": 0.0005645710598766366,
+ "energy_ratio": 0.983113560608684,
+ "structure": {
+  "rms_displacement_A": 0.020490377447265718,
+  "max_atom_displacement_A": 0.03387212968298274,
+  "max_abs_pair_distance_change_A": 0.04356238783549893,
+  "max_abs_covalent_bond_change_A": 0.014190864174177698,
+  "shortest_pair_distance_A": 1.0925037945988691,
+  "max_abs_angle_change_deg": 1.247479164218773,
+  "max_abs_dihedral_change_deg": 1.2393560974153237,
+  "max_abs_out_of_plane_change_deg": 0.0,
+  "n_dihedral_primitives": 3,
+  "connectivity_preserved": true,
+  "geometry_valid": true,
+  "geometry_flags": {
+   "short_contact": false,
+   "excessive_motion": false,
+   "bond_breaking": false
+  }
+ },
+ "gate2_realised": {
+  "gate2": "PASS",
+  "gate2_reasons": [],
+  "domain_fractions": {
+   "rms_displacement_A": 0.2285309536896815,
+   "max_atom_displacement_A": 0.28656563751204533,
+   "max_abs_dihedral_change_deg": 0.04062741678106501
+  },
+  "rule": "stage14_envelope"
+ },
+ "stability": {
+  "evaluation_id": "qm_00011",
+  "internal_stable": true
+ },
+ "gate1": {
+  "path_gate": "PASS",
+  "path_descriptor_active_reasons": [],
+  "path_route_if_failed": null,
+  "detector_events": [],
+  "n_path_points": 11
+ },
+ "repro_spread": {
+  "omega": 5.1447464066711746e-08,
+  "eta": 2.1584031451027386e-07
+ },
+ "n_scf": 13,
+ "cost": {
+  "wall_s": 138.6454508304596,
+  "cpu_s": 493.68346700000006
+ },
+ "failures": [],
+ "accepted": true,
+ "category": "CERTIFIED",
+ "stage20_result": "stage25/run/cco/cyano_methyl_aminyl_coupled_m/certify/result.json"
+}

@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "initial_kernel_hashes_preserved": true,
+  "documented_revisions": [
+    {
+      "id": "restore_v2_stability_001",
+      "epoch": 1795809316.0008268,
+      "reason": "Restore original five-root Davidson stability tolerance1e-6 before any target evaluations; explicitly record convergence and true eigenpair residuals. SCF method and all previously completed derivatives are unchanged.",
+      "changes": {
+        "qm.py": {
+          "old_sha256": "074c580280bbadf327b562589ee349d6011bf8fdd4f77d893ca3eef76784d078",
+          "new_sha256": "0c146a096e8e3bf2416c838204c1909b3d7ac0a243dbaaa12b79b88489682057",
+          "old_source": "source_versions/initial_production/qm.py"
+        }
+      },
+      "protocol_sha256": "86b283bc4667ea57a24446eafe349d043061ef445ef1399749649f7b706031bc",
+      "checkpoint_reuse": "All completed stages and geometry-keyed accepted field SCFs retained; interrupted SCF can restart from its HDF5 checkpoint."
+    },
+    {
+      "id": "field_restart_validation_002",
+      "epoch": 1795809609.5662599,
+      "reason": "Keep analytical and corrected field estimators distinct on restart; independent directional failure invokes the already-authorized canonical correction before final validation. All analytical failures retained; all numerical gates unchanged.",
+      "changes": {
+        "pipeline.py": {
+          "old_sha256": "1ab95e86f0eaa1f4a2a68b11535e4c30c44c48dc1385733c0f09429f0dc533ea",
+          "new_sha256": "059b50f472e8a033a116438a9218a2e04ef2f06f1ec6b028e783993840238260",
+          "old_source": "source_versions/initial_production/pipeline.py"
+        }
+      },
+      "protocol_sha256": "86b283bc4667ea57a24446eafe349d043061ef445ef1399749649f7b706031bc",
+      "tests": "test_restart_branches.py:2 isolated no-QM tests PASS"
+    },
+    {
+      "id": "runtime_resume_bookkeeping_003",
+      "epoch": 1795809680.922678,
+      "reason": "On an automatic or explicit checkpoint resume, archive previous failure diagnostics and clear stale active error and finish-time fields; retain all validated stages and scientific results. No numerical settings changed.",
+      "changes": {
+        "pipeline.py": {
+          "old_sha256": "059b50f472e8a033a116438a9218a2e04ef2f06f1ec6b028e783993840238260",
+          "new_sha256": "4603396857351e8bd1d8a0aebbbcb25f7fc0e52cfdb6452425d77fd8281ccf1a",
+          "old_source": "source_versions/field_restart_validation_002/pipeline.py"
+        }
+      },
+      "protocol_sha256": "86b283bc4667ea57a24446eafe349d043061ef445ef1399749649f7b706031bc",
+      "tests": "test_restart_branches.py:4 no-QM estimator/fallback/runtime-state tests PASS"
+    },
+    {
+      "id": "strict_SCF_refinement_004",
+      "epoch": 1795810032.778136,
+      "reason": "If the independently recomputed post-SCF orbital gradient still fails after the first retry, attempt one additional SCF with energy1e-12 and orbital-gradient target min(required/10,1e-11), then enforce the unchanged original gate. Save returned orbitals before validation. A remaining failure still stops production.",
+      "changes": {
+        "qm.py": {
+          "old_sha256": "0c146a096e8e3bf2416c838204c1909b3d7ac0a243dbaaa12b79b88489682057",
+          "new_sha256": "4d312e820da08cfe0e7d6ab8320c63d4f57239e77638c62ef56858d15d0b32b9",
+          "old_source": "source_versions/restore_v2_stability_001/qm.py"
+        }
+      },
+      "protocol_sha256": "86b283bc4667ea57a24446eafe349d043061ef445ef1399749649f7b706031bc",
+      "tests": "test_scf_refinement.py:1 isolated no-QM test PASS; tighter algorithm target and unchanged acceptance threshold verified"
+    }
+  ],
+  "note": "Every revised kernel has an archived prior source and chained SHA256. Controlled checkpoint resumes activate revisions; no original scientific data altered."
+}

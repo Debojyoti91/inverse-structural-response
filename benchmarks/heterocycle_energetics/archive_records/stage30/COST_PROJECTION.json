@@ -1,0 +1,353 @@
+{
+ "model": {
+  "neutral_s_per_step_at_166": 21.549808435266616,
+  "neutral_exponent": 3.7189069883076193,
+  "cation_s_per_step_at_166": 21.585676067031475,
+  "cation_exponent": 3.0562385414154214,
+  "median_steps_neutral": 12.0,
+  "median_steps_cation": 15.0,
+  "hessian_over_opt": 0.9004627678898345,
+  "sp_pair_over_opt": 0.20281690410052922,
+  "threads": 4,
+  "direct_scf_factor": 1.41,
+  "source": "stage28/phaseA/run/ledger.jsonl (20 units, 4 threads)"
+ },
+ "candidates": {
+  "D0": {
+   "name": "1,2,4-triazine (parent)",
+   "family": "DEV",
+   "nbf_svp_neutral": 99,
+   "nbf_aug_cation": 174,
+   "direct_scf_sp": false,
+   "tier1": 0.042,
+   "tier2": 0.194,
+   "tier3": 1.112
+  },
+  "D1": {
+   "name": "5,6-dimethyl-1,2,4-triazine (M)",
+   "family": "DEV",
+   "nbf_svp_neutral": 147,
+   "nbf_aug_cation": 256,
+   "direct_scf_sp": false,
+   "tier1": 0.366,
+   "tier2": 0.624,
+   "tier3": 3.635
+  },
+  "D2": {
+   "name": "6,7-dihydro-5H-cyclopenta[e]-1,2,4-triazine (P5)",
+   "family": "DEV",
+   "nbf_svp_neutral": 161,
+   "nbf_aug_cation": 279,
+   "direct_scf_sp": false,
+   "tier1": 0.513,
+   "tier2": 0.818,
+   "tier3": 4.789
+  },
+  "D3": {
+   "name": "5,6,7,8-tetrahydro-1,2,4-benzotriazine (T6)",
+   "family": "DEV",
+   "nbf_svp_neutral": 185,
+   "nbf_aug_cation": 320,
+   "direct_scf_sp": false,
+   "tier1": 0.86,
+   "tier2": 1.241,
+   "tier3": 7.312
+  },
+  "L01": {
+   "name": "3-methyl-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 123,
+   "nbf_aug_cation": 215,
+   "direct_scf_sp": false,
+   "tier1": 0.094,
+   "tier2": 0.368,
+   "tier3": 2.125
+  },
+  "L02": {
+   "name": "3-tert-butyl-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 195,
+   "nbf_aug_cation": 338,
+   "direct_scf_sp": true,
+   "tier1": 0.523,
+   "tier2": 1.528,
+   "tier3": 9.091
+  },
+  "L03": {
+   "name": "3-(trimethylsilyl)-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 199,
+   "nbf_aug_cation": 342,
+   "direct_scf_sp": true,
+   "tier1": 0.564,
+   "tier2": 1.625,
+   "tier3": 9.674
+  },
+  "L04": {
+   "name": "3-phenyl-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 203,
+   "nbf_aug_cation": 348,
+   "direct_scf_sp": true,
+   "tier1": 1.215,
+   "tier2": 1.725,
+   "tier3": 10.281
+  },
+  "L05": {
+   "name": "3-fluoro-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 108,
+   "nbf_aug_cation": 188,
+   "direct_scf_sp": false,
+   "tier1": 0.058,
+   "tier2": 0.251,
+   "tier3": 1.44
+  },
+  "L06": {
+   "name": "3-methoxy-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 137,
+   "nbf_aug_cation": 238,
+   "direct_scf_sp": false,
+   "tier1": 0.281,
+   "tier2": 0.952,
+   "tier3": 2.637
+  },
+  "L07": {
+   "name": "3-chloro-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 112,
+   "nbf_aug_cation": 192,
+   "direct_scf_sp": false,
+   "tier1": 0.067,
+   "tier2": 0.279,
+   "tier3": 1.605
+  },
+  "L08": {
+   "name": "3-(methylthio)-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 141,
+   "nbf_aug_cation": 242,
+   "direct_scf_sp": false,
+   "tier1": 0.313,
+   "tier2": 1.037,
+   "tier3": 2.877
+  },
+  "L09": {
+   "name": "3-amino-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 118,
+   "nbf_aug_cation": 206,
+   "direct_scf_sp": false,
+   "tier1": 0.081,
+   "tier2": 0.325,
+   "tier3": 1.876
+  },
+  "L10": {
+   "name": "3-cyano-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 122,
+   "nbf_aug_cation": 211,
+   "direct_scf_sp": false,
+   "tier1": 0.091,
+   "tier2": 0.359,
+   "tier3": 2.073
+  },
+  "L11": {
+   "name": "3-(trifluoromethyl)-1,2,4-triazine",
+   "family": "C3",
+   "nbf_svp_neutral": 150,
+   "nbf_aug_cation": 257,
+   "direct_scf_sp": false,
+   "tier1": 0.197,
+   "tier2": 0.663,
+   "tier3": 3.864
+  },
+  "L12": {
+   "name": "5,6-dihydrocyclobuta[e]-1,2,4-triazine",
+   "family": "ANN",
+   "nbf_svp_neutral": 137,
+   "nbf_aug_cation": 238,
+   "direct_scf_sp": false,
+   "tier1": 0.141,
+   "tier2": 0.506,
+   "tier3": 2.938
+  },
+  "L13": {
+   "name": "6,7,8,9-tetrahydro-5H-cyclohepta[e]-1,2,4-triazine",
+   "family": "ANN",
+   "nbf_svp_neutral": 209,
+   "nbf_aug_cation": 361,
+   "direct_scf_sp": true,
+   "tier1": 1.353,
+   "tier2": 1.884,
+   "tier3": 11.241
+  },
+  "L14": {
+   "name": "1,2,4-benzotriazine",
+   "family": "ANN",
+   "nbf_svp_neutral": 165,
+   "nbf_aug_cation": 284,
+   "direct_scf_sp": false,
+   "tier1": 0.281,
+   "tier2": 0.881,
+   "tier3": 5.16
+  },
+  "L15": {
+   "name": "5,5,7,7-tetramethyl-P5",
+   "family": "ANN",
+   "nbf_svp_neutral": 257,
+   "nbf_aug_cation": 443,
+   "direct_scf_sp": true,
+   "tier1": 2.92,
+   "tier2": 3.526,
+   "tier3": 21.231
+  },
+  "L16": {
+   "name": "5,7-dihydrofuro[3,4-e]-1,2,4-triazine",
+   "family": "ANN",
+   "nbf_svp_neutral": 151,
+   "nbf_aug_cation": 261,
+   "direct_scf_sp": false,
+   "tier1": 0.404,
+   "tier2": 0.676,
+   "tier3": 3.943
+  },
+  "L17": {
+   "name": "6-methyl-1,2,4-triazine",
+   "family": "ELEC",
+   "nbf_svp_neutral": 123,
+   "nbf_aug_cation": 215,
+   "direct_scf_sp": false,
+   "tier1": 0.094,
+   "tier2": 0.368,
+   "tier3": 2.125
+  },
+  "L18": {
+   "name": "5-methyl-1,2,4-triazine",
+   "family": "ELEC",
+   "nbf_svp_neutral": 123,
+   "nbf_aug_cation": 215,
+   "direct_scf_sp": false,
+   "tier1": 0.094,
+   "tier2": 0.368,
+   "tier3": 2.125
+  },
+  "L19": {
+   "name": "6-(trifluoromethyl)-1,2,4-triazine",
+   "family": "ELEC",
+   "nbf_svp_neutral": 150,
+   "nbf_aug_cation": 257,
+   "direct_scf_sp": false,
+   "tier1": 0.197,
+   "tier2": 0.663,
+   "tier3": 3.864
+  },
+  "L20": {
+   "name": "5-(trifluoromethyl)-1,2,4-triazine",
+   "family": "ELEC",
+   "nbf_svp_neutral": 150,
+   "nbf_aug_cation": 257,
+   "direct_scf_sp": false,
+   "tier1": 0.197,
+   "tier2": 0.663,
+   "tier3": 3.864
+  },
+  "L21": {
+   "name": "3-tert-butyl-P5",
+   "family": "COMB",
+   "nbf_svp_neutral": 257,
+   "nbf_aug_cation": 443,
+   "direct_scf_sp": true,
+   "tier1": 2.92,
+   "tier2": 3.526,
+   "tier3": 21.231
+  },
+  "L22": {
+   "name": "3-(trimethylsilyl)-P5",
+   "family": "COMB",
+   "nbf_svp_neutral": 261,
+   "nbf_aug_cation": 447,
+   "direct_scf_sp": true,
+   "tier1": 3.092,
+   "tier2": 3.696,
+   "tier3": 22.268
+  },
+  "L23": {
+   "name": "3-tert-butyl-5,6-dimethyl-1,2,4-triazine",
+   "family": "COMB-REF",
+   "nbf_svp_neutral": 243,
+   "nbf_aug_cation": 420,
+   "direct_scf_sp": true,
+   "tier1": 2.371,
+   "tier2": 2.974,
+   "tier3": 17.862
+  },
+  "L24": {
+   "name": "3-(trimethylsilyl)-5,6-dimethyl-1,2,4-triazine",
+   "family": "COMB-REF",
+   "nbf_svp_neutral": 247,
+   "nbf_aug_cation": 424,
+   "direct_scf_sp": true,
+   "tier1": 2.519,
+   "tier2": 3.126,
+   "tier3": 18.784
+  }
+ },
+ "sets": {
+  "G0_probes": [
+   "L02",
+   "L03",
+   "L04",
+   "L05",
+   "L09",
+   "L12",
+   "L13",
+   "L14"
+  ],
+  "core_singles": [
+   "L01",
+   "L02",
+   "L03",
+   "L04",
+   "L05",
+   "L06",
+   "L07",
+   "L08",
+   "L09",
+   "L10",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L16",
+   "L17",
+   "L18",
+   "L19",
+   "L20"
+  ],
+  "conditional_extension": [
+   "L15",
+   "L21",
+   "L22",
+   "L23",
+   "L24"
+  ]
+ },
+ "phases_central": {
+  "P1_G0_tier1_probes": 4.215999999999999,
+  "P2_tier1_remaining_core": 2.0290000000000004,
+  "P2_tier2_core_exhaustive": 15.121000000000002,
+  "P3_tier3_three_median": 8.814,
+  "P3_tier3_three_most_expensive": 31.195999999999998,
+  "P4_extension_tier1_plus_tier2": 30.67
+ },
+ "pilot_P1_to_P3_central": 30.18,
+ "pilot_P1_to_P3_high_case_tier3": 52.562,
+ "uncertainty_factors": {
+  "low": 0.7,
+  "high": 1.8,
+  "basis": "Stage-26 property packages ran 2.2x an unmeasured estimate; Stage-28 Phase A ran 0.93x its measured-rate projection; 1.8x adopted as the high factor"
+ },
+ "chemistry_only_arm_cost_per_evaluation": "tier1 + tier2 (a chemistry-only arm still needs the relaxed neutral for the protonation energies)"
+}

@@ -1,0 +1,14 @@
+{
+ "written": "2026-10-22T18:45:38",
+ "note": "Budget amendment R1-B2 (operational; separate from freeze/FREEZE_SHA256.json scientific freeze and FREEZE_SHA256_R1.json)",
+ "files": {
+  "stage31/RELEASE1_EXECUTION.md": "e00b05cc33562e0505785370fc5fe5ad5abce56bfaefaf1dc2e55cbe97c9ef13",
+  "stage31/isr31/release1.py": "b15270d54375331b6f0e13c716111699cacb72af3f48060c2b6c49b5d33850a8",
+  "stage31/isr31/units.py": "b2cd06df90043ddec3b5f5cbb3a162923df8d578a1f6b799439aaef3a31232e5",
+  "stage31/run/tests/DRYRUN.json": "8e11bd392261577008450d8db800d5a0bd64c7d5c2186678c555331688dc790c",
+  "stage31/run/tests/REGRESSION.json": "1c5026b03657a795f8ee42f6f08e13464f3b6d1d1f1c7301eb3fa1e08a33b1b6",
+  "stage31/tests/test_pipeline_dryrun.py": "98b92444ca2ce2c8e53f38d7e7812a1483428cd482405671b57aef5db2a9f04a",
+  "stage31/run/pilot/BUDGET_R1B2.json": "f89c7ebd75dcb65bef5f3496f45152c951eaea1a549427806389cefe55e84023",
+  "stage31/run/pilot/APPROVAL.json": "3026924c20a0f2f97024cd2645ba29e848be765de10c275a1febd9fe5d97538b"
+ }
+}

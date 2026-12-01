@@ -1,0 +1,7 @@
+Publication-width visual inspection
+
+Figure page: 183 × 145 mm. Independently rendered the final PDF with macOS PDFKit/Quartz at 200 dpi (1441 × 1142 pixels) and inspected the complete render. The page reports 183.000 × 145.000 mm. Inspected the 600-dpi raster-derived preview as a second comparison.
+
+Verified: asymmetric ~40/60 architecture; original protein plus active-site enlargement; side-by-side negative and positive response renders at equal scale; both parity plots with all eight source records; published versus interpolated distance intervals; dominant dashed-blue/solid-teal analytic line plot with open published diamonds and filled DFT markers and visible uncertainty caps; compact grouped absolute-error bars and uncertainty ranges. All six letters, axes, units, legends and molecular labels are legible at publication width. Removed an initial legend/header overlap in f and inspected the corrected PDF. No remaining clipping or overlaps beyond the intentional near-coincident endpoint markers in c. The column headings and numerical interpretations are omitted from the graphic.
+
+The original molecular render pixel dimensions exceed their displayed 600-dpi requirements. PDF/SVG retain vector axes, lines, markers and text, with embedded original molecular rasters. Raster outputs report 600 dpi and are 4322 × 3425 pixels. Numerical checks and file hashes are in VALIDATION.json and INPUT_MANIFEST_SHA256.csv. No new quantum-chemical calculations were run.

@@ -1,0 +1,23 @@
+# Stage 30 P0 — zero-QM preparation (frozen before any Stage-30 QM)
+
+- **Environment:** isolated conda prefix `/Users/ddas/opt/stage30_rdkit`, with RDKit 2024.09.6 (export in `ENVIRONMENT_stage30_rdkit_export.txt`). `rl_cdftrsp`, `stage18/.venv18` and the Multiwfn environment are unmodified: no file in them changed during P0.
+- **Library:** the 24 new candidates plus D0–D3 of `CANDIDATE_LIBRARY_L1.csv`, unchanged. P5/T6 (D2/D3) and M (D1) are development evidence only. Builder: `build/p0_build.py`; report: `library/BUILD_REPORT.json`.
+- **Validity (all 28 pass):**
+  - RDKit sanitisation; formula equals the CSV;
+  - neutral, no radicals, 0 stereo elements;
+  - the core is an aromatic 6-ring under the fixed map N1 N2 C3 N4 C5 C6, written as xyz atoms 0–5;
+  - N1, N2 and N4 are two-coordinate with no H.
+- **Protonation states:** N1H⁺, N2H⁺ and N4H⁺ SMILES parse with charge +1 for all 28, and cation start geometries are built (for P2; not used in G0).
+- **Tautomers:**
+  - RDKit's enumerator lists only non-aromatic exocyclic-methylene NH forms for the methyl-bearing species. They are not in the predeclared check list and are recorded only.
+  - L09 (3-NH₂) has the two ring-NH imino tautomers. They are built and enter G0 as the predeclared tautomer check.
+- **Conformer starts:** ETKDGv3 (60 embeddings, seed 2026103001) + MMFF94; distinct starts have heavy-atom RMSD > 0.25 Å.
+  - L04: MMFF collapsed both starts to the planar minimum, so start 2 is defined as start 1 with the phenyl torsion rotated +40°.
+  - L16 and D1 have one distinct start; L16 gets its second start before P2, and D1 uses its Stage-28 record.
+  - All declared G0 starts exist.
+- **Mapping and topology:** the geomeTRIC topology equals the RDKit bond graph for every neutral start (38/38).
+- **Realizability:** `CLASSIFICATION.json` (rule inside; PubChem evidence in `PUBCHEM_EVIDENCE.json`) gives 2 × (i), 5 × (ii), 17 × (iii), 4 × (iv). G0 probes:
+  - (i): L14 1,2,4-benzotriazine;
+  - (iii): L02, L04, L05, L09, L13;
+  - (iv): L03 3-SiMe₃, L12 cyclobuta.
+- **Integrity:** `stage30/integrity/` holds the preserved overwritten Stage-29 file, the resolution note and the read-only checker. `BASELINE_STAGES_0_29.json` records 288,114 file hashes.

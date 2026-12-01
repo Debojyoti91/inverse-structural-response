@@ -1,0 +1,11 @@
+Route,Target or clamp, (e),Energy (kcal ),Definition,Status
+ISR-1 full 21-mode (harmonic prediction),+0.010 e,+0.010000,0.3023,Minimize  subject to ,Recomputed from source records
+ISR-1 full 21-mode (QM single point at predicted geometry),+0.010 e,+0.010055,0.3023,"E(endpoint) - , no relaxation",Recomputed from source records
+ISR-1 full 21-mode (QM single point at predicted geometry),-0.010 e,0.009843,0.3022,"E(endpoint) - , no relaxation",Recomputed from source records
+"angle clamp, others relaxed (harmonic prediction)",+-0.010 e,+0.010000,0.3800,min  on the angle-clamped relaxed manifold = ,Recomputed from source records
+"angle clamp, others relaxed (QM constrained optimum)",+2.561 deg,+0.009872,0.3750,E(QM constrained minimum) - ,Recomputed from source records
+"angle clamp, others relaxed (QM constrained optimum)",-2.561 deg,0.010004,0.3848,E(QM constrained minimum) - ,Recomputed from source records
+angle clamp at ISR-1 value (harmonic prediction),+2.0378 deg,+0.007956,0.2405,,Recomputed from source records
+angle clamp at ISR-1 value (QM constrained optimum),+2.0378 deg,+0.007885,0.2380,E(QM constrained minimum) - ,Recomputed from source records
+"angle-only, nothing relaxed (harmonic model only)",+2.561 deg,+0.011042,0.5566, of the minimum-norm Cartesian angle displacement,Recomputed from source records (model only; no QM exists)
+unweighted Cartesian gradient step (harmonic model only),+0.010 e (first order),+0.010000,0.4285, of Delta g/|g|^2,Recomputed from source records (model only; no QM exists)

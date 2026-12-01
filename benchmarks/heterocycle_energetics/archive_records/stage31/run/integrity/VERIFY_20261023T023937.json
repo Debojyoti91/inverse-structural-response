@@ -1,0 +1,48 @@
+{
+ "written": "2026-10-23T02:38:12",
+ "stages_0_29": {
+  "n_baseline": 288114,
+  "changed": [],
+  "missing": [],
+  "added": []
+ },
+ "stage30_vs_snapshot": {
+  "n": 799,
+  "changed": [],
+  "added": [],
+  "append_only_grew": {}
+ },
+ "stage30_freezes": [
+  {
+   "manifest": "stage30/g0/freeze/FREEZE_SHA256.json",
+   "n": 146,
+   "changed": []
+  },
+  {
+   "manifest": "stage30/p2/freeze/FREEZE_SHA256.json",
+   "n": 11,
+   "changed": []
+  },
+  {
+   "manifest": "stage30/p4/freeze/FREEZE_SHA256.json",
+   "n": 21,
+   "changed": []
+  },
+  {
+   "manifest": "stage30/p4/freeze/FREEZE_SHA256_A2.json",
+   "n": 16,
+   "changed": []
+  },
+  {
+   "manifest": "stage30/p4/freeze/FREEZE_SHA256_A3.json",
+   "n": 9,
+   "changed": []
+  },
+  {
+   "manifest": "stage30/p4/freeze/FREEZE_SHA256_A4.json",
+   "n": 12,
+   "changed": []
+  }
+ ],
+ "verdict": "PASS"
+}

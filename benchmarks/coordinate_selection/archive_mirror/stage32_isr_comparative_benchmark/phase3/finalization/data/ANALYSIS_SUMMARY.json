@@ -1,0 +1,1109 @@
+{
+  "frozen_rankings": {
+    "acrolein": {
+      "ISR_compliance_order_by_retention": [
+        "C1\u00b7\u00b7\u00b7C3",
+        "C2\u2013C3",
+        "C1\u00b7\u00b7\u00b7O4",
+        "C3=O4"
+      ],
+      "gradient_order_by_score": [
+        "C2\u2013C3",
+        "C1\u00b7\u00b7\u00b7C3",
+        "C3=O4",
+        "C1\u00b7\u00b7\u00b7O4"
+      ],
+      "chemistry_choice": "C3=O4",
+      "chemistry_alternative_choice": "C3=O4",
+      "retention": {
+        "C1\u00b7\u00b7\u00b7C3": 0.2103506572395846,
+        "C2\u2013C3": 0.166740341631456,
+        "C3=O4": 0.04056836546470562,
+        "C1\u00b7\u00b7\u00b7O4": 0.05538277795807402
+      },
+      "gradient_score": {
+        "C1\u00b7\u00b7\u00b7C3": 0.29450535944417916,
+        "C2\u2013C3": 0.35621995918672866,
+        "C3=O4": 0.2604548897464067,
+        "C1\u00b7\u00b7\u00b7O4": 0.026572399548421128
+      },
+      "csv_rank_columns_consistent": true,
+      "top_choices_sign_independent": true,
+      "bond_only_ISR_choice": "C2\u2013C3",
+      "bond_only_gradient_choice": "C2\u2013C3"
+    },
+    "vinylacetylene": {
+      "ISR_compliance_order_by_retention": [
+        "C1=C2",
+        "C2\u2013C3",
+        "C3\u2261C4",
+        "C1\u00b7\u00b7\u00b7C3"
+      ],
+      "gradient_order_by_score": [
+        "C2\u2013C3",
+        "C1=C2",
+        "C3\u2261C4",
+        "C1\u00b7\u00b7\u00b7C3"
+      ],
+      "chemistry_choice": "C3\u2261C4",
+      "chemistry_alternative_choice": "C1=C2",
+      "retention": {
+        "C1=C2": 0.4730822168084196,
+        "C2\u2013C3": 0.324913719002544,
+        "C3\u2261C4": 0.18596478328149696,
+        "C1\u00b7\u00b7\u00b7C3": 0.05440869999657004
+      },
+      "gradient_score": {
+        "C1=C2": 4.567969416565638,
+        "C2\u2013C3": 5.7358908869031024,
+        "C3\u2261C4": 4.125934220198979,
+        "C1\u00b7\u00b7\u00b7C3": 0.3487388199796869
+      },
+      "csv_rank_columns_consistent": true,
+      "top_choices_sign_independent": true,
+      "bond_only_ISR_choice": "C1=C2",
+      "bond_only_gradient_choice": "C2\u2013C3"
+    }
+  },
+  "primary": {
+    "ISR_successes": 4,
+    "gradient_successes": 2,
+    "D_S_molecule_weighted": 0.5,
+    "D_S_cell_mean": 0.5,
+    "ISR_only": 2,
+    "gradient_only": 0,
+    "both_success": 2,
+    "both_fail": 0,
+    "per_molecule_difference": {
+      "acrolein": 2,
+      "vinylacetylene": 0
+    },
+    "per_sign_difference": {
+      "-": 1,
+      "+": 1
+    },
+    "frozen_evaluator_verdict": "ISR_HIGHER_PRIMARY_SUCCESS",
+    "frozen_evaluator_D_S": 0.5,
+    "positive_in_both_molecules": false,
+    "primary_complete": true,
+    "common_QC": true,
+    "exact_two_sided_sign_test_p_over_discordant_cells_DESCRIPTIVE": 0.5
+  },
+  "energy_cells": [
+    {
+      "molecule": "acrolein",
+      "target_eV": -0.025,
+      "ISR_actuator": "C1\u00b7\u00b7\u00b7C3",
+      "gradient_actuator": "C2\u2013C3",
+      "ISR_success": true,
+      "gradient_success": false,
+      "ISR_QM_deformation_kcal": 0.38635952776756805,
+      "gradient_QM_deformation_kcal": 0.5071123580699077,
+      "chemistry_QM_deformation_kcal": 1.746510868730847,
+      "control_QM_deformation_kcal": 1.4725563776677753,
+      "ISR_predicted_kcal": 0.3732860519818631,
+      "gradient_predicted_kcal": 0.47091762919802876,
+      "paired_energy_comparison_eligible": false,
+      "ISR_minus_gradient_kcal": null,
+      "ISR_over_gradient_ratio": null,
+      "resolution_threshold_kcal": 0.005,
+      "ISR_E_over_dIP2_kcal_per_eV2": 622.9516991783807,
+      "gradient_E_over_dIP2_kcal_per_eV2": 595.4990082025124,
+      "normalization_ordering_conflict": false,
+      "energy_ordering_resolved_frozen_rule": false,
+      "energy_finding": "not comparable: gradient missed target",
+      "successful_candidates_of_4": 1,
+      "oracle_complete": true,
+      "best_verified_feasible_actuator": "C1\u00b7\u00b7\u00b7C3",
+      "best_verified_feasible_energy_kcal": 0.38635952776756805,
+      "ISR_regret_kcal": 0.0,
+      "gradient_regret_kcal": null,
+      "ISR_relative_regret": 0.0,
+      "gradient_relative_regret": null,
+      "chemistry_actuator": "C3=O4",
+      "chemistry_success": false,
+      "chemistry_target_error_eV": 0.017330330467514442,
+      "chemistry_regret_kcal": null,
+      "chemistry_alt_actuator": "C3=O4",
+      "chemistry_alt_success": false,
+      "regret_definition": "E_selected - min E over target-attaining feasible candidates of the 4 evaluated; undefined when the selected state fails (frozen rule)"
+    },
+    {
+      "molecule": "acrolein",
+      "target_eV": 0.025,
+      "ISR_actuator": "C1\u00b7\u00b7\u00b7C3",
+      "gradient_actuator": "C2\u2013C3",
+      "ISR_success": true,
+      "gradient_success": false,
+      "ISR_QM_deformation_kcal": 0.3618099878729127,
+      "gradient_QM_deformation_kcal": 0.43782923507222166,
+      "chemistry_QM_deformation_kcal": 2.1517903260906706,
+      "control_QM_deformation_kcal": 1.3656220843083704,
+      "ISR_predicted_kcal": 0.3732860519818631,
+      "gradient_predicted_kcal": 0.47091762919802876,
+      "paired_energy_comparison_eligible": false,
+      "ISR_minus_gradient_kcal": null,
+      "ISR_over_gradient_ratio": null,
+      "resolution_threshold_kcal": 0.005,
+      "ISR_E_over_dIP2_kcal_per_eV2": 555.2358989934555,
+      "gradient_E_over_dIP2_kcal_per_eV2": 1019.7414711361939,
+      "normalization_ordering_conflict": false,
+      "energy_ordering_resolved_frozen_rule": false,
+      "energy_finding": "not comparable: gradient missed target",
+      "successful_candidates_of_4": 1,
+      "oracle_complete": true,
+      "best_verified_feasible_actuator": "C1\u00b7\u00b7\u00b7C3",
+      "best_verified_feasible_energy_kcal": 0.3618099878729127,
+      "ISR_regret_kcal": 0.0,
+      "gradient_regret_kcal": null,
+      "ISR_relative_regret": 0.0,
+      "gradient_relative_regret": null,
+      "chemistry_actuator": "C3=O4",
+      "chemistry_success": false,
+      "chemistry_target_error_eV": 0.019111546822136206,
+      "chemistry_regret_kcal": null,
+      "chemistry_alt_actuator": "C3=O4",
+      "chemistry_alt_success": false,
+      "regret_definition": "E_selected - min E over target-attaining feasible candidates of the 4 evaluated; undefined when the selected state fails (frozen rule)"
+    },
+    {
+      "molecule": "vinylacetylene",
+      "target_eV": -0.025,
+      "ISR_actuator": "C1=C2",
+      "gradient_actuator": "C2\u2013C3",
+      "ISR_success": true,
+      "gradient_success": true,
+      "ISR_QM_deformation_kcal": 0.05919759856437324,
+      "gradient_QM_deformation_kcal": 0.0901689299847705,
+      "chemistry_QM_deformation_kcal": 0.1502545987836151,
+      "control_QM_deformation_kcal": 0.5265844451976961,
+      "ISR_predicted_kcal": 0.06034521673520237,
+      "gradient_predicted_kcal": 0.08786409202576811,
+      "paired_energy_comparison_eligible": true,
+      "ISR_minus_gradient_kcal": -0.030971331420397256,
+      "ISR_over_gradient_ratio": 0.65651880946543,
+      "resolution_threshold_kcal": 0.005,
+      "ISR_E_over_dIP2_kcal_per_eV2": 94.77952672820713,
+      "gradient_E_over_dIP2_kcal_per_eV2": 141.4670363401696,
+      "normalization_ordering_conflict": false,
+      "energy_ordering_resolved_frozen_rule": true,
+      "energy_finding": "ISR lower (resolved)",
+      "successful_candidates_of_4": 4,
+      "oracle_complete": true,
+      "best_verified_feasible_actuator": "C1=C2",
+      "best_verified_feasible_energy_kcal": 0.05919759856437324,
+      "ISR_regret_kcal": 0.0,
+      "gradient_regret_kcal": 0.030971331420397256,
+      "ISR_relative_regret": 0.0,
+      "gradient_relative_regret": 0.5231856050160228,
+      "chemistry_actuator": "C3\u2261C4",
+      "chemistry_success": true,
+      "chemistry_target_error_eV": 0.00015892086456616855,
+      "chemistry_regret_kcal": 0.09105700021924187,
+      "chemistry_alt_actuator": "C1=C2",
+      "chemistry_alt_success": true,
+      "regret_definition": "E_selected - min E over target-attaining feasible candidates of the 4 evaluated; undefined when the selected state fails (frozen rule)"
+    },
+    {
+      "molecule": "vinylacetylene",
+      "target_eV": 0.025,
+      "ISR_actuator": "C1=C2",
+      "gradient_actuator": "C2\u2013C3",
+      "ISR_success": true,
+      "gradient_success": true,
+      "ISR_QM_deformation_kcal": 0.061514790121750165,
+      "gradient_QM_deformation_kcal": 0.08564762811058499,
+      "chemistry_QM_deformation_kcal": 0.15690549274758492,
+      "control_QM_deformation_kcal": 0.524522365129493,
+      "ISR_predicted_kcal": 0.06034521673520237,
+      "gradient_predicted_kcal": 0.08786409202576811,
+      "paired_energy_comparison_eligible": true,
+      "ISR_minus_gradient_kcal": -0.024132837988834824,
+      "ISR_over_gradient_ratio": 0.7182310996671687,
+      "resolution_threshold_kcal": 0.005,
+      "ISR_E_over_dIP2_kcal_per_eV2": 98.42078904866653,
+      "gradient_E_over_dIP2_kcal_per_eV2": 139.68560170838188,
+      "normalization_ordering_conflict": false,
+      "energy_ordering_resolved_frozen_rule": true,
+      "energy_finding": "ISR lower (resolved)",
+      "successful_candidates_of_4": 4,
+      "oracle_complete": true,
+      "best_verified_feasible_actuator": "C1=C2",
+      "best_verified_feasible_energy_kcal": 0.061514790121750165,
+      "ISR_regret_kcal": 0.0,
+      "gradient_regret_kcal": 0.024132837988834824,
+      "ISR_relative_regret": 0.0,
+      "gradient_relative_regret": 0.39230952330441304,
+      "chemistry_actuator": "C3\u2261C4",
+      "chemistry_success": true,
+      "chemistry_target_error_eV": 1.2644261332538098e-05,
+      "chemistry_regret_kcal": 0.09539070262583475,
+      "chemistry_alt_actuator": "C1=C2",
+      "chemistry_alt_success": true,
+      "regret_definition": "E_selected - min E over target-attaining feasible candidates of the 4 evaluated; undefined when the selected state fails (frozen rule)"
+    }
+  ],
+  "methods": {
+    "ISR": {
+      "selected": [
+        "C1\u00b7\u00b7\u00b7C3(-)@acrolein",
+        "C1\u00b7\u00b7\u00b7C3(+)@acrolein",
+        "C1=C2(-)@vinylacetylene",
+        "C1=C2(+)@vinylacetylene"
+      ],
+      "successes_of_4": 4,
+      "per_molecule": {
+        "acrolein": 2,
+        "vinylacetylene": 2
+      },
+      "per_sign": {
+        "m": 2,
+        "p": 2
+      },
+      "mean_abs_error_meV": 0.15796328801043202,
+      "max_abs_error_meV": 0.5271015961273648,
+      "deployment_replay_core_h": 0.7102003069455531,
+      "replay_core_h_per_success": 0.17755007673638828
+    },
+    "GRADIENT": {
+      "selected": [
+        "C2\u2013C3(-)@acrolein",
+        "C2\u2013C3(+)@acrolein",
+        "C2\u2013C3(-)@vinylacetylene",
+        "C2\u2013C3(+)@vinylacetylene"
+      ],
+      "successes_of_4": 2,
+      "per_molecule": {
+        "acrolein": 0,
+        "vinylacetylene": 2
+      },
+      "per_sign": {
+        "m": 1,
+        "p": 1
+      },
+      "mean_abs_error_meV": 2.236406909762234,
+      "max_abs_error_meV": 4.2791609146647165,
+      "deployment_replay_core_h": 0.7445388956033275,
+      "replay_core_h_per_success": 0.37226944780166377
+    },
+    "CHEMISTRY_FG": {
+      "selected": [
+        "C3=O4(-)@acrolein",
+        "C3=O4(+)@acrolein",
+        "C3\u2261C4(-)@vinylacetylene",
+        "C3\u2261C4(+)@vinylacetylene"
+      ],
+      "successes_of_4": 2,
+      "per_molecule": {
+        "acrolein": 0,
+        "vinylacetylene": 2
+      },
+      "per_sign": {
+        "m": 1,
+        "p": 1
+      },
+      "mean_abs_error_meV": 9.15336060388734,
+      "max_abs_error_meV": 19.111546822136205,
+      "deployment_replay_core_h": 0.7284766906033394,
+      "replay_core_h_per_success": 0.3642383453016697
+    },
+    "COMPLIANCE": {
+      "selected": [
+        "C1\u00b7\u00b7\u00b7C3(-)@acrolein",
+        "C1\u00b7\u00b7\u00b7C3(+)@acrolein",
+        "C1=C2(-)@vinylacetylene",
+        "C1=C2(+)@vinylacetylene"
+      ],
+      "successes_of_4": 4,
+      "per_molecule": {
+        "acrolein": 2,
+        "vinylacetylene": 2
+      },
+      "per_sign": {
+        "m": 2,
+        "p": 2
+      },
+      "mean_abs_error_meV": 0.15796328801043202,
+      "max_abs_error_meV": 0.5271015961273648,
+      "deployment_replay_core_h": 0.7102003069455531,
+      "replay_core_h_per_success": 0.17755007673638828
+    },
+    "CHEMISTRY_ALT": {
+      "selected": [
+        "C3=O4(-)@acrolein",
+        "C3=O4(+)@acrolein",
+        "C1=C2(-)@vinylacetylene",
+        "C1=C2(+)@vinylacetylene"
+      ],
+      "successes_of_4": 2,
+      "per_molecule": {
+        "acrolein": 0,
+        "vinylacetylene": 2
+      },
+      "per_sign": {
+        "m": 1,
+        "p": 1
+      },
+      "mean_abs_error_meV": 9.112650307152581,
+      "max_abs_error_meV": 19.111546822136205,
+      "deployment_replay_core_h": 0.740313857177781,
+      "replay_core_h_per_success": 0.3701569285888905
+    }
+  },
+  "candidate_set_sensitivity": {
+    "bond_only_frozen_secondary": {
+      "status": "SECONDARY_PREDECLARED",
+      "cells": [
+        {
+          "sign": "m",
+          "both_selected_id": "acrolein_d2_3_m",
+          "ISR_success": false,
+          "gradient_success": false,
+          "paired_success_difference": 0,
+          "interpretation": "IDENTICAL_CHOICE_TIE"
+        },
+        {
+          "sign": "p",
+          "both_selected_id": "acrolein_d2_3_p",
+          "ISR_success": false,
+          "gradient_success": false,
+          "paired_success_difference": 0,
+          "interpretation": "IDENTICAL_CHOICE_TIE"
+        }
+      ],
+      "candidate_set": [
+        "C2-C3",
+        "C3=O4"
+      ],
+      "new_QM_units": 0
+    },
+    "bond_only_universe_all_cells": {
+      "acrolein_-0.025": {
+        "ISR_choice": "C2\u2013C3",
+        "gradient_choice": "C2\u2013C3",
+        "ISR_success": false,
+        "gradient_success": false
+      },
+      "acrolein_+0.025": {
+        "ISR_choice": "C2\u2013C3",
+        "gradient_choice": "C2\u2013C3",
+        "ISR_success": false,
+        "gradient_success": false
+      },
+      "vinylacetylene_-0.025": {
+        "ISR_choice": "C1=C2",
+        "gradient_choice": "C2\u2013C3",
+        "ISR_success": true,
+        "gradient_success": true
+      },
+      "vinylacetylene_+0.025": {
+        "ISR_choice": "C1=C2",
+        "gradient_choice": "C2\u2013C3",
+        "ISR_success": true,
+        "gradient_success": true
+      }
+    },
+    "bond_only_ISR_successes": 2,
+    "bond_only_gradient_successes": 2,
+    "bond_only_D_S": 0.0,
+    "exploratory_tolerance_sensitivity": [
+      {
+        "tolerance_eV": 0.001,
+        "frozen_primary_tolerance": false,
+        "ISR_successes_target_only": 4,
+        "gradient_successes_target_only": 2,
+        "D_S_target_only": 0.5,
+        "all_candidate_target_attainments_of_16": 8
+      },
+      {
+        "tolerance_eV": 0.0015,
+        "frozen_primary_tolerance": false,
+        "ISR_successes_target_only": 4,
+        "gradient_successes_target_only": 2,
+        "D_S_target_only": 0.5,
+        "all_candidate_target_attainments_of_16": 10
+      },
+      {
+        "tolerance_eV": 0.002,
+        "frozen_primary_tolerance": true,
+        "ISR_successes_target_only": 4,
+        "gradient_successes_target_only": 2,
+        "D_S_target_only": 0.5,
+        "all_candidate_target_attainments_of_16": 10
+      },
+      {
+        "tolerance_eV": 0.003,
+        "frozen_primary_tolerance": false,
+        "ISR_successes_target_only": 4,
+        "gradient_successes_target_only": 2,
+        "D_S_target_only": 0.5,
+        "all_candidate_target_attainments_of_16": 10
+      },
+      {
+        "tolerance_eV": 0.004,
+        "frozen_primary_tolerance": false,
+        "ISR_successes_target_only": 4,
+        "gradient_successes_target_only": 2,
+        "D_S_target_only": 0.5,
+        "all_candidate_target_attainments_of_16": 10
+      },
+      {
+        "tolerance_eV": 0.0043,
+        "frozen_primary_tolerance": false,
+        "ISR_successes_target_only": 4,
+        "gradient_successes_target_only": 4,
+        "D_S_target_only": 0.0,
+        "all_candidate_target_attainments_of_16": 12
+      },
+      {
+        "tolerance_eV": 0.005,
+        "frozen_primary_tolerance": false,
+        "ISR_successes_target_only": 4,
+        "gradient_successes_target_only": 4,
+        "D_S_target_only": 0.0,
+        "all_candidate_target_attainments_of_16": 12
+      },
+      {
+        "tolerance_eV": 0.0075,
+        "frozen_primary_tolerance": false,
+        "ISR_successes_target_only": 4,
+        "gradient_successes_target_only": 4,
+        "D_S_target_only": 0.0,
+        "all_candidate_target_attainments_of_16": 14
+      },
+      {
+        "tolerance_eV": 0.01,
+        "frozen_primary_tolerance": false,
+        "ISR_successes_target_only": 4,
+        "gradient_successes_target_only": 4,
+        "D_S_target_only": 0.0,
+        "all_candidate_target_attainments_of_16": 14
+      },
+      {
+        "tolerance_eV": 0.02,
+        "frozen_primary_tolerance": false,
+        "ISR_successes_target_only": 4,
+        "gradient_successes_target_only": 4,
+        "D_S_target_only": 0.0,
+        "all_candidate_target_attainments_of_16": 16
+      }
+    ],
+    "gradient_acrolein_errors_meV": [
+      4.181766348351344,
+      4.2791609146647165
+    ],
+    "ISR_max_error_meV": 0.5271015961273648,
+    "reference_recentering_exploratory": {
+      "acrolein": {
+        "fresh_minus_archived_IP_eV": -6.187050871631072e-12
+      },
+      "vinylacetylene": {
+        "fresh_minus_archived_IP_eV": -9.281464485866309e-12
+      }
+    },
+    "reference_recentering_changes_any_outcome": false
+  },
+  "target_sign": {
+    "-": {
+      "candidate_successes_of_8": 5,
+      "ISR": 2,
+      "gradient": 1,
+      "mean_signed_error_meV": -3.7998724824387584,
+      "mean_abs_error_meV": 3.825969087133129
+    },
+    "+": {
+      "candidate_successes_of_8": 5,
+      "ISR": 2,
+      "gradient": 1,
+      "mean_signed_error_meV": -3.750440056600947,
+      "mean_abs_error_meV": 3.885467805250143
+    }
+  },
+  "mechanism_spearman_vs_abs_even_part_EXPLORATORY": {
+    "predicted_deformation_kcal|acrolein": 1.0,
+    "predicted_deformation_kcal|vinylacetylene": 0.7999999999999999,
+    "predicted_deformation_kcal|both": 0.9523809523809524,
+    "mass_weighted_amplitude_norm|acrolein": 0.0,
+    "mass_weighted_amplitude_norm|vinylacetylene": 1.0,
+    "mass_weighted_amplitude_norm|both": 0.7380952380952381,
+    "max_aligned_atom_displacement_A|acrolein": 0.0,
+    "max_aligned_atom_displacement_A|vinylacetylene": 0.7999999999999999,
+    "max_aligned_atom_displacement_A|both": 0.6666666666666669,
+    "|clamp_change|_A|acrolein": 0.0,
+    "|clamp_change|_A|vinylacetylene": 1.0,
+    "|clamp_change|_A|both": 0.7380952380952381,
+    "retention|acrolein": -1.0,
+    "retention|vinylacetylene": -0.7999999999999999,
+    "retention|both": -0.8571428571428572,
+    "gradient_score|acrolein": -0.6000000000000001,
+    "gradient_score|vinylacetylene": -0.39999999999999997,
+    "gradient_score|both": -0.8095238095238096,
+    "relaxed_force_constant_Eh_per_bohr2|acrolein": 0.7999999999999999,
+    "relaxed_force_constant_Eh_per_bohr2|vinylacetylene": -0.7999999999999999,
+    "relaxed_force_constant_Eh_per_bohr2|both": -0.2380952380952381
+  },
+  "mechanism": [
+    {
+      "molecule": "acrolein",
+      "role": "ISR",
+      "actuator": "C1\u00b7\u00b7\u00b7C3",
+      "coordinate_class": "nonbonded",
+      "retention": 0.2103506572395846,
+      "gradient_score": 0.29450535944417916,
+      "ISR_rank": 1,
+      "gradient_rank": 2,
+      "relaxed_force_constant_Eh_per_bohr2": 0.10065288036279252,
+      "relaxed_IP_slope_eV_per_A": 0.43453648186894317,
+      "direct_IP_slope_eV_per_A": 0.7251543732680136,
+      "|clamp_change|_A": 0.05753256870970856,
+      "predicted_deformation_kcal": 0.3732860519818631,
+      "mean_QM_deformation_kcal": 0.37408475782024037,
+      "mass_weighted_amplitude_norm": 0.44010972255311864,
+      "max_aligned_atom_displacement_A": 0.06794707833194384,
+      "dIP_minus_eV": -0.024903972373765626,
+      "dIP_plus_eV": 0.025527101596127366,
+      "odd_part_eV": 0.025215536984946496,
+      "odd_part_minus_0.025_eV": 0.0002155369849464947,
+      "even_part_eV": 0.0003115646111808701,
+      "linear_model_odd_part_eV": 0.025084117415637514,
+      "linear_model_even_part_eV": 0.0008460315550918515,
+      "even_part_minus_linear_even_eV": -0.0005344669439109814,
+      "straight_line_quadratic_beta_minus_eV": -0.00038062306357389275,
+      "straight_line_quadratic_beta_plus_eV": 4.717035259105273e-05,
+      "signed_error_minus_eV": 9.602761695468726e-05,
+      "signed_error_plus_eV": 0.0005271015961273648,
+      "success_minus": true,
+      "success_plus": true,
+      "electronic_residual_minus_eV": -0.000665886513219964,
+      "electronic_residual_plus_eV": -0.00040304737460199885,
+      "structural_delivery_minus_eV": 0.0007619141394543394,
+      "structural_delivery_plus_eV": 0.0009301489707293636
+    },
+    {
+      "molecule": "acrolein",
+      "role": "GRADIENT",
+      "actuator": "C2\u2013C3",
+      "coordinate_class": "bonded",
+      "retention": 0.166740341631456,
+      "gradient_score": 0.35621995918672866,
+      "ISR_rank": 2,
+      "gradient_rank": 1,
+      "relaxed_force_constant_Eh_per_bohr2": 0.29583042123614267,
+      "relaxed_IP_slope_eV_per_A": 0.6632587115276944,
+      "direct_IP_slope_eV_per_A": 0.7975225910663364,
+      "|clamp_change|_A": 0.03769268245631798,
+      "predicted_deformation_kcal": 0.47091762919802876,
+      "mean_QM_deformation_kcal": 0.4724707965710647,
+      "mass_weighted_amplitude_norm": 0.21519413651727776,
+      "max_aligned_atom_displacement_A": 0.020620798011215975,
+      "dIP_minus_eV": -0.029181766349125837,
+      "dIP_plus_eV": 0.020720839071413977,
+      "odd_part_eV": 0.024951302710269907,
+      "odd_part_minus_0.025_eV": -4.8697289730094406e-05,
+      "even_part_eV": -0.00423046363885593,
+      "linear_model_odd_part_eV": 0.024992051348864876,
+      "linear_model_even_part_eV": 0.0002147401848098269,
+      "even_part_minus_linear_even_eV": -0.004445203823665757,
+      "straight_line_quadratic_beta_minus_eV": -0.004304770378887213,
+      "straight_line_quadratic_beta_plus_eV": -0.0044828667229630526,
+      "signed_error_minus_eV": -0.004181766348351344,
+      "signed_error_plus_eV": -0.004279160914664716,
+      "success_minus": false,
+      "success_plus": false,
+      "electronic_residual_minus_eV": -0.00440445518507079,
+      "electronic_residual_plus_eV": -0.004485952462260724,
+      "structural_delivery_minus_eV": 0.00022268883594495428,
+      "structural_delivery_plus_eV": 0.0002067915336746995
+    },
+    {
+      "molecule": "acrolein",
+      "role": "CHEMISTRY",
+      "actuator": "C3=O4",
+      "coordinate_class": "bonded",
+      "retention": 0.04056836546470562,
+      "gradient_score": 0.2604548897464067,
+      "ISR_rank": 4,
+      "gradient_rank": 3,
+      "relaxed_force_constant_Eh_per_bohr2": 0.7797540289923515,
+      "relaxed_IP_slope_eV_per_A": -0.5311458250403555,
+      "direct_IP_slope_eV_per_A": -0.6864172660063207,
+      "|clamp_change|_A": 0.04706805329421643,
+      "predicted_deformation_kcal": 1.935522061914664,
+      "mean_QM_deformation_kcal": 1.9491505974107588,
+      "mass_weighted_amplitude_norm": 0.26441619489782875,
+      "max_aligned_atom_displacement_A": 0.03235532784716397,
+      "dIP_minus_eV": -0.042330330469834365,
+      "dIP_plus_eV": 0.005888453173223951,
+      "odd_part_eV": 0.024109391821529158,
+      "odd_part_minus_0.025_eV": -0.0008906081784708433,
+      "even_part_eV": -0.018220938648305207,
+      "linear_model_odd_part_eV": 0.025000014347064725,
+      "linear_model_even_part_eV": 0.0008018489077823675,
+      "even_part_minus_linear_even_eV": -0.019022787556087575,
+      "straight_line_quadratic_beta_minus_eV": -0.017728838981483364,
+      "straight_line_quadratic_beta_plus_eV": -0.020262303016522765,
+      "signed_error_minus_eV": -0.017330330467514442,
+      "signed_error_plus_eV": -0.019111546822136206,
+      "success_minus": false,
+      "success_plus": false,
+      "electronic_residual_minus_eV": -0.018132165030552008,
+      "electronic_residual_plus_eV": -0.01991341008162314,
+      "structural_delivery_minus_eV": 0.0008018345607176437,
+      "structural_delivery_plus_eV": 0.0008018632548470912
+    },
+    {
+      "molecule": "acrolein",
+      "role": "CONTROL",
+      "actuator": "C1\u00b7\u00b7\u00b7O4",
+      "coordinate_class": "nonbonded",
+      "retention": 0.05538277795807402,
+      "gradient_score": 0.026572399548421128,
+      "ISR_rank": 3,
+      "gradient_rank": 4,
+      "relaxed_force_constant_Eh_per_bohr2": 0.12825866027133678,
+      "relaxed_IP_slope_eV_per_A": 0.2516934541856541,
+      "direct_IP_slope_eV_per_A": -0.21909117911198647,
+      "|clamp_change|_A": 0.09932717591280504,
+      "predicted_deformation_kcal": 1.4177867067664378,
+      "mean_QM_deformation_kcal": 1.4190892309880727,
+      "mass_weighted_amplitude_norm": 0.6461087013158053,
+      "max_aligned_atom_displacement_A": 0.08647917942507179,
+      "dIP_minus_eV": -0.03218158322925824,
+      "dIP_plus_eV": 0.01948458658240071,
+      "odd_part_eV": 0.025833084905829473,
+      "odd_part_minus_0.025_eV": 0.0008330849058294718,
+      "even_part_eV": -0.006348498323428764,
+      "linear_model_odd_part_eV": 0.02516239502722377,
+      "linear_model_even_part_eV": 0.0007466201634482254,
+      "even_part_minus_linear_even_eV": -0.007095118486876989,
+      "straight_line_quadratic_beta_minus_eV": -0.007612681349964845,
+      "straight_line_quadratic_beta_plus_eV": -0.0057193325767173064,
+      "signed_error_minus_eV": -0.007181583217656849,
+      "signed_error_plus_eV": -0.0055154134183720074,
+      "success_minus": false,
+      "success_plus": false,
+      "electronic_residual_minus_eV": -0.007765808365482692,
+      "electronic_residual_plus_eV": -0.006424428608271287,
+      "structural_delivery_minus_eV": 0.000584225136224456,
+      "structural_delivery_plus_eV": 0.0009090151906719947
+    },
+    {
+      "molecule": "vinylacetylene",
+      "role": "ISR",
+      "actuator": "C1=C2",
+      "coordinate_class": "bonded",
+      "retention": 0.4730822168084196,
+      "gradient_score": 4.567969416565638,
+      "ISR_rank": 1,
+      "gradient_rank": 2,
+      "relaxed_force_constant_Eh_per_bohr2": 0.5858043937228343,
+      "relaxed_IP_slope_eV_per_A": -2.607287413031442,
+      "direct_IP_slope_eV_per_A": -2.8559162198074577,
+      "|clamp_change|_A": 0.009588509450491686,
+      "predicted_deformation_kcal": 0.06034521673520237,
+      "mean_QM_deformation_kcal": 0.060356194343061706,
+      "mass_weighted_amplitude_norm": 0.04885441761351679,
+      "max_aligned_atom_displacement_A": 0.004919443676892752,
+      "dIP_minus_eV": -0.02499164117729613,
+      "dIP_plus_eV": 0.02500036515724524,
+      "odd_part_eV": 0.024996003167270686,
+      "odd_part_minus_0.025_eV": -3.996832729315225e-06,
+      "even_part_eV": 4.361989974555058e-06,
+      "linear_model_odd_part_eV": 0.024997057716226366,
+      "linear_model_even_part_eV": -6.690036371208297e-06,
+      "even_part_minus_linear_even_eV": 1.1052026345763355e-05,
+      "straight_line_quadratic_beta_minus_eV": 1.3250278275478422e-05,
+      "straight_line_quadratic_beta_plus_eV": 9.903440005842867e-06,
+      "signed_error_minus_eV": 8.358801822795636e-06,
+      "signed_error_plus_eV": 3.6513713688041127e-07,
+      "success_minus": true,
+      "success_plus": true,
+      "electronic_residual_minus_eV": 1.2106575301443212e-05,
+      "electronic_residual_plus_eV": 9.997477390083498e-06,
+      "structural_delivery_minus_eV": -3.7477525975729287e-06,
+      "structural_delivery_plus_eV": -9.632320144843665e-06
+    },
+    {
+      "molecule": "vinylacetylene",
+      "role": "GRADIENT",
+      "actuator": "C2\u2013C3",
+      "coordinate_class": "bonded",
+      "retention": 0.324913719002544,
+      "gradient_score": 5.7358908869031024,
+      "ISR_rank": 2,
+      "gradient_rank": 1,
+      "relaxed_force_constant_Eh_per_bohr2": 0.3753088354237386,
+      "relaxed_IP_slope_eV_per_A": 1.7295085087269992,
+      "direct_IP_slope_eV_per_A": 3.2002529736890923,
+      "|clamp_change|_A": 0.014454973695620148,
+      "predicted_deformation_kcal": 0.08786409202576811,
+      "mean_QM_deformation_kcal": 0.08790827904767774,
+      "mass_weighted_amplitude_norm": 0.08499776684361013,
+      "max_aligned_atom_displacement_A": 0.007630492257039479,
+      "dIP_minus_eV": -0.025246479727805138,
+      "dIP_plus_eV": 0.024761779314649957,
+      "odd_part_eV": 0.025004129521227547,
+      "odd_part_minus_0.025_eV": 4.129521227545785e-06,
+      "even_part_eV": -0.00024235020657759065,
+      "linear_model_odd_part_eV": 0.0250057747036776,
+      "linear_model_even_part_eV": -3.0596946069636616e-05,
+      "even_part_minus_linear_even_eV": -0.00021175326050795404,
+      "straight_line_quadratic_beta_minus_eV": -0.00020381277335701498,
+      "straight_line_quadratic_beta_plus_eV": -0.00020885433623263339,
+      "signed_error_minus_eV": -0.0002464797138838279,
+      "signed_error_plus_eV": -0.0002382206621490482,
+      "success_minus": true,
+      "success_plus": true,
+      "electronic_residual_minus_eV": -0.00021010807805790094,
+      "electronic_residual_plus_eV": -0.00021339844295800714,
+      "structural_delivery_minus_eV": -3.63716497472355e-05,
+      "structural_delivery_plus_eV": -2.482224239203773e-05
+    },
+    {
+      "molecule": "vinylacetylene",
+      "role": "CHEMISTRY",
+      "actuator": "C3\u2261C4",
+      "coordinate_class": "bonded",
+      "retention": 0.18596478328149696,
+      "gradient_score": 4.125934220198979,
+      "ISR_rank": 3,
+      "gradient_rank": 3,
+      "relaxed_force_constant_Eh_per_bohr2": 1.0686825027724995,
+      "relaxed_IP_slope_eV_per_A": -2.2079233260512465,
+      "direct_IP_slope_eV_per_A": -2.7142198296729676,
+      "|clamp_change|_A": 0.011322856960214817,
+      "predicted_deformation_kcal": 0.15351427513918206,
+      "mean_QM_deformation_kcal": 0.15358004576560003,
+      "mass_weighted_amplitude_norm": 0.06507460275523078,
+      "max_aligned_atom_displacement_A": 0.008385670475073994,
+      "dIP_minus_eV": -0.025158920861473533,
+      "dIP_plus_eV": 0.025012644268292306,
+      "odd_part_eV": 0.02508578256488292,
+      "odd_part_minus_0.025_eV": 8.578256488291774e-05,
+      "even_part_eV": -7.313829659061355e-05,
+      "linear_model_odd_part_eV": 0.025087764586270607,
+      "linear_model_even_part_eV": -3.830401208794118e-05,
+      "even_part_minus_linear_even_eV": -3.483428450267237e-05,
+      "straight_line_quadratic_beta_minus_eV": -3.216166534159015e-05,
+      "straight_line_quadratic_beta_plus_eV": -3.759213253928806e-05,
+      "signed_error_minus_eV": -0.00015892086456616855,
+      "signed_error_plus_eV": 1.2644261332538098e-05,
+      "success_minus": true,
+      "success_plus": true,
+      "electronic_residual_minus_eV": -3.285226311498454e-05,
+      "electronic_residual_plus_eV": -3.6816305890360196e-05,
+      "structural_delivery_minus_eV": -0.00012606859835854675,
+      "structural_delivery_plus_eV": 4.946057418266439e-05
+    },
+    {
+      "molecule": "vinylacetylene",
+      "role": "CONTROL",
+      "actuator": "C1\u00b7\u00b7\u00b7C3",
+      "coordinate_class": "nonbonded",
+      "retention": 0.05440869999657004,
+      "gradient_score": 0.3487388199796869,
+      "ISR_rank": 4,
+      "gradient_rank": 4,
+      "relaxed_force_constant_Eh_per_bohr2": 0.11175646159627223,
+      "relaxed_IP_slope_eV_per_A": 0.38620223266872555,
+      "direct_IP_slope_eV_per_A": 0.7891035842786007,
+      "|clamp_change|_A": 0.06473292458007192,
+      "predicted_deformation_kcal": 0.5247000738608674,
+      "mean_QM_deformation_kcal": 0.5255534051635946,
+      "mass_weighted_amplitude_norm": 0.6012675758408952,
+      "max_aligned_atom_displacement_A": 0.09927192571117814,
+      "dIP_minus_eV": -0.026404285653940818,
+      "dIP_plus_eV": 0.023600710362183364,
+      "odd_part_eV": 0.02500249800806209,
+      "odd_part_minus_0.025_eV": 2.498008062089274e-06,
+      "even_part_eV": -0.001401787645878727,
+      "linear_model_odd_part_eV": 0.025005749097172732,
+      "linear_model_even_part_eV": 0.006488384197703218,
+      "even_part_minus_linear_even_eV": -0.007890171843581945,
+      "straight_line_quadratic_beta_minus_eV": -0.00734193697581631,
+      "straight_line_quadratic_beta_plus_eV": -0.007274099153566027,
+      "signed_error_minus_eV": -0.001404285666314918,
+      "signed_error_plus_eV": -0.0013992896300823801,
+      "success_minus": true,
+      "success_plus": true,
+      "electronic_residual_minus_eV": -0.007886920754471304,
+      "electronic_residual_plus_eV": -0.007893422932692587,
+      "structural_delivery_minus_eV": 0.006482635100530487,
+      "structural_delivery_plus_eV": 0.006494133294875949
+    }
+  ],
+  "replicas": [
+    {
+      "replica": "acrolein_d1_3_p_REPLICA",
+      "primary": "acrolein_d1_3_p",
+      "selector": "ISR;COMPLIANCE",
+      "actuator": "C1\u00b7\u00b7\u00b7C3",
+      "primary_outcome": "SUCCESS",
+      "replica_outcome": "SUCCESS",
+      "IP_difference_eV": -2.1732482480274484e-10,
+      "IP_difference_over_tolerance_0.002": 1.0866241240137242e-07,
+      "energy_difference_kcal": -8.204050216953362e-10,
+      "aligned_RMSD_A": 6.066741891650709e-10,
+      "unaligned_max_atom_difference_A": 9.506237308443133e-08,
+      "signed_error_primary_eV": 0.0005271015961273648,
+      "signed_error_replica_eV": 0.0005271013873095129,
+      "optimizer_steps_primary": 7,
+      "optimizer_steps_replica": 7,
+      "optimizer_initial_guess_primary": "minao",
+      "optimizer_initial_guess_replica": "atom",
+      "max_per_step_energy_difference_Eh": 4.063167580170557e-10,
+      "max_per_step_geometry_difference_A": 1.3979988122692077e-07,
+      "frozen_limits": "IP<=2e-4 eV; E<=0.005 kcal/mol; RMSD<=0.002 A",
+      "frozen_QC_pass": true,
+      "frozen_interpretation": "REPRODUCIBLE_OBSERVATION"
+    },
+    {
+      "replica": "acrolein_d2_3_p_REPLICA",
+      "primary": "acrolein_d2_3_p",
+      "selector": "GRADIENT",
+      "actuator": "C2\u2013C3",
+      "primary_outcome": "FAIL",
+      "replica_outcome": "FAIL",
+      "IP_difference_eV": -4.897904304357326e-09,
+      "IP_difference_over_tolerance_0.002": 2.448952152178663e-06,
+      "energy_difference_kcal": -4.280374388265784e-10,
+      "aligned_RMSD_A": 2.263449016821628e-08,
+      "unaligned_max_atom_difference_A": 9.953423085740098e-08,
+      "signed_error_primary_eV": -0.004279160914664716,
+      "signed_error_replica_eV": -0.0042791658380917155,
+      "optimizer_steps_primary": 7,
+      "optimizer_steps_replica": 7,
+      "optimizer_initial_guess_primary": "minao",
+      "optimizer_initial_guess_replica": "atom",
+      "max_per_step_energy_difference_Eh": 6.437232968892204e-10,
+      "max_per_step_geometry_difference_A": 2.634987557037505e-07,
+      "frozen_limits": "IP<=2e-4 eV; E<=0.005 kcal/mol; RMSD<=0.002 A",
+      "frozen_QC_pass": true,
+      "frozen_interpretation": "REPRODUCIBLE_TARGET_OR_FEASIBILITY_FAILURE"
+    },
+    {
+      "replica": "vinylacetylene_d1_2_p_REPLICA",
+      "primary": "vinylacetylene_d1_2_p",
+      "selector": "ISR;COMPLIANCE;CHEMISTRY_ALT",
+      "actuator": "C1=C2",
+      "primary_outcome": "SUCCESS",
+      "replica_outcome": "SUCCESS",
+      "IP_difference_eV": -1.361186718895624e-10,
+      "IP_difference_over_tolerance_0.002": 6.80593359447812e-08,
+      "energy_difference_kcal": 5.35046729144284e-11,
+      "aligned_RMSD_A": 8.843312882100321e-10,
+      "unaligned_max_atom_difference_A": 1.6106508571311906e-08,
+      "signed_error_primary_eV": 3.6513713688041127e-07,
+      "signed_error_replica_eV": 3.650180339306863e-07,
+      "optimizer_steps_primary": 6,
+      "optimizer_steps_replica": 6,
+      "optimizer_initial_guess_primary": "minao",
+      "optimizer_initial_guess_replica": "atom",
+      "max_per_step_energy_difference_Eh": 6.824052434240002e-11,
+      "max_per_step_geometry_difference_A": 8.119678396312224e-08,
+      "frozen_limits": "IP<=2e-4 eV; E<=0.005 kcal/mol; RMSD<=0.002 A",
+      "frozen_QC_pass": true,
+      "frozen_interpretation": "REPRODUCIBLE_OBSERVATION"
+    },
+    {
+      "replica": "vinylacetylene_d2_3_p_REPLICA",
+      "primary": "vinylacetylene_d2_3_p",
+      "selector": "GRADIENT",
+      "actuator": "C2\u2013C3",
+      "primary_outcome": "SUCCESS",
+      "replica_outcome": "SUCCESS",
+      "IP_difference_eV": 2.993036929410664e-10,
+      "IP_difference_over_tolerance_0.002": 1.496518464705332e-07,
+      "energy_difference_kcal": -6.063863300376227e-10,
+      "aligned_RMSD_A": 2.4932864609555054e-09,
+      "unaligned_max_atom_difference_A": 1.8075982932685974e-08,
+      "signed_error_primary_eV": -0.0002382206621490482,
+      "signed_error_replica_eV": -0.00023822038450092148,
+      "optimizer_steps_primary": 5,
+      "optimizer_steps_replica": 5,
+      "optimizer_initial_guess_primary": "minao",
+      "optimizer_initial_guess_replica": "atom",
+      "max_per_step_energy_difference_Eh": 1.0930989446933381e-10,
+      "max_per_step_geometry_difference_A": 6.16480448911716e-08,
+      "frozen_limits": "IP<=2e-4 eV; E<=0.005 kcal/mol; RMSD<=0.002 A",
+      "frozen_QC_pass": true,
+      "frozen_interpretation": "REPRODUCIBLE_OBSERVATION"
+    }
+  ],
+  "references": [
+    {
+      "molecule": "acrolein",
+      "archived_neutral_Eh": -191.94894310214076,
+      "fresh_neutral_Eh": -191.94894310214,
+      "neutral_difference_Eh": 7.673861546209082e-13,
+      "archived_cation_Eh": -191.58298149468854,
+      "fresh_cation_Eh": -191.582981494688,
+      "cation_difference_Eh": 5.400124791776761e-13,
+      "archived_IP_eV": 9.958322651585013,
+      "fresh_IP_eV": 9.958322651578825,
+      "IP_difference_eV": -6.187050871631072e-12,
+      "cation_state_gap_eV": 0.9240904027021278,
+      "archived_cation_state_gap_eV": 0.9240904027206893,
+      "neutral_guess_repeat_difference_Eh": -5.684341886080801e-13,
+      "cation_same_root_difference_Eh": 8.526512829121202e-13,
+      "chosen_cation_start": "minao",
+      "state_search": {
+        "minao": {
+          "energy_Eh": -191.5829814946882,
+          "S2": 0.7588562905042053,
+          "hole_from_homo": 0,
+          "converged": true
+        },
+        "homo": {
+          "energy_Eh": -191.58298149468735,
+          "S2": 0.7588563415440568,
+          "hole_from_homo": 0,
+          "converged": true
+        },
+        "homo1": {
+          "energy_Eh": -191.54902179875987,
+          "S2": 0.7696089548305451,
+          "hole_from_homo": 1,
+          "converged": true
+        }
+      },
+      "frozen_outcome": "SUCCESS",
+      "tolerances": "neutral 1e-6 Eh; IP 2e-4 eV; gap >= 0.25 eV; repeat 1e-6 Eh"
+    },
+    {
+      "molecule": "vinylacetylene",
+      "archived_neutral_Eh": -154.7620278503557,
+      "fresh_neutral_Eh": -154.762027850355,
+      "neutral_difference_Eh": 7.105427357601002e-13,
+      "archived_cation_Eh": -154.41919166082738,
+      "fresh_cation_Eh": -154.419191660827,
+      "cation_difference_Eh": 3.694822225952521e-13,
+      "archived_IP_eV": 9.329047972358063,
+      "fresh_IP_eV": 9.329047972348782,
+      "IP_difference_eV": -9.281464485866309e-12,
+      "cation_state_gap_eV": 1.088608477088072,
+      "archived_cation_state_gap_eV": 1.08860847706255,
+      "neutral_guess_repeat_difference_Eh": -1.3926637620897964e-12,
+      "cation_same_root_difference_Eh": 2.842170943040401e-14,
+      "chosen_cation_start": "minao",
+      "state_search": {
+        "minao": {
+          "energy_Eh": -154.4191916608273,
+          "S2": 0.7644525761683791,
+          "hole_from_homo": 0,
+          "converged": true
+        },
+        "homo": {
+          "energy_Eh": -154.41919166082727,
+          "S2": 0.7644525773385329,
+          "hole_from_homo": 0,
+          "converged": true
+        },
+        "homo1": {
+          "energy_Eh": -154.37918603717964,
+          "S2": 0.7520529869907193,
+          "hole_from_homo": 1,
+          "converged": true
+        }
+      },
+      "frozen_outcome": "SUCCESS",
+      "tolerances": "neutral 1e-6 Eh; IP 2e-4 eV; gap >= 0.25 eV; repeat 1e-6 Eh"
+    }
+  ],
+  "cost": {
+    "stage32_validation_total_alloc_core_h": 2.9533606944922206,
+    "stage32_validation_total_cpu_core_h": 2.7069861152777777,
+    "stage32_wall_h": 0.7383401736230553,
+    "stage32_SCF_events": 289,
+    "by_kind_alloc_core_h": {
+      "reference": 0.18732614138999956,
+      "candidate": 2.2068630758788843,
+      "replica": 0.5591714772233374
+    },
+    "by_molecule_alloc_core_h": {
+      "acrolein": 1.573286176019994,
+      "vinylacetylene": 1.3800745184722272
+    },
+    "planned_central_core_h": 4.55918649170134,
+    "planned_conservative_core_h": 11.39796622925334,
+    "historical_stage28_derivative_inputs": {
+      "acrolein": {
+        "R0opt": {
+          "alloc_core_h": 0.04379389895333184,
+          "cpu_core_h": 0.03913299500000001,
+          "n_scf": -1,
+          "threads": 4
+        },
+        "R0state": {
+          "alloc_core_h": 0.10132393333646986,
+          "cpu_core_h": 0.09494808416666672,
+          "n_scf": 7,
+          "threads": 4
+        },
+        "stencil": {
+          "alloc_core_h": 0.3368698395623101,
+          "cpu_core_h": 0.29381444500000004,
+          "n_scf": 48,
+          "threads": 16
+        }
+      },
+      "vinylacetylene": {
+        "R0opt": {
+          "alloc_core_h": 0.052427013450198706,
+          "cpu_core_h": 0.046916915833333336,
+          "n_scf": -1,
+          "threads": 4
+        },
+        "R0state": {
+          "alloc_core_h": 0.09799180666605632,
+          "cpu_core_h": 0.09153769166666664,
+          "n_scf": 7,
+          "threads": 4
+        },
+        "stencil": {
+          "alloc_core_h": 0.4487026172214084,
+          "cpu_core_h": 0.3812315658333333,
+          "n_scf": 48,
+          "threads": 16
+        }
+      }
+    },
+    "historical_hessian_stencil_alloc_core_h_total": 0.7855724567837186,
+    "historical_R0_and_gradient_alloc_core_h_total": 0.2955366524060567,
+    "methods": {
+      "ISR": {
+        "replay_core_h": 0.7102003069455531,
+        "per_success": 0.17755007673638828,
+        "selected_candidate_units_core_h": 0.5228741655555535
+      },
+      "GRADIENT": {
+        "replay_core_h": 0.7445388956033275,
+        "per_success": 0.37226944780166377,
+        "selected_candidate_units_core_h": 0.5572127542133279
+      },
+      "CHEMISTRY_FG": {
+        "replay_core_h": 0.7284766906033394,
+        "per_success": 0.3642383453016697
+      },
+      "COMPLIANCE": {
+        "replay_core_h": 0.7102003069455531,
+        "per_success": 0.17755007673638828
+      },
+      "CHEMISTRY_ALT": {
+        "replay_core_h": 0.740313857177781,
+        "per_success": 0.3701569285888905
+      }
+    },
+    "accounting_scenarios": {
+      "ISR_as_run_incl_historical_R0_gradient_Hessian_refs_and_4_selected_units": 1.7913094161353285,
+      "gradient_as_run_incl_same_inputs_because_delivery_used_Hessian_calibration": 1.825648004793103,
+      "gradient_selection_information_only_excluding_Hessian_NOT_A_TESTED_PIPELINE": 1.0400755480093842,
+      "note": "Gradient-only selection needs no Hessian, but every delivered clamp setting in this experiment used the common H/g calibration. A Hessian-free delivery pipeline was not tested, so no end-to-end cost advantage for either method is measured."
+    },
+    "per_unit_alloc_core_h_candidate_range": [
+      0.11934721796222422,
+      0.1565649333333325
+    ],
+    "cpu_over_alloc_ratio": 0.9165782291089904
+  }
+}

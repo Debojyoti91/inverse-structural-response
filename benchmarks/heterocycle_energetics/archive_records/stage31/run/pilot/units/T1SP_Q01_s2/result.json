@@ -1,0 +1,29 @@
+{
+ "uid": "T1SP_Q01_s2",
+ "kind": "sp",
+ "backend": "frozen-stage30",
+ "maxmem_mb": 20000,
+ "threads": 4,
+ "charge": 0,
+ "site": null,
+ "candidate": "Q01",
+ "family": "pyrimidine",
+ "start_time": "2026-10-22T12:21:17",
+ "L_E": {
+  "E_Eh": -303.7024644758598,
+  "converged": true,
+  "nbf": 215,
+  "incore": true,
+  "homo_lumo_gap_eV": 5.667571038871029,
+  "wall_s": 12.69945502281189
+ },
+ "status": "DONE",
+ "species_unit": "T1_Q01_s2",
+ "actuator": 2.7531515074218467,
+ "wall_s": 13.07008981704712,
+ "cpu_s": 47.768060999999996,
+ "alloc_core_h": 0.014522322018941243,
+ "cpu_core_h": 0.013268905833333332,
+ "cpu_over_wall": 3.654761495035546,
+ "end_time": "2026-10-22T12:21:30"
+}

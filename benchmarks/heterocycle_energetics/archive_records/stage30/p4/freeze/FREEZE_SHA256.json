@@ -1,0 +1,27 @@
+{
+ "written": "2026-10-21T19:27:00",
+ "note": "Frozen before any P4 QM (amendment, P4 code, starts, prediction, cost estimate, tests, inputs).",
+ "files": {
+  "stage30/p4/P4_AMENDMENT_1.md": "77c5618af9968fe5a772f11aa6dea824e654e3e19fbbdabd05d78e2e7be71173",
+  "stage30/p4/code/p4.py": "3da0a3c6386db94d46d5cc1f0a5b16dae91b4b3fe185f31fefe57050bccb9cfd",
+  "stage30/p4/code/p4_build.py": "62e88318faaf023d75d71c9a31e75079094b27dbe2d600e59d631ef1d57d1534",
+  "stage30/p4/code/p4_tests.py": "26faf33fd59cc7f05114eb20edd61a924a7669686a3325495cbd6de5953bf970",
+  "stage30/p4/run/NOQM_TESTS.json": "3eb110def1e2537a034aa591e738f97447a935cced965ea07b537113c0249b4c",
+  "stage30/g0/code/g0.py": "6ab1ff321925b26ab7f282f3321183a2b5f0ca43561a4d563c47e5d0900147e9",
+  "stage30/p2/code/p2.py": "6c4afa47b1215c5415fda81c1e012d1c6d89725eba5f888e642c07e8514bbc73",
+  "stage30/p2/run/P2_RESULTS.json": "db8dffb39243f625ee903c5230b0db50cf46daf03d43e0865edab7be1d18016d",
+  "stage30/p0/library/BUILD_REPORT.json": "110d27720c01caead78e5bd850ff97b7061e56e8b653761641ec007c46b321e8",
+  "stage30/p0/CLASSIFICATION.json": "5c119a1e595ba525de6c6e681812ccc9cf411df0eee25400ac07954d09ecb7f2",
+  "stage30/BENCHMARK_AND_BASELINES.md": "42ad5ad24e2e4b243213084ee59b00773ecdae52f196f2e9bd2c7f72eeaf4f47",
+  "stage30/MATHEMATICAL_FORMULATION.md": "ac8c630565b6f2f8e6713281389c04ba98ef38f021feb28a046cd8c4454c54a6",
+  "stage30/PILOT_PLAN_AND_COST.md": "17e4d8d0522c43f8261e6fb5642de63172c0964f0e5e5401e4ba631f6891b4a5",
+  "stage30/CANDIDATE_LIBRARY_L1.csv": "0c351fc12d70287ec2ad3f0f913275b76dcb451c5964ee227d82ce959402ff11",
+  "stage30/p4/build/COST_ESTIMATE.json": "4d86b7cf660e6cb5bf95ee3f62d9eb675e31d348130d2364715a30dd845bf877",
+  "stage30/p4/build/L21_neutral_s1.xyz": "18593bfdae948a7da7ffdb2f6d63904dc1aac671bb46e5ff95ffdc6e048f2b9b",
+  "stage30/p4/build/L21_neutral_s2.xyz": "adec829c6014fe3407eb452fcfcccc7025e8af5904906f30104deed4e481da8d",
+  "stage30/p4/build/L23_neutral_s1.xyz": "d96bcdbd1ac265bc5074c03f046e267dac4f4cea46343e18291564f86ffcdcae",
+  "stage30/p4/build/L23_neutral_s2.xyz": "eed21f306847d3d23d0e04623152fb620e708b0c468081e72be3f69729f0c76b",
+  "stage30/p4/build/PREDICTION.json": "6d60f78629b20b80b7c6cce1a9f782bcb55cd31d723ddf205e92098f74563054",
+  "stage30/p4/build/STARTS.json": "427bcbdb73927f4c000d8ebe305b8c608ba0cbd2b9dec4635377fb57e049b1d2"
+ }
+}

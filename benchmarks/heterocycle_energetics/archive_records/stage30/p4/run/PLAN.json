@@ -1,0 +1,43 @@
+{
+ "started": "2026-10-21T19:27:09",
+ "decisions": [
+  {
+   "phase": "E-T1",
+   "uid": "T1_L21_s1",
+   "time": "19:27:09",
+   "spent": 0.0,
+   "reserved": 0,
+   "projection": 1.2145038469301113,
+   "launch": true
+  },
+  {
+   "phase": "E-T1",
+   "uid": "T1_L21_s2",
+   "time": "19:27:09",
+   "spent": 0.0,
+   "reserved": 1.2145038469301113,
+   "projection": 1.2145038469301113,
+   "launch": true
+  },
+  {
+   "phase": "E-T1",
+   "uid": "T1_L23_s1",
+   "time": "19:51:45",
+   "spent": 1.6406380910343594,
+   "reserved": 1.6406380910343594,
+   "projection": 1.3813543156086883,
+   "launch": true
+  },
+  {
+   "phase": "E-T1",
+   "uid": "T1_L23_s2",
+   "time": "19:56:06",
+   "spent": 3.568862455950843,
+   "reserved": 1.50242261906568,
+   "projection": 1.50242261906568,
+   "launch": true
+  }
+ ],
+ "ac_waits": [],
+ "blocks": {}
+}

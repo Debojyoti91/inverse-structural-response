@@ -1,0 +1,147 @@
+{
+ "frozen_at": "P0, before any Stage-30 QM",
+ "rule": "(i) peer-reviewed preparation of the exact compound identified (primary paper or a review citing it); (ii) ring system or substitution pattern made with other substituents (peer-reviewed); (iii) registry/vendor/patent only, including patent experimental procedures; (iv) nothing found. Registry, vendor or patent evidence is never reported as demonstrated synthesis.",
+ "pubchem": "stage30/p0/PUBCHEM_EVIDENCE.json",
+ "classes": {
+  "D0": {
+   "class": "i",
+   "evidence": "Paudler & Barton, J. Org. Chem. 1966, 31, 1720, doi:10.1021/jo01344a013 (Stage 26, Crossref-verified)",
+   "pubchem_cid": 67520
+  },
+  "D1": {
+   "class": "iii",
+   "evidence": "CAS 21134-90-7, PubChem CID 140807; synthesis paper not opened (Stage 26)",
+   "pubchem_cid": 140807
+  },
+  "D2": {
+   "class": "ii",
+   "evidence": "ring system made as 5,5,7,7-tetramethyl 3-ester, ChemistryOpen 2025 doi:10.1002/open.202400306; C3-H parent registry/patent only (CID 58125075)",
+   "pubchem_cid": 58125075
+  },
+  "D3": {
+   "class": "ii",
+   "evidence": "ring system made as 5,5,8,8-tetramethyl 3-ester (same paper); C3-H parent registry/patent only (CID 68868728)",
+   "pubchem_cid": 68868728
+  },
+  "L01": {
+   "class": "iii",
+   "evidence": "CAS 24108-33-6, CID 141070; synthesis paper not opened",
+   "pubchem_cid": 141070
+  },
+  "L02": {
+   "class": "iii",
+   "evidence": "CID 20555312 (SureChEMBL patent mentions only); no peer-reviewed synthesis found",
+   "pubchem_cid": 20555312
+  },
+  "L03": {
+   "class": "iv",
+   "evidence": "no PubChem record; no literature found",
+   "pubchem_cid": null
+  },
+  "L04": {
+   "class": "iii",
+   "evidence": "CID 6401371 '3-phenyl-1,2,4-triazine' (patent mentions); 3-(hetero)aryl-1,2,4-triazines from amidrazone + glyoxal are described, but no peer-reviewed preparation of the exact compound was opened",
+   "pubchem_cid": 6401371
+  },
+  "L05": {
+   "class": "iii",
+   "evidence": "CID 129861997 (patent mentions only)",
+   "pubchem_cid": 129861997
+  },
+  "L06": {
+   "class": "iii",
+   "evidence": "CAS 28735-22-0, CID 286862; synthesis paper not opened",
+   "pubchem_cid": 286862
+  },
+  "L07": {
+   "class": "iii",
+   "evidence": "CAS 412923-54-7, CID 20555313; synthesis paper not opened",
+   "pubchem_cid": 20555313
+  },
+  "L08": {
+   "class": "iii",
+   "evidence": "CAS 28735-21-9, CID 321839; synthesis paper not opened",
+   "pubchem_cid": 321839
+  },
+  "L09": {
+   "class": "iii",
+   "evidence": "CAS 1120-99-6, CID 70715, commercial; preparative procedures from aminoguanidine + glyoxal in patents (e.g. US 2,653,933); peer-reviewed primary preparation not opened",
+   "pubchem_cid": 70715
+  },
+  "L10": {
+   "class": "iii",
+   "evidence": "CAS 350505-40-7, CID 67242154",
+   "pubchem_cid": 67242154
+  },
+  "L11": {
+   "class": "iii",
+   "evidence": "CID 154358375 (patent mentions only)",
+   "pubchem_cid": 154358375
+  },
+  "L12": {
+   "class": "iv",
+   "evidence": "no PubChem record; none found in Stage 26 or here",
+   "pubchem_cid": null
+  },
+  "L13": {
+   "class": "iii",
+   "evidence": "CID 13117516 (SureChEMBL only)",
+   "pubchem_cid": 13117516
+  },
+  "L14": {
+   "class": "i",
+   "evidence": "1,2,4-benzotriazine CAS 254-87-5, CID 67491; first synthesis attributed to Bischler 1889 in a peer-reviewed review (Chem. Heterocycl. Compd., 'Recent progress in the synthesis of 1,2,4-benzotriazines'); primary paper not opened",
+   "pubchem_cid": 67491
+  },
+  "L15": {
+   "class": "ii",
+   "evidence": "ring system made as 3-ester (ChemistryOpen 2025); C3-H compound CID 130244728 (patent only)",
+   "pubchem_cid": 130244728
+  },
+  "L16": {
+   "class": "iv",
+   "evidence": "no PubChem record",
+   "pubchem_cid": null
+  },
+  "L17": {
+   "class": "iii",
+   "evidence": "CAS 21134-96-3, CID 140809",
+   "pubchem_cid": 140809
+  },
+  "L18": {
+   "class": "iii",
+   "evidence": "CAS 21134-95-2, CID 140808",
+   "pubchem_cid": 140808
+  },
+  "L19": {
+   "class": "iii",
+   "evidence": "CID 90993457 (patent mentions)",
+   "pubchem_cid": 90993457
+  },
+  "L20": {
+   "class": "iii",
+   "evidence": "CID 91559397 (patent mentions)",
+   "pubchem_cid": 91559397
+  },
+  "L21": {
+   "class": "ii",
+   "evidence": "no record of the compound; cyclopenta[e]-1,2,4-triazine ring system made (ChemistryOpen 2025)",
+   "pubchem_cid": null
+  },
+  "L22": {
+   "class": "ii",
+   "evidence": "no record of the compound; ring system made (ChemistryOpen 2025)",
+   "pubchem_cid": null
+  },
+  "L23": {
+   "class": "iii",
+   "evidence": "CID 58088159 (SureChEMBL only)",
+   "pubchem_cid": 58088159
+  },
+  "L24": {
+   "class": "iv",
+   "evidence": "no PubChem record",
+   "pubchem_cid": null
+  }
+ }
+}

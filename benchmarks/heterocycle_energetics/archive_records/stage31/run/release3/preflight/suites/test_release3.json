@@ -1,0 +1,114 @@
+{
+ "n": 27,
+ "n_pass": 27,
+ "results": {
+  "S1_real_plan_12_units_T01_T02_only": {
+   "pass": true,
+   "detail": "['PB_T01_N2', 'PB_T01_N1', 'HS_T01_neutral', 'HS_T01_N2', 'HS_T01_N1', 'RP_T01_N2', 'PB_T02_N2', 'PB_T02_N1', 'HS_T02_neutral', 'HS_T02_N2', 'HS_T02_N1', 'RP_T02_N2']"
+  },
+  "S2_specs_equal_frozen_t3cert_specs": {
+   "pass": true,
+   "detail": ""
+  },
+  "S3_seed_geometry_is_release1_record": {
+   "pass": true,
+   "detail": ""
+  },
+  "S4_bounded_total_ub_within_threshold": {
+   "pass": true,
+   "detail": "{'T01': 7.765294475819469, 'T02': 7.648480621184994}"
+  },
+  "S5_q06_s1_specs_from_frozen_json": {
+   "pass": true,
+   "detail": ""
+  },
+  "S6_q06_not_in_certification_plan": {
+   "pass": true,
+   "detail": ""
+  },
+  "A_APPROVAL_R3.json_refused_without_file": {
+   "pass": true,
+   "detail": ""
+  },
+  "A_APPROVAL_Q06SENS.json_refused_without_file": {
+   "pass": true,
+   "detail": ""
+  },
+  "A_scope_mismatch_refused": {
+   "pass": true,
+   "detail": ""
+  },
+  "E1_mock_plan_equals_frozen": {
+   "pass": true,
+   "detail": ""
+  },
+  "E1_all_tier3b_units_done": {
+   "pass": true,
+   "detail": "('DONE', 'DONE', {'PB_T01_N2': 'DONE', 'PB_T01_N1': 'DONE', 'HS_T01_neutral': 'DONE', 'HS_T01_N2': 'DONE', 'HS_T01_N1': 'DONE', 'RP_T01_N2': 'DONE', 'PB_T02_N2': 'DONE', 'PB_T02_N1': 'DONE', 'HS_T02_neutral': 'DONE', 'HS_T02_N2': 'DONE', 'HS_T02_N1': 'DONE', 'RP_T02_N2': 'DONE'})"
+  },
+  "E1_T01_every_criterion_performed": {
+   "pass": true,
+   "detail": "([], 'NOT_E1 (FAIL)')"
+  },
+  "E1_T01_certified_only_if_all_pass": {
+   "pass": true,
+   "detail": "NOT_E1 (FAIL)"
+  },
+  "E1_T01_conformer_report": {
+   "pass": true,
+   "detail": ""
+  },
+  "E1_T02_every_criterion_performed": {
+   "pass": true,
+   "detail": "([], 'NOT_E1 (FAIL)')"
+  },
+  "E1_T02_certified_only_if_all_pass": {
+   "pass": true,
+   "detail": "NOT_E1 (FAIL)"
+  },
+  "E1_T02_conformer_report": {
+   "pass": true,
+   "detail": ""
+  },
+  "E1_release1_and_release2_untouched": {
+   "pass": true,
+   "detail": ""
+  },
+  "E1_rerun_repeats_nothing": {
+   "pass": true,
+   "detail": ""
+  },
+  "Q1_s1_done_in_own_directory": {
+   "pass": true,
+   "detail": ""
+  },
+  "Q2_rule_triggers_on_changed_site_only": {
+   "pass": true,
+   "detail": "{'kept': {'N3': 'T2S_Q06_N3_s2', 'N1': 'T2_Q06_N1_s1'}, 'changed_sites': ['N3']}"
+  },
+  "Q2_s2_specs_follow_frozen_t3c_logic": {
+   "pass": true,
+   "detail": ""
+  },
+  "Q3_changed_branch_evaluated": {
+   "pass": true,
+   "detail": "{'determinate': True, 'consistency': {'clamp_held_X_t': True, 'clamp_held_X_o': True, 'clamp_held_CF_t': True, 'clamp_held_CF_o': True, 'clamp_cost_nonneg_t': True, 'same_conformer_family_t': True, 'clamp_cost_nonneg_o': True, 'same_conformer_family_o': True, 'cf_neutral_strain_nonneg': True, 'clamp_held_CF_neutral': True}, 'A': -5.673914675484411, 'C': 0.0, 'R': -44.32608532439917, 'N': -49.999999999883585, 'gamma': 0.11347829350995244, 'rest': -44.32608532439917, 'A_pbe0': -5.673914675600827, 'units': {'neutral': 'T2N_Q06', 'rel_t': 'T2S_Q06_N3_s2', 'rel_o': 'T2_Q06_N1_s1', 'X_t': 'SENS_CS_Q"
+  },
+  "Q2_rule_silent_when_unchanged": {
+   "pass": true,
+   "detail": "{'kept': {'N3': 'T2_Q06_N3_s1', 'N1': 'T2_Q06_N1_s1'}, 'changed_sites': []}"
+  },
+  "Q3_unchanged_branch_reading": {
+   "pass": true,
+   "detail": "NOT_APPLICABLE (no kept cation changed; the frozen decomposition stands for both seedings)"
+  },
+  "Q4_label_outside_group2": {
+   "pass": true,
+   "detail": ""
+  },
+  "Q4_frozen_records_untouched": {
+   "pass": true,
+   "detail": ""
+  }
+ }
+}

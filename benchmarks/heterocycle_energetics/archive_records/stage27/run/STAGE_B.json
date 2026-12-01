@@ -1,0 +1,188 @@
+{
+ "u_num_kJ": 0.05,
+ "u_num_detail": {
+  "E_rep_minus_E_ref_kJ": -0.0011554606026038527
+ },
+ "deltaE_el_site_kJ": {
+  "theta0": {
+   "N2-N1": {
+    "b3lyp": -3.4428793996339664,
+    "pbe0": -3.5346720952074975
+   },
+   "N4-N1": {
+    "b3lyp": 29.78586402744986,
+    "pbe0": 31.017266620183364
+   },
+   "N2-N4": {
+    "b3lyp": -33.22874342708383,
+    "pbe0": -34.55193871539086
+   }
+  },
+  "theta_plus": {
+   "N2-N1": {
+    "b3lyp": -16.75040894281119,
+    "pbe0": -16.947950581321493
+   },
+   "N4-N1": {
+    "b3lyp": 23.8400375143392,
+    "pbe0": 25.096336019341834
+   },
+   "N2-N4": {
+    "b3lyp": -40.59044645715039,
+    "pbe0": -42.04428660066333
+   }
+  },
+  "theta_minus": {
+   "N2-N1": {
+    "b3lyp": 10.418020932935178,
+    "pbe0": 10.420156978419982
+   },
+   "N4-N1": {
+    "b3lyp": 35.68922771944199,
+    "pbe0": 36.8874425861286
+   },
+   "N2-N4": {
+    "b3lyp": -25.27120678650681,
+    "pbe0": -26.467285607708618
+   }
+  }
+ },
+ "ddelta_kJ": {
+  "theta_plus": {
+   "N2-N1": {
+    "ddelta_b3lyp": -13.307529543177225,
+    "ddelta_pbe0": -13.413278486113995,
+    "u_meth": 0.10574894293677062,
+    "states_ok": true,
+    "class": "RESOLVED"
+   },
+   "N4-N1": {
+    "ddelta_b3lyp": -5.94582651311066,
+    "ddelta_pbe0": -5.92093060084153,
+    "u_meth": 0.02489591226913035,
+    "states_ok": true,
+    "class": "RESOLVED"
+   },
+   "N2-N4": {
+    "ddelta_b3lyp": -7.361703030066565,
+    "ddelta_pbe0": -7.492347885272466,
+    "u_meth": 0.13064485520590097,
+    "states_ok": true,
+    "class": "RESOLVED"
+   }
+  },
+  "theta_minus": {
+   "N2-N1": {
+    "ddelta_b3lyp": 13.860900332569145,
+    "ddelta_pbe0": 13.95482907362748,
+    "u_meth": 0.09392874105833471,
+    "states_ok": true,
+    "class": "RESOLVED"
+   },
+   "N4-N1": {
+    "ddelta_b3lyp": 5.903363691992126,
+    "ddelta_pbe0": 5.870175965945236,
+    "u_meth": 0.03318772604689002,
+    "states_ok": true,
+    "class": "RESOLVED"
+   },
+   "N2-N4": {
+    "ddelta_b3lyp": 7.957536640577018,
+    "ddelta_pbe0": 8.084653107682243,
+    "u_meth": 0.12711646710522473,
+    "states_ok": true,
+    "class": "RESOLVED"
+   }
+  }
+ },
+ "constrained_PA_el_shift_kJ": {
+  "theta_plus": {
+   "N1": -4.38075989135541,
+   "N2": 8.926769651821814,
+   "N4": 1.5650666217552498
+  },
+  "theta_minus": {
+   "N1": 4.55487573496066,
+   "N2": -9.306024597608484,
+   "N4": -1.348487957031466
+  }
+ },
+ "descriptor_test_N2-N1": {
+  "theta_plus": {
+   "predicted_sign": -1,
+   "ddelta_b3lyp": -13.307529543177225,
+   "consistent": true
+  },
+  "theta_minus": {
+   "predicted_sign": 1,
+   "ddelta_b3lyp": 13.860900332569145,
+   "consistent": true
+  }
+ },
+ "quantitative_control": {
+  "N2-N1": {
+   "linearity_ratio": 0.9600768509898555,
+   "linear_within_0.75_1.33": true,
+   "s_B_kJ_per_deg": -5.303371529916173,
+   "s_B_pbe0_kJ_per_deg": -5.3423493048300115,
+   "transfer_kJ_per_e_of_fdiff": -774.0293411893554
+  },
+  "N4-N1": {
+   "linearity_ratio": 1.0071929874786698,
+   "linear_within_0.75_1.33": true,
+   "s_B_kJ_per_deg": -2.313002932952059,
+   "s_B_pbe0_kJ_per_deg": -2.301664805750453
+  },
+  "N2-N4": {
+   "linearity_ratio": 0.9251233594738122,
+   "linear_within_0.75_1.33": true,
+   "s_B_kJ_per_deg": -2.9903685969641143,
+   "s_B_pbe0_kJ_per_deg": -3.0406844990795587
+  }
+ },
+ "relaxed_parent": {
+  "N1": {
+   "PA_el": 890.9221294324379,
+   "PA_el_pbe0": 892.2918859606143,
+   "PA298": 860.7250626175664,
+   "GB298": 828.5372942937538,
+   "state_ok": true
+  },
+  "N2": {
+   "PA_el": 901.9942203003448,
+   "PA_el_pbe0": 903.8129798281007,
+   "PA298": 871.9534083520994,
+   "GB298": 840.0204956823727,
+   "state_ok": true
+  },
+  "N4": {
+   "PA_el": 857.7668746279087,
+   "PA_el_pbe0": 857.9305014838465,
+   "PA298": 829.6429302648176,
+   "GB298": 798.0526090414496,
+   "state_ok": true
+  }
+ },
+ "methyl_cation_affinity_reported_only": {},
+ "site_orders": {
+  "protonation_PA298": [
+   "N2",
+   "N1",
+   "N4"
+  ],
+  "protonation_PA_el": [
+   "N2",
+   "N1",
+   "N4"
+  ],
+  "MCA298": [],
+  "fukui_f_minus_parent": [
+   "N2",
+   "N1",
+   "N4"
+  ],
+  "experiment_alkylation": "N1 (Slachtova et al. 2023)"
+ },
+ "informative": true,
+ "backup_trigger_B_T2": false
+}

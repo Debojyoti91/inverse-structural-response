@@ -1,0 +1,53 @@
+{
+ "frozen": "2026-10-22T10:34:11",
+ "group": "G2",
+ "family": "pyrimidine",
+ "conditionality": "Geometric sign predictions apply only if the Stage-31 reference identifies the ring angle C2-N3-C4 at the target N3 as the actuator. If it identifies another coordinate, they are reported as NOT_APPLICABLE and no candidate prediction is re-written. No numerical triazine coefficient is used; s_B, dc*, tau come from the reference only.",
+ "candidates": {
+  "Q01": {
+   "dc_sign_if_actuator_is_C2N3C4_angle": "+",
+   "magnitude": "small (weak sigma donor)"
+  },
+  "Q02": {
+   "dc_sign_if_actuator_is_C2N3C4_angle": "+",
+   "magnitude": "largest of the group (ipso lever, the triazine C3-tBu analogue); geometry only, no s_B transfer"
+  },
+  "Q03": {
+   "dc_sign_if_actuator_is_C2N3C4_angle": "-",
+   "confidence": "low (Mills-Nixon / indane analogy: fusion closes the adjacent ring angle)"
+  },
+  "Q04": {
+   "dc_sign_if_actuator_is_C2N3C4_angle": "0",
+   "magnitude": "|dc| < 0.3 deg (6-ring annulation, T6 analogue)"
+  },
+  "Q05": {
+   "dc_sign_if_actuator_is_C2N3C4_angle": "-",
+   "note": "sigma acceptor: opposite-direction geometry control"
+  },
+  "Q06": {
+   "dc_sign_if_actuator_is_C2N3C4_angle": "-",
+   "note": "chemistry control; rotamer through-space effects expected (L06 lesson); predicted not E1"
+  },
+  "Q07": {
+   "role": "matched reference for Q03/Q04",
+   "dc_sign_if_actuator_is_C2N3C4_angle": "+ small"
+  }
+ },
+ "independent_validation_counts": {
+  "E1_candidates": [
+   "Q01",
+   "Q02",
+   "Q03"
+  ],
+  "controls_not_counted": [
+   "Q04",
+   "Q05",
+   "Q06"
+  ],
+  "reference": [
+   "Q07",
+   "Q00"
+  ],
+  "control_failure_definition": "a certified E1 in Q05 or Q06 counts against specificity"
+ }
+}

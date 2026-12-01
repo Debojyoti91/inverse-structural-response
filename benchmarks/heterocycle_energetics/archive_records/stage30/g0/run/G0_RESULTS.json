@@ -1,0 +1,496 @@
+{
+ "regression": {
+  "theta": 118.41644321184201,
+  "dtheta_vs_stage27": 0.0014878773102822151,
+  "E": -280.1246813939826,
+  "dE_vs_stage27_Eh": 3.9218150504893856e-08
+ },
+ "probes": {
+  "L02": {
+   "family": "C3",
+   "frozen_prediction": "+",
+   "realizability": "iii",
+   "starts": [
+    {
+     "uid": "L02_s1",
+     "status": "DONE",
+     "theta": 119.64933729870809,
+     "E_Lgeo": -437.2991958248174,
+     "E_LE": -437.6730754960954,
+     "steps": 19
+    }
+   ],
+   "status": "DONE",
+   "valid": true,
+   "checks": {
+    "converged": true,
+    "stable": true,
+    "LE_converged": true,
+    "gap_ge_1eV": true,
+    "graph_equals_rdkit": true,
+    "ring_planar": true
+   },
+   "kept_start": "L02_s1",
+   "kept_by_Lgeo_would_be": "L02_s1",
+   "theta": 119.64933729870809,
+   "dtheta_par": 1.2343819641763645,
+   "rho_par": 0.48191126213730784,
+   "matched_reference": "parent",
+   "dtheta_ref": 1.2343819641763645,
+   "rho_ref": 0.48191126213730784,
+   "theta_all_starts": [
+    119.64933729870809
+   ],
+   "conformer_sensitive": false,
+   "ring_angles_deg": {
+    "C6N1N2": 118.75872574884217,
+    "N1N2C3": 119.64933729870809,
+    "N2C3N4": 124.26082827129365,
+    "C3N4C5": 116.1134477654104,
+    "N4C5C6": 120.46692029913585,
+    "C5C6N1": 120.7507404457329
+   },
+   "ring_planarity_A": 2.1848666843553648e-05,
+   "gap_eV": 4.338004933143777,
+   "PREDICTION_A_pred_kJ": -6.546421308812931,
+   "PREDICTION_N_pred_kJ": [
+    -12.546421308812931,
+    -6.546421308812931,
+    -0.5464213088129313
+   ],
+   "PREDICTION_P_N_le_tau": 0.4924485606510657,
+   "PREDICTION_required_dtheta_at_prior_mean": 1.2566037735849058,
+   "sign_correct": true
+  },
+  "L03": {
+   "family": "C3",
+   "frozen_prediction": "+",
+   "realizability": "iv",
+   "starts": [
+    {
+     "uid": "L03_s1",
+     "status": "DONE",
+     "theta": 119.84623280382182,
+     "E_Lgeo": -688.6664097541978,
+     "E_LE": -689.0988624371563,
+     "steps": 14
+    }
+   ],
+   "status": "DONE",
+   "valid": true,
+   "checks": {
+    "converged": true,
+    "stable": true,
+    "LE_converged": true,
+    "gap_ge_1eV": true,
+    "graph_equals_rdkit": true,
+    "ring_planar": true
+   },
+   "kept_start": "L03_s1",
+   "kept_by_Lgeo_would_be": "L03_s1",
+   "theta": 119.84623280382182,
+   "dtheta_par": 1.4312774692900945,
+   "rho_par": 0.5587806300738628,
+   "matched_reference": "parent",
+   "dtheta_ref": 1.4312774692900945,
+   "rho_ref": 0.5587806300738628,
+   "theta_all_starts": [
+    119.84623280382182
+   ],
+   "conformer_sensitive": false,
+   "ring_angles_deg": {
+    "C6N1N2": 118.38385666580889,
+    "N1N2C3": 119.84623280382182,
+    "N2C3N4": 124.13258697004252,
+    "C3N4C5": 115.95143390047404,
+    "N4C5C6": 120.50328827547307,
+    "C5C6N1": 121.18260134704988
+   },
+   "ring_planarity_A": 1.1015419918500773e-05,
+   "gap_eV": 4.341117444013225,
+   "PREDICTION_A_pred_kJ": -7.590636930633087,
+   "PREDICTION_N_pred_kJ": [
+    -13.590636930633087,
+    -7.590636930633087,
+    -1.590636930633087
+   ],
+   "PREDICTION_P_N_le_tau": 0.561631185079638,
+   "PREDICTION_required_dtheta_at_prior_mean": 1.2566037735849058,
+   "sign_correct": true
+  },
+  "L04": {
+   "family": "C3",
+   "frozen_prediction": "+",
+   "realizability": "iii",
+   "starts": [
+    {
+     "uid": "L04_s1",
+     "status": "DONE",
+     "theta": 119.52369939908256,
+     "E_Lgeo": -511.0524864756422,
+     "E_LE": -511.4856599856308,
+     "steps": 11
+    },
+    {
+     "uid": "L04_s2",
+     "status": "DONE",
+     "theta": 119.52520085102684,
+     "E_Lgeo": -511.0524861125444,
+     "E_LE": -511.4856596026721,
+     "steps": 14
+    }
+   ],
+   "status": "DONE",
+   "valid": true,
+   "checks": {
+    "converged": true,
+    "stable": true,
+    "LE_converged": true,
+    "gap_ge_1eV": true,
+    "graph_equals_rdkit": true,
+    "ring_planar": true
+   },
+   "kept_start": "L04_s1",
+   "kept_by_Lgeo_would_be": "L04_s1",
+   "theta": 119.52369939908256,
+   "dtheta_par": 1.1087440645508337,
+   "rho_par": 0.4328613565667747,
+   "matched_reference": "parent",
+   "dtheta_ref": 1.1087440645508337,
+   "rho_ref": 0.4328613565667747,
+   "theta_all_starts": [
+    119.52369939908256,
+    119.52520085102684
+   ],
+   "conformer_sensitive": false,
+   "ring_angles_deg": {
+    "C6N1N2": 118.9458547719155,
+    "N1N2C3": 119.52369939908256,
+    "N2C3N4": 124.19406158345105,
+    "C3N4C5": 116.07642919496641,
+    "N4C5C6": 120.5530648635946,
+    "C5C6N1": 120.70689018418523
+   },
+   "ring_planarity_A": 3.1944369901117025e-06,
+   "gap_eV": 4.306746070575651,
+   "PREDICTION_A_pred_kJ": -5.8801132719388916,
+   "PREDICTION_N_pred_kJ": [
+    -11.880113271938892,
+    -5.8801132719388916,
+    0.11988672806110845
+   ],
+   "PREDICTION_P_N_le_tau": 0.4482906814758719,
+   "PREDICTION_required_dtheta_at_prior_mean": 1.2566037735849058,
+   "sign_correct": true
+  },
+  "L05": {
+   "family": "C3",
+   "frozen_prediction": "-",
+   "realizability": "iii",
+   "starts": [
+    {
+     "uid": "L05_s1",
+     "status": "DONE",
+     "theta": 117.54640106669945,
+     "E_Lgeo": -379.29225783168624,
+     "E_LE": -379.6303191602036,
+     "steps": 8
+    }
+   ],
+   "status": "DONE",
+   "valid": true,
+   "checks": {
+    "converged": true,
+    "stable": true,
+    "LE_converged": true,
+    "gap_ge_1eV": true,
+    "graph_equals_rdkit": true,
+    "ring_planar": true
+   },
+   "kept_start": "L05_s1",
+   "kept_by_Lgeo_would_be": "L05_s1",
+   "theta": 117.54640106669945,
+   "dtheta_par": -0.8685542678322804,
+   "rho_par": -0.3390895975421075,
+   "matched_reference": "parent",
+   "dtheta_ref": -0.8685542678322804,
+   "rho_ref": -0.3390895975421075,
+   "theta_all_starts": [
+    117.54640106669945
+   ],
+   "conformer_sensitive": false,
+   "ring_angles_deg": {
+    "C6N1N2": 118.85734791029572,
+    "N1N2C3": 117.54640106669945,
+    "N2C3N4": 128.04046915449328,
+    "C3N4C5": 114.27681427242791,
+    "N4C5C6": 120.33390387705172,
+    "C5C6N1": 120.94506369037457
+   },
+   "ring_planarity_A": 9.360388667160717e-06,
+   "gap_eV": 4.481226401078789,
+   "PREDICTION_A_pred_kJ": 4.606290704021716,
+   "PREDICTION_N_pred_kJ": [
+    -1.393709295978284,
+    4.606290704021716,
+    10.606290704021717
+   ],
+   "PREDICTION_P_N_le_tau": 0.030210073768382695,
+   "PREDICTION_required_dtheta_at_prior_mean": 1.2566037735849058,
+   "sign_correct": true
+  },
+  "L09": {
+   "family": "C3",
+   "frozen_prediction": null,
+   "realizability": "iii",
+   "starts": [
+    {
+     "uid": "L09_s1",
+     "status": "DONE",
+     "theta": 118.35209716543353,
+     "E_Lgeo": -335.46641883414446,
+     "E_LE": -335.7640873316896,
+     "steps": 13
+    }
+   ],
+   "tautomer_dE_kJ_vs_amino": {
+    "L09_imino_N2H": 65.35835449580567,
+    "L09_imino_N4H": 112.01088712975077
+   },
+   "status": "DONE",
+   "valid": true,
+   "checks": {
+    "converged": true,
+    "stable": true,
+    "LE_converged": true,
+    "gap_ge_1eV": true,
+    "graph_equals_rdkit": true,
+    "ring_planar": true,
+    "tautomer_amino_lowest_by_10kJ": true
+   },
+   "kept_start": "L09_s1",
+   "kept_by_Lgeo_would_be": "L09_s1",
+   "theta": 118.35209716543353,
+   "dtheta_par": -0.06285816909819175,
+   "rho_par": -0.02454026426573896,
+   "matched_reference": "parent",
+   "dtheta_ref": -0.06285816909819175,
+   "rho_ref": -0.02454026426573896,
+   "theta_all_starts": [
+    118.35209716543353
+   ],
+   "conformer_sensitive": false,
+   "ring_angles_deg": {
+    "C6N1N2": 119.58033304961343,
+    "N1N2C3": 118.35209716543353,
+    "N2C3N4": 125.55595857005301,
+    "C3N4C5": 114.83362511748561,
+    "N4C5C6": 121.22117935329305,
+    "C5C6N1": 120.4568023071255
+   },
+   "ring_planarity_A": 0.00012156238362595244,
+   "gap_eV": 4.44907432158978,
+   "PREDICTION_A_pred_kJ": 0.33336201399535015,
+   "PREDICTION_N_pred_kJ": [
+    -5.66663798600465,
+    0.33336201399535015,
+    6.33336201399535
+   ],
+   "PREDICTION_P_N_le_tau": 0.12189612622208801,
+   "PREDICTION_required_dtheta_at_prior_mean": 1.2566037735849058
+  },
+  "L12": {
+   "family": "ANN_SAT",
+   "frozen_prediction": "+",
+   "realizability": "iv",
+   "starts": [
+    {
+     "uid": "L12_s1",
+     "status": "DONE",
+     "theta": 120.45538924077002,
+     "E_Lgeo": -357.45952602822325,
+     "E_LE": -357.77037996262396,
+     "steps": 9
+    }
+   ],
+   "status": "DONE",
+   "valid": true,
+   "checks": {
+    "converged": true,
+    "stable": true,
+    "LE_converged": true,
+    "gap_ge_1eV": true,
+    "graph_equals_rdkit": true,
+    "ring_planar": true
+   },
+   "kept_start": "L12_s1",
+   "kept_by_Lgeo_would_be": "L12_s1",
+   "theta": 120.45538924077002,
+   "dtheta_par": 2.0404339062382917,
+   "rho_par": 0.7965995191117039,
+   "matched_reference": "M",
+   "dtheta_ref": 2.3987898203530875,
+   "rho_ref": 0.9365041482113848,
+   "theta_all_starts": [
+    120.45538924077002
+   ],
+   "conformer_sensitive": false,
+   "ring_angles_deg": {
+    "C6N1N2": 113.70054028898785,
+    "N1N2C3": 120.45538924077002,
+    "N2C3N4": 128.33248568479604,
+    "C3N4C5": 109.8540803793893,
+    "N4C5C6": 123.67534424443889,
+    "C5C6N1": 123.98216015044443
+   },
+   "ring_planarity_A": 5.838674763671809e-06,
+   "gap_eV": 4.374389904054097,
+   "PREDICTION_A_pred_kJ": -10.821237178344155,
+   "PREDICTION_N_pred_kJ": [
+    -12.121237178344156,
+    -10.121237178344156,
+    -8.121237178344156
+   ],
+   "PREDICTION_P_N_le_tau": 0.9582400930184272,
+   "PREDICTION_required_dtheta_at_prior_mean": 1.388679245283019,
+   "sign_correct": true
+  },
+  "L13": {
+   "family": "ANN_SAT",
+   "frozen_prediction": "<=0",
+   "realizability": "iii",
+   "starts": [
+    {
+     "uid": "L13_s1",
+     "status": "DONE",
+     "theta": 117.98674115182307,
+     "E_Lgeo": -475.3936606132952,
+     "E_LE": -475.79804976699165,
+     "steps": 11
+    },
+    {
+     "uid": "L13_s2",
+     "status": "DONE",
+     "theta": 117.98667862016929,
+     "E_Lgeo": -475.39365844527964,
+     "E_LE": -475.7980495849078,
+     "steps": 11
+    }
+   ],
+   "status": "DONE",
+   "valid": true,
+   "checks": {
+    "converged": true,
+    "stable": true,
+    "LE_converged": true,
+    "gap_ge_1eV": true,
+    "graph_equals_rdkit": true,
+    "ring_planar": true
+   },
+   "kept_start": "L13_s1",
+   "kept_by_Lgeo_would_be": "L13_s1",
+   "theta": 117.98674115182307,
+   "dtheta_par": -0.42821418270865763,
+   "rho_par": -0.1671777806571554,
+   "matched_reference": "M",
+   "dtheta_ref": -0.0698582685938618,
+   "rho_ref": -0.027273151557474454,
+   "theta_all_starts": [
+    117.98674115182307,
+    117.98667862016929
+   ],
+   "conformer_sensitive": false,
+   "ring_angles_deg": {
+    "C6N1N2": 119.88571327987017,
+    "N1N2C3": 117.98674115182307,
+    "N2C3N4": 126.23589532004912,
+    "C3N4C5": 116.24368758391337,
+    "N4C5C6": 119.28327524144792,
+    "C5C6N1": 120.36459786659515
+   },
+   "ring_planarity_A": 0.0005956263420613571,
+   "gap_eV": 4.523838185417939,
+   "PREDICTION_A_pred_kJ": 2.2709910965770947,
+   "PREDICTION_N_pred_kJ": [
+    0.9709910965770945,
+    2.9709910965770945,
+    4.9709910965770945
+   ],
+   "PREDICTION_P_N_le_tau": 7.341751875888924e-07,
+   "PREDICTION_required_dtheta_at_prior_mean": 1.388679245283019,
+   "sign_correct": true
+  },
+  "L14": {
+   "family": "ANN_AROM",
+   "frozen_prediction": null,
+   "realizability": "i",
+   "starts": [
+    {
+     "uid": "L14_s1",
+     "status": "DONE",
+     "theta": 118.8814753872614,
+     "E_Lgeo": -433.67994273280846,
+     "E_LE": -434.05210965476266,
+     "steps": 11
+    }
+   ],
+   "status": "DONE",
+   "valid": true,
+   "checks": {
+    "converged": true,
+    "stable": true,
+    "LE_converged": true,
+    "gap_ge_1eV": true,
+    "graph_equals_rdkit": true,
+    "ring_planar": true
+   },
+   "kept_start": "L14_s1",
+   "kept_by_Lgeo_would_be": "L14_s1",
+   "theta": 118.8814753872614,
+   "dtheta_par": 0.46652005272967756,
+   "rho_par": 0.18213265743341708,
+   "matched_reference": "M",
+   "dtheta_ref": 0.8248759668444734,
+   "rho_ref": 0.32203728653309804,
+   "theta_all_starts": [
+    118.8814753872614
+   ],
+   "conformer_sensitive": false,
+   "ring_angles_deg": {
+    "C6N1N2": 119.02919738219116,
+    "N1N2C3": 118.8814753872614,
+    "N2C3N4": 126.91126363031366,
+    "C3N4C5": 115.45646052250544,
+    "N4C5C6": 119.18581732991225,
+    "C5C6N1": 120.53578571994123
+   },
+   "ring_planarity_A": 9.907027788953747e-06,
+   "gap_eV": 3.793753886548862,
+   "PREDICTION_A_pred_kJ": -2.474142447646572,
+   "PREDICTION_N_pred_kJ": [
+    -8.474142447646571,
+    -2.474142447646572,
+    3.525857552353428
+   ],
+   "PREDICTION_P_N_le_tau": 0.24270026487952479,
+   "PREDICTION_required_dtheta_at_prior_mean": 1.2566037735849058
+  }
+ },
+ "gate": {
+  "G0a_reach": true,
+  "probes_reaching_rho_0.5": [
+   "L03",
+   "L12"
+  ],
+  "G0b_signs_correct": 6,
+  "G0b_of": 6,
+  "G0b": true,
+  "verdict": "PASS_PHYSICS_ONLY_REACH"
+ },
+ "cost": {
+  "alloc_core_h": 4.434439156055451,
+  "cpu_core_h": 4.157948133888889,
+  "units": 13,
+  "ceiling": 6.0
+ }
+}

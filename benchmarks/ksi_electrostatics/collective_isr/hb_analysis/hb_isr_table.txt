@@ -1,0 +1,46 @@
+## analytical: chi_F(probe fixed) = 11.11 (MV/cm)^2 per kcal/mol; dF at 1 kcal/mol = 4.715 MV/cm; min eig 1.586e-04
+contact | OO_ref_A | C_dd_A2_per_kcal | E_for_0.10A_kcal | rho_F_d | dF_per_A_relaxed_MVcm | dF_per_A_direct_rigid_MVcm | chi_via_d_MVcm2_per_kcal | dF_at_1kcal_via_d_MVcm | chi_F_reduction_preserving_d | dd_along_field_ISR_A_per_MVcm | shares T16/T32/T57/D103 (prescribed d)
+Tyr16–probe | 2.617 | 0.005321 | 0.9396 | -0.2869 | -13.11 | -65.51 | 0.9149 | 1.353 | 0.08232 | -0.006278 | 0.84/0.00/0.04/0.12
+Asp103–probe | 2.718 | 0.01433 | 0.3488 | 0.1854 | 5.162 | -36.73 | 0.3819 | 0.8739 | 0.03436 | 0.006657 | 0.00/0.00/0.00/1.00
+Tyr57–Tyr16 | 2.675 | 0.01301 | 0.3844 | 0.02426 | 0.7093 | 10.27 | 0.006543 | 0.1144 | 0.0005887 | 0.00083 | 0.23/0.10/0.67/0.00
+Tyr32–Tyr57 | 2.631 | 0.01251 | 0.3997 | -0.001121 | -0.0334 | -1.892 | 1.395e-05 | 0.005283 | 1.256e-06 | -3.76e-05 | 0.00/0.97/0.03/0.00
+rho matrix (F, d1..d4):
++1.000 -0.287 +0.185 +0.024 -0.001
+-0.287 +1.000 -0.023 -0.130 -0.025
++0.185 -0.023 +1.000 +0.010 -0.000
++0.024 -0.130 +0.010 +1.000 +0.060
+-0.001 -0.025 -0.000 +0.060 +1.000
+preserved sets: direct (Tyr16–probe + Asp103–probe): chi_F 9.84, reduction 11.4%; indirect (Tyr57–Tyr16 + Tyr32–Tyr57): chi_F 11.11, reduction 0.1%; all four: chi_F 9.84, reduction 11.5%
+field-optimal ISR shares T16/T32/T57/D103: 0.43/0.02/0.15/0.40
+## secant_UNVERIFIED: chi_F(probe fixed) = 11.10 (MV/cm)^2 per kcal/mol; dF at 1 kcal/mol = 4.711 MV/cm; min eig 1.641e-04
+contact | OO_ref_A | C_dd_A2_per_kcal | E_for_0.10A_kcal | rho_F_d | dF_per_A_relaxed_MVcm | dF_per_A_direct_rigid_MVcm | chi_via_d_MVcm2_per_kcal | dF_at_1kcal_via_d_MVcm | chi_F_reduction_preserving_d | dd_along_field_ISR_A_per_MVcm | shares T16/T32/T57/D103 (prescribed d)
+Tyr16–probe | 2.617 | 0.00531 | 0.9417 | -0.2865 | -13.1 | -65.51 | 0.9107 | 1.35 | 0.08208 | -0.006267 | 0.86/0.00/0.04/0.10
+Asp103–probe | 2.718 | 0.01429 | 0.3498 | 0.1948 | 5.426 | -36.73 | 0.4208 | 0.9174 | 0.03793 | 0.00699 | 0.00/0.00/0.00/1.00
+Tyr57–Tyr16 | 2.675 | 0.01302 | 0.384 | 0.02779 | 0.8113 | 10.27 | 0.008572 | 0.1309 | 0.0007725 | 0.0009522 | 0.22/0.10/0.67/0.00
+Tyr32–Tyr57 | 2.631 | 0.01251 | 0.3998 | -0.001376 | -0.04098 | -1.892 | 2.1e-05 | 0.006481 | 1.893e-06 | -4.619e-05 | 0.00/0.97/0.03/0.00
+rho matrix (F, d1..d4):
++1.000 -0.286 +0.195 +0.028 -0.001
+-0.286 +1.000 -0.021 -0.132 -0.024
++0.195 -0.021 +1.000 +0.013 +0.000
++0.028 -0.132 +0.013 +1.000 +0.061
+-0.001 -0.024 +0.000 +0.061 +1.000
+preserved sets: direct (Tyr16–probe + Asp103–probe): chi_F 9.79, reduction 11.8%; indirect (Tyr57–Tyr16 + Tyr32–Tyr57): chi_F 11.09, reduction 0.1%; all four: chi_F 9.79, reduction 11.8%
+field-optimal ISR shares T16/T32/T57/D103: 0.44/0.02/0.16/0.39
+
+## actual O...O changes (A) in DFT-evaluated structures [first-order b.dq in brackets]
+unrestricted_-5      dF  -4.817 dE 0.596 | Tyr16-probe +0.0204 [+0.0183] | Asp103-probe +0.0005 [-0.0001] | Tyr57-Tyr16 -0.0035 [-0.0043] | Tyr32-Tyr57 +0.0003 [-0.0004]
+unrestricted_+5      dF  +5.116 dE 0.608 | Tyr16-probe -0.0162 [-0.0183] | Asp103-probe +0.0007 [+0.0001] | Tyr57-Tyr16 +0.0051 [+0.0043] | Tyr32-Tyr57 +0.0011 [+0.0004]
+unrestricted_-10     dF  -9.150 dE 2.450 | Tyr16-probe +0.0449 [+0.0366] | Asp103-probe +0.0022 [-0.0002] | Tyr57-Tyr16 -0.0055 [-0.0086] | Tyr32-Tyr57 +0.0019 [-0.0009]
+unrestricted_+10     dF +10.335 dE 2.545 | Tyr16-probe -0.0280 [-0.0366] | Asp103-probe +0.0026 [+0.0002] | Tyr57-Tyr16 +0.0117 [+0.0086] | Tyr32-Tyr57 +0.0036 [+0.0009]
+probe_frozen_-5      dF  -4.784 dE 1.161 | Tyr16-probe +0.0351 [+0.0314] | Asp103-probe -0.0312 [-0.0333] | Tyr57-Tyr16 -0.0013 [-0.0042] | Tyr32-Tyr57 +0.0027 [+0.0002]
+probe_frozen_+5      dF  +5.069 dE 1.114 | Tyr16-probe -0.0276 [-0.0314] | Asp103-probe +0.0353 [+0.0333] | Tyr57-Tyr16 +0.0070 [+0.0042] | Tyr32-Tyr57 +0.0023 [-0.0002]
+bond_preserving_-5   dF  -3.237 dE 2.278 | Tyr16-probe +0.0566 [+0.0398] | Asp103-probe -0.0182 [-0.0238] | Tyr57-Tyr16 -0.0033 [-0.0087] | Tyr32-Tyr57 +0.0045 [+0.0001]
+bond_preserving_+5   dF  +6.369 dE 2.170 | Tyr16-probe -0.0224 [-0.0398] | Asp103-probe +0.0294 [+0.0238] | Tyr57-Tyr16 +0.0141 [+0.0087] | Tyr32-Tyr57 +0.0043 [-0.0001]
+
+## field attribution (analytical; MV/cm, first order)
+field_ISR_+5MVcm: Asp103 O-H hydrogen +2.35, Tyr16 O +2.18, Asp103 C -1.57, Tyr16 O-H hydrogen +0.93, Asp103 O +0.65, Tyr57 O-H hydrogen +0.40, Tyr57 O -0.22, Tyr16 C +0.14, Asp103 C-H hydrogen +0.06, Tyr57 C-H hydrogen +0.05, Tyr32 O +0.03, Tyr16 C-H hydrogen -0.01, Tyr57 C +0.01, Tyr32 C-H hydrogen -0.00, Tyr32 C +0.00
+Tyr16–probe +0.10A min-energy: Tyr16 O -6.56, Tyr16 O-H hydrogen +5.23, Asp103 C -0.19, Asp103 O +0.17, Asp103 O-H hydrogen +0.05, Tyr57 O -0.03, Tyr57 C +0.02, Tyr16 C-H hydrogen -0.02, Tyr57 O-H hydrogen +0.01, Tyr32 O-H hydrogen +0.01, Asp103 C-H hydrogen +0.01, Tyr57 C-H hydrogen -0.00, Tyr32 O -0.00
+Tyr16–probe +0.10A rigid O stretch: Tyr16 O -6.55
+Asp103–probe +0.10A min-energy: Asp103 O-H hydrogen +2.87, Asp103 C -1.14, Asp103 O -1.08, Tyr16 O-H hydrogen -0.25, Tyr16 O +0.09, Asp103 C-H hydrogen +0.03, Tyr16 C -0.01, Tyr57 O +0.00, Tyr16 C-H hydrogen +0.00, Tyr57 C-H hydrogen +0.00
+Asp103–probe +0.10A rigid O stretch: Asp103 O -3.67
+soft-mode share of diagonal compliance (softest 1/3/10 modes, analytical): field 0.00/0.02/0.30; Tyr16–probe 0.00/0.01/0.13; Asp103–probe 0.09/0.39/0.73; Tyr57–Tyr16 0.00/0.06/0.36; Tyr32–Tyr57 0.00/0.37/0.41

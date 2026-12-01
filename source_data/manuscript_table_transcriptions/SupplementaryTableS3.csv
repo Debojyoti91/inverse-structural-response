@@ -1,0 +1,7 @@
+Molecule,Target (e),QM change (e),|Error| (e),QM/harmonic,Study
+"1,2,4-triazine",+0.010,+0.010055,5.49e05,0.9998,Purposive pilot
+"1,2,4-triazine",0.010,0.009843,1.57e04,0.9995,Purposive pilot
+"1,2,3-triazine",+0.010,+0.009433,5.67e04,1.0015,Stage 28 (seeded draw)
+"1,2,3-triazine",0.010,0.010407,4.07e04,0.9981,Stage 28 (seeded draw)
+"1,2,5-thiadiazole",+0.010,+0.009963,3.71e05,0.9990,Stage 28 (seeded draw)
+"1,2,5-thiadiazole",0.010,0.010019,1.89e05,1.0019,Stage 28 (seeded draw)

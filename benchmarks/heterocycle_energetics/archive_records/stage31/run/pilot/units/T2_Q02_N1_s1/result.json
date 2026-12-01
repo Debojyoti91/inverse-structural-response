@@ -1,0 +1,61 @@
+{
+ "uid": "T2_Q02_N1_s1",
+ "kind": "opt_full",
+ "backend": "frozen-stage30",
+ "maxmem_mb": 20000,
+ "threads": 4,
+ "charge": 1,
+ "site": 0,
+ "candidate": "Q02",
+ "family": "pyrimidine",
+ "start_time": "2026-10-22T15:06:42",
+ "power_start": {
+  "ok": true,
+  "ac": true,
+  "pct": 99
+ },
+ "status": "DONE",
+ "E_Lgeo_Eh": -421.68585024115026,
+ "opt_steps": 12,
+ "actuator": 2.708958642342163,
+ "clamp": null,
+ "graph_preserved": true,
+ "ring_planarity_A": 1.633583329181844e-05,
+ "conformer": "6@3:syn-4",
+ "timing_s": {
+  "opt": 340.3479552268982,
+  "stab": 202.4186728000641,
+  "sp_b3lyp": 60.36420202255249
+ },
+ "L_geo_stability": {
+  "level": "L_geo",
+  "converged": true,
+  "internal_stable": true,
+  "external_stable": true,
+  "wall_s": 202.4186728000641
+ },
+ "L_E": {
+  "E_Eh": -422.03636603475894,
+  "converged": true,
+  "nbf": 347,
+  "incore": true,
+  "homo_lumo_gap_eV": 5.222145163306482,
+  "wall_s": 60.36420202255249
+ },
+ "mapping": {
+  "proton_on_site": true,
+  "d_site_A": 1.0213577838524048,
+  "d_nearest_other_heavy_A": 2.0606928474144026
+ },
+ "wall_s": 603.9251170158386,
+ "cpu_s": 2272.121796,
+ "alloc_core_h": 0.6710279077953762,
+ "cpu_core_h": 0.6311449433333333,
+ "cpu_over_wall": 3.762257491834722,
+ "end_time": "2026-10-22T15:16:46",
+ "power_end": {
+  "ok": true,
+  "ac": true,
+  "pct": 100
+ }
+}

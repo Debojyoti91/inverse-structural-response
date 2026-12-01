@@ -1,0 +1,54 @@
+{
+ "molecule": "acrylonitrile",
+ "source": "stage23/run/challenges/acrylonitrile_scalar_p (certified ISR-1)",
+ "point": {
+  "props": {
+   "gap": 6.270558560723587,
+   "ip": 10.766430689539204
+  },
+  "delta": {
+   "gap": 0.10041740079917005,
+   "ip": 0.046845036382960004
+  },
+  "E_Eh": -170.86063062206102,
+  "dE_kcal": 0.08762694845842063,
+  "hole_from_homo": 0,
+  "S2_cation": 0.7648486586323671,
+  "grad_max_atom_nN": 1.0652255773222064,
+  "grad_rms_Eh_bohr": 0.004502431677090736,
+  "clamp_value": 1.331020310355873,
+  "constraint_force_lambda_Eh_per_unit": -0.011631962585237023,
+  "constraint_force_per_atom_nN": {
+   "C1": 0.9583252350211302,
+   "C2": 0.9583252350211302
+  },
+  "residual_force_max_atom_nN": 0.8386228299980182
+ },
+ "harmonic_strain": {
+  "dE_harm_Eh": 0.00013813958356275418,
+  "dE_harm_kcal_mol": 0.08668389742004291,
+  "dE_over_kT298": 0.14633430462156163,
+  "strain_class": "THERMAL(<=kT)",
+  "max_atom_holding_force_Eh_bohr": 0.012693429533724926,
+  "max_atom_holding_force_nN": 1.045776561950936,
+  "energy_share_below_200_cm1": 0.0,
+  "energy_share_below_500_cm1": 0.003400186915188847,
+  "top_modes": [
+   {
+    "mode": 11,
+    "freq_cm1": 1676.2601976485362,
+    "energy_share": 0.5539637763931717
+   },
+   {
+    "mode": 12,
+    "freq_cm1": 2326.4020230628785,
+    "energy_share": 0.23281361148117985
+   },
+   {
+    "mode": 9,
+    "freq_cm1": 1314.2242923999315,
+    "energy_share": 0.08674027608793232
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "maxmem_mb": 48000,
+ "history": [
+  {
+   "time": "2026-10-22T16:31:12",
+   "decision": "ADOPT 48000 MB",
+   "clauses": {
+    "ran_in_core": true,
+    "numerically_equivalent": true,
+    "faster": true,
+    "memory_safe": true,
+    "no_swap_growth": true
+   }
+  }
+ ],
+ "bench_required_unit": "T1SP_T01_s2",
+ "decided": true
+}

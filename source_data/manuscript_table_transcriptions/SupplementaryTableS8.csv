@@ -1,0 +1,13 @@
+Target (eV),,Harmonic E (),Pole margin,,Character,Selected
+0.05,559.176,3.235,0.1137,22.32,Saddle (index 4),No
+0.05,444.529,2.206,0.1146,15.85,Saddle (index 4),No
+0.05,176.781,1.41,0.5173,15.26,Saddle (index 3),No
+0.05,6.582,0.006211,0.6794,1.05,Saddle (index 1),No
+0.05,4.001,0.005273,0.0210,2.16,Local minimum,No
+0.05,3.839,0.00502,0.0204,2.15,Local minimum,Yes
++0.05,632.381,1.098,0.2595,13.92,Saddle (index 4),No
++0.05,346.031,0.6652,0.3108,9.87,Saddle (index 4),No
++0.05,281.083,0.6619,0.4402,10.37,Saddle (index 3),No
++0.05,+2.188,0.003345,0.0070,2.60,Local minimum,Yes
++0.05,+2.219,0.00342,0.0070,2.60,Local minimum,No
++0.05,+5.724,0.005682,0.6400,0.88,Saddle (index 1),No

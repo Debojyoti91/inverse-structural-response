@@ -1,0 +1,211 @@
+{
+ "written": "2026-10-22T22:49:03",
+ "status": "PREREGISTERED_NOT_APPROVED_NOT_RUN",
+ "protocol": "stage31/RELEASE2_Q06_ROTAMER_SENSITIVITY_PROTOCOL.md",
+ "frozen_neutral_window_kJ": 10.0,
+ "anti_seed": "T1_Q06_s2",
+ "anti_minus_syn_Lgeo_kJ": 18.584298351116217,
+ "anti_seed_conformer": "6@3:syn-4",
+ "syn_seed_conformer": "6@3:syn-2",
+ "stage_S1_units": [
+  {
+   "uid": "T2S_Q06_N3_s2",
+   "kind": "opt_full",
+   "charge": 1,
+   "start": {
+    "from_unit": "T1_Q06_s2",
+    "attach_site": 2,
+    "from_dir": "stage31/run/pilot/units/T1_Q06_s2"
+   },
+   "candidate": "Q06",
+   "family": "pyrimidine",
+   "actuator": [
+    0,
+    3
+   ],
+   "actuator_kind": "distance",
+   "site": 2,
+   "stability": true,
+   "sp": [
+    "b3lyp"
+   ],
+   "seed_neutral": "T1_Q06_s2",
+   "release": "Q06-SENS"
+  },
+  {
+   "uid": "T2S_Q06_N1_s2",
+   "kind": "opt_full",
+   "charge": 1,
+   "start": {
+    "from_unit": "T1_Q06_s2",
+    "attach_site": 0,
+    "from_dir": "stage31/run/pilot/units/T1_Q06_s2"
+   },
+   "candidate": "Q06",
+   "family": "pyrimidine",
+   "actuator": [
+    0,
+    3
+   ],
+   "actuator_kind": "distance",
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp"
+   ],
+   "seed_neutral": "T1_Q06_s2",
+   "release": "Q06-SENS"
+  }
+ ],
+ "stage_S1_identical_to_frozen_t2_spec_except": [
+  "uid",
+  "seed_neutral",
+  "release",
+  "start (seed T1_Q06_s2 instead of T1_Q06_s1)"
+ ],
+ "stage_S2_conditional_rule": "only if a site's lowest distinct L_E cation minimum over {frozen T2_Q06_<site>_s1, T2S_Q06_<site>_s2} is the anti-seeded unit: the frozen Campaign.t3c_specs logic applied to the sensitivity kept cations, uids prefixed SENS_, run in run/q06_sens/; the frozen Release-2 Q06 C-block units are reused for a site whose kept cation is unchanged",
+ "upper_bounds_core_h": {
+  "S1": {
+   "T2S_Q06_N3_s2": {
+    "ub_core_h": 0.4198944135466614,
+    "steps_bound": 20,
+    "t_step_s": 11.233788892776277,
+    "t_stab_s": 74.15527076715954,
+    "t_sp_s": 22.359463048655314,
+    "nbf_svp": 147,
+    "nbf_aug": 247,
+    "central_core_h": 0.23942021769925098,
+    "high_core_h": 0.3082066779304464,
+    "basis": {
+     "source": "frozen cost model x max clean same-family same-charge ratio (own units sleep-affected or absent)",
+     "ratios": {
+      "r_step": 1.1950840803571592,
+      "r_stab": 1.1970880159742445,
+      "r_sp": 1.1143007507611422
+     },
+     "units": [
+      "T2_Q01_N1_s1",
+      "T2_Q01_N1_s2",
+      "T2_Q01_N3_s1",
+      "T2_Q01_N3_s2",
+      "T2_Q02_N1_s1",
+      "T2_Q02_N1_s2",
+      "T2_Q02_N3_s1",
+      "T2_Q02_N3_s2",
+      "T2_Q03_N1_s1",
+      "T2_Q03_N3_s1",
+      "T2_Q04_N1_s1",
+      "T2_Q04_N3_s1",
+      "T2_Q05_N1_s1",
+      "T2_Q05_N3_s1",
+      "T2_Q07_N1_s1",
+      "T2_Q07_N1_s2",
+      "T2_Q07_N3_s2"
+     ]
+    }
+   },
+   "T2S_Q06_N1_s2": {
+    "ub_core_h": 0.4198944135466614,
+    "steps_bound": 20,
+    "t_step_s": 11.233788892776277,
+    "t_stab_s": 74.15527076715954,
+    "t_sp_s": 22.359463048655314,
+    "nbf_svp": 147,
+    "nbf_aug": 247,
+    "central_core_h": 0.23942021769925098,
+    "high_core_h": 0.3082066779304464,
+    "basis": {
+     "source": "frozen cost model x max clean same-family same-charge ratio (own units sleep-affected or absent)",
+     "ratios": {
+      "r_step": 1.1950840803571592,
+      "r_stab": 1.1970880159742445,
+      "r_sp": 1.1143007507611422
+     },
+     "units": [
+      "T2_Q01_N1_s1",
+      "T2_Q01_N1_s2",
+      "T2_Q01_N3_s1",
+      "T2_Q01_N3_s2",
+      "T2_Q02_N1_s1",
+      "T2_Q02_N1_s2",
+      "T2_Q02_N3_s1",
+      "T2_Q02_N3_s2",
+      "T2_Q03_N1_s1",
+      "T2_Q03_N3_s1",
+      "T2_Q04_N1_s1",
+      "T2_Q04_N3_s1",
+      "T2_Q05_N1_s1",
+      "T2_Q05_N3_s1",
+      "T2_Q07_N1_s1",
+      "T2_Q07_N1_s2",
+      "T2_Q07_N3_s2"
+     ]
+    }
+   }
+  },
+  "S2_per_unit": {
+   "CFN": {
+    "ub_core_h": 0.5754721006022561,
+    "steps_bound": 30,
+    "t_step_s": 12.189303994178772,
+    "t_stab_s": 67.9046277999878,
+    "t_sp_s": 18.628530979156494,
+    "nbf_svp": 142,
+    "nbf_aug": 238,
+    "central_core_h": 0.21611955684721731,
+    "high_core_h": 0.27818782843230866,
+    "basis": {
+     "source": "own clean Tier-2 units",
+     "units": [
+      "T2N_Q06"
+     ]
+    }
+   },
+   "CS_or_CF": {
+    "ub_core_h": 0.4198944135466614,
+    "steps_bound": 20,
+    "t_step_s": 11.233788892776277,
+    "t_stab_s": 74.15527076715954,
+    "t_sp_s": 22.359463048655314,
+    "nbf_svp": 147,
+    "nbf_aug": 247,
+    "central_core_h": 0.23942021769925098,
+    "high_core_h": 0.3082066779304464,
+    "basis": {
+     "source": "frozen cost model x max clean same-family same-charge ratio (own units sleep-affected or absent)",
+     "ratios": {
+      "r_step": 1.1950840803571592,
+      "r_stab": 1.1970880159742445,
+      "r_sp": 1.1143007507611422
+     },
+     "units": [
+      "T2_Q01_N1_s1",
+      "T2_Q01_N1_s2",
+      "T2_Q01_N3_s1",
+      "T2_Q01_N3_s2",
+      "T2_Q02_N1_s1",
+      "T2_Q02_N1_s2",
+      "T2_Q02_N3_s1",
+      "T2_Q02_N3_s2",
+      "T2_Q03_N1_s1",
+      "T2_Q03_N3_s1",
+      "T2_Q04_N1_s1",
+      "T2_Q04_N3_s1",
+      "T2_Q05_N1_s1",
+      "T2_Q05_N3_s1",
+      "T2_Q07_N1_s1",
+      "T2_Q07_N1_s2",
+      "T2_Q07_N3_s2"
+     ]
+    }
+   }
+  }
+ },
+ "worst_case_ub_core_h": 3.0948385818822244,
+ "central_core_h_frozen_model": 1.6080499430153083,
+ "proposed_budget": {
+  "ceiling": 4.0,
+  "stop": 3.5,
+  "note": "for separate approval; not part of the Release-2 authorization; ceiling = ceil(worst-case UB of S1 + a two-site S2 block + 0.5)"
+ }
+}

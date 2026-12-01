@@ -1,0 +1,12 @@
+{
+ "written": "2026-10-22T11:55:34",
+ "checks": {
+  "geometry_mapping": "ISR R0 bond graph == RDKit graph; core 0-5 = N1 C2 N3 C4 C5 C6; every REF cation proton on its N (1.023 A); graph preserved",
+  "electronic_states": "Stage-23 setup all_pass (H1, H2, D2, D3, D4, F_num); R0 S1-S4 pass; all 9 REF optimisation units L_geo-stable, L_E gap 5.2-5.6 eV; REF_HS_N1/N3 VERIFIED_MINIMUM",
+  "reference_properties": "actuator found by the screen = Separation(N1...C4), distance, r 0.585 (not the ring angle: C2-N3-C4 r 0.452); clamps held to 1e-5 A; parent symmetry |delta_rel| 0.0003 kJ/mol",
+  "cost_accounting": "both ledgers counted (4.242 alloc incl. the 0.548 thread adjustment); unit CPU/wall 3.5-3.6; stencil 16 threads",
+  "output_integrity": "every result.json complete; no .tmp files",
+  "restart": "verified on the next run: no completed unit is relaunched (checked from the ledger)"
+ },
+ "frozen_prediction_status_G2": "geometric sign predictions were conditional on the C2-N3-C4 angle actuator -> NOT_APPLICABLE (frozen rule); not rewritten"
+}

@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "complex_gates": {
+    "vir_rel": 4.398491483441736e-08,
+    "occ_abs": 3.411544331439752e-14,
+    "idempotency_rel": 5.70694410082441e-13,
+    "electron_count_abs": 7.258776912877352e-14
+  },
+  "hessian": {
+    "status": "PASS",
+    "original_hessian_gates_pass": true,
+    "additional_raw_symmetry_gate_pass": true,
+    "input_id": "7ac50b8abf4b46ea2a5f5520831a532cbf152b3e3f8d2ae1d316ff98d74beb49",
+    "shape_full": [
+      62,
+      62,
+      3,
+      3
+    ],
+    "shape_mobile": [
+      147,
+      147
+    ],
+    "min_eigenvalue_Eh_bohr2": 0.00014190085543773658,
+    "negative_count": 0,
+    "lowest_10": [
+      0.00014190085543773658,
+      0.0005941114372360638,
+      0.0009241610137034653,
+      0.001244717769833346,
+      0.0015814146976550056,
+      0.001777355842977672,
+      0.00225484611564376,
+      0.0032438587702540746,
+      0.0038701852774438335,
+      0.00882423258198453
+    ],
+    "mobile_asymmetry": {
+      "max_abs": 6.381446482350839e-10,
+      "antisym_spectral_norm": 3.855655241654197e-10
+    },
+    "raw_mobile_asymmetry": {
+      "max_abs": 1.1621362908456612e-09,
+      "antisym_spectral_norm": 3.0433165464822485e-09
+    },
+    "raw_full_asymmetry": {
+      "max_abs": 1.7419862763639465e-09,
+      "antisym_spectral_norm": 4.640456889585446e-09
+    },
+    "partial_full_asymmetry": {
+      "max_abs": 3.552713678800501e-14,
+      "antisym_spectral_norm": 2.0721651755425104e-14
+    },
+    "response_full_asymmetry": {
+      "max_abs": 1.741986276580787e-09,
+      "antisym_spectral_norm": 4.6404564293001075e-09
+    },
+    "seconds_this_assembly_run": 4217.311519709008,
+    "grid_response_in_B3LYP_hessian": false,
+    "downstream": "NOT RUN: original hesscheck, finite-difference gradient/Hessian-vector checks, probe response, field gradient and ISR gates still required"
+  },
+  "protocol_sha256": "69ae9d6fc531ff6decbb9af22aa74da44f1dfe67900c58066b6e44a75850ff04",
+  "input_manifest_sha256": "b46ddc875272801a07c2cd8732d12cf0865a2236eca37106fe03250fc4647328",
+  "python": "<CONDA>/base/envs/rl_cdftrsp/bin/python",
+  "numpy": "2.4.6",
+  "pyscf": "2.14.0",
+  "source_hashes": {
+    "supervisor.py": "88276b6d1b4e11bdd31cdf0ac769f51e19e28ea2d3cc6b2f3e5ebd8a5fa5d728",
+    "qm.py": "074c580280bbadf327b562589ee349d6011bf8fdd4f77d893ca3eef76784d078",
+    "launch.py": "862c98849fdc83d9b76b647053296aacfcc610b0900bebd8c705a9aa909d904a",
+    "common.py": "d31e08b60614300180ee1fcc056b8a52439f70ae0d2c299b09db57b0651e4799",
+    "pipeline.py": "1ab95e86f0eaa1f4a2a68b11535e4c30c44c48dc1385733c0f09429f0dc533ea",
+    "test_numerics.py": "a8aa8d02e2822d7e530dcd3ed1ae82d095ecd8d372c3e32940ef6df87894180c",
+    "numerics.py": "fddfacedbdba08622e77200f9939827743b9b983d9b7692d4f91b1d1d34c7f66",
+    "status.py": "16d766d31ff1bb6fbc20b0e6f27d3a409dc509d68bbe37b2b5b8ce29101e550b",
+    "reporting.py": "1af86c8508f9221c5edb7a83861c176c346ba540e3340d8253229fa19744e5b4"
+  }
+}

@@ -1,0 +1,48 @@
+{
+ "name": "triazine124",
+ "top": "Angle(N1-N2-C3)",
+ "rows": [
+  {
+   "label": "Angle(N1-N2-C3)",
+   "retention": 0.7955813062255238,
+   "Lambda_deg": 4.201272878752653,
+   "strain_kcal": 0.38003027967935044,
+   "Lambda_ratio": 1.0
+  },
+  {
+   "label": "Angle(N2-N1-C6)",
+   "retention": 0.5185596434176122,
+   "Lambda_deg": 5.240881154354847,
+   "strain_kcal": 0.5830476593201857,
+   "Lambda_ratio": 1.247450785893929
+  },
+  {
+   "label": "Separation(N2...C5)",
+   "retention": 0.392880995400759,
+   "Lambda_deg": 3.9353104399304097,
+   "strain_kcal": 0.7695586955132337,
+   "Lambda_ratio": 0.9366947954827426
+  },
+  {
+   "label": "Separation(N2...C6)",
+   "retention": 0.35701327870618815,
+   "Lambda_deg": 4.517740123930757,
+   "strain_kcal": 0.8468732238986842,
+   "Lambda_ratio": 1.0753265151565357
+  },
+  {
+   "label": "Separation(N1...C3)",
+   "retention": 0.19545946392516328,
+   "Lambda_deg": 5.949684405158072,
+   "strain_kcal": 1.5468424001628773,
+   "Lambda_ratio": 1.4161623338602365
+  },
+  {
+   "label": "Separation(N1...N4)",
+   "retention": 0.19507518783528494,
+   "Lambda_deg": 5.727183670196023,
+   "strain_kcal": 1.5498895050037784,
+   "Lambda_ratio": 1.3632020188834792
+  }
+ ]
+}

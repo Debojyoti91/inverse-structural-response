@@ -1,0 +1,62 @@
+{
+ "family": {
+  "name": "pyrimidine",
+  "core_labels": [
+   "N1",
+   "C2",
+   "N3",
+   "C4",
+   "C5",
+   "C6"
+  ],
+  "sites": {
+   "N1": 0,
+   "N3": 2
+  },
+  "target_site": "N3",
+  "other_site": "N1",
+  "actuator": [
+   0,
+   3
+  ],
+  "actuator_kind": "distance",
+  "status": "REFERENCE_MEASURED",
+  "c0": 2.7288387348041203,
+  "dc_star": 0.043222923782815975,
+  "s_B": -145.66394031059727,
+  "s_B_pbe0": -150.7257709789342,
+  "delta_rel_parent": 0.0003100256435573101,
+  "delta_rel_parent_pbe0": -0.0008250888204202056,
+  "delta_s_parent": -1.9612464292440563,
+  "delta_s_parent_pbe0": -3.277076155412942,
+  "ddelta_plus": -6.4360354512464255,
+  "tau": -3.2180177256232128,
+  "parent_records": {
+   "rel_target": "stage31/run/pilot/units/REF_N3",
+   "rel_other": "stage31/run/pilot/units/REF_N1",
+   "hess_target": "stage31/run/pilot/units/REF_HS_N3",
+   "hess_other": "stage31/run/pilot/units/REF_HS_N1"
+  },
+  "provenance": "Group 2 (Stage 31). Actuator, dc*, s_B, tau and parent values come only from the Stage-31 reference run (reference/pyrimidine)"
+ },
+ "chem": {
+  "labels": [
+   "N1",
+   "C2",
+   "N3",
+   "C4",
+   "C5",
+   "C6"
+  ],
+  "sites": [
+   1,
+   3
+  ]
+ },
+ "group": {
+  "id": "G2",
+  "lib": "/Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage31/library/group2",
+  "parent": "Q00"
+ },
+ "source": "isr31.config.family(name) at export time; values are the frozen / measured ones, not refitted"
+}

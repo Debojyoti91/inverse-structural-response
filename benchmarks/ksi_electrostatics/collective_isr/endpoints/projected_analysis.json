@@ -1,0 +1,291 @@
+{
+  "status": "UNVERIFIED",
+  "scope": "Numerical Hessian projected into span(ISR, eig0, eig1, eig2) using the existing 16 displaced gradients (Richardson columns; h=0.005 variant reported). No new QM. Original eig0-2 failures unchanged.",
+  "checkpoints": [
+    "hvp_analytic_isr_2bb6eb458188_ac050623d9",
+    "hvp_analytic_eig0_bea7ef13acd3_ac050623d9",
+    "hvp_analytic_eig1_fa9628d83285_ac050623d9",
+    "hvp_analytic_eig2_c9323e5493b6_ac050623d9"
+  ],
+  "subspace_basis": "QR of [isr,eig0,eig1,eig2]",
+  "projected_analytical": [
+    [
+      0.008675673631803668,
+      0.005067885332278092,
+      0.0028821768955052743,
+      0.002005081422707296
+    ],
+    [
+      0.005067885332278085,
+      0.003151526540837784,
+      0.0017116159987542409,
+      0.0011907421252536066
+    ],
+    [
+      0.002882176895505265,
+      0.001711615998754242,
+      0.0016072196007421602,
+      0.0007048021101713601
+    ],
+    [
+      0.002005081422707292,
+      0.0011907421252536127,
+      0.0007048021101713605,
+      0.0014282242122846142
+    ]
+  ],
+  "projected_numerical": [
+    [
+      0.008709070315755194,
+      0.0050648582525075255,
+      0.002859806555812189,
+      0.0019832095761773867
+    ],
+    [
+      0.005064858591102697,
+      0.003146736398469017,
+      0.0017081394609961128,
+      0.0011799383901373822
+    ],
+    [
+      0.00285979502328631,
+      0.0017081333142446923,
+      0.0016319708756532207,
+      0.0006979150742317379
+    ],
+    [
+      0.0019832092387259696,
+      0.001179938143407214,
+      0.0006979115609818099,
+      0.0014403898235223875
+    ]
+  ],
+  "symmetry_richardson": {
+    "relative_antisymmetry_frobenius": 1.4452922717768346e-06,
+    "max_abs_antisymmetry": 1.1532525879143912e-08,
+    "antisymmetry_spectral_over_min_eig": 4.534906611074876e-05,
+    "eigenvalues_symmetrized": [
+      0.00014931144864655676,
+      0.0006304724233977348,
+      0.0009462795628301749,
+      0.013202103978525358
+    ],
+    "positive_definite": true
+  },
+  "symmetry_h0p005": {
+    "relative_antisymmetry_frobenius": 2.248269518717586e-05,
+    "max_abs_antisymmetry": 1.5801391383459679e-07,
+    "antisymmetry_spectral_over_min_eig": 0.0007014876073081886,
+    "eigenvalues_symmetrized": [
+      0.0001495661971212351,
+      0.000630628170470397,
+      0.0009463338619744439,
+      0.01320210917292585
+    ],
+    "positive_definite": true
+  },
+  "analytical_projected_eigenvalues": [
+    0.00014190085543766754,
+    0.0005941114372360074,
+    0.0009241610137035207,
+    0.013202470679291029
+  ],
+  "subspace_models": [
+    {
+      "hessian": "analytical",
+      "field_gradient": "analytical_g",
+      "chi_MVcm2_per_Eh": 13240.27782015856,
+      "chi_change_vs_full_analytical": 1.1102230246251565e-15,
+      "energy_coefficient_Eh_per_MVcm2": 3.7763558045492145e-05,
+      "harmonic_energy_-10_kcal": 2.3696990445495243,
+      "harmonic_energy_-5_kcal": 0.5924247611373811,
+      "harmonic_energy_+5_kcal": 0.5924247611373811,
+      "harmonic_energy_+10_kcal": 2.3696990445495243,
+      "unit_response_norm_bohr_per_MVcm": 0.0933039109228588,
+      "relative_displacement_change_vs_analytical_ISR": 2.4354171967572454e-14,
+      "angle_vs_analytical_ISR_deg": 8.537736462515939e-07,
+      "coefficients_on_ISR_eig0_eig1_eig2": [
+        0.09330391092285989,
+        -2.213049800841767e-15,
+        -3.5393838638120036e-17,
+        -5.194473990822894e-16
+      ]
+    },
+    {
+      "hessian": "analytical",
+      "field_gradient": "numerical_field_fd",
+      "chi_MVcm2_per_Eh": 13231.923374595097,
+      "chi_change_vs_full_analytical": -0.0006309871799464739,
+      "energy_coefficient_Eh_per_MVcm2": 3.7787401411346236e-05,
+      "harmonic_energy_-10_kcal": 2.3711952383460733,
+      "harmonic_energy_-5_kcal": 0.5927988095865183,
+      "harmonic_energy_+5_kcal": 0.5927988095865183,
+      "harmonic_energy_+10_kcal": 2.3711952383460733,
+      "unit_response_norm_bohr_per_MVcm": 0.0930842929241572,
+      "relative_displacement_change_vs_analytical_ISR": 0.004880139538775612,
+      "angle_vs_analytical_ISR_deg": 0.24522708198675672,
+      "coefficients_on_ISR_eig0_eig1_eig2": [
+        0.09333890751633328,
+        -0.0004665655756873578,
+        1.7340846187893464e-05,
+        7.747920543943765e-05
+      ]
+    },
+    {
+      "hessian": "numerical_projected",
+      "field_gradient": "analytical_g",
+      "chi_MVcm2_per_Eh": 13196.07738422978,
+      "chi_change_vs_full_analytical": -0.0033383314556639787,
+      "energy_coefficient_Eh_per_MVcm2": 3.789004758319577e-05,
+      "harmonic_energy_-10_kcal": 2.377636382876615,
+      "harmonic_energy_-5_kcal": 0.5944090957191538,
+      "harmonic_energy_+5_kcal": 0.5944090957191538,
+      "harmonic_energy_+10_kcal": 2.377636382876615,
+      "unit_response_norm_bohr_per_MVcm": 0.08669770183512042,
+      "relative_displacement_change_vs_analytical_ISR": 0.1347742511394543,
+      "angle_vs_analytical_ISR_deg": 6.820321502657935,
+      "coefficients_on_ISR_eig0_eig1_eig2": [
+        0.09351434621866653,
+        -0.011786593796452962,
+        0.004057053380973019,
+        0.0024143564850702074
+      ]
+    },
+    {
+      "hessian": "numerical_projected",
+      "field_gradient": "numerical_field_fd",
+      "chi_MVcm2_per_Eh": 13188.094303556902,
+      "chi_change_vs_full_analytical": -0.003941270516408246,
+      "energy_coefficient_Eh_per_MVcm2": 3.7912983369033635e-05,
+      "harmonic_energy_-10_kcal": 2.379075625167304,
+      "harmonic_energy_-5_kcal": 0.594768906291826,
+      "harmonic_energy_+5_kcal": 0.594768906291826,
+      "harmonic_energy_+10_kcal": 2.379075625167304,
+      "unit_response_norm_bohr_per_MVcm": 0.08653394614771438,
+      "relative_displacement_change_vs_analytical_ISR": 0.13918820849550007,
+      "angle_vs_analytical_ISR_deg": 7.07127786596137,
+      "coefficients_on_ISR_eig0_eig1_eig2": [
+        0.09354774458146456,
+        -0.012231817053060572,
+        0.004065306582513028,
+        0.0024889644298636965
+      ]
+    },
+    {
+      "hessian": "numerical_projected_h0p005",
+      "field_gradient": "analytical_g",
+      "chi_MVcm2_per_Eh": 13196.067062757533,
+      "chi_change_vs_full_analytical": -0.0033391110066967045,
+      "energy_coefficient_Eh_per_MVcm2": 3.7890077219380004e-05,
+      "harmonic_energy_-10_kcal": 2.3776382425752525,
+      "harmonic_energy_-5_kcal": 0.5944095606438131,
+      "harmonic_energy_+5_kcal": 0.5944095606438131,
+      "harmonic_energy_+10_kcal": 2.3776382425752525,
+      "unit_response_norm_bohr_per_MVcm": 0.08668687617624804,
+      "relative_displacement_change_vs_analytical_ISR": 0.13502587677286929,
+      "angle_vs_analytical_ISR_deg": 6.83409162108709,
+      "coefficients_on_ISR_eig0_eig1_eig2": [
+        0.09351467053053512,
+        -0.011809723857496596,
+        0.0040627770296473385,
+        0.0024162501652023848
+      ]
+    },
+    {
+      "hessian": "numerical_projected_h0p005",
+      "field_gradient": "numerical_field_fd",
+      "chi_MVcm2_per_Eh": 13188.08457681777,
+      "chi_change_vs_full_analytical": -0.003942005148963812,
+      "energy_coefficient_Eh_per_MVcm2": 3.7913011331373185e-05,
+      "harmonic_energy_-10_kcal": 2.3790773798306026,
+      "harmonic_energy_-5_kcal": 0.5947693449576507,
+      "harmonic_energy_+5_kcal": 0.5947693449576507,
+      "harmonic_energy_+10_kcal": 2.3790773798306026,
+      "unit_response_norm_bohr_per_MVcm": 0.08652350929112218,
+      "relative_displacement_change_vs_analytical_ISR": 0.13943275209791742,
+      "angle_vs_analytical_ISR_deg": 7.084713938068473,
+      "coefficients_on_ISR_eig0_eig1_eig2": [
+        0.09354806082124172,
+        -0.01225420563493343,
+        0.004071039922257595,
+        0.002490858526411757
+      ]
+    }
+  ],
+  "directional_ISR": {
+    "curvature_analytic": 0.008675673631803668,
+    "curvature_numerical": 0.00870909572159799,
+    "curvature_relative_error": 0.003852391320001114,
+    "field_derivative_analytic": 10.717664351998733,
+    "field_derivative_numerical": 10.714279887570655,
+    "chi_directional_analytic": 13240.277820158544,
+    "chi_directional_numerical": 13181.138108806745,
+    "chi_full_analytical": 13240.277820158546,
+    "directional_discrepancy": -0.004466651844854841
+  },
+  "soft_modes": [
+    {
+      "mode": "eig0",
+      "eigenvalue_analytic": 0.00014190085543768733,
+      "rayleigh_numerical": 0.0001497246866916583,
+      "curvature_relative_change": 0.05513589914478456,
+      "hvp_relative_error": 0.5812267836547019,
+      "hvp_error_fraction_inside_subspace": 0.2622351228600961,
+      "hvp_error_fraction_outside_subspace": 0.9650040105297749,
+      "analytic_compliance_share": 0.004264426221077911,
+      "ISR_unit_response_overlap_squared": 0.2607226715224736,
+      "chi_if_only_this_eigenvalue_replaced": 13237.327400690629,
+      "chi_change_if_only_this_eigenvalue_replaced": -0.0002228366736705123,
+      "validation": false
+    },
+    {
+      "mode": "eig1",
+      "eigenvalue_analytic": 0.000594111437236001,
+      "rayleigh_numerical": 0.0006301706578301997,
+      "curvature_relative_change": 0.06069437202212069,
+      "hvp_relative_error": 0.18222417162112034,
+      "hvp_error_fraction_inside_subspace": 0.38658848585360756,
+      "hvp_error_fraction_outside_subspace": 0.9222523204662678,
+      "analytic_compliance_share": 0.004237291801198496,
+      "ISR_unit_response_overlap_squared": 0.061876204438952295,
+      "chi_if_only_this_eigenvalue_replaced": 13237.067534870479,
+      "chi_change_if_only_this_eigenvalue_replaced": -0.00024246358963697645,
+      "validation": false
+    },
+    {
+      "mode": "eig2",
+      "eigenvalue_analytic": 0.0009241610137034533,
+      "rayleigh_numerical": 0.0009462460421411797,
+      "curvature_relative_change": 0.02389738163615407,
+      "hvp_relative_error": 0.17997219602117923,
+      "hvp_error_fraction_inside_subspace": 0.19384712048592112,
+      "hvp_error_fraction_outside_subspace": 0.9810317496795489,
+      "analytic_compliance_share": 0.002962352662166486,
+      "ISR_unit_response_overlap_squared": 0.027809444997327445,
+      "chi_if_only_this_eigenvalue_replaced": 13239.362384671449,
+      "chi_change_if_only_this_eigenvalue_replaced": -6.91402023077492e-05,
+      "validation": false
+    }
+  ],
+  "secant": {
+    "status": "UNVERIFIED: symmetric secant fit to the same 16 gradients; not tested on independent directions",
+    "min_eigenvalue": 0.00014904611012976903,
+    "positive_definite": true,
+    "rank": 4,
+    "condition_retained": 1.9751951360161533,
+    "projected_fd_asymmetry": 1.9152755786231213e-08,
+    "projected_fd_asymmetry_max_abs": 6.811397479312471e-09,
+    "projected_fd_antisymmetry_spectral_norm": 6.771134754711189e-09,
+    "fit_residual_norm": 9.576377894541275e-09,
+    "chi_unrestricted": 13196.657956925437,
+    "chi_change_unrestricted": -0.0032944824742798806,
+    "relative_displacement_change_unrestricted": 0.13486028857312152,
+    "chi_probe_frozen": 6962.716103140105,
+    "chi_change_probe_frozen": -0.0016161476357541282,
+    "relative_displacement_change_probe_frozen": 0.10475418329240961,
+    "chi_bond_preserving": 4879.737464448564,
+    "chi_change_bond_preserving": -0.010269775160928307,
+    "relative_displacement_change_bond_preserving": 0.13522287300372607
+  },
+  "created_epoch": 1795820283.068887
+}

@@ -1,0 +1,24 @@
+identifier,aliases,chemical_name,molecular_formula,canonical_smiles,isomeric_smiles,structural_modification,verification_status
+D0,"1,2,4-triazine parent","1,2,4-triazine (parent)",C3H3N3,c1cnncn1,c1cnncn1,none,ARCHIVE GRAPH VERIFIED
+D1,M,"5,6-dimethyl-1,2,4-triazine (M)",C5H7N3,Cc1ncnnc1C,Cc1ncnnc1C,"5,6-Me2",ARCHIVE GRAPH VERIFIED; QM ATOM ORDER UNRESOLVED
+D2,P5,"6,7-dihydro-5H-cyclopenta[e]-1,2,4-triazine (P5)",C6H7N3,c1nnc2c(n1)CCC2,c1nnc2c(n1)CCC2,C5-C6 5-ring annulation,ARCHIVE GRAPH VERIFIED; QM ATOM ORDER UNRESOLVED
+D3,T6,"5,6,7,8-tetrahydro-1,2,4-benzotriazine (T6)",C7H9N3,c1nnc2c(n1)CCCC2,c1nnc2c(n1)CCCC2,C5-C6 6-ring annulation,ARCHIVE GRAPH VERIFIED; QM ATOM ORDER UNRESOLVED
+L02,,"3-tert-butyl-1,2,4-triazine",C7H11N3,CC(C)(C)c1nccnn1,CC(C)(C)c1nccnn1,3-tBu,ARCHIVE GRAPH VERIFIED
+L06,,"3-methoxy-1,2,4-triazine",C4H5N3O,COc1nccnn1,COc1nccnn1,3-OMe,ARCHIVE GRAPH VERIFIED
+L12,,"5,6-dihydrocyclobuta[e]-1,2,4-triazine",C5H5N3,c1nnc2c(n1)CC2,c1nnc2c(n1)CC2,C5-C6 4-ring annulation,ARCHIVE GRAPH VERIFIED
+L21,,3-tert-butyl-P5,C10H15N3,CC(C)(C)c1nnc2c(n1)CCC2,CC(C)(C)c1nnc2c(n1)CCC2,3-tBu + 5-ring annulation,ARCHIVE GRAPH VERIFIED
+L23,,"3-tert-butyl-5,6-dimethyl-1,2,4-triazine",C9H15N3,Cc1nnc(C(C)(C)C)nc1C,Cc1nnc(C(C)(C)C)nc1C,"3-tBu + 5,6-Me2",ARCHIVE GRAPH VERIFIED
+T01,,"3-tert-butyl-5,6-dihydrocyclobuta[e]-1,2,4-triazine",C9H13N3,CC(C)(C)c1nnc2c(n1)CC2,CC(C)(C)c1nnc2c(n1)CC2,C3 tert-butyl; C5–C6 cyclobutane fusion,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+T02,,"3-isopropyl-6,7-dihydro-5H-cyclopenta[e]-1,2,4-triazine",C9H13N3,CC(C)c1nnc2c(n1)CCC2,CC(C)c1nnc2c(n1)CCC2,C3 isopropyl; C5–C6 cyclopentane fusion,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+T03,,"3-tert-butyl-5,7-dihydrofuro[3,4-e]-1,2,4-triazine",C9H13N3O,CC(C)(C)c1nnc2c(n1)COC2,CC(C)(C)c1nnc2c(n1)COC2,C3 tert-butyl; C5–C6 oxygen-containing five-membered fusion,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+T04,,"3-cyclopropyl-6,7-dihydro-5H-cyclopenta[e]-1,2,4-triazine",C9H11N3,C1Cc2nnc(C3CC3)nc2C1,C1Cc2nnc(C3CC3)nc2C1,C3 cyclopropyl; C5–C6 cyclopentane fusion,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+T05,,"3-methyl-6,7,8,9-tetrahydro-5H-cyclohepta[e]-1,2,4-triazine",C9H13N3,Cc1nnc2c(n1)CCCCC2,Cc1nnc2c(n1)CCCCC2,C3 methyl; C5–C6 cycloheptane fusion,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+T06,,"3-methoxy-6,7-dihydro-5H-cyclopenta[e]-1,2,4-triazine",C7H9N3O,COc1nnc2c(n1)CCC2,COc1nnc2c(n1)CCC2,C3 methoxy; C5–C6 cyclopentane fusion,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+Q00,pyrimidine parent,pyrimidine (family parent),C4H4N2,c1cncnc1,c1cncnc1,Unsubstituted pyrimidine parent,ARCHIVE GRAPH VERIFIED
+Q01,,4-methylpyrimidine,C5H6N2,Cc1ccncn1,Cc1ccncn1,C4 methyl,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+Q02,,4-tert-butylpyrimidine,C8H12N2,CC(C)(C)c1ccncn1,CC(C)(C)c1ccncn1,C4 tert-butyl,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+Q03,,"6,7-dihydro-5H-cyclopenta[d]pyrimidine",C7H8N2,c1ncc2c(n1)CCC2,c1ncc2c(n1)CCC2,C4–C5 cyclopentane fusion,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+Q04,,"5,6,7,8-tetrahydroquinazoline",C8H10N2,c1ncc2c(n1)CCCC2,c1ncc2c(n1)CCCC2,C4–C5 cyclohexane fusion,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+Q05,,4-(trifluoromethyl)pyrimidine,C5H3F3N2,FC(F)(F)c1ccncn1,FC(F)(F)c1ccncn1,C4 trifluoromethyl,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+Q06,,4-methoxypyrimidine,C5H6N2O,COc1ccncn1,COc1ccncn1,C4 methoxy,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED
+Q07,matched reference,"4,5-dimethylpyrimidine",C6H8N2,Cc1cncnc1C,Cc1cncnc1C,C4 and C5 methyl; matched reference,ARCHIVE GRAPH + RETAINED QM GEOMETRY VERIFIED

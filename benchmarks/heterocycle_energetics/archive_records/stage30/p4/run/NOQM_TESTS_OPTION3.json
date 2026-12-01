@@ -1,0 +1,78 @@
+{
+ "n": 18,
+ "n_pass": 18,
+ "results": {
+  "constants": {
+   "pass": true,
+   "detail": ""
+  },
+  "spent_is_option2_total": {
+   "pass": true,
+   "detail": "23.097106909751886"
+  },
+  "no_option3_unit_yet": {
+   "pass": true,
+   "detail": ""
+  },
+  "option2_P4_RESULTS_sha": {
+   "pass": true,
+   "detail": "905c1d59de1a0c20ee1685d23343805bd25c5e31286348cfa8cc0e2a58e17dc4"
+  },
+  "rates_from_L21_direct_units": {
+   "pass": true,
+   "detail": "{'cation_step_s': 52.315528670946755, 'neutral_step_s': 48.34438455700874, 'cation_stab_s': 453.79088401794434, 'neutral_stab_s': 424.10673213005066, 'cation_sp_s': 377.8575658798218, 'neutral_sp_s': 334.39876782894135, 'sources': {'cation': ['T2_L21_N1_s1', 'T2_L21_N2_s1', 'T2_L21_N2_s2'], 'neutral': ['T1_L21_s1', 'T1_L21_s2']}, 'pbe0_sp_equal_to_b3lyp': 'measured PBE0/B3LYP 0.94-1.03 in Stages 2"
+  },
+  "C_block_fits_central_and_high": {
+   "pass": true,
+   "detail": "[10.777769628710217, 12.26263282955576]"
+  },
+  "option3_central_fits_stop": {
+   "pass": true,
+   "detail": "[36.93451448854693, 39.18462968926518]"
+  },
+  "A_pred": {
+   "pass": true,
+   "detail": "-8.966805278249673"
+  },
+  "parent_delta_s_exact": {
+   "pass": true,
+   "detail": "-3.442879399578374"
+  },
+  "gate_A-10_pass": {
+   "pass": true,
+   "detail": "{'decision': 'CONTINUE', 'V4_pass': True, 'V2_AGREE': True, 'determinate': True, 'gamma': 0.5787486517728913}"
+  },
+  "gate_A-8_V4fail": {
+   "pass": true,
+   "detail": "{'decision': 'STOP', 'V4_pass': False, 'V2_AGREE': True, 'determinate': True, 'gamma': 0.46299892142100796}"
+  },
+  "gate_A-12_V2disagree": {
+   "pass": true,
+   "detail": "{'decision': 'CONTINUE', 'V4_pass': True, 'V2_AGREE': False, 'determinate': True, 'gamma': 0.6944983821112994}"
+  },
+  "gate_rotamer_change": {
+   "pass": true,
+   "detail": "{'decision': 'STOP', 'V4_pass': None, 'V2_AGREE': None, 'determinate': False, 'gamma': None}"
+  },
+  "gate_failed_unit": {
+   "pass": true,
+   "detail": "{'decision': 'STOP', 'V4_pass': None, 'V2_AGREE': None, 'determinate': False, 'gamma': None}"
+  },
+  "report_all_pass": {
+   "pass": true,
+   "detail": "{'E1_verdict': 'E1 (PASS)', 'E1_failed_criteria': [], 'unperformed_or_indeterminate': []}"
+  },
+  "report_replica_0.10": {
+   "pass": true,
+   "detail": "{'E1_verdict': 'NOT_E1 (FAIL)', 'E1_failed_criteria': ['V7 (replica > 0.05 kJ/mol)'], 'unperformed_or_indeterminate': []}"
+  },
+  "report_no_option3_units": {
+   "pass": true,
+   "detail": "['V2', 'V4', 'V3 (RESOLVED)', 'V5', 'V6', 'V7 (replica)', 'decomposition INDETERMINATE']"
+  },
+  "real_run_dir_untouched": {
+   "pass": true,
+   "detail": ""
+  }
+ }
+}

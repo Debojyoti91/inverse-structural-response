@@ -1,0 +1,26 @@
+{
+ "frozen": "2026-10-20T13:23:46",
+ "note": "written before any pilot-molecule QM; ledger before freeze holds only engineering_smoke rows",
+ "files": {
+  "COST_ESTIMATE.json": "4eafaaa357197e092aed8f43ea2c26f645539d2b3663ca57f6f79e42273ca269",
+  "STAGE23_CRITERIA.md": "4f42eb1680f8bdab360d29a4df717715568f01d3bc94c753bbc51d1033b9c9b4",
+  "STAGE23_FEASIBILITY_AUDIT.md": "781b8b695577a8e38f20bc79073202241c9e7d3322c75f67cff374542225e1a7",
+  "STAGES_0_22_SNAPSHOT_SHA256.json": "fc011b79f43a8e3774e0476f6e51f288c2a48ed6005e9349e8d6470fdbb71763",
+  "inputs/acrylonitrile.xyz": "22c7f1c0f47bceb629a0e153c98962495725206caf8f7a98cb40817984242a79",
+  "inputs/butadiene.xyz": "2c835172704ed5ce0dc77f48bea2dbf515319415a35906ef29b356c73bede570",
+  "inputs/imidazole.xyz": "b7f75741ed7ac5175bf620ab718030c047754a6d32125b98cbea80bf6beb7997",
+  "inputs/triazine124.xyz": "fbeba865c877cd1630edcedb50c000f1f60cf00251dd8f05f688add60f449499",
+  "scripts/s23_core.py": "099865c89cb7a6994cf4295f8420392ff77e2a0f86c78c3d0d47c45a7e010e11",
+  "scripts/s23_engine.py": "739e8c12d26b5287eea8b93dd20d0e3c0b125f43cab7218f140859bd56e6216d",
+  "scripts/s23_estimate.py": "4ad5d5a10403b1da89c26c10157f3a1b1eb4a99dae748250471c76b16edd622e",
+  "scripts/s23_run.py": "49bf57220e543be85d2e0117f88f57c72c49ec28b881f1ada88e65ac6353c2cb",
+  "scripts/s23_select.py": "ce580a6a62b6cd76ce5f731ee3522ed5c9d59045d8f460c1e204ba95f5dcbcf5",
+  "scripts/s23_setup.py": "9b3d01e51a38a85d38059cefe790b67c6b105f7229e2a0399268e16959e94458",
+  "scripts/s23_smoke.py": "0670f3c8a1ee22fcc72bdf78e066056d7a907abe0e103a3becea050ab9c0a78f",
+  "scripts/s23_snapshot.py": "27617148bebe93bdd1601320d4dc5dd36ff63c7c3eb85d7836f731c0c6f33537",
+  "scripts/s23_test_noqm.py": "60d510f426abe41c5ba95808ff79440615cd4d5c217036472496b7802d20d0da",
+  "selection/A_SELECTION.json": "1571afb4cbca1cdb44fe4157f0a6c7c1bfe70889e1cf0a335f929daaa9a31c91",
+  "selection/A_ZERO_QM_PREVIEW.json": "9dce9e4fa0f824c1351a1f9419c6cb995594c83e4607631c8bd88ba05d999e92",
+  "tests/NOQM_TESTS.json": "1fcd24f98fe969cae6984bf74b69fa17b2778a1a09943a23ff87de1dc7c80591"
+ }
+}

@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "cpks_and_compatibility_status": "PASS",
+  "field_reconstruction_MVcm": -30.582586121429735,
+  "reference_field_MVcm": -30.582586121429735,
+  "reconstruction_difference": 0.0,
+  "invariance": {
+    "passes": true,
+    "tests": [
+      {
+        "kind": "translation",
+        "axis": 0,
+        "normalized_direction_derivative": 0.00023546493339754448,
+        "bound": 0.04650645986714608,
+        "passes": true
+      },
+      {
+        "kind": "translation",
+        "axis": 1,
+        "normalized_direction_derivative": -9.030837889723031e-06,
+        "bound": 0.04650645986714608,
+        "passes": true
+      },
+      {
+        "kind": "translation",
+        "axis": 2,
+        "normalized_direction_derivative": 1.4570457511631218e-05,
+        "bound": 0.04650645986714608,
+        "passes": true
+      },
+      {
+        "kind": "rotation",
+        "axis": 0,
+        "normalized_direction_derivative": -3.502055933345127e-05,
+        "bound": 0.04650645986714608,
+        "passes": true
+      },
+      {
+        "kind": "rotation",
+        "axis": 1,
+        "normalized_direction_derivative": 0.00023200768564934915,
+        "bound": 0.04650645986714608,
+        "passes": true
+      },
+      {
+        "kind": "rotation",
+        "axis": 2,
+        "normalized_direction_derivative": 1.0386396349204574e-05,
+        "bound": 0.04650645986714608,
+        "passes": true
+      }
+    ],
+    "translation": [
+      0.0018540527396302964,
+      -7.110888864703124e-05,
+      0.00011472789717759113
+    ],
+    "translation_norm": 0.0018589595277374964,
+    "rotation": [
+      -0.0021029381401271863,
+      0.013914875465816046,
+      0.000650671245291834
+    ],
+    "rotation_norm": 0.014087919687442165,
+    "gradient_max_abs": 61.94558823956021
+  },
+  "definition": "(V_C-V_O)/L, complex-minus-isolated-probe; response, moving basis/site and length derivative retained"
+}

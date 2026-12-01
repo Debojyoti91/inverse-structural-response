@@ -1,0 +1,62 @@
+{
+ "name": "pyrimidine",
+ "top": "Separation(N1...C4)",
+ "rows": [
+  {
+   "label": "Separation(N1...C4)",
+   "retention": 0.5846019971003114,
+   "Lambda_deg": 2.7232606788811258,
+   "strain_kcal": 0.31085120473228783,
+   "Lambda_ratio": 1.0
+  },
+  {
+   "label": "Separation(N3...C6)",
+   "retention": 0.5051055634223748,
+   "Lambda_deg": 2.9297197226544194,
+   "strain_kcal": 0.3597747644200334,
+   "Lambda_ratio": 1.075813176966268
+  },
+  {
+   "label": "Angle(C2-N1-C6)",
+   "retention": 0.4939880020854816,
+   "Lambda_deg": 2.9161774020702995,
+   "strain_kcal": 0.36787175866689764,
+   "Lambda_ratio": 1.0708403439616494
+  },
+  {
+   "label": "Angle(C2-N3-C4)",
+   "retention": 0.4519762442520552,
+   "Lambda_deg": 3.048692921279494,
+   "strain_kcal": 0.4020658992559585,
+   "Lambda_ratio": 1.1195009515328789
+  },
+  {
+   "label": "Separation(N3...C5)",
+   "retention": 0.34749832953910204,
+   "Lambda_deg": 2.80132552501168,
+   "strain_kcal": 0.5229499529639753,
+   "Lambda_ratio": 1.0286659469421884
+  },
+  {
+   "label": "Separation(N1...C5)",
+   "retention": 0.29806970730697974,
+   "Lambda_deg": 3.0247019749772797,
+   "strain_kcal": 0.6096702570998834,
+   "Lambda_ratio": 1.1106913114979515
+  },
+  {
+   "label": "Separation(C2...C4)",
+   "retention": 0.26076912628684973,
+   "Lambda_deg": 2.28005534815584,
+   "strain_kcal": 0.6968778768987939,
+   "Lambda_ratio": 0.8372519626334927
+  },
+  {
+   "label": "Separation(C2...C6)",
+   "retention": 0.21566931642763698,
+   "Lambda_deg": 2.507176893805375,
+   "strain_kcal": 0.842605884312277,
+   "Lambda_ratio": 0.9206525520118292
+  }
+ ]
+}

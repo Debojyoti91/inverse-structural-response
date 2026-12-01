@@ -1,0 +1,21 @@
+# Versions used to produce and verify the archived figures and numbers (macOS arm64).
+# Level 3 QM packages are listed commented out; they are not needed to reproduce the manuscript numbers.
+name: isr
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - matplotlib=3.11.2
+  - pandas=3.0.6
+  - pillow=12.3.0
+  - pytest
+  - pip
+  - pip:
+      - -e .
+  # Level 3 only (full QM rerun; install separately):
+  # - pyscf=2.14.0
+  # - pyscf-dispersion=1.5.0
+  # - geometric=1.1.1
+  # Multiwfn 2026.7.15 (http://sobereva.com/multiwfn), RDKit 2024.09.6 (structure depictions)

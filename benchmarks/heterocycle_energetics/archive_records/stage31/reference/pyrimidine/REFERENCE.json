@@ -1,0 +1,206 @@
+{
+ "status": "EVALUATED",
+ "actuator_screen": {
+  "name": "pyrimidine",
+  "property": "fminus",
+  "delta": 0.01,
+  "top_single": [
+   {
+    "label": "Separation(N1...C4)",
+    "kind": "Separation",
+    "atoms": [
+     0,
+     3
+    ],
+    "retention": 0.5846019971003114,
+    "dc_isr1": 0.04774999195452647
+   },
+   {
+    "label": "Separation(N3...C6)",
+    "kind": "Separation",
+    "atoms": [
+     2,
+     5
+    ],
+    "retention": 0.5051055634223748,
+    "dc_isr1": -0.044384608229108814
+   },
+   {
+    "label": "Angle(C2-N1-C6)",
+    "kind": "Angle",
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "retention": 0.4939880020854816,
+    "dc_isr1": -0.022839503572476754
+   },
+   {
+    "label": "Angle(C2-N3-C4)",
+    "kind": "Angle",
+    "atoms": [
+     1,
+     2,
+     3
+    ],
+    "retention": 0.4519762442520552,
+    "dc_isr1": 0.021846680818186127
+   },
+   {
+    "label": "Separation(N3...C5)",
+    "kind": "Separation",
+    "atoms": [
+     2,
+     4
+    ],
+    "retention": 0.34749832953910187,
+    "dc_isr1": -0.030844169152133973
+   },
+   {
+    "label": "Separation(N1...C5)",
+    "kind": "Separation",
+    "atoms": [
+     0,
+     4
+    ],
+    "retention": 0.29806970730697974,
+    "dc_isr1": 0.028566420688399465
+   },
+   {
+    "label": "Separation(C2...C4)",
+    "kind": "Separation",
+    "atoms": [
+     1,
+     3
+    ],
+    "retention": 0.26076912628684973,
+    "dc_isr1": 0.024782262345218836
+   },
+   {
+    "label": "Separation(C2...C6)",
+    "kind": "Separation",
+    "atoms": [
+     1,
+     5
+    ],
+    "retention": 0.21566931642763706,
+    "dc_isr1": -0.02253769411828882
+   }
+  ],
+  "top_pairs": [
+   {
+    "labels": [
+     "Separation(N1...C4)",
+     "Separation(N3...C6)"
+    ],
+    "retention": 0.8742675834863197
+   },
+   {
+    "labels": [
+     "Angle(C2-N1-C6)",
+     "Angle(C2-N3-C4)"
+    ],
+    "retention": 0.8594124687074363
+   },
+   {
+    "labels": [
+     "Separation(N1...C4)",
+     "Angle(C2-N3-C4)"
+    ],
+    "retention": 0.7478849726681783
+   },
+   {
+    "labels": [
+     "Angle(C2-N1-C6)",
+     "Separation(C2...C4)"
+    ],
+    "retention": 0.7461608523656253
+   },
+   {
+    "labels": [
+     "Separation(N3...C6)",
+     "Angle(C2-N1-C6)"
+    ],
+    "retention": 0.7170491392577149
+   }
+  ],
+  "actuator_label": "Separation(N1...C4)",
+  "actuator_atoms": [
+   0,
+   3
+  ],
+  "actuator_kind": "distance",
+  "retention": 0.5846019971003114,
+  "dc_star": 0.043222923782815975,
+  "dE_harm_full_target_kcal": 0.31085120473228794,
+  "dE_isr1_kcal": 0.18172423508753327
+ },
+ "ladder": {
+  "minus": [
+   4.19476089940872,
+   3.0961764918174595
+  ],
+  "zero": [
+   -1.9612464292440563,
+   -3.277076155412942
+  ],
+  "plus": [
+   -8.397281880490482,
+   -9.933440530439839
+  ]
+ },
+ "response": {
+  "B3LYP": {
+   "s_B": -145.66394031059727,
+   "ddelta_plus": -6.4360354512464255,
+   "ddelta_minus": 6.156007328652777,
+   "tau": -3.2180177256232128,
+   "linearity_plus_over_minus": 1.045488594740665
+  },
+  "PBE0": {
+   "s_B": -150.7257709789342,
+   "ddelta_plus": -6.656364375026897,
+   "ddelta_minus": 6.373252647230402,
+   "tau": -3.3281821875134483,
+   "linearity_plus_over_minus": 1.044421858581038
+  }
+ },
+ "gate": {
+  "pass": true,
+  "clauses": {
+   "both_methods": true,
+   "abs_ddelta_plus_ge_3": true,
+   "pbe0_same_sign": true,
+   "u_meth_lt_half": true,
+   "linear_0.5_to_2": true,
+   "above_noise": true,
+   "actuator_retention_ge_0.5": true,
+   "parent_symmetry_le_0.1": true
+  }
+ },
+ "family": {
+  "actuator": [
+   0,
+   3
+  ],
+  "actuator_kind": "distance",
+  "c0": 2.7288387348041203,
+  "dc_star": 0.043222923782815975,
+  "s_B": -145.66394031059727,
+  "s_B_pbe0": -150.7257709789342,
+  "delta_rel_parent": 0.0003100256435573101,
+  "delta_rel_parent_pbe0": -0.0008250888204202056,
+  "delta_s_parent": -1.9612464292440563,
+  "delta_s_parent_pbe0": -3.277076155412942,
+  "ddelta_plus": -6.4360354512464255,
+  "tau": -3.2180177256232128,
+  "parent_records": {
+   "rel_target": "stage31/run/pilot/units/REF_N3",
+   "rel_other": "stage31/run/pilot/units/REF_N1",
+   "hess_target": "stage31/run/pilot/units/REF_HS_N3",
+   "hess_other": "stage31/run/pilot/units/REF_HS_N1"
+  }
+ },
+ "symmetry_check_delta_rel_parent": 0.0003100256435573101
+}

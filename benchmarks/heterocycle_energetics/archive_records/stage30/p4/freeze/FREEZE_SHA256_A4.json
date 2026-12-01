@@ -1,0 +1,18 @@
+{
+ "written": "2026-10-22T01:44:41",
+ "note": "Amendment 4 freeze before conformer QM; ledger.jsonl append-only (23 lines at freeze).",
+ "files": {
+  "stage30/p4/P4_AMENDMENT_4.md": "1153680f151e293b2bd5ede4ea0acc1de6eaebff88a980a89aed3712177705ab",
+  "stage30/p4/code/p4_conf.py": "cfc71b934b644b56d822de8c5c02554faacbddc1f2d725ee8875297378631c71",
+  "stage30/p4/code/p4_conf_tests.py": "c5ceb1a9a77c7a7e6b0c213a54b0ac2c10ee6099f06112a84ca8289d9eaf84fc",
+  "stage30/p4/run/NOQM_TESTS_CONF.json": "49bf3402877d911f6ae6ae65a82efc5759448ba0ee914c57e40f2f87bee6a207",
+  "stage30/p4/run/CONF_PROJECTION.json": "1138a8684407bf6e7eb2cd34de811009df8dd7806cacc4576f099866239ae49f",
+  "stage30/p4/run/P4_RESULTS.json": "905c1d59de1a0c20ee1685d23343805bd25c5e31286348cfa8cc0e2a58e17dc4",
+  "stage30/p4/run/P4_OPTION3_RESULTS.json": "1182fb9e21491cee5eaf25070f96810cc353c6a90ba67f01b720eb74a25fbfe7",
+  "stage30/p4/run/P4_OPTION3_BASE.json": "5f66f023bab8cbc8a9ea1b5c1c1b772c6dbd9c2d2ffd98b407bf0277bce0e8ad",
+  "stage30/p4/P4_OPTION3_REPORT.md": "e38e427b77abbb85187934df91cb7c6c3e45cbdb9c95d5e72b90ca5439307aef",
+  "stage30/p4/code/p4.py": "3da0a3c6386db94d46d5cc1f0a5b16dae91b4b3fe185f31fefe57050bccb9cfd",
+  "stage30/p4/code/p4_option3.py": "b0401fe514d6cc95d91bb8f5621fc42e34d7d2623b1fe71014eb7acd55ff9e98",
+  "stage30/p4/run/ledger.jsonl": "4d94fa5d8a9ce02c3cb25ba70c554c8a469a63ae0a5bbff3974b128bfe99711e"
+ }
+}

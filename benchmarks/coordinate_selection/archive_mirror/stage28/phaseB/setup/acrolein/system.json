@@ -1,0 +1,105 @@
+{
+ "name": "acrolein",
+ "app": "B",
+ "symbols": [
+  "C",
+  "C",
+  "C",
+  "O",
+  "H",
+  "H",
+  "H",
+  "H"
+ ],
+ "value0": {
+  "gap": 5.117244746937609,
+  "ip": 9.958322651585013
+ },
+ "react_atom": null,
+ "react_atom_label": null,
+ "E_R0_neutral_Eh": -191.94894310214076,
+ "n_modes": 18,
+ "lowest_freq_cm1": 169.87306708324454,
+ "freqs_cm1": [
+  169.87306708324454,
+  323.8259140733371,
+  570.7692119795395,
+  614.2139796216799,
+  922.0812367562514,
+  1008.808805053973,
+  1023.3005322903298,
+  1028.826490403623,
+  1172.6860135032468,
+  1293.6159492927163,
+  1378.4474283366076,
+  1447.7038135387766,
+  1677.410540453054,
+  1762.6519802364687,
+  2903.1263472802652,
+  3153.445645569188,
+  3196.073725867805,
+  3251.160403109525
+ ],
+ "n_modes_below_200_cm1": 1,
+ "rigid_body_freqs_cm1": [
+  0.020627400519110207,
+  0.6421329175121739,
+  -2.167159647707533,
+  -2.195062560640011,
+  6.096015716918131,
+  12.784261889595962
+ ],
+ "hessian_asymmetry": 2.360131588657567e-05,
+ "translation_invariance": {
+  "gap": 1.595961031808329e-05,
+  "ip_analytic": 3.4110460780953436e-05
+ },
+ "kappa": {
+  "gap": 17.36768450042391,
+  "ip": 2.497380249933374
+ },
+ "conditioning": {
+  "singular_values_whitened": [
+   0.15697343849799275,
+   0.04676923612640321
+  ],
+  "singular_values_normalised": [
+   1.2508079409368507,
+   0.6599087019348328
+  ],
+  "kappa_n": 1.8954257418784126,
+  "cond_G": 11.265015399322214,
+  "K_metric_cosine": 0.5645205051106843,
+  "label": "WELL_CONDITIONED",
+  "rank": 2
+ },
+ "F_num": {
+  "gap": 7.070289589350409e-07,
+  "ip": 3.402934097560637e-11
+ },
+ "F_num_ok": {
+  "gap": true,
+  "ip": true
+ },
+ "stencil_points": 48,
+ "stencil_continuity_failures": [],
+ "max_density_change_vs_R0": 0.007013787462863186,
+ "min_occ_overlap_vs_R0": 0.9996740636055436,
+ "mean_point_wall_s": 6.212324723601341,
+ "cost_per_scf_alloc_core_h": 0.0035562634302510154,
+ "checks": {
+  "H1_no_imaginary": true,
+  "H2_hessian_asymmetry": true,
+  "D2_translation_invariance": true,
+  "D4_stencil_continuity": true,
+  "F_num_resolvable": true
+ },
+ "state_checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": true,
+  "S3_cation_reference": true,
+  "S4_cation_state_gap": true
+ },
+ "all_pass": true,
+ "written": "2026-10-21T10:39:36"
+}

@@ -1,0 +1,41 @@
+figure,molecule,actuator,estimator,value_meV
+P4-2,acrolein,C1···C3,½(r₊+r₋) endpoints,-0.5344669485508255
+P4-2,acrolein,C1···C3,4×½(r₊+r₋) half-points,-0.530072874461128
+P4-2,acrolein,C1···C3,4-point line fit b,-0.5334247182953682
+P4-2,acrolein,C1···C3,per-sign chord b (±),-0.48985398001501895
+P4-2,acrolein,C1···C3,per-sign chord b (±),-0.5615036207278421
+P4-2,acrolein,C1···O4,½(r₊+r₋) endpoints,-7.095118481462654
+P4-2,acrolein,C1···O4,4×½(r₊+r₋) half-points,-7.0863362308444495
+P4-2,acrolein,C1···O4,4-point line fit b,-7.109208719860888
+P4-2,acrolein,C1···O4,per-sign chord b (±),-7.133692454401534
+P4-2,acrolein,C1···O4,per-sign chord b (±),-7.021415506050958
+P4-2,acrolein,C2–C3,½(r₊+r₋) endpoints,-4.445203816317857
+P4-2,acrolein,C2–C3,4×½(r₊+r₋) half-points,-4.4504674532678985
+P4-2,acrolein,C2–C3,4-point line fit b,-4.4520177907063685
+P4-2,acrolein,C2–C3,per-sign chord b (±),-4.511811123683752
+P4-2,acrolein,C2–C3,per-sign chord b (±),-4.399651056752128
+P4-2,acrolein,C3=O4,½(r₊+r₋) endpoints,-19.022787552607692
+P4-2,acrolein,C3=O4,4×½(r₊+r₋) half-points,-19.104235165864505
+P4-2,acrolein,C3=O4,4-point line fit b,-19.14572583190499
+P4-2,acrolein,C3=O4,per-sign chord b (±),-19.045020138150157
+P4-2,acrolein,C3=O4,per-sign chord b (±),-19.326345420092487
+P4-2,vinylacetylene,C1=C2,½(r₊+r₋) endpoints,0.01105200585104632
+P4-2,vinylacetylene,C1=C2,4×½(r₊+r₋) half-points,0.011059077226881903
+P4-2,vinylacetylene,C1=C2,4-point line fit b,0.011061530840959639
+P4-2,vinylacetylene,C1=C2,per-sign chord b (±),0.010912182970987394
+P4-2,vinylacetylene,C1=C2,per-sign chord b (±),0.011220114234447576
+P4-2,vinylacetylene,C1···C3,½(r₊+r₋) endpoints,-7.890171845901867
+P4-2,vinylacetylene,C1···C3,4×½(r₊+r₋) half-points,-7.886773032736764
+P4-2,vinylacetylene,C1···C3,4-point line fit b,-7.962980408252709
+P4-2,vinylacetylene,C1···C3,per-sign chord b (±),-7.781167089895451
+P4-2,vinylacetylene,C1···C3,per-sign chord b (±),-7.985581349247872
+P4-2,vinylacetylene,C2–C3,½(r₊+r₋) endpoints,-0.21175324194680142
+P4-2,vinylacetylene,C2–C3,4×½(r₊+r₋) half-points,-0.21176507265332004
+P4-2,vinylacetylene,C2–C3,4-point line fit b,-0.21176927003818616
+P4-2,vinylacetylene,C2–C3,per-sign chord b (±),-0.21161451370024092
+P4-2,vinylacetylene,C2–C3,per-sign chord b (±),-0.21193929301943637
+P4-2,vinylacetylene,C3≡C4,½(r₊+r₋) endpoints,-0.034834289528874046
+P4-2,vinylacetylene,C3≡C4,4×½(r₊+r₋) half-points,-0.03482939293140974
+P4-2,vinylacetylene,C3≡C4,4-point line fit b,-0.034830924887554265
+P4-2,vinylacetylene,C3≡C4,per-sign chord b (±),-0.03432755137592128
+P4-2,vinylacetylene,C3≡C4,per-sign chord b (±),-0.035321441291969596

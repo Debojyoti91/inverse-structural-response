@@ -1,0 +1,8 @@
+# Level 1 (core)
+numpy>=1.24
+scipy>=1.10
+# Level 2 (tests, figures). Byte-identical figures were verified with the pinned versions in environment.yml.
+pytest>=7
+matplotlib>=3.7
+pandas>=2.0
+pillow>=9

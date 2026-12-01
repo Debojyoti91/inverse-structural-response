@@ -1,0 +1,8 @@
+{
+ "scope": "D1",
+ "ceiling": 18.0,
+ "stop": 17.5,
+ "approved": "<date and time of your approval>",
+ "approved_by": "<you>",
+ "note": "Copy to run/APPROVAL_D1.json only after reviewing D1_PROTOCOL.md; D1 only - no T02-ENS, no additional functionals, no new molecules"
+}

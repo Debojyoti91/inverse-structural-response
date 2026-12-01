@@ -1,0 +1,28 @@
+{
+  "workflow": "reduced_001",
+  "essential_HVP_directions": [
+    "isr",
+    "eig0",
+    "eig1",
+    "eig2"
+  ],
+  "essential_field_checks": "Original3 coordinates x3 steps, invariance and ISR direction; reuse compatible SCF/property checkpoints",
+  "targets_MVcm": [
+    -5,
+    5,
+    -10,
+    10
+  ],
+  "automatic_full_numerical_Hessian": false,
+  "automatic_full_numerical_field_gradient": false,
+  "deferred": {
+    "extensive_directional_validation": "UNVERIFIED",
+    "full_numerical_Hessian": "UNVERIFIED",
+    "full_numerical_field_gradient": "UNVERIFIED",
+    "conventional_optimization_controls": "UNVERIFIED",
+    "targets_plus_minus_20_MVcm": "UNVERIFIED",
+    "figure_generation": "UNVERIFIED"
+  },
+  "threshold_protocol_sha256": "69ae9d6fc531ff6decbb9af22aa74da44f1dfe67900c58066b6e44a75850ff04",
+  "original_thresholds_unchanged": true
+}

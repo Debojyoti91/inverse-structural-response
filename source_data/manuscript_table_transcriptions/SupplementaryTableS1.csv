@@ -1,0 +1,5 @@
+Study,Species and method,Basis / grid,SCF convergence,Software
+"Full-response closure (Case 1), mode analysis (Case 2)",RKS B3LYP-D3(BJ) neutral; UKS vertical cation,aug-cc-pVDZ; grid level 5," , gradient ,  200 cycles",PySCF 2.14.0; Multiwfn (Hirshfeld)
+"Radicals (Case 3, diagnostic cohort)",UKS B3LYP-D3(BJ) doublets,aug-cc-pVDZ; grid level 5,as above,PySCF 2.14.0
+Heterocycles (Case 4),"B3LYP-D3(BJ) geometries, Hessians, thermochemistry; single points B3LYP-D3(BJ) and PBE0-D3(BJ)",def2-SVP (geometries); aug-cc-pVDZ (energies),as above,PySCF 2.14.0; geomeTRIC 1.1.1
+Clamp-selection comparison (S10),"RKS neutral / UKS vertical cation, B3LYP-D3(BJ)",aug-cc-pVDZ; grid level 5," , gradient ,  200 cycles; geomeTRIC convergence  , grms 1.5  , gmax 2.5    bohr1",PySCF 2.14.0; geomeTRIC 1.1.1

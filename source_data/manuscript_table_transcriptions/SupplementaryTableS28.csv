@@ -1,0 +1,9 @@
+Condition,Target ΔF,DFT ΔF,ISR ΔE,DFT ΔE,Field/energy
+Unrestricted,−5,−4.8174,0.5923,0.5962,Met
+,+5,+5.1161,0.5925,0.6082,Met
+,−10,−9.1497,2.3695,2.4504,Met
+,+10,+10.3348,2.3699,2.5454,Met
+Probe fixed,−5,−4.7841,1.1256,1.1611,Met
+,+5,+5.0687,1.1239,1.1139,Met
+Bond-preserving,−5,−3.2366,1.5904,2.2783,Not met
+,+5,+6.3688,1.5915,2.1697,Not met

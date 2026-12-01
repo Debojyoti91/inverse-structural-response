@@ -1,0 +1,187 @@
+{
+ "amendment": "R1-B2",
+ "approved": "2026-10-22T18:45:08",
+ "ceiling": 77.0,
+ "stop": 76.5,
+ "previous": {
+  "ceiling": 65.0,
+  "stop": 64.5
+ },
+ "justification": "complete the prospectively frozen Release-1 cohort incl. the T06 chemistry control, given measured Group-1 cation optimisation costs",
+ "guard": {
+  "r_step": 1.4078395347435684,
+  "r_stab": 1.1383857233543997,
+  "r_sp": 1.2516800725951522,
+  "steps_cation": 37,
+  "steps_neutral": 4,
+  "slow_scf_candidates": [
+   "T06"
+  ],
+  "slow_scf_r_stab": 10.746345405505288,
+  "slow_scf_r_sp": 30.090239535601984,
+  "rate_factor": 1.1
+ },
+ "calibration_units": [
+  {
+   "uid": "T2N_Q06",
+   "candidate": "Q06",
+   "charge": 0,
+   "steps": 2,
+   "r_step": 1.4336262103490425,
+   "r_stab": 1.2306762434415828,
+   "r_sp": 1.0405776391861303,
+   "alloc_core_h": 0.12393185986412895
+  },
+  {
+   "uid": "T2N_T01",
+   "candidate": "T01",
+   "charge": 0,
+   "steps": 2,
+   "r_step": 1.1636428976098698,
+   "r_stab": 1.0442632938047132,
+   "r_sp": 1.0619152058165755,
+   "alloc_core_h": 0.5273190477159289
+  },
+  {
+   "uid": "T2N_T02",
+   "candidate": "T02",
+   "charge": 0,
+   "steps": 2,
+   "r_step": 1.3744866249257348,
+   "r_stab": 0.9970423984981452,
+   "r_sp": 1.1788580430950713,
+   "alloc_core_h": 0.5399617886543274
+  },
+  {
+   "uid": "T2N_T03",
+   "candidate": "T03",
+   "charge": 0,
+   "steps": 2,
+   "r_step": 1.4078395347435684,
+   "r_stab": 1.0013405112522031,
+   "r_sp": 1.1780113982394516,
+   "alloc_core_h": 0.6547101698981391
+  },
+  {
+   "uid": "T2_Q06_N1_s1",
+   "candidate": "Q06",
+   "charge": 1,
+   "steps": 10,
+   "r_step": 1.087949663643524,
+   "r_stab": 10.746345405505288,
+   "r_sp": 19.93746464996152,
+   "alloc_core_h": 1.2985214410887824
+  },
+  {
+   "uid": "T2_Q06_N3_s1",
+   "candidate": "Q06",
+   "charge": 1,
+   "steps": 10,
+   "r_step": 1.0664291070904648,
+   "r_stab": 7.194195578678246,
+   "r_sp": 30.090239535601984,
+   "alloc_core_h": 1.2781274154451159
+  },
+  {
+   "uid": "T2_T01_N1_s1",
+   "candidate": "T01",
+   "charge": 1,
+   "steps": 12,
+   "r_step": 1.1526108949145877,
+   "r_stab": 1.0722863469700483,
+   "r_sp": 1.1499777350452969,
+   "alloc_core_h": 1.0694870808389452
+  },
+  {
+   "uid": "T2_T01_N1_s2",
+   "candidate": "T01",
+   "charge": 1,
+   "steps": 12,
+   "r_step": 1.1675275278555042,
+   "r_stab": 1.0993587925576775,
+   "r_sp": 1.1819419619939815,
+   "alloc_core_h": 1.089662840101454
+  },
+  {
+   "uid": "T2_T01_N2_s1",
+   "candidate": "T01",
+   "charge": 1,
+   "steps": 12,
+   "r_step": 1.1092359607512994,
+   "r_stab": 1.04474609375981,
+   "r_sp": 1.1122090348866147,
+   "alloc_core_h": 1.0341630811161464
+  },
+  {
+   "uid": "T2_T01_N2_s2",
+   "candidate": "T01",
+   "charge": 1,
+   "steps": 11,
+   "r_step": 1.1791937633484373,
+   "r_stab": 1.0698678101483645,
+   "r_sp": 1.1349515000030557,
+   "alloc_core_h": 1.0307281433211433
+  },
+  {
+   "uid": "T2_T02_N1_s1",
+   "candidate": "T02",
+   "charge": 1,
+   "steps": 13,
+   "r_step": 1.1155482144116804,
+   "r_stab": 1.0797338420479197,
+   "r_sp": 1.0498516521345491,
+   "alloc_core_h": 1.0905365377002292
+  },
+  {
+   "uid": "T2_T02_N1_s2",
+   "candidate": "T02",
+   "charge": 1,
+   "steps": 30,
+   "r_step": 1.088630124612513,
+   "r_stab": 1.0839811365000291,
+   "r_sp": 1.0466721704169337,
+   "alloc_core_h": 1.8584717043240866
+  },
+  {
+   "uid": "T2_T02_N2_s1",
+   "candidate": "T02",
+   "charge": 1,
+   "steps": 13,
+   "r_step": 1.082779191092024,
+   "r_stab": 1.1383857233543997,
+   "r_sp": 1.1353089812865163,
+   "alloc_core_h": 1.1012399633725485
+  },
+  {
+   "uid": "T2_T02_N2_s2",
+   "candidate": "T02",
+   "charge": 1,
+   "steps": 23,
+   "r_step": 1.116632002902869,
+   "r_stab": 1.0776865486304865,
+   "r_sp": 1.0745938607558814,
+   "alloc_core_h": 1.5645245512326558
+  },
+  {
+   "uid": "T2_T03_N2_s1",
+   "candidate": "T03",
+   "charge": 1,
+   "steps": 20,
+   "r_step": 1.1267201390352333,
+   "r_stab": 1.0798298334738874,
+   "r_sp": 1.244402181799844,
+   "alloc_core_h": 1.7224219221538968
+  },
+  {
+   "uid": "T2_T03_N2_s2",
+   "candidate": "T03",
+   "charge": 1,
+   "steps": 37,
+   "r_step": 1.1275779180584775,
+   "r_stab": 1.1071184957537152,
+   "r_sp": 1.2516800725951522,
+   "alloc_core_h": 2.691202612453037
+  }
+ ],
+ "rule": "launch iff spent + sum(committed of running) + UB(unit) <= stop; committed = max(UB, 1.10 x elapsed allocated); a unit that does not fit waits while anything runs, else it and every later unit -> NOT_RUN_BUDGET and launches stop"
+}

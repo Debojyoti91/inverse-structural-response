@@ -1,0 +1,22 @@
+{
+ "uid": "T2_Q07_N1_s2",
+ "kind": "opt_full",
+ "charge": 1,
+ "start": {
+  "from_unit": "T1_Q07_s2",
+  "attach_site": 0
+ },
+ "candidate": "Q07",
+ "family": "pyrimidine",
+ "actuator": [
+  0,
+  3
+ ],
+ "actuator_kind": "distance",
+ "site": 0,
+ "stability": true,
+ "sp": [
+  "b3lyp"
+ ],
+ "seed_neutral": "T1_Q07_s2"
+}

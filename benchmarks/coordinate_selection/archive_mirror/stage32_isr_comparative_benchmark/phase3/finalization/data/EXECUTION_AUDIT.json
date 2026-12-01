@@ -1,0 +1,1718 @@
+{
+  "UTC": "2026-10-27T02:25:36.173410+00:00",
+  "new_QM_launched_by_this_audit": 0,
+  "planned_units": 22,
+  "records_in_records_json": 22,
+  "record_ids_unique": true,
+  "record_ids_equal_planned_set": true,
+  "record_order_equals_frozen_order": true,
+  "run_directories": 22,
+  "run_directories_equal_planned_set": true,
+  "paused_file_present": false,
+  "units": [
+    {
+      "unit_id": "REF_acrolein",
+      "kind": "reference",
+      "molecule": "acrolein",
+      "order": 1,
+      "started_UTC": "2026-10-27T01:18:49.675690+00:00",
+      "completed_UTC": "2026-10-27T01:20:14.733601+00:00",
+      "wall_s": 85.05807983399791,
+      "allocated_core_h": 0.094508977593331,
+      "process_cpu_s": 311.765293,
+      "n_scf_events": 7,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 24,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "endpoint": {
+          "neutral_E_Eh_log": -191.94894310214,
+          "cation_E_Eh_log": -191.582981494688,
+          "IP_eV": 9.958322651578825,
+          "S2_log": 0.75885629,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/REF_acrolein/reference_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/REF_acrolein/reference_C_minao.out",
+          "state_rederived": {
+            "S2_cation": 0.7588562905042124,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999906,
+            "cation_occupied_overlap": 0.9999999999999848,
+            "hole_overlap": 0.9999999999999994
+          },
+          "state_max_abs_difference_vs_record": 7.105427357601002e-15,
+          "state_failures": []
+        }
+      },
+      "reference_chosen_cation_start": "minao",
+      "reference_state_search": {
+        "minao": {
+          "energy_Eh": -191.5829814946882,
+          "S2": 0.7588562905042053,
+          "hole_from_homo": 0,
+          "converged": true
+        },
+        "homo": {
+          "energy_Eh": -191.58298149468735,
+          "S2": 0.7588563415440568,
+          "hole_from_homo": 0,
+          "converged": true
+        },
+        "homo1": {
+          "energy_Eh": -191.54902179875987,
+          "S2": 0.7696089548305451,
+          "hole_from_homo": 1,
+          "converged": true
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "REF_vinylacetylene",
+      "kind": "reference",
+      "molecule": "vinylacetylene",
+      "order": 2,
+      "started_UTC": "2026-10-27T01:20:14.921130+00:00",
+      "completed_UTC": "2026-10-27T01:21:38.456573+00:00",
+      "wall_s": 83.5354474170017,
+      "allocated_core_h": 0.09281716379666856,
+      "process_cpu_s": 310.74670000000003,
+      "n_scf_events": 6,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 24,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "endpoint": {
+          "neutral_E_Eh_log": -154.762027850355,
+          "cation_E_Eh_log": -154.419191660827,
+          "IP_eV": 9.329047972348782,
+          "S2_log": 0.76445258,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/REF_vinylacetylene/reference_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/REF_vinylacetylene/reference_C_minao.out",
+          "state_rederived": {
+            "S2_cation": 0.7644525761683774,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999536,
+            "cation_occupied_overlap": 0.9999999999999968,
+            "hole_overlap": 0.9999999999999994
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "reference_chosen_cation_start": "minao",
+      "reference_state_search": {
+        "minao": {
+          "energy_Eh": -154.4191916608273,
+          "S2": 0.7644525761683791,
+          "hole_from_homo": 0,
+          "converged": true
+        },
+        "homo": {
+          "energy_Eh": -154.41919166082727,
+          "S2": 0.7644525773385329,
+          "hole_from_homo": 0,
+          "converged": true
+        },
+        "homo1": {
+          "energy_Eh": -154.37918603717964,
+          "S2": 0.7520529869907193,
+          "hole_from_homo": 1,
+          "converged": true
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "acrolein_d1_3_m",
+      "kind": "candidate",
+      "molecule": "acrolein",
+      "order": 3,
+      "started_UTC": "2026-10-27T01:21:38.759201+00:00",
+      "completed_UTC": "2026-10-27T01:23:38.269194+00:00",
+      "wall_s": 119.510464666997,
+      "allocated_core_h": 0.1327894051855522,
+      "process_cpu_s": 439.29188999999997,
+      "n_scf_events": 13,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -191.94879180607,
+          "cation_E_Eh_log": -191.58328430376,
+          "IP_eV": 9.945965821164023,
+          "S2_log": 0.75872378,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_m/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_m/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7587237831710905,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9875278961009976,
+            "cation_occupied_overlap": 0.9872601869728516,
+            "hole_overlap": 0.9984949670223403
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -191.948327399042,
+          "cation_E_Eh_log": -191.583280995694,
+          "IP_eV": 9.933418679211247,
+          "S2_log": 0.75860033,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_m/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_m/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7586003256051477,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9875305864536237,
+            "cation_occupied_overlap": 0.9872532812803272,
+            "hole_overlap": 0.998469751813557
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -191.948327399042,
+          "cation_E_Eh_log": -191.583280995695,
+          "IP_eV": 9.933418679184179,
+          "S2_log": 0.75860028,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_m/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_m/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7586002795361129,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999545,
+            "cation_occupied_overlap": 0.9999999999999323,
+            "hole_overlap": 1.0000000000000009
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "acrolein_d1_3_p",
+      "kind": "candidate",
+      "molecule": "acrolein",
+      "order": 4,
+      "started_UTC": "2026-10-27T01:23:38.430139+00:00",
+      "completed_UTC": "2026-10-27T01:25:43.034962+00:00",
+      "wall_s": 124.60521666600107,
+      "allocated_core_h": 0.1384502407400012,
+      "process_cpu_s": 458.00159,
+      "n_scf_events": 14,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -191.948796491944,
+          "cation_E_Eh_log": -191.582366266021,
+          "IP_eV": 9.971074409794928,
+          "S2_log": 0.75897698,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7589769849361812,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9875336736726009,
+            "cation_occupied_overlap": 0.9872445619672672,
+            "hole_overlap": 0.9984163923708045
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -191.948366521224,
+          "cation_E_Eh_log": -191.581466810091,
+          "IP_eV": 9.98384975318114,
+          "S2_log": 0.75910899,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7591089941847695,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9875309016324147,
+            "cation_occupied_overlap": 0.9872516763524811,
+            "hole_overlap": 0.9984417954676219
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -191.948366521225,
+          "cation_E_Eh_log": -191.581466810091,
+          "IP_eV": 9.98384975320898,
+          "S2_log": 0.75910894,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7591089413991661,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999516,
+            "cation_occupied_overlap": 0.9999999999999486,
+            "hole_overlap": 0.9999999999999969
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "vinylacetylene_d1_2_m",
+      "kind": "candidate",
+      "molecule": "vinylacetylene",
+      "order": 5,
+      "started_UTC": "2026-10-27T01:25:43.227760+00:00",
+      "completed_UTC": "2026-10-27T01:27:36.706866+00:00",
+      "wall_s": 113.47946474999844,
+      "allocated_core_h": 0.12608829416666495,
+      "process_cpu_s": 415.45579200000003,
+      "n_scf_events": 13,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -154.762004076302,
+          "cation_E_Eh_log": -154.419627221445,
+          "IP_eV": 9.316548839199847,
+          "S2_log": 0.76460103,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_m/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_m/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7646010250841613,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9998820963568165,
+            "cation_occupied_overlap": 0.9998818298663884,
+            "hole_overlap": 0.9999838560550653
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -154.761933512978,
+          "cation_E_Eh_log": -154.420015749323,
+          "IP_eV": 9.304056331180767,
+          "S2_log": 0.76474695,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_m/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_m/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7647469473652375,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9998820805177894,
+            "cation_occupied_overlap": 0.9998818111787249,
+            "hole_overlap": 0.9999840621222521
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -154.761933512978,
+          "cation_E_Eh_log": -154.420015749323,
+          "IP_eV": 9.304056331180767,
+          "S2_log": 0.76474692,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_m/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_m/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7647469151828332,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999845,
+            "cation_occupied_overlap": 0.9999999999999876,
+            "hole_overlap": 0.9999999999999984
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "vinylacetylene_d1_2_p",
+      "kind": "candidate",
+      "molecule": "vinylacetylene",
+      "order": 6,
+      "started_UTC": "2026-10-27T01:27:36.913374+00:00",
+      "completed_UTC": "2026-10-27T01:29:29.904710+00:00",
+      "wall_s": 112.99160291700173,
+      "allocated_core_h": 0.12554622546333524,
+      "process_cpu_s": 414.791159,
+      "n_scf_events": 13,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -154.762003540424,
+          "cation_E_Eh_log": -154.418708068645,
+          "IP_eV": 9.341545679076685,
+          "S2_log": 0.76430177,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7643017712266218,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9998822713532814,
+            "cation_occupied_overlap": 0.9998820075377252,
+            "hole_overlap": 0.9999836316566304
+          },
+          "state_max_abs_difference_vs_record": 7.105427357601002e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -154.761929820298,
+          "cation_E_Eh_log": -154.418174884296,
+          "IP_eV": 9.354048337515309,
+          "S2_log": 0.76414867,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7641486708639142,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9998822872711415,
+            "cation_occupied_overlap": 0.9998820263621478,
+            "hole_overlap": 0.99998342657975
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -154.761929820298,
+          "cation_E_Eh_log": -154.418174884296,
+          "IP_eV": 9.354048337515309,
+          "S2_log": 0.76414867,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7641486713850298,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999638,
+            "cation_occupied_overlap": 0.9999999999999304,
+            "hole_overlap": 0.9999999999999986
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "acrolein_d2_3_m",
+      "kind": "candidate",
+      "molecule": "acrolein",
+      "order": 7,
+      "started_UTC": "2026-10-27T01:29:30.105110+00:00",
+      "completed_UTC": "2026-10-27T01:31:49.089083+00:00",
+      "wall_s": 138.9845831249986,
+      "allocated_core_h": 0.15442731458333178,
+      "process_cpu_s": 508.68319499999996,
+      "n_scf_events": 15,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -191.948748438793,
+          "cation_E_Eh_log": -191.583283487059,
+          "IP_eV": 9.944807961005171,
+          "S2_log": 0.75887045,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_m/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_m/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7588704515924594,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9975657733616893,
+            "cation_occupied_overlap": 0.9975103852736106,
+            "hole_overlap": 0.9996402883051116
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -191.948134967158,
+          "cation_E_Eh_log": -191.583245769839,
+          "IP_eV": 9.929140885235887,
+          "S2_log": 0.7588949,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_m/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_m/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7588948996686433,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9975658107594843,
+            "cation_occupied_overlap": 0.9975102302079593,
+            "hole_overlap": 0.9996467947605359
+          },
+          "state_max_abs_difference_vs_record": 5.329070518200751e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -191.948134967158,
+          "cation_E_Eh_log": -191.583245769839,
+          "IP_eV": 9.929140885235887,
+          "S2_log": 0.75889486,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_m/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_m/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7588948599542498,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999609,
+            "cation_occupied_overlap": 0.9999999999999579,
+            "hole_overlap": 0.999999999999999
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": [
+        "TARGET_MISS"
+      ]
+    },
+    {
+      "unit_id": "acrolein_d2_3_p",
+      "kind": "candidate",
+      "molecule": "acrolein",
+      "order": 8,
+      "started_UTC": "2026-10-27T01:31:49.253940+00:00",
+      "completed_UTC": "2026-10-27T01:34:02.213611+00:00",
+      "wall_s": 132.94506916699902,
+      "allocated_core_h": 0.1477167435188878,
+      "process_cpu_s": 486.570899,
+      "n_scf_events": 14,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -191.948762306748,
+          "cation_E_Eh_log": -191.582378775322,
+          "IP_eV": 9.96980378780146,
+          "S2_log": 0.75885348,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7588534818746169,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9974523869053961,
+            "cation_occupied_overlap": 0.9973933477183421,
+            "hole_overlap": 0.9996254529573556
+          },
+          "state_max_abs_difference_vs_record": 5.329070518200751e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -191.948245376842,
+          "cation_E_Eh_log": -191.581522292599,
+          "IP_eV": 9.979043490656426,
+          "S2_log": 0.75886113,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7588611316320808,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9974523129350611,
+            "cation_occupied_overlap": 0.9973936048559883,
+            "hole_overlap": 0.999619268311466
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -191.948245376843,
+          "cation_E_Eh_log": -191.581522292599,
+          "IP_eV": 9.979043490683495,
+          "S2_log": 0.75886113,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7588611276271351,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999483,
+            "cation_occupied_overlap": 0.9999999999999495,
+            "hole_overlap": 0.9999999999999992
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": [
+        "TARGET_MISS"
+      ]
+    },
+    {
+      "unit_id": "vinylacetylene_d2_3_m",
+      "kind": "candidate",
+      "molecule": "vinylacetylene",
+      "order": 9,
+      "started_UTC": "2026-10-27T01:34:02.343117+00:00",
+      "completed_UTC": "2026-10-27T01:35:59.844167+00:00",
+      "wall_s": 117.5008165420004,
+      "allocated_core_h": 0.13055646282444489,
+      "process_cpu_s": 430.772412,
+      "n_scf_events": 12,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -154.761992455454,
+          "cation_E_Eh_log": -154.419618288939,
+          "IP_eV": 9.3164756856875,
+          "S2_log": 0.76458332,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_m/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_m/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7645833168063074,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9997161978001828,
+            "cation_occupied_overlap": 0.9997160342949785,
+            "hole_overlap": 0.9999949962188985
+          },
+          "state_max_abs_difference_vs_record": 5.329070518200751e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -154.761884157019,
+          "cation_E_Eh_log": -154.419975758508,
+          "IP_eV": 9.303801492630258,
+          "S2_log": 0.76471199,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_m/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_m/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7647119918168741,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9997162580141622,
+            "cation_occupied_overlap": 0.9997160982556502,
+            "hole_overlap": 0.9999950510640383
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -154.761884157019,
+          "cation_E_Eh_log": -154.419975758508,
+          "IP_eV": 9.303801492630258,
+          "S2_log": 0.76471198,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_m/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_m/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7647119834875724,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999657,
+            "cation_occupied_overlap": 0.9999999999999933,
+            "hole_overlap": 0.999999999999997
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "vinylacetylene_d2_3_p",
+      "kind": "candidate",
+      "molecule": "vinylacetylene",
+      "order": 10,
+      "started_UTC": "2026-10-27T01:35:59.987457+00:00",
+      "completed_UTC": "2026-10-27T01:37:52.048413+00:00",
+      "wall_s": 112.06100995799716,
+      "allocated_core_h": 0.12451223328666351,
+      "process_cpu_s": 409.643459,
+      "n_scf_events": 12,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -154.761993224784,
+          "cation_E_Eh_log": -154.418700127139,
+          "IP_eV": 9.341481075599447,
+          "S2_log": 0.76432064,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7643206397121052,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9997144014648633,
+            "cation_occupied_overlap": 0.9997142336409788,
+            "hole_overlap": 0.999994924105325
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -154.761891362172,
+          "cation_E_Eh_log": -154.418145194038,
+          "IP_eV": 9.353809751672713,
+          "S2_log": 0.76418689,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7641868882602587,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9997143415655311,
+            "cation_occupied_overlap": 0.9997141699048495,
+            "hole_overlap": 0.9999948565933291
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -154.761891362174,
+          "cation_E_Eh_log": -154.418145194037,
+          "IP_eV": 9.35380975175392,
+          "S2_log": 0.76418687,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7641868657824098,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999848,
+            "cation_occupied_overlap": 0.9999999999999643,
+            "hole_overlap": 1.0
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "acrolein_d3_4_m",
+      "kind": "candidate",
+      "molecule": "acrolein",
+      "order": 11,
+      "started_UTC": "2026-10-27T01:37:52.190931+00:00",
+      "completed_UTC": "2026-10-27T01:40:07.796845+00:00",
+      "wall_s": 135.6060173750011,
+      "allocated_core_h": 0.15067335263889012,
+      "process_cpu_s": 494.935256,
+      "n_scf_events": 15,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -191.948211098099,
+          "cation_E_Eh_log": -191.582864415419,
+          "IP_eV": 9.941589696095466,
+          "S2_log": 0.75907921,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_m/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_m/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7590792145497076,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9906430595527769,
+            "cation_occupied_overlap": 0.9906227936060801,
+            "hole_overlap": 0.9991494518815972
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -191.946159859909,
+          "cation_E_Eh_log": -191.581753863409,
+          "IP_eV": 9.915992321115178,
+          "S2_log": 0.75931543,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_m/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_m/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7593154304650724,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9906342003625702,
+            "cation_occupied_overlap": 0.9906148533602204,
+            "hole_overlap": 0.999164173329411
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -191.946159859908,
+          "cation_E_Eh_log": -191.58175386341,
+          "IP_eV": 9.91599232106104,
+          "S2_log": 0.75931538,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_m/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_m/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7593153753555839,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999182,
+            "cation_occupied_overlap": 0.9999999999999246,
+            "hole_overlap": 0.9999999999999997
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": [
+        "TARGET_MISS"
+      ]
+    },
+    {
+      "unit_id": "acrolein_d3_4_p",
+      "kind": "candidate",
+      "molecule": "acrolein",
+      "order": 12,
+      "started_UTC": "2026-10-27T01:40:07.958331+00:00",
+      "completed_UTC": "2026-10-27T01:42:23.570128+00:00",
+      "wall_s": 135.61185916700197,
+      "allocated_core_h": 0.15067984351889108,
+      "process_cpu_s": 496.99855,
+      "n_scf_events": 15,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -191.948130126335,
+          "cation_E_Eh_log": -191.581874164076,
+          "IP_eV": 9.966332453925755,
+          "S2_log": 0.75864603,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7586460348360831,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9906941049750058,
+            "cation_occupied_overlap": 0.9906706167314249,
+            "hole_overlap": 0.9991237707770737
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -191.945514005983,
+          "cation_E_Eh_log": -191.579336001868,
+          "IP_eV": 9.964211104758236,
+          "S2_log": 0.75844349,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7584434945226128,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9907033804115613,
+            "cation_occupied_overlap": 0.9906793545562307,
+            "hole_overlap": 0.9991209776071537
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -191.945514005983,
+          "cation_E_Eh_log": -191.579336001867,
+          "IP_eV": 9.964211104785305,
+          "S2_log": 0.75844349,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7584434908372089,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999448,
+            "cation_occupied_overlap": 0.999999999999942,
+            "hole_overlap": 0.9999999999999993
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": [
+        "TARGET_MISS"
+      ]
+    },
+    {
+      "unit_id": "vinylacetylene_d3_4_m",
+      "kind": "candidate",
+      "molecule": "vinylacetylene",
+      "order": 13,
+      "started_UTC": "2026-10-27T01:42:23.731691+00:00",
+      "completed_UTC": "2026-10-27T01:44:11.144181+00:00",
+      "wall_s": 107.4124961660018,
+      "allocated_core_h": 0.11934721796222422,
+      "process_cpu_s": 393.121168,
+      "n_scf_events": 11,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -154.761967337068,
+          "cation_E_Eh_log": -154.419593138704,
+          "IP_eV": 9.316476552343662,
+          "S2_log": 0.76469376,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_m/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_m/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7646937597088908,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9996793229562675,
+            "cation_occupied_overlap": 0.9996788741495889,
+            "hole_overlap": 0.9999756767966508
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -154.761788404411,
+          "cation_E_Eh_log": -154.419876788171,
+          "IP_eV": 9.30388905149659,
+          "S2_log": 0.76493384,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_m/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_m/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7649338442758324,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9996792983997113,
+            "cation_occupied_overlap": 0.9996788413004744,
+            "hole_overlap": 0.9999760524635812
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -154.761788404411,
+          "cation_E_Eh_log": -154.419876788172,
+          "IP_eV": 9.303889051469522,
+          "S2_log": 0.76493384,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_m/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_m/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7649338356849746,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999553,
+            "cation_occupied_overlap": 0.9999999999999537,
+            "hole_overlap": 0.999999999999999
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "vinylacetylene_d3_4_p",
+      "kind": "candidate",
+      "molecule": "vinylacetylene",
+      "order": 14,
+      "started_UTC": "2026-10-27T01:44:11.279781+00:00",
+      "completed_UTC": "2026-10-27T01:45:59.684926+00:00",
+      "wall_s": 108.40512158400088,
+      "allocated_core_h": 0.12045013509333431,
+      "process_cpu_s": 398.666216,
+      "n_scf_events": 11,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -154.761966018863,
+          "cation_E_Eh_log": -154.418669885102,
+          "IP_eV": 9.341563692525344,
+          "S2_log": 0.76421077,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_p/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_p/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7642107721841391,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.999677200574733,
+            "cation_occupied_overlap": 0.9996767571986362,
+            "hole_overlap": 0.9999752355364544
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -154.761777805537,
+          "cation_E_Eh_log": -154.418022418286,
+          "IP_eV": 9.354060616626356,
+          "S2_log": 0.763968,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_p/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_p/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7639679954109369,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.999677224382086,
+            "cation_occupied_overlap": 0.9996767893578,
+            "hole_overlap": 0.9999748559474064
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -154.761777805536,
+          "cation_E_Eh_log": -154.418022418285,
+          "IP_eV": 9.354060616626356,
+          "S2_log": 0.76396798,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_p/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d3_4_p/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7639679785874076,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999356,
+            "cation_occupied_overlap": 0.9999999999999714,
+            "hole_overlap": 0.9999999999999979
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "acrolein_d1_4_m",
+      "kind": "candidate",
+      "molecule": "acrolein",
+      "order": 15,
+      "started_UTC": "2026-10-27T01:45:59.816510+00:00",
+      "completed_UTC": "2026-10-27T01:48:11.098441+00:00",
+      "wall_s": 131.28205158299897,
+      "allocated_core_h": 0.14586894620333218,
+      "process_cpu_s": 482.011275,
+      "n_scf_events": 15,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -191.948367627741,
+          "cation_E_Eh_log": -191.582927405754,
+          "IP_eV": 9.944135030307875,
+          "S2_log": 0.75855658,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_m/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_m/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7585565828483976,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9717255305906957,
+            "cation_occupied_overlap": 0.9717170970438859,
+            "hole_overlap": 0.998460782072691
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -191.94659643418,
+          "cation_E_Eh_log": -191.581817478098,
+          "IP_eV": 9.926141068355754,
+          "S2_log": 0.75827238,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_m/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_m/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.758272380661257,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.97173397267588,
+            "cation_occupied_overlap": 0.9717249426776267,
+            "hole_overlap": 0.9984576844296482
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -191.94659643418,
+          "cation_E_Eh_log": -191.581817478097,
+          "IP_eV": 9.926141068382822,
+          "S2_log": 0.75827235,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_m/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_m/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7582723489153018,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999647,
+            "cation_occupied_overlap": 0.9999999999999593,
+            "hole_overlap": 0.9999999999999986
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": [
+        "TARGET_MISS"
+      ]
+    },
+    {
+      "unit_id": "acrolein_d1_4_p",
+      "kind": "candidate",
+      "molecule": "acrolein",
+      "order": 16,
+      "started_UTC": "2026-10-27T01:48:11.240162+00:00",
+      "completed_UTC": "2026-10-27T01:50:32.148591+00:00",
+      "wall_s": 140.90843999999925,
+      "allocated_core_h": 0.1565649333333325,
+      "process_cpu_s": 515.505754,
+      "n_scf_events": 16,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -191.948388289546,
+          "cation_E_Eh_log": -191.58201611402,
+          "IP_eV": 9.969494778020392,
+          "S2_log": 0.75916174,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_p/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_p/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7591617379040176,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9720123171207656,
+            "cation_occupied_overlap": 0.9720052177483695,
+            "hole_overlap": 0.9984603997897791
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -191.946766844824,
+          "cation_E_Eh_log": -191.580089192022,
+          "IP_eV": 9.977807238167413,
+          "S2_log": 0.75948619,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_p/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_p/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7594861870494984,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9720037440047963,
+            "cation_occupied_overlap": 0.9719972711959625,
+            "hole_overlap": 0.9984639198418123
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -191.946766844825,
+          "cation_E_Eh_log": -191.580089192021,
+          "IP_eV": 9.977807238221551,
+          "S2_log": 0.75948609,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_p/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_p/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7594860932190972,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.999999999999941,
+            "cation_occupied_overlap": 0.9999999999999146,
+            "hole_overlap": 0.9999999999999996
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": [
+        "TARGET_MISS"
+      ]
+    },
+    {
+      "unit_id": "vinylacetylene_d1_3_m",
+      "kind": "candidate",
+      "molecule": "vinylacetylene",
+      "order": 17,
+      "started_UTC": "2026-10-27T01:50:32.343858+00:00",
+      "completed_UTC": "2026-10-27T01:52:40.945536+00:00",
+      "wall_s": 128.55563345799965,
+      "allocated_core_h": 0.14283959273111071,
+      "process_cpu_s": 470.73206200000004,
+      "n_scf_events": 14,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -154.76181747582,
+          "cation_E_Eh_log": -154.41939900329,
+          "IP_eV": 9.317681313775047,
+          "S2_log": 0.76423338,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_m/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_m/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7642333830288734,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9878499329166931,
+            "cation_occupied_overlap": 0.9878601220565509,
+            "hole_overlap": 0.9996896569721325
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -154.761188684627,
+          "cation_E_Eh_log": -154.419322834699,
+          "IP_eV": 9.302643686704123,
+          "S2_log": 0.76402906,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_m/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_m/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7640290609304188,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9878496558174786,
+            "cation_occupied_overlap": 0.9878594791813949,
+            "hole_overlap": 0.9996908140468227
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -154.761188684626,
+          "cation_E_Eh_log": -154.4193228347,
+          "IP_eV": 9.302643686649212,
+          "S2_log": 0.76402906,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_m/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_m/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7640290581727704,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999545,
+            "cation_occupied_overlap": 0.999999999999951,
+            "hole_overlap": 0.9999999999999997
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "vinylacetylene_d1_3_p",
+      "kind": "candidate",
+      "molecule": "vinylacetylene",
+      "order": 18,
+      "started_UTC": "2026-10-27T01:52:41.130115+00:00",
+      "completed_UTC": "2026-10-27T01:54:47.448250+00:00",
+      "wall_s": 126.31692116599879,
+      "allocated_core_h": 0.14035213462888754,
+      "process_cpu_s": 462.605383,
+      "n_scf_events": 14,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -154.761819005811,
+          "cation_E_Eh_log": -154.418482331675,
+          "IP_eV": 9.342666852327547,
+          "S2_log": 0.7646144,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.764614398048483,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.987188845301206,
+            "cation_occupied_overlap": 0.9871997387143635,
+            "hole_overlap": 0.9996919848319095
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -154.76119197076,
+          "cation_E_Eh_log": -154.417488471123,
+          "IP_eV": 9.352648682720247,
+          "S2_log": 0.76479417,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7647941707844517,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9871894087021817,
+            "cation_occupied_overlap": 0.987200635379898,
+            "hole_overlap": 0.999690587206575
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -154.76119197076,
+          "cation_E_Eh_log": -154.417488471123,
+          "IP_eV": 9.352648682720247,
+          "S2_log": 0.76479415,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7647941473451443,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999658,
+            "cation_occupied_overlap": 0.9999999999999772,
+            "hole_overlap": 0.9999999999999993
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "acrolein_d1_3_p_REPLICA",
+      "kind": "replica",
+      "molecule": "acrolein",
+      "order": 19,
+      "started_UTC": "2026-10-27T01:54:47.636386+00:00",
+      "completed_UTC": "2026-10-27T01:57:05.037796+00:00",
+      "wall_s": 137.40010450000045,
+      "allocated_core_h": 0.1526667827777783,
+      "process_cpu_s": 505.392328,
+      "n_scf_events": 16,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -191.948796491944,
+          "cation_E_Eh_log": -191.58236626604,
+          "IP_eV": 9.971074409278302,
+          "S2_log": 0.75897698,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p_REPLICA/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p_REPLICA/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7589769849332484,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9875336113614198,
+            "cation_occupied_overlap": 0.9872444978277647,
+            "hole_overlap": 0.9984163858020422
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -191.948366521225,
+          "cation_E_Eh_log": -191.5814668101,
+          "IP_eV": 9.983849752963815,
+          "S2_log": 0.75910899,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p_REPLICA/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p_REPLICA/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7591089941848175,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9875308393057791,
+            "cation_occupied_overlap": 0.9872516122549525,
+            "hole_overlap": 0.9984417890209201
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -191.948366521224,
+          "cation_E_Eh_log": -191.5814668101,
+          "IP_eV": 9.983849752935972,
+          "S2_log": 0.75910894,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p_REPLICA/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_3_p_REPLICA/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7591089413992194,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999563,
+            "cation_occupied_overlap": 0.999999999999948,
+            "hole_overlap": 0.9999999999999976
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "acrolein_d2_3_p_REPLICA",
+      "kind": "replica",
+      "molecule": "acrolein",
+      "order": 20,
+      "started_UTC": "2026-10-27T01:57:05.193224+00:00",
+      "completed_UTC": "2026-10-27T01:59:19.240196+00:00",
+      "wall_s": 134.0456723339994,
+      "allocated_core_h": 0.14893963592666598,
+      "process_cpu_s": 491.412753,
+      "n_scf_events": 16,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -191.948762306746,
+          "cation_E_Eh_log": -191.582378775392,
+          "IP_eV": 9.969803785843226,
+          "S2_log": 0.75885348,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p_REPLICA/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p_REPLICA/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7588534818929809,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.997452404690705,
+            "cation_occupied_overlap": 0.9973933664373301,
+            "hole_overlap": 0.9996254551602213
+          },
+          "state_max_abs_difference_vs_record": 0.0,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -191.948245376843,
+          "cation_E_Eh_log": -191.58152229278,
+          "IP_eV": 9.979043485758522,
+          "S2_log": 0.75886113,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p_REPLICA/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p_REPLICA/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.758861131661904,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9974523307240041,
+            "cation_occupied_overlap": 0.9973936235668622,
+            "hole_overlap": 0.9996192704813042
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -191.948245376841,
+          "cation_E_Eh_log": -191.581522292782,
+          "IP_eV": 9.979043485648699,
+          "S2_log": 0.75886113,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p_REPLICA/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d2_3_p_REPLICA/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.758861127656985,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999827,
+            "cation_occupied_overlap": 0.9999999999999907,
+            "hole_overlap": 0.9999999999999974
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": [
+        "TARGET_MISS"
+      ]
+    },
+    {
+      "unit_id": "vinylacetylene_d1_2_p_REPLICA",
+      "kind": "replica",
+      "molecule": "vinylacetylene",
+      "order": 21,
+      "started_UTC": "2026-10-27T01:59:19.402390+00:00",
+      "completed_UTC": "2026-10-27T02:01:19.145923+00:00",
+      "wall_s": 119.7423786670006,
+      "allocated_core_h": 0.13304708740777843,
+      "process_cpu_s": 437.24779,
+      "n_scf_events": 14,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -154.762003540425,
+          "cation_E_Eh_log": -154.418708068647,
+          "IP_eV": 9.34154567905039,
+          "S2_log": 0.76430177,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p_REPLICA/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p_REPLICA/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7643017712278279,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9998822711439824,
+            "cation_occupied_overlap": 0.9998820073302164,
+            "hole_overlap": 0.9999836316557363
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -154.761929820298,
+          "cation_E_Eh_log": -154.418174884301,
+          "IP_eV": 9.35404833737919,
+          "S2_log": 0.76414867,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p_REPLICA/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p_REPLICA/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7641486708664864,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9998822870618028,
+            "cation_occupied_overlap": 0.9998820261545814,
+            "hole_overlap": 0.9999834265789274
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -154.761929820297,
+          "cation_E_Eh_log": -154.418174884301,
+          "IP_eV": 9.354048337352122,
+          "S2_log": 0.76414867,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p_REPLICA/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_2_p_REPLICA/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.764148671387602,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.999999999999927,
+            "cation_occupied_overlap": 0.9999999999999646,
+            "hole_overlap": 0.999999999999999
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    },
+    {
+      "unit_id": "vinylacetylene_d2_3_p_REPLICA",
+      "kind": "replica",
+      "molecule": "vinylacetylene",
+      "order": 22,
+      "started_UTC": "2026-10-27T02:01:19.322208+00:00",
+      "completed_UTC": "2026-10-27T02:03:11.389521+00:00",
+      "wall_s": 112.06617400000323,
+      "allocated_core_h": 0.1245179711111147,
+      "process_cpu_s": 410.799091,
+      "n_scf_events": 13,
+      "unconverged_scf_events": 0,
+      "output_files_hashed": 35,
+      "changed_outputs": [],
+      "unlisted_outputs": [],
+      "tmp_files_left": [],
+      "points": {
+        "half": {
+          "neutral_E_Eh_log": -154.761993224784,
+          "cation_E_Eh_log": -154.418700127135,
+          "IP_eV": 9.341481075708495,
+          "S2_log": 0.76432064,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p_REPLICA/half_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p_REPLICA/half_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7643206397154074,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9997144016113236,
+            "cation_occupied_overlap": 0.9997142337876385,
+            "hole_overlap": 0.9999949240997719
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "endpoint": {
+          "neutral_E_Eh_log": -154.761891362173,
+          "cation_E_Eh_log": -154.418145194028,
+          "IP_eV": 9.353809751972017,
+          "S2_log": 0.76418689,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p_REPLICA/endpoint_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p_REPLICA/endpoint_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7641868882666465,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9997143417120095,
+            "cation_occupied_overlap": 0.9997141700515269,
+            "hole_overlap": 0.9999948565878203
+          },
+          "state_max_abs_difference_vs_record": 3.552713678800501e-15,
+          "state_failures": []
+        },
+        "fresh": {
+          "neutral_E_Eh_log": -154.761891362174,
+          "cation_E_Eh_log": -154.418145194028,
+          "IP_eV": 9.353809751999085,
+          "S2_log": 0.76418687,
+          "problems": [],
+          "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p_REPLICA/fresh_N.out",
+          "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d2_3_p_REPLICA/fresh_C.out",
+          "state_rederived": {
+            "S2_cation": 0.7641868657888207,
+            "hole_from_homo": 0,
+            "neutral_occupied_overlap": 0.9999999999999497,
+            "cation_occupied_overlap": 0.9999999999999624,
+            "hole_overlap": 0.9999999999999996
+          },
+          "state_max_abs_difference_vs_record": 1.7763568394002505e-15,
+          "state_failures": []
+        }
+      },
+      "problems": [],
+      "independent_failures": []
+    }
+  ],
+  "all_unit_problems": {},
+  "total_allocated_core_h": 2.9533606944922206,
+  "total_process_cpu_core_h": 2.7069861152777777,
+  "total_wall_h": 0.7383401736230553,
+  "total_scf_events": 289,
+  "first_start_UTC": "2026-10-27T01:18:49.675690+00:00",
+  "last_completion_UTC": "2026-10-27T02:03:11.389521+00:00",
+  "authorization_UTC": "2026-10-27T01:18:49.323084+00:00",
+  "campaign_cost_json_core_h": 2.9533606944922206,
+  "campaign_cost_matches": true,
+  "running_stage32_QM_processes": [],
+  "QM_log_or_chk_files_outside_runs": [],
+  "reference_geometry_provenance": {
+    "acrolein": {
+      "frozen_vs_stage28_system_npz_max_A": 0.0,
+      "frozen_vs_phase2_xyz_max_A": 0.0
+    },
+    "vinylacetylene": {
+      "frozen_vs_stage28_system_npz_max_A": 0.0,
+      "frozen_vs_phase2_xyz_max_A": 0.0
+    }
+  },
+  "integrity": {
+    "phase2_manifest_sha256": "07d08674935ed0f863cea90fb3679f89360b4f8376ecec2a6373da8fcd0382a5",
+    "phase2_manifest_matches_authorization": true,
+    "phase2_source_data": {
+      "count": 592,
+      "mismatches": [],
+      "pass": true
+    },
+    "phase2_frozen_artifacts": {
+      "count": 29,
+      "mismatches": [],
+      "pass": true
+    },
+    "phase1_deliverables": {
+      "count": 25,
+      "mismatches": [],
+      "pass": true
+    },
+    "preparation_manifest_sha256": "4254d8bca610c7033f2d57040a2efc097d83d7d49d754414c75854e48a08528e",
+    "preparation_manifest_matches_authorization": true,
+    "phase3_preparation_files": {
+      "count": 51,
+      "mismatches": [],
+      "pass": true
+    },
+    "stages_0_29_baseline": {
+      "count": 288114,
+      "mismatches": [],
+      "pass": true
+    },
+    "stage30_snapshot": {
+      "count": 799,
+      "mismatches": [],
+      "pass": true
+    },
+    "stage31_release_freezes": {
+      "count": 99,
+      "mismatches": [],
+      "pass": true
+    },
+    "original_manuscript_path": "/Users/ddas/Downloads/Inverse Structural Response \u2014 Nature Manuscript \u2014 Numbered Rendered LaTeX Equations \u2014 2026-10-23.docx",
+    "original_manuscript_unchanged": true,
+    "revised_copy_unchanged": true,
+    "evaluator_sha256": "502eac969293cd1467875995857d67b530254d5e419c50f09a0194d634ecc5a1",
+    "evaluator_matches_frozen_manifest": true,
+    "all_pass": true
+  },
+  "all_execution_checks_pass": true
+}

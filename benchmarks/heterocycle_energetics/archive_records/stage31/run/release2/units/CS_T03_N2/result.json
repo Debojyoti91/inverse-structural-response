@@ -1,0 +1,70 @@
+{
+ "uid": "CS_T03_N2",
+ "kind": "opt_clamped",
+ "backend": "frozen-stage30",
+ "maxmem_mb": 48000,
+ "threads": 4,
+ "charge": 1,
+ "site": 1,
+ "candidate": "T03",
+ "family": "124triazine",
+ "start_time": "2026-10-23T00:34:19",
+ "power_start": {
+  "ok": true,
+  "ac": true,
+  "pct": 100
+ },
+ "status": "DONE",
+ "E_Lgeo_Eh": -590.1927288927109,
+ "opt_steps": 20,
+ "actuator": 120.2612966130877,
+ "clamp": 120.26132799901345,
+ "graph_preserved": true,
+ "ring_planarity_A": 0.005593769161158493,
+ "conformer": "6@2:syn-1|10@4:syn-5|12@5:syn-4",
+ "timing_s": {
+  "opt": 989.3001821041107,
+  "stab": 408.7559771537781,
+  "sp_b3lyp": 130.30182719230652,
+  "sp_pbe0": 137.17323780059814
+ },
+ "L_geo_stability": {
+  "level": "L_geo",
+  "converged": true,
+  "internal_stable": true,
+  "external_stable": true,
+  "wall_s": 408.7559771537781
+ },
+ "L_E": {
+  "E_Eh": -590.6959981820173,
+  "converged": true,
+  "nbf": 425,
+  "incore": true,
+  "homo_lumo_gap_eV": 3.9671085008186706,
+  "wall_s": 130.30182719230652
+ },
+ "L_M": {
+  "E_Eh": -590.00426532687,
+  "converged": true,
+  "nbf": 425,
+  "incore": true,
+  "homo_lumo_gap_eV": 4.416748381679777,
+  "wall_s": 137.17323780059814
+ },
+ "mapping": {
+  "proton_on_site": true,
+  "d_site_A": 1.020787446921103,
+  "d_nearest_other_heavy_A": 2.0231598978895597
+ },
+ "wall_s": 1666.7245841026306,
+ "cpu_s": 6341.355055999999,
+ "alloc_core_h": 1.8519162045584785,
+ "cpu_core_h": 1.7614875155555554,
+ "cpu_over_wall": 3.8046808191853745,
+ "end_time": "2026-10-23T01:02:06",
+ "power_end": {
+  "ok": true,
+  "ac": true,
+  "pct": 100
+ }
+}

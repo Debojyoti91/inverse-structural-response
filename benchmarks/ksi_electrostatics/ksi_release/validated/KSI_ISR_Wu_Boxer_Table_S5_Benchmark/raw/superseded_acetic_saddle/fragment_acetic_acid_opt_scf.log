@@ -1,0 +1,464 @@
+Create scanner for <class 'pyscf.grad.rks.Gradients'>
+Create scanner for <class 'pyscf.dft.rks.RKS'>
+
+Geometry optimization cycle 1
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1.0000000000000002e-06
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /var/folders/pr/my_tw50x33n52vp_0r898ryw0000gp/T/tmpv4a5_37b
+max_memory 60000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lypg
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+small_rho_cutoff = 0
+Initial guess from minao.
+init E= -229.691350313847
+  HOMO = -0.379892461139956  LUMO = -0.0660100382184723  gap/eV = 8.54118
+cycle= 1 E= -228.967917950691  delta_E= 0.723  |g|= 1.01  |ddm|= 2.27
+  HOMO = -0.0958856121849898  LUMO = -0.013557062246516  gap/eV = 2.24027
+cycle= 2 E= -228.331888083275  delta_E= 0.636  |g|= 2.04  |ddm|= 3.33
+  HOMO = -0.298179171762555  LUMO = -0.0151041057044629  gap/eV = 7.70286
+cycle= 3 E= -229.11886008324  delta_E= -0.787  |g|= 0.438  |ddm|= 2.74
+  HOMO = -0.279088897155127  LUMO = -0.0199939970740185  gap/eV = 7.05033
+cycle= 4 E= -229.153332539756  delta_E= -0.0345  |g|= 0.0959  |ddm|= 0.336
+  HOMO = -0.279819730556365  LUMO = -0.0179037564432657  gap/eV = 7.12710
+cycle= 5 E= -229.154597185167  delta_E= -0.00126  |g|= 0.0304  |ddm|= 0.0632
+  HOMO = -0.278393224703134  LUMO = -0.0175467554791556  gap/eV = 7.09799
+cycle= 6 E= -229.154799515285  delta_E= -0.000202  |g|= 0.00605  |ddm|= 0.0227
+  HOMO = -0.279188782152804  LUMO = -0.0175109207943491  gap/eV = 7.12062
+cycle= 7 E= -229.154807308115  delta_E= -7.79e-06  |g|= 0.000872  |ddm|= 0.00573
+  HOMO = -0.279341772492216  LUMO = -0.0174836741004041  gap/eV = 7.12552
+cycle= 8 E= -229.154807464098  delta_E= -1.56e-07  |g|= 0.000245  |ddm|= 0.00157
+  HOMO = -0.279311157611897  LUMO = -0.0174802803363066  gap/eV = 7.12478
+cycle= 9 E= -229.154807476673  delta_E= -1.26e-08  |g|= 7.04e-05  |ddm|= 0.000282
+  HOMO = -0.279323345732209  LUMO = -0.0174817904493465  gap/eV = 7.12507
+cycle= 10 E= -229.15480747776  delta_E= -1.09e-09  |g|= 1.25e-05  |ddm|= 7.59e-05
+  HOMO = -0.279322826333615  LUMO = -0.0174814724500293  gap/eV = 7.12507
+cycle= 11 E= -229.154807477792  delta_E= -3.21e-11  |g|= 2.73e-06  |ddm|= 1.89e-05
+  HOMO = -0.279323059382733  LUMO = -0.0174813811872066  gap/eV = 7.12507
+cycle= 12 E= -229.154807477794  delta_E= -2.73e-12  |g|= 3.61e-07  |ddm|= 5.18e-06
+  HOMO = -0.279323130529384  LUMO = -0.0174813944189087  gap/eV = 7.12508
+Extra cycle  E= -229.154807477793  delta_E= 1.65e-12  |g|= 4.97e-07  |ddm|= 8.88e-07
+converged SCF energy = -229.154807477793
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 60000 MB (current use 0 MB)
+grid_response = False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C     0.0007945181    -0.0131859886     0.0069947860
+1 C    -0.0036088339     0.0666833094    -0.0967475703
+2 O     0.0023302371    -0.0295745738     0.0131308690
+3 O     0.0004435275    -0.0247603402     0.0825107391
+4 H     0.0004053532    -0.0031536834    -0.0030778218
+5 H     0.0007925378     0.0012878624    -0.0014078794
+6 H    -0.0009292702     0.0011777104    -0.0013938756
+7 H    -0.0002287645     0.0015282799    -0.0000085166
+----------------------------------------------
+cycle 1: E = -229.154807478  dE = -229.155  norm(grad) = 0.150158
+
+Geometry optimization cycle 2
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1.0000000000000002e-06
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /var/folders/pr/my_tw50x33n52vp_0r898ryw0000gp/T/tmpv4a5_37b
+max_memory 60000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lypg
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+small_rho_cutoff = 0
+init E= -229.140173108221
+  HOMO = -0.277912694855686  LUMO = -0.0179394838592777  gap/eV = 7.07423
+cycle= 1 E= -229.157986191587  delta_E= -0.0178  |g|= 0.149  |ddm|= 0.225
+  HOMO = -0.311998141453071  LUMO = -0.014000192400228  gap/eV = 8.10894
+cycle= 2 E= -229.14144336454  delta_E= 0.0165  |g|= 0.342  |ddm|= 0.347
+  HOMO = -0.289379410360056  LUMO = -0.0158534798145248  gap/eV = 7.44302
+cycle= 3 E= -229.162389234746  delta_E= -0.0209  |g|= 0.0157  |ddm|= 0.222
+  HOMO = -0.289721053997727  LUMO = -0.0159963146244244  gap/eV = 7.44843
+cycle= 4 E= -229.162418593058  delta_E= -2.94e-05  |g|= 0.0097  |ddm|= 0.0178
+  HOMO = -0.288961304096016  LUMO = -0.0159999391465161  gap/eV = 7.42766
+cycle= 5 E= -229.162435280712  delta_E= -1.67e-05  |g|= 0.00123  |ddm|= 0.00638
+  HOMO = -0.28893496697253  LUMO = -0.0160184520999745  gap/eV = 7.42644
+cycle= 6 E= -229.162435536132  delta_E= -2.55e-07  |g|= 0.000366  |ddm|= 0.00117
+  HOMO = -0.288923912082076  LUMO = -0.0160142474176211  gap/eV = 7.42625
+cycle= 7 E= -229.162435563698  delta_E= -2.76e-08  |g|= 9.76e-05  |ddm|= 0.00029
+  HOMO = -0.288927573857094  LUMO = -0.0160139065217586  gap/eV = 7.42636
+cycle= 8 E= -229.1624355659  delta_E= -2.2e-09  |g|= 9.26e-06  |ddm|= 0.000101
+  HOMO = -0.288928067850442  LUMO = -0.0160136859949223  gap/eV = 7.42638
+cycle= 9 E= -229.162435565921  delta_E= -2.16e-11  |g|= 2.08e-06  |ddm|= 1.65e-05
+  HOMO = -0.288928059157932  LUMO = -0.0160137108859557  gap/eV = 7.42638
+cycle= 10 E= -229.162435565922  delta_E= -9.09e-13  |g|= 5.83e-07  |ddm|= 2.36e-06
+  HOMO = -0.28892783987839  LUMO = -0.0160136916994198  gap/eV = 7.42637
+Extra cycle  E= -229.162435565922  delta_E=    0  |g|= 6.53e-07  |ddm|= 9.76e-07
+converged SCF energy = -229.162435565922
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 60000 MB (current use 0 MB)
+grid_response = False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C     0.0002334159    -0.0003604593     0.0005985639
+1 C    -0.0030178206     0.0295507709    -0.0280012341
+2 O     0.0024069942    -0.0209847384    -0.0001993482
+3 O     0.0005232955    -0.0114078990     0.0320961713
+4 H    -0.0002386352     0.0025584070     0.0003706133
+5 H    -0.0001681962     0.0005384357    -0.0013590542
+6 H     0.0001656405     0.0004375078    -0.0014431550
+7 H     0.0000960555    -0.0003334585    -0.0020603123
+----------------------------------------------
+cycle 2: E = -229.162435566  dE = -0.00762809  norm(grad) = 0.0573525
+
+Geometry optimization cycle 3
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1.0000000000000002e-06
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /var/folders/pr/my_tw50x33n52vp_0r898ryw0000gp/T/tmpv4a5_37b
+max_memory 60000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lypg
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+small_rho_cutoff = 0
+init E= -229.15288295622
+  HOMO = -0.287604588262475  LUMO = -0.0173382840973659  gap/eV = 7.35432
+cycle= 1 E= -229.162142467654  delta_E= -0.00926  |g|= 0.0595  |ddm|= 0.237
+  HOMO = -0.303131739649753  LUMO = -0.015609461971926  gap/eV = 7.82388
+cycle= 2 E= -229.159660007553  delta_E= 0.00248  |g|= 0.134  |ddm|= 0.136
+  HOMO = -0.293707549382773  LUMO = -0.0163447273003544  gap/eV = 7.54743
+cycle= 3 E= -229.162865956461  delta_E= -0.00321  |g|= 0.00539  |ddm|= 0.0877
+  HOMO = -0.293401440505626  LUMO = -0.0163030966995332  gap/eV = 7.54023
+cycle= 4 E= -229.16287032242  delta_E= -4.37e-06  |g|= 0.00198  |ddm|= 0.00795
+  HOMO = -0.293291995200182  LUMO = -0.0163062554405952  gap/eV = 7.53717
+cycle= 5 E= -229.162871085941  delta_E= -7.64e-07  |g|= 0.000672  |ddm|= 0.00187
+  HOMO = -0.293318309924938  LUMO = -0.0163184460182049  gap/eV = 7.53755
+cycle= 6 E= -229.162871183999  delta_E= -9.81e-08  |g|= 0.00013  |ddm|= 0.000537
+  HOMO = -0.293319090602367  LUMO = -0.0163147062300398  gap/eV = 7.53767
+cycle= 7 E= -229.162871186917  delta_E= -2.92e-09  |g|= 5.34e-05  |ddm|= 0.000128
+  HOMO = -0.293321725940352  LUMO = -0.0163146144539997  gap/eV = 7.53775
+cycle= 8 E= -229.162871187405  delta_E= -4.87e-10  |g|= 7.66e-06  |ddm|= 3.88e-05
+  HOMO = -0.293321758168723  LUMO = -0.0163144867548622  gap/eV = 7.53775
+cycle= 9 E= -229.162871187415  delta_E= -1.04e-11  |g|= 1.46e-06  |ddm|= 1.44e-05
+  HOMO = -0.293321692286117  LUMO = -0.0163145150628095  gap/eV = 7.53775
+cycle= 10 E= -229.162871187416  delta_E= -8.53e-13  |g|= 2.06e-07  |ddm|= 2.07e-06
+  HOMO = -0.293321638424473  LUMO = -0.0163145011563514  gap/eV = 7.53775
+Extra cycle  E= -229.162871187416  delta_E= -1.14e-13  |g|= 1.99e-07  |ddm|= 5.74e-07
+converged SCF energy = -229.162871187416
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 60000 MB (current use 0 MB)
+grid_response = False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C     0.0003293998    -0.0053038912     0.0057259275
+1 C     0.0018569418    -0.0118961560    -0.0134793979
+2 O    -0.0016440856     0.0123310164     0.0116416522
+3 O    -0.0005359530     0.0058924697    -0.0065700285
+4 H     0.0001164568    -0.0012566452    -0.0003589756
+5 H    -0.0001629042     0.0001341371     0.0010988449
+6 H     0.0000303956     0.0002338350     0.0011768343
+7 H     0.0000098754    -0.0001303690     0.0007647507
+----------------------------------------------
+cycle 3: E = -229.162871187  dE = -0.000435621  norm(grad) = 0.0275892
+
+Geometry optimization cycle 4
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1.0000000000000002e-06
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /var/folders/pr/my_tw50x33n52vp_0r898ryw0000gp/T/tmpv4a5_37b
+max_memory 60000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lypg
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+small_rho_cutoff = 0
+init E= -229.164395969116
+  HOMO = -0.294765978336127  LUMO = -0.016035086989606  gap/eV = 7.58465
+cycle= 1 E= -229.164044694329  delta_E= 0.000351  |g|= 0.019  |ddm|= 0.108
+  HOMO = -0.294706718550632  LUMO = -0.0154040270051486  gap/eV = 7.60021
+cycle= 2 E= -229.163938477382  delta_E= 0.000106  |g|= 0.0319  |ddm|= 0.0322
+  HOMO = -0.293760082085818  LUMO = -0.0156846412663679  gap/eV = 7.56682
+cycle= 3 E= -229.16411544765  delta_E= -0.000177  |g|= 0.00545  |ddm|= 0.0213
+  HOMO = -0.294498580633373  LUMO = -0.0156957112042667  gap/eV = 7.58661
+cycle= 4 E= -229.164119162875  delta_E= -3.72e-06  |g|= 0.00305  |ddm|= 0.00626
+  HOMO = -0.294237520481257  LUMO = -0.0157110155701087  gap/eV = 7.57909
+cycle= 5 E= -229.16412078636  delta_E= -1.62e-06  |g|= 0.000532  |ddm|= 0.00242
+  HOMO = -0.294249832552467  LUMO = -0.0157106127044988  gap/eV = 7.57944
+cycle= 6 E= -229.164120830494  delta_E= -4.41e-08  |g|= 0.000181  |ddm|= 0.000488
+  HOMO = -0.294248815292686  LUMO = -0.0157083149887558  gap/eV = 7.57947
+cycle= 7 E= -229.164120837276  delta_E= -6.78e-09  |g|= 1.7e-05  |ddm|= 0.000117
+  HOMO = -0.294249257818009  LUMO = -0.0157084977371194  gap/eV = 7.57948
+cycle= 8 E= -229.164120837345  delta_E= -6.87e-11  |g|= 3.17e-06  |ddm|= 2.42e-05
+  HOMO = -0.294248732846743  LUMO = -0.0157084188280973  gap/eV = 7.57947
+cycle= 9 E= -229.164120837346  delta_E= -1.19e-12  |g|= 1.01e-06  |ddm|= 3.78e-06
+  HOMO = -0.294248913455917  LUMO = -0.0157084397035448  gap/eV = 7.57947
+cycle= 10 E= -229.164120837347  delta_E= -4.55e-13  |g|= 1.97e-07  |ddm|= 1.17e-06
+  HOMO = -0.294248853588901  LUMO = -0.01570844024241  gap/eV = 7.57947
+Extra cycle  E= -229.164120837346  delta_E= 2.27e-13  |g|= 2.52e-07  |ddm|= 5.8e-07
+converged SCF energy = -229.164120837346
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 60000 MB (current use 0 MB)
+grid_response = False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C    -0.0000590972    -0.0004263671     0.0010448880
+1 C     0.0011044024    -0.0066294066    -0.0047286411
+2 O    -0.0006992061     0.0049883205     0.0032824353
+3 O    -0.0003069933     0.0023610539    -0.0011904058
+4 H    -0.0000146003    -0.0000860270     0.0001956529
+5 H    -0.0001128707    -0.0001154738     0.0004309514
+6 H     0.0000767821    -0.0000167433     0.0005011735
+7 H     0.0000111100    -0.0000731040     0.0004661273
+----------------------------------------------
+cycle 4: E = -229.164120837  dE = -0.00124965  norm(grad) = 0.0106196
+
+Geometry optimization cycle 5
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1.0000000000000002e-06
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /var/folders/pr/my_tw50x33n52vp_0r898ryw0000gp/T/tmpv4a5_37b
+max_memory 60000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lypg
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+small_rho_cutoff = 0
+init E= -229.163597236635
+  HOMO = -0.295239649597868  LUMO = -0.0159072641645867  gap/eV = 7.60102
+cycle= 1 E= -229.164241229562  delta_E= -0.000644  |g|= 0.00894  |ddm|= 0.0507
+  HOMO = -0.292920657513257  LUMO = -0.0154120288413877  gap/eV = 7.55139
+cycle= 2 E= -229.16423080039  delta_E= 1.04e-05  |g|= 0.0124  |ddm|= 0.0134
+  HOMO = -0.293898882011469  LUMO = -0.0154937676386646  gap/eV = 7.57579
+cycle= 3 E= -229.164258050003  delta_E= -2.72e-05  |g|= 0.0017  |ddm|= 0.0077
+  HOMO = -0.293904753313161  LUMO = -0.0155156650192561  gap/eV = 7.57535
+cycle= 4 E= -229.164258436756  delta_E= -3.87e-07  |g|= 0.000754  |ddm|= 0.00228
+  HOMO = -0.293948896611997  LUMO = -0.0155140005186482  gap/eV = 7.57660
+cycle= 5 E= -229.164258526917  delta_E= -9.02e-08  |g|= 0.000339  |ddm|= 0.000688
+  HOMO = -0.293917178464383  LUMO = -0.0155155219667376  gap/eV = 7.57569
+cycle= 6 E= -229.164258544582  delta_E= -1.77e-08  |g|= 0.000116  |ddm|= 0.000286
+  HOMO = -0.29392541895734  LUMO = -0.0155141892174711  gap/eV = 7.57596
+cycle= 7 E= -229.164258547099  delta_E= -2.52e-09  |g|= 1.14e-05  |ddm|= 8.17e-05
+  HOMO = -0.293925147388379  LUMO = -0.015514426865792  gap/eV = 7.57594
+cycle= 8 E= -229.164258547128  delta_E= -2.84e-11  |g|= 2.77e-06  |ddm|= 1.36e-05
+  HOMO = -0.293924693007632  LUMO = -0.0155143638541779  gap/eV = 7.57593
+cycle= 9 E= -229.164258547129  delta_E= -1.02e-12  |g|= 3.95e-07  |ddm|= 2.59e-06
+  HOMO = -0.293924841061514  LUMO = -0.0155143683711551  gap/eV = 7.57593
+Extra cycle  E= -229.16425854713  delta_E= -1.31e-12  |g|= 5.4e-07  |ddm|= 8.57e-07
+converged SCF energy = -229.16425854713
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 60000 MB (current use 0 MB)
+grid_response = False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C     0.0000284733     0.0003438239    -0.0000404138
+1 C    -0.0001900413    -0.0000945454    -0.0007708359
+2 O     0.0000375981     0.0004032103    -0.0001046582
+3 O     0.0000751272    -0.0004074509     0.0009014958
+4 H     0.0000134026    -0.0000923092     0.0000510315
+5 H     0.0000015744    -0.0000241526     0.0001569038
+6 H     0.0000147185    -0.0000599651     0.0001260982
+7 H     0.0000190957    -0.0000681745    -0.0003167083
+----------------------------------------------
+cycle 5: E = -229.164258547  dE = -0.00013771  norm(grad) = 0.00144248
+
+Geometry optimization cycle 6
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1.0000000000000002e-06
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /var/folders/pr/my_tw50x33n52vp_0r898ryw0000gp/T/tmpv4a5_37b
+max_memory 60000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lypg
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+small_rho_cutoff = 0
+init E= -229.164026087625
+  HOMO = -0.293937497609232  LUMO = -0.0154686030835398  gap/eV = 7.57752
+cycle= 1 E= -229.164259742933  delta_E= -0.000234  |g|= 0.002  |ddm|= 0.00695
+  HOMO = -0.294414834258347  LUMO = -0.0154509268185141  gap/eV = 7.59099
+cycle= 2 E= -229.164256749066  delta_E= 2.99e-06  |g|= 0.00461  |ddm|= 0.00469
+  HOMO = -0.294103414188424  LUMO = -0.015476857398491  gap/eV = 7.58181
+cycle= 3 E= -229.16426055745  delta_E= -3.81e-06  |g|= 0.000194  |ddm|= 0.00307
+  HOMO = -0.294107686028205  LUMO = -0.0154782978954456  gap/eV = 7.58189
+cycle= 4 E= -229.164260562913  delta_E= -5.46e-09  |g|= 0.000103  |ddm|= 0.000216
+  HOMO = -0.2940989333906  LUMO = -0.0154781964673558  gap/eV = 7.58166
+cycle= 5 E= -229.164260564702  delta_E= -1.79e-09  |g|= 2.77e-05  |ddm|= 7.66e-05
+  HOMO = -0.294099286250372  LUMO = -0.0154784473171929  gap/eV = 7.58166
+cycle= 6 E= -229.164260564827  delta_E= -1.25e-10  |g|= 7.77e-06  |ddm|= 2.22e-05
+  HOMO = -0.294099479928779  LUMO = -0.0154783737442243  gap/eV = 7.58167
+cycle= 7 E= -229.164260564839  delta_E= -1.27e-11  |g|= 2.12e-06  |ddm|= 6.26e-06
+  HOMO = -0.294099458332987  LUMO = -0.0154783697608041  gap/eV = 7.58167
+cycle= 8 E= -229.16426056484  delta_E= -8.53e-13  |g|= 1.76e-07  |ddm|= 1.85e-06
+  HOMO = -0.294099457703464  LUMO = -0.0154783636550115  gap/eV = 7.58167
+Extra cycle  E= -229.16426056484  delta_E= 1.71e-13  |g|= 1.9e-07  |ddm|= 4.08e-07
+converged SCF energy = -229.16426056484
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 60000 MB (current use 0 MB)
+grid_response = False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C    -0.0000608019     0.0001687418    -0.0001570427
+1 C     0.0001718977    -0.0002042189    -0.0001947446
+2 O    -0.0000607654     0.0000706610    -0.0000159324
+3 O    -0.0000430745     0.0000300565     0.0002442716
+4 H    -0.0000037624    -0.0000194444     0.0000058325
+5 H    -0.0000019876    -0.0000569456     0.0000069548
+6 H     0.0000060322    -0.0000292831     0.0000327010
+7 H    -0.0000075107     0.0000406955     0.0000809404
+----------------------------------------------
+cycle 6: E = -229.164260565  dE = -2.01771e-06  norm(grad) = 0.000501326
+
+Geometry optimization cycle 7
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1.0000000000000002e-06
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /var/folders/pr/my_tw50x33n52vp_0r898ryw0000gp/T/tmpv4a5_37b
+max_memory 60000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lypg
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+small_rho_cutoff = 0
+init E= -229.164057525231
+  HOMO = -0.294143556534888  LUMO = -0.0155097528910827  gap/eV = 7.58201
+cycle= 1 E= -229.164260840158  delta_E= -0.000203  |g|= 0.000326  |ddm|= 0.00256
+  HOMO = -0.294080967774587  LUMO = -0.0154734285794243  gap/eV = 7.58130
+cycle= 2 E= -229.164260817042  delta_E= 2.31e-08  |g|= 0.000513  |ddm|= 0.000607
+  HOMO = -0.294081913295564  LUMO = -0.0154783970162115  gap/eV = 7.58119
+cycle= 3 E= -229.164260863251  delta_E= -4.62e-08  |g|= 9.51e-05  |ddm|= 0.000328
+  HOMO = -0.294096505570337  LUMO = -0.0154785596243229  gap/eV = 7.58158
+cycle= 4 E= -229.164260864473  delta_E= -1.22e-09  |g|= 4.76e-05  |ddm|= 9.6e-05
+  HOMO = -0.294092219124796  LUMO = -0.0154789479680507  gap/eV = 7.58145
+cycle= 5 E= -229.164260864859  delta_E= -3.86e-10  |g|= 1.16e-05  |ddm|= 3.91e-05
+  HOMO = -0.294092587311805  LUMO = -0.0154789811644983  gap/eV = 7.58146
+cycle= 6 E= -229.164260864882  delta_E= -2.3e-11  |g|= 3.23e-06  |ddm|= 9.7e-06
+  HOMO = -0.294092668675599  LUMO = -0.015478966280688  gap/eV = 7.58147
+cycle= 7 E= -229.164260864885  delta_E= -3.13e-12  |g|= 4.91e-07  |ddm|= 2.5e-06
+  HOMO = -0.294092685318144  LUMO = -0.0154789755552547  gap/eV = 7.58147
+Extra cycle  E= -229.164260864885  delta_E= 5.68e-14  |g|= 4.99e-07  |ddm|= 9.16e-07
+converged SCF energy = -229.164260864885
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 60000 MB (current use 0 MB)
+grid_response = False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C    -0.0000004303     0.0000562605    -0.0000229855
+1 C    -0.0000175058    -0.0000581330    -0.0000328833
+2 O     0.0000043798     0.0000193258    -0.0000124599
+3 O     0.0000076417     0.0000005182     0.0000382674
+4 H     0.0000014252    -0.0000126492    -0.0000015752
+5 H    -0.0000022518    -0.0000053437     0.0000089354
+6 H     0.0000080747    -0.0000113888     0.0000072194
+7 H    -0.0000013129     0.0000116704     0.0000184599
+----------------------------------------------
+cycle 7: E = -229.164260865  dE = -3.00045e-07  norm(grad) = 0.000107404

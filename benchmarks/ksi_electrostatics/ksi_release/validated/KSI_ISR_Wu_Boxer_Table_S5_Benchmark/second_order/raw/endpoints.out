@@ -1,0 +1,65 @@
+endpoint_sp0_100 requested 30 already done 0 to run 30
+endpoint_sp0_100 40 -1 -57.8651 32.3
+endpoint_sp0_100 40 1 -58.0124 33.4
+endpoint_sp0_100 40 2 -58.1308 34.0
+endpoint_sp0_100 40 3 -57.8453 34.7
+endpoint_sp0_100 40 4 -57.9179 35.4
+endpoint_sp0_100 40 5 -58.0003 35.5
+endpoint_sp0_100 40 6 -57.9516 36.0
+endpoint_sp0_100 40 7 -57.9318 35.9
+endpoint_sp0_100 40 8 -58.1336 36.7
+endpoint_sp0_100 40 9 -57.6649 36.6
+endpoint_sp0_100 40 10 -58.0547 37.6
+endpoint_sp0_100 40 11 -58.0995 38.7
+endpoint_sp0_100 40 12 -57.9581 39.9
+endpoint_sp0_100 40 13 -58.1071 38.4
+endpoint_sp0_100 40 14 -57.5807 39.0
+endpoint_sp0_100 40 15 -57.6834 37.4
+endpoint_sp0_100 40 16 -57.9632 37.5
+endpoint_sp0_100 40 17 -57.6194 36.2
+endpoint_sp0_100 40 18 -58.2052 37.4
+endpoint_sp0_100 40 19 -58.3228 36.5
+endpoint_sp0_100 40 20 -58.1537 37.5
+endpoint_sp0_100 40 21 -57.9187 37.1
+endpoint_sp0_100 40 22 -58.0761 37.4
+endpoint_sp0_100 40 23 -57.5526 37.0
+endpoint_sp0_100 40 24 -57.443 36.5
+endpoint_sp0_100 40 25 -57.5572 37.5
+endpoint_sp0_100 40 26 -57.8619 37.3
+endpoint_sp0_100 40 27 -58.3105 37.1
+endpoint_sp0_100 40 28 -58.1107 37.5
+endpoint_sp0_100 40 29 -58.2945 37.0
+endpoint_sp0_100 complete 30
+endpoint_sp0_200 requested 30 already done 0 to run 30
+endpoint_sp0_200 40 -1 -53.133 36.4
+endpoint_sp0_200 40 1 -52.9932 36.1
+endpoint_sp0_200 40 2 -53.0644 37.4
+endpoint_sp0_200 40 3 -52.5992 37.3
+endpoint_sp0_200 40 4 -52.6207 35.8
+endpoint_sp0_200 40 5 -52.5791 36.3
+endpoint_sp0_200 40 6 -52.9065 36.8
+endpoint_sp0_200 40 7 -52.7917 36.9
+endpoint_sp0_200 40 8 -52.7462 37.5
+endpoint_sp0_200 40 9 -52.9001 37.6
+endpoint_sp0_200 40 10 -52.9 36.8
+endpoint_sp0_200 40 11 -52.9197 37.9
+endpoint_sp0_200 40 12 -52.9767 36.3
+endpoint_sp0_200 40 13 -53.1011 34.8
+endpoint_sp0_200 40 14 -52.4678 35.9
+endpoint_sp0_200 40 15 -52.9873 36.1
+endpoint_sp0_200 40 16 -52.8378 35.4
+endpoint_sp0_200 40 17 -52.8511 34.9
+endpoint_sp0_200 40 18 -52.7159 36.0
+endpoint_sp0_200 40 19 -52.9027 35.8
+endpoint_sp0_200 40 20 -52.7505 35.7
+endpoint_sp0_200 40 21 -52.7228 35.4
+endpoint_sp0_200 40 22 -52.7264 35.5
+endpoint_sp0_200 40 23 -52.7041 36.9
+endpoint_sp0_200 40 24 -52.5057 35.8
+endpoint_sp0_200 40 25 -52.7401 36.1
+endpoint_sp0_200 40 26 -52.6964 34.2
+endpoint_sp0_200 40 27 -53.0869 34.9
+endpoint_sp0_200 40 28 -53.0156 35.2
+endpoint_sp0_200 40 29 -53.2428 35.0
+endpoint_sp0_200 complete 30
+ENDPOINTS_DONE

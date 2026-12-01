@@ -1,0 +1,53 @@
+{
+  "M": 12,
+  "W_condition_number": 138.66990144699412,
+  "W_displaced_QM_points": 576,
+  "W_electronic_events": 0,
+  "W_max_abs_diagonal": 0.019565150491399154,
+  "W_max_abs_offdiagonal": 0.0026892772284189052,
+  "W_relative_two_scale_difference": 0.001718193364373065,
+  "W_scf_failures": 0,
+  "W_symmetry_error": 0.0,
+  "largest_positive_Lambda": 0.45389866191222006,
+  "mode_concentration": {
+    "M": 12,
+    "kappa_omega_Eh": 0.00026903799831981263,
+    "mode_kappa_contributions_Eh": [
+      1.8106509729633754e-07,
+      8.374736401215587e-08,
+      3.0843785318009414e-06,
+      0.00015028726607822706,
+      4.25557351976237e-05,
+      1.0703000778179815e-05,
+      1.4195406104731906e-09,
+      1.3679727358299912e-06,
+      2.00471303145974e-05,
+      2.415507986707459e-08,
+      8.121606706977034e-06,
+      3.258052089479064e-05
+    ],
+    "modes_for_80_percent": 3,
+    "modes_for_90_percent": 4,
+    "modes_for_95_percent": 5,
+    "radical": "methylaminyl",
+    "sorted_mode_indices_1based": [
+      4,
+      5,
+      12,
+      9,
+      6,
+      11,
+      3,
+      8,
+      1,
+      2,
+      10,
+      7
+    ],
+    "top1_fraction": 0.5586098135460277,
+    "top2_fraction": 0.7167872288679948,
+    "top3_fraction": 0.8378873005986108
+  },
+  "most_negative_Lambda": -0.2551487477169581,
+  "radical": "methylaminyl"
+}

@@ -1,0 +1,1 @@
+Suggested caption clarification for panels a and b: The logarithmic strip in panel a shows the compliance shares of the six out-of-plane modes in percent (approximately 8.88 × 10⁻²²% to 7.99 × 10⁻¹⁸%). Their PED-weighted aggregate contribution in panel b is approximately zero at the displayed precision.

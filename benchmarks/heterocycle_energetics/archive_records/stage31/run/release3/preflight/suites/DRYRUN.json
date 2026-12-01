@@ -1,0 +1,238 @@
+{
+ "n": 58,
+ "n_pass": 58,
+ "results": {
+  "D1_refuses_without_approval": {
+   "pass": true,
+   "detail": "no approval for G1: write /tmp/tmpc02vrb9k/pilot/APPROVAL.json with ceiling, stop, groups (the user's release)"
+  },
+  "D1_no_unit_written": {
+   "pass": true,
+   "detail": ""
+  },
+  "D2_G1_tier1_all_starts": {
+   "pass": true,
+   "detail": "16"
+  },
+  "D2_G1_tier2_every_candidate": {
+   "pass": true,
+   "detail": ""
+  },
+  "D2_G1_negative_control_tier3": {
+   "pass": true,
+   "detail": "['T06']"
+  },
+  "D2_ledger_one_row_per_executed_unit": {
+   "pass": true,
+   "detail": "(65, 65)"
+  },
+  "D2_ledger_alloc_and_cpu_separate": {
+   "pass": true,
+   "detail": ""
+  },
+  "D3_rerun_repeats_nothing": {
+   "pass": true,
+   "detail": ""
+  },
+  "D4_crash_simulated": {
+   "pass": true,
+   "detail": ""
+  },
+  "D4_no_result_for_interrupted_unit": {
+   "pass": true,
+   "detail": ""
+  },
+  "D4_completed_results_untouched": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "D4_partial_attempt_preserved": {
+   "pass": true,
+   "detail": ""
+  },
+  "D4_resumed_unit_completed": {
+   "pass": true,
+   "detail": ""
+  },
+  "D5_failed_units_recorded": {
+   "pass": true,
+   "detail": ""
+  },
+  "D5_failure_does_not_block_others": {
+   "pass": true,
+   "detail": ""
+  },
+  "D5_failed_unit_not_retried": {
+   "pass": true,
+   "detail": ""
+  },
+  "D6_all_NOT_RUN_BUDGET": {
+   "pass": true,
+   "detail": "{'T1_T01_s1': 'NOT_RUN_BUDGET', 'T1_T05_s1': 'NOT_RUN_BUDGET', 'T1_T04_s1': 'NOT_RUN_BUDGET', 'T1_T03_s2': 'NOT_RUN_BUDGET', 'T1_T02_s2': 'NOT_RUN_BUDGET'}"
+  },
+  "D7_reference_gate_evaluated": {
+   "pass": true,
+   "detail": "{'pass': True, 'clauses': {'both_methods': True, 'abs_ddelta_plus_ge_3': True, 'pbe0_same_sign': True, 'u_meth_lt_half': True, 'linear_0.5_to_2': True, 'above_noise': True, 'actuator_retention_ge_0.5': True, 'parent_symmetry_le_0.1': True}}"
+  },
+  "D7_family_from_own_reference": {
+   "pass": true,
+   "detail": "-4.728262229618849"
+  },
+  "D7_parent_symmetry_clause_in_gate": {
+   "pass": true,
+   "detail": "{'pass': True, 'clauses': {'both_methods': True, 'abs_ddelta_plus_ge_3': True, 'pbe0_same_sign': True, 'u_meth_lt_half': True, 'linear_0.5_to_2': True, 'above_noise': True, 'actuator_retention_ge_0.5': True, 'parent_symmetry_le_0.1': True}}"
+  },
+  "D7_candidates_ran_after_gate": {
+   "pass": true,
+   "detail": ""
+  },
+  "D7_reference_molecules_not_in_tier3": {
+   "pass": true,
+   "detail": "['Q06']"
+  },
+  "D8_gate_failure_stops_group2": {
+   "pass": true,
+   "detail": "Group-2 reference gate failed or incomplete: no candidate is judged (protocol section 4.2)"
+  },
+  "D9_reuse_zero_cost_no_qm": {
+   "pass": true,
+   "detail": ""
+  },
+  "D10_sleep_interval_detected": {
+   "pass": true,
+   "detail": "([(datetime.datetime(2026, 10, 21, 17, 26, 10), datetime.datetime(2026, 10, 21, 18, 21, 5))], 3295.0)"
+  },
+  "D10_darkwake_on_AC_not_counted_as_sleep": {
+   "pass": true,
+   "detail": ""
+  },
+  "D11_identity": {
+   "pass": true,
+   "detail": ""
+  },
+  "D11_negative_clamp_cost_and_conformer_mix_flagged": {
+   "pass": true,
+   "detail": "{'clamp_held_X_t': True, 'clamp_held_X_o': True, 'clamp_held_CF_t': True, 'clamp_held_CF_o': True, 'clamp_cost_nonneg_t': False, 'same_conformer_family_t': False, 'clamp_cost_nonneg_o': True, 'same_conformer_family_o': True}"
+  },
+  "D12_sigma_plus_E1_pass": {
+   "pass": true,
+   "detail": "{'criteria': {'V1': {'status': 'PASS', 'rho': 0.8, 'class': 'SUSTAINED'}, 'V3': {'N': 9.0, 'meets_tau': True, 'tau': 4.0, 'N_pbe0': 9.3, 'u_meth': 0.3000000000000007, 'resolved_clauses': {'abs_ge_1': True, 'abs_ge_3u_num': True, 'pbe0_same_sign': True, 'pbe0_abs_ge_1': True, 'u_meth_lt_abs': True, 'states_ok': True}, 'resolved': True, 'status': 'PASS'}, 'V2': {'A': 6.0, 'A_pred': 6.4, 'band': [4.800000000000001, 8.0], 'agree': True, 'A_pbe0': 6.1, 'resolved_clauses': {'abs_ge_1': True, 'abs_ge_3"
+  },
+  "D12_replica_over_0.05_fails_V7": {
+   "pass": true,
+   "detail": "['V7']"
+  },
+  "D12_missing_thermo_not_determinable": {
+   "pass": true,
+   "detail": "['V6']"
+  },
+  "D13_weak_family_rejected": {
+   "pass": true,
+   "detail": "{'pass': False, 'clauses': {'both_methods': True, 'abs_ddelta_plus_ge_3': False, 'pbe0_same_sign': np.True_, 'u_meth_lt_half': True, 'linear_0.5_to_2': True, 'above_noise': True}}"
+  },
+  "D14_exhaustive_cost_is_sum": {
+   "pass": true,
+   "detail": "17.0"
+  },
+  "D14_isr_pays_guidance": {
+   "pass": true,
+   "detail": "(6.0, 0, 0, 'tier1_all')"
+  },
+  "D14_budget_points_monotone": {
+   "pass": true,
+   "detail": ""
+  },
+  "D15_policy_table": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "D15_parse_pmset": {
+   "pass": true,
+   "detail": "{'ok': True, 'ac': True, 'pct': 100}"
+  },
+  "D16_low_battery_waits_recorded": {
+   "pass": true,
+   "detail": "['battery 40% in [25,50): expensive launch (0.152 core-h) paused', 'battery 20% < 25%: no new launch']"
+  },
+  "D16_no_launch_below_floor": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "D16_resumes_and_abandons_nothing": {
+   "pass": true,
+   "detail": "['CFN_T06_s1', 'CF_T06_N1', 'CF_T06_N2', 'CS_T06_N1', 'CS_T06_N2', 'T1SP_T01_s1', 'T1SP_T01_s2', 'T1SP_T02_s1']"
+  },
+  "D16_no_unit_marked_by_power": {
+   "pass": true,
+   "detail": ""
+  },
+  "D17_running_units_never_signalled": {
+   "pass": true,
+   "detail": "{'U0': [], 'U1': [], 'U2': [], 'U3': []}"
+  },
+  "D17_running_units_completed_during_low_battery": {
+   "pass": true,
+   "detail": ""
+  },
+  "D17_later_launches_waited_for_recovery": {
+   "pass": true,
+   "detail": "{'U0': {'ok': True, 'ac': True, 'pct': 100}, 'U1': {'ok': True, 'ac': True, 'pct': 100}, 'U2': {'ok': True, 'ac': False, 'pct': 60}, 'U3': {'ok': True, 'ac': False, 'pct': 60}}"
+  },
+  "D17_wait_logged_with_running_units": {
+   "pass": true,
+   "detail": "[{'time': '2026-10-23T02:39:44', 'until': '2026-10-23T02:39:44', 'n': 8, 'uid': 'U2', 'state': {'ok': True, 'ac': False, 'pct': 10}, 'reason': 'battery 10% < 25%: no new launch', 'running_at_start': ['U0', 'U1'], 'running': []}, {'time': '2026-10-23T02:39:44', 'until': '2026-10-23T02:39:44', 'n': 3, 'uid': 'U2', 'state': {'ok': True, 'ac': False, 'pct': 30}, 'reason': 'battery 30% in [25,50): expensive launch (0.200 core-h) paused', 'running_at_start': [], 'running': []}]"
+  },
+  "D17_scheduler_has_no_kill_path": {
+   "pass": true,
+   "detail": ""
+  },
+  "D18_interrupt_simulated": {
+   "pass": true,
+   "detail": ""
+  },
+  "D18_nothing_marked_during_wait": {
+   "pass": true,
+   "detail": "(10, 10)"
+  },
+  "D18_restart_completes": {
+   "pass": true,
+   "detail": ""
+  },
+  "D18_completed_results_untouched": {
+   "pass": true,
+   "detail": ""
+  },
+  "D18_no_unit_repeated": {
+   "pass": true,
+   "detail": "(65, 65)"
+  },
+  "D19_sleep_interval_parsed": {
+   "pass": true,
+   "detail": "([(datetime.datetime(2026, 10, 22, 14, 0), datetime.datetime(2026, 10, 22, 14, 10))], 600.0)"
+  },
+  "D20_guard_waits_then_stops": {
+   "pass": true,
+   "detail": "([('launch', 'U0'), ('launch', 'U1'), ('done', 'U0'), ('done', 'U1')], {'U2': 'NOT_RUN_BUDGET', 'U3': 'NOT_RUN_BUDGET'})"
+  },
+  "D20_guard_reason_recorded": {
+   "pass": true,
+   "detail": ""
+  },
+  "D20_guard_launches_after_running_finish": {
+   "pass": true,
+   "detail": "[('launch', 'U0'), ('launch', 'U1'), ('done', 'U0'), ('done', 'U1'), ('launch', 'U2'), ('launch', 'U3'), ('done', 'U2'), ('done', 'U3')]"
+  },
+  "D21_committed_blocks_concurrent_launch": {
+   "pass": true,
+   "detail": "[('launch', 'U0'), ('done', 'U0'), ('launch', 'U1'), ('done', 'U1')]"
+  },
+  "D22_live_unit_adopted_not_relaunched": {
+   "pass": true,
+   "detail": "(['U1'], [{'phase': 'G', 'uid': 'U0', 'time': '2026-10-23T02:39:45', 'adopted_live_pid': 11146}, {'phase': 'G', 'uid': 'U1', 'time': '2026-10-23T02:39:45', 'spent': 0.0, 'reserved': 1.0, 'projection': 1.0, 'launch': True, 'guard': True}])"
+  },
+  "D22_scheduler_waited_for_adopted_unit": {
+   "pass": true,
+   "detail": ""
+  }
+ }
+}

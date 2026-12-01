@@ -1,0 +1,7 @@
+System,Role,,,, (QM), (QM),,Certified outcome
+1,prospective,16.49,1.226,16.65,17.18,22.91,0.750,certified
+2,prospective,"[8.97, 7.26]",0.533,7.24,7.59,13.42,0.565,certified (kept conformer pair)
+3,prospective,9.76,0.721,9.79,10.05,23.37,0.430,not certified ( < 0.5)
+4,prospective,—,0.474,6.44,—,13.81,—,not eligible ( < 0.5)
+5,geometry control,—,0.126,1.71,—,1.58,—,target not met
+6,chemistry control,—,0.287,3.89,3.77,15.46,(0.244),decomposition indeterminate

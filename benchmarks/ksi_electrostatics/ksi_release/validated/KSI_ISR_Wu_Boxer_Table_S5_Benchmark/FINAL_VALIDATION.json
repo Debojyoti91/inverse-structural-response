@@ -1,0 +1,188 @@
+{
+ "verdict": "FAIL",
+ "classification": "external published computational validation of electronic-structural response (not direct experimental validation)",
+ "benchmark": "Wu & Boxer, JACS 138, 11890 (2016), SI Table S5, WT",
+ "reference": {
+  "pdb": "5KP4 chain B",
+  "O16_OL_model_A": 2.551523666716348,
+  "O16_OL_published_A": 2.48,
+  "O16_OL_crystal_A": 2.569769834051289,
+  "H_network_selected": {
+   "energies_Eh": {
+    "A": -1460.2436523081738,
+    "B": -1460.221081640545
+   },
+   "dE_B_minus_A_kcal_mol": 14.163307771558305,
+   "selected": "A",
+   "hopt": {
+    "A": {
+     "variant": "A",
+     "geomeTRIC_converged": true,
+     "wall_s": 306.90351074999853,
+     "max_heavy_atom_shift_A": 2.954939999888495e-05,
+     "final_scf": {
+      "energy_Eh": -1460.2436523081738,
+      "converged": true,
+      "cycles": 16,
+      "orbital_gradient_norm": 1.097990198192381e-06,
+      "seconds": 187.25067712500095,
+      "nao": 630,
+      "cart": true,
+      "xc": "b3lypg",
+      "grid_level": 4,
+      "conv_tol": 1e-10
+     },
+     "max_abs_H_gradient_Eh_bohr": 0.00015688662781260243,
+     "rms_H_gradient_Eh_bohr": 2.6718912361748533e-05
+    },
+    "B": {
+     "variant": "B",
+     "geomeTRIC_converged": true,
+     "wall_s": 237.64381629099807,
+     "max_heavy_atom_shift_A": 1.1692299999310762e-05,
+     "final_scf": {
+      "energy_Eh": -1460.221081640545,
+      "converged": true,
+      "cycles": 16,
+      "orbital_gradient_norm": 1.901717842450142e-06,
+      "seconds": 146.27655633299946,
+      "nao": 630,
+      "cart": true,
+      "xc": "b3lypg",
+      "grid_level": 4,
+      "conv_tol": 1e-10
+     },
+     "max_abs_H_gradient_Eh_bohr": 4.0878388222420625e-05,
+     "rms_H_gradient_Eh_bohr": 8.809618402460599e-06
+    }
+   },
+   "hbonds_A": {
+    "Tyr16": {
+     "acceptor": "probe_O",
+     "O_H_A": 0.9853622971468181,
+     "H_A_A": 1.5832716664944395,
+     "O_A_A": 2.551523666716348,
+     "O_H_A_angle_deg": 166.39060517891238
+    },
+    "Asp103": {
+     "acceptor": "probe_O",
+     "O_H_A": 0.9794391016139656,
+     "H_A_A": 1.7008810996628365,
+     "O_A_A": 2.6126464281891764,
+     "O_H_A_angle_deg": 153.1881629065629
+    },
+    "Tyr57": {
+     "acceptor": "Tyr16_O",
+     "O_H_A": 0.9876932248777158,
+     "H_A_A": 1.772053579959124,
+     "O_A_A": 2.753876548590817,
+     "O_H_A_angle_deg": 172.20249882057033
+    },
+    "Tyr32": {
+     "acceptor": "Tyr57_O",
+     "O_H_A": 0.9761010236553039,
+     "H_A_A": 1.4920338521505867,
+     "O_A_A": 2.4410502616011924,
+     "O_H_A_angle_deg": 162.6212703475651
+    }
+   },
+   "heavy_atom_max_shift_from_aligned_A_A": 2.954939999888495e-05,
+   "probe_CO_A_A": 1.2182020345263964,
+   "composition_A": {
+    "C": 26,
+    "H": 30,
+    "O": 6
+   },
+   "hbonds_B": {
+    "Tyr16": {
+     "acceptor": "probe_O",
+     "O_H_A": 0.9740503222066245,
+     "H_A_A": 1.6017720672020892,
+     "O_A_A": 2.5515233206057846,
+     "O_H_A_angle_deg": 163.75467492180755
+    },
+    "Asp103": {
+     "acceptor": "probe_O",
+     "O_H_A": 0.9818408221307818,
+     "H_A_A": 1.6933976712437582,
+     "O_A_A": 2.612646213833637,
+     "O_H_A_angle_deg": 154.21935089060764
+    },
+    "Tyr57": {
+     "acceptor": "Tyr32_O",
+     "O_H_A": 0.9669361363369695,
+     "H_A_A": 1.6114992545268927,
+     "O_A_A": 2.441051029048765,
+     "O_H_A_angle_deg": 141.14369040876977
+    },
+    "Tyr32": {
+     "acceptor": "Tyr57_O",
+     "O_H_A": 0.9654276494358175,
+     "H_A_A": 3.1110884386482067,
+     "O_A_A": 2.441051029048765,
+     "O_H_A_angle_deg": 39.24446140150482
+    }
+   },
+   "heavy_atom_max_shift_from_aligned_A_B": 1.1692299999310762e-05,
+   "probe_CO_A_B": 1.2182022265710402,
+   "composition_B": {
+    "C": 26,
+    "H": 30,
+    "O": 6
+   }
+  },
+  "F_total_MVcm": -64.72772982030315,
+  "F_Tyr16_MVcm": -43.19232767833843,
+  "F_Asp103_MVcm": -21.53540214196474,
+  "grid_orientation_sd_MVcm": 0.30623090821561566,
+  "published": {
+   "F16": -50.8,
+   "F103": -23.7,
+   "Ftot": -74.5
+  },
+  "MK_charges_e": {
+   "q_O16": -0.624748421868226,
+   "q_H16": 0.42357679739342463,
+   "q_O103": -0.5711185354981676,
+   "q_H103": 0.36503234555329833
+  },
+  "reconstruction_within_prespecified_tolerance": false
+ },
+ "derivative": {
+  "k_total_MVcm_per_A": 78.49920160767724,
+  "k_Tyr16": 87.28249810250837,
+  "k_Asp103": -8.783296494831099,
+  "k_total_h0005": 82.05609388553,
+  "k_total_se": 1.993867493479619,
+  "k_converged": true,
+  "d2F_total_MVcm_per_A2": 71.80665253821417,
+  "d2F_total_se": 617.5238173773522
+ },
+ "forward": {
+  "0.10": {
+   "ISR_linear": 7.849920160767724,
+   "ISR_second_order": 8.208953423458794,
+   "DFT_endpoint": 6.773467471356213,
+   "published": 8.7
+  },
+  "0.20": {
+   "ISR_linear": 15.699840321535447,
+   "ISR_second_order": 17.13597337229973,
+   "DFT_endpoint": 11.845618658482799,
+   "published": 14.7
+  }
+ },
+ "gates": {
+  "linear_vs_own_DFT_within_10pct_or_1MVcm": false,
+  "second_order_vs_own_DFT": false,
+  "linear_vs_published_within_20pct": true,
+  "reference_reconstruction": false
+ },
+ "frozen_predictions_sha256": "ba0bac2d63b3b4407c855e4f9a12f64de7d7eda0f28706a241941f3a5cd63361",
+ "frozen_utc": "2026-11-29T07:51:11Z",
+ "endpoint_scf_utc": {
+  "0.10": 1795938962.8380485,
+  "0.20": 1795939268.637244
+ },
+ "primary_density_pts_per_A2": 40
+}

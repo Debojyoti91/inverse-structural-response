@@ -1,0 +1,1712 @@
+{
+ "specs": [
+  {
+   "uid": "FA_triazine124_A_N2N1C6_N1_minus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Angle(N2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 121.80848210040618
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "minus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_A_N2N1C6_N1_plus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Angle(N2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 115.26762357375848
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "plus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_A_N2N1C6_N1_zero",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Angle(N2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 118.53805283708233
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "zero",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_A_N2N1C6_N2_minus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Angle(N2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 1
+   },
+   "site": 1,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 121.80848210040618
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "minus",
+   "site_label": "N2",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_A_N2N1C6_N2_plus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Angle(N2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 1
+   },
+   "site": 1,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 115.26762357375848
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "plus",
+   "site_label": "N2",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_A_N2N1C6_N2_zero",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Angle(N2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 1
+   },
+   "site": 1,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 118.53805283708233
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "zero",
+   "site_label": "N2",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N1_N4_N1_minus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N1...N4)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     0,
+     3
+    ],
+    "kind": "distance",
+    "value": 2.6654864606316524
+   },
+   "actuator": [
+    0,
+    3
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "minus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N1_N4_N1_plus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N1...N4)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     0,
+     3
+    ],
+    "kind": "distance",
+    "value": 2.861428506413203
+   },
+   "actuator": [
+    0,
+    3
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "plus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N1_N4_N1_zero",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N1...N4)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     0,
+     3
+    ],
+    "kind": "distance",
+    "value": 2.7634574835224277
+   },
+   "actuator": [
+    0,
+    3
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "zero",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N1_N4_N2_minus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N1...N4)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 1
+   },
+   "site": 1,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     0,
+     3
+    ],
+    "kind": "distance",
+    "value": 2.6654864606316524
+   },
+   "actuator": [
+    0,
+    3
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "minus",
+   "site_label": "N2",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N1_N4_N2_plus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N1...N4)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 1
+   },
+   "site": 1,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     0,
+     3
+    ],
+    "kind": "distance",
+    "value": 2.861428506413203
+   },
+   "actuator": [
+    0,
+    3
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "plus",
+   "site_label": "N2",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N1_N4_N2_zero",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N1...N4)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 1
+   },
+   "site": 1,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     0,
+     3
+    ],
+    "kind": "distance",
+    "value": 2.7634574835224277
+   },
+   "actuator": [
+    0,
+    3
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "zero",
+   "site_label": "N2",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N3C4_N1_minus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N3-C4)",
+   "role": "HEURISTIC",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     2,
+     3
+    ],
+    "kind": "angle",
+    "value": 113.5664728715147
+   },
+   "actuator": [
+    1,
+    2,
+    3
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "minus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N3C4_N1_plus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N3-C4)",
+   "role": "HEURISTIC",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     2,
+     3
+    ],
+    "kind": "angle",
+    "value": 119.10535958589445
+   },
+   "actuator": [
+    1,
+    2,
+    3
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "plus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N3C4_N1_zero",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N3-C4)",
+   "role": "HEURISTIC",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     2,
+     3
+    ],
+    "kind": "angle",
+    "value": 116.33591622870458
+   },
+   "actuator": [
+    1,
+    2,
+    3
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "zero",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N3C4_N3_minus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N3-C4)",
+   "role": "HEURISTIC",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 2
+   },
+   "site": 2,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     2,
+     3
+    ],
+    "kind": "angle",
+    "value": 113.5664728715147
+   },
+   "actuator": [
+    1,
+    2,
+    3
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "minus",
+   "site_label": "N3",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N3C4_N3_plus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N3-C4)",
+   "role": "HEURISTIC",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 2
+   },
+   "site": 2,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     2,
+     3
+    ],
+    "kind": "angle",
+    "value": 119.10535958589445
+   },
+   "actuator": [
+    1,
+    2,
+    3
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "plus",
+   "site_label": "N3",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N3C4_N3_zero",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N3-C4)",
+   "role": "HEURISTIC",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 2
+   },
+   "site": 2,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     2,
+     3
+    ],
+    "kind": "angle",
+    "value": 116.33591622870458
+   },
+   "actuator": [
+    1,
+    2,
+    3
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "zero",
+   "site_label": "N3",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "DA_pyrimidine_A_C2N1C6_m",
+   "arm": "descriptor",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N1-C6)",
+   "role": "ALT_N",
+   "sign": -1,
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 118.62570913341573
+   },
+   "dc_star": -2.64906668856795,
+   "unit": "deg",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_pyrimidine_A_C2N1C6_p",
+   "arm": "descriptor",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N1-C6)",
+   "role": "ALT_N",
+   "sign": 1,
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 113.32757575627981
+   },
+   "dc_star": -2.64906668856795,
+   "unit": "deg",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_pyrimidine_A_C2N3C4_m",
+   "arm": "descriptor",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N3-C4)",
+   "role": "HEURISTIC",
+   "sign": -1,
+   "clamp": {
+    "atoms": [
+     1,
+     2,
+     3
+    ],
+    "kind": "angle",
+    "value": 113.20713926557421
+   },
+   "dc_star": 2.769443357189865,
+   "unit": "deg",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_pyrimidine_A_C2N3C4_p",
+   "arm": "descriptor",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N3-C4)",
+   "role": "HEURISTIC",
+   "sign": 1,
+   "clamp": {
+    "atoms": [
+     1,
+     2,
+     3
+    ],
+    "kind": "angle",
+    "value": 118.74602597995396
+   },
+   "dc_star": 2.769443357189865,
+   "unit": "deg",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_pyrimidine_S_C2_C6_m",
+   "arm": "descriptor",
+   "parent": "pyrimidine",
+   "label": "Separation(C2...C6)",
+   "role": "LOW",
+   "sign": -1,
+   "clamp": {
+    "atoms": [
+     1,
+     5
+    ],
+    "kind": "distance",
+    "value": 2.3263433848779105
+   },
+   "dc_star": -0.055299633307299034,
+   "unit": "A",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_pyrimidine_S_C2_C6_p",
+   "arm": "descriptor",
+   "parent": "pyrimidine",
+   "label": "Separation(C2...C6)",
+   "role": "LOW",
+   "sign": 1,
+   "clamp": {
+    "atoms": [
+     1,
+     5
+    ],
+    "kind": "distance",
+    "value": 2.215744118263313
+   },
+   "dc_star": -0.055299633307299034,
+   "unit": "A",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_pyrimidine_S_N1_C4_m",
+   "arm": "descriptor",
+   "parent": "pyrimidine",
+   "label": "Separation(N1...C4)",
+   "role": "ISR_TOP",
+   "sign": -1,
+   "clamp": {
+    "atoms": [
+     0,
+     3
+    ],
+    "kind": "distance",
+    "value": 2.692486938115829
+   },
+   "dc_star": 0.043222923782815975,
+   "unit": "A",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_pyrimidine_S_N1_C4_p",
+   "arm": "descriptor",
+   "parent": "pyrimidine",
+   "label": "Separation(N1...C4)",
+   "role": "ISR_TOP",
+   "sign": 1,
+   "clamp": {
+    "atoms": [
+     0,
+     3
+    ],
+    "kind": "distance",
+    "value": 2.7789327856814614
+   },
+   "dc_star": 0.043222923782815975,
+   "unit": "A",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_triazine124_A_N2N1C6_m",
+   "arm": "descriptor",
+   "parent": "triazine124",
+   "label": "Angle(N2-N1-C6)",
+   "role": "ALT_N",
+   "sign": -1,
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 121.55109151563045
+   },
+   "dc_star": -3.270429263323843,
+   "unit": "deg",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_triazine124_A_N2N1C6_p",
+   "arm": "descriptor",
+   "parent": "triazine124",
+   "label": "Angle(N2-N1-C6)",
+   "role": "ALT_N",
+   "sign": 1,
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 115.01023298898275
+   },
+   "dc_star": -3.270429263323843,
+   "unit": "deg",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_triazine124_S_N1_N4_m",
+   "arm": "descriptor",
+   "parent": "triazine124",
+   "label": "Separation(N1...N4)",
+   "role": "LOW",
+   "sign": -1,
+   "clamp": {
+    "atoms": [
+     0,
+     3
+    ],
+    "kind": "distance",
+    "value": 2.677172266350331
+   },
+   "dc_star": 0.0979710228907754,
+   "unit": "A",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_triazine124_S_N1_N4_p",
+   "arm": "descriptor",
+   "parent": "triazine124",
+   "label": "Separation(N1...N4)",
+   "role": "LOW",
+   "sign": 1,
+   "clamp": {
+    "atoms": [
+     0,
+     3
+    ],
+    "kind": "distance",
+    "value": 2.8731143121318814
+   },
+   "dc_star": 0.0979710228907754,
+   "unit": "A",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_triazine124_S_N2_C5_m",
+   "arm": "descriptor",
+   "parent": "triazine124",
+   "label": "Separation(N2...C5)",
+   "role": "MID",
+   "sign": -1,
+   "clamp": {
+    "atoms": [
+     1,
+     4
+    ],
+    "kind": "distance",
+    "value": 2.7642358685276656
+   },
+   "dc_star": -0.06469451499249632,
+   "unit": "A",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "DA_triazine124_S_N2_C5_p",
+   "arm": "descriptor",
+   "parent": "triazine124",
+   "label": "Separation(N2...C5)",
+   "role": "MID",
+   "sign": 1,
+   "clamp": {
+    "atoms": [
+     1,
+     4
+    ],
+    "kind": "distance",
+    "value": 2.6348468385426727
+   },
+   "dc_star": -0.06469451499249632,
+   "unit": "A",
+   "projection": 0.23,
+   "upper_bound": 0.57
+  },
+  {
+   "uid": "FA_triazine124_S_N2_C5_N1_minus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N2...C5)",
+   "role": "MID",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     4
+    ],
+    "kind": "distance",
+    "value": 2.758267797500325
+   },
+   "actuator": [
+    1,
+    4
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "minus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N2_C5_N1_plus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N2...C5)",
+   "role": "MID",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     4
+    ],
+    "kind": "distance",
+    "value": 2.628878767515332
+   },
+   "actuator": [
+    1,
+    4
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "plus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N2_C5_N1_zero",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N2...C5)",
+   "role": "MID",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     4
+    ],
+    "kind": "distance",
+    "value": 2.6935732825078285
+   },
+   "actuator": [
+    1,
+    4
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "zero",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N2_C5_N2_minus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N2...C5)",
+   "role": "MID",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 1
+   },
+   "site": 1,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     4
+    ],
+    "kind": "distance",
+    "value": 2.758267797500325
+   },
+   "actuator": [
+    1,
+    4
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "minus",
+   "site_label": "N2",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N2_C5_N2_plus",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N2...C5)",
+   "role": "MID",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 1
+   },
+   "site": 1,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     4
+    ],
+    "kind": "distance",
+    "value": 2.628878767515332
+   },
+   "actuator": [
+    1,
+    4
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "plus",
+   "site_label": "N2",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_triazine124_S_N2_C5_N2_zero",
+   "arm": "functional",
+   "parent": "triazine124",
+   "label": "Separation(N2...C5)",
+   "role": "MID",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage27/run/sp/tz/opt.xyz",
+    "attach_site": 1
+   },
+   "site": 1,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     4
+    ],
+    "kind": "distance",
+    "value": 2.6935732825078285
+   },
+   "actuator": [
+    1,
+    4
+   ],
+   "actuator_kind": "distance",
+   "family": "124triazine",
+   "candidate": "parent_triazine124",
+   "ladder_point": "zero",
+   "site_label": "N2",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N1C6_N1_minus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 118.98515282687592
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "minus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N1C6_N1_plus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 113.68701944974
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "plus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N1C6_N1_zero",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 116.33608613830796
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "zero",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N1C6_N3_minus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 2
+   },
+   "site": 2,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 118.98515282687592
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "minus",
+   "site_label": "N3",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N1C6_N3_plus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 2
+   },
+   "site": 2,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 113.68701944974
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "plus",
+   "site_label": "N3",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_A_C2N1C6_N3_zero",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Angle(C2-N1-C6)",
+   "role": "ALT_N",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 2
+   },
+   "site": 2,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     0,
+     5
+    ],
+    "kind": "angle",
+    "value": 116.33608613830796
+   },
+   "actuator": [
+    1,
+    0,
+    5
+   ],
+   "actuator_kind": "angle",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "zero",
+   "site_label": "N3",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_S_C2_C6_N1_minus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Separation(C2...C6)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     5
+    ],
+    "kind": "distance",
+    "value": 2.3238032183187434
+   },
+   "actuator": [
+    1,
+    5
+   ],
+   "actuator_kind": "distance",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "minus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_S_C2_C6_N1_plus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Separation(C2...C6)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     5
+    ],
+    "kind": "distance",
+    "value": 2.213203951704145
+   },
+   "actuator": [
+    1,
+    5
+   ],
+   "actuator_kind": "distance",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "plus",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_S_C2_C6_N1_zero",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Separation(C2...C6)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 0
+   },
+   "site": 0,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     5
+    ],
+    "kind": "distance",
+    "value": 2.268503585011444
+   },
+   "actuator": [
+    1,
+    5
+   ],
+   "actuator_kind": "distance",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "zero",
+   "site_label": "N1",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_S_C2_C6_N3_minus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Separation(C2...C6)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 2
+   },
+   "site": 2,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     5
+    ],
+    "kind": "distance",
+    "value": 2.3238032183187434
+   },
+   "actuator": [
+    1,
+    5
+   ],
+   "actuator_kind": "distance",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "minus",
+   "site_label": "N3",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_S_C2_C6_N3_plus",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Separation(C2...C6)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 2
+   },
+   "site": 2,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     5
+    ],
+    "kind": "distance",
+    "value": 2.213203951704145
+   },
+   "actuator": [
+    1,
+    5
+   ],
+   "actuator_kind": "distance",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "plus",
+   "site_label": "N3",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  },
+  {
+   "uid": "FA_pyrimidine_S_C2_C6_N3_zero",
+   "arm": "functional",
+   "parent": "pyrimidine",
+   "label": "Separation(C2...C6)",
+   "role": "LOW",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "xyz": "stage31/run/pilot/units/REF_neutral/opt.xyz",
+    "attach_site": 2
+   },
+   "site": 2,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "clamp": {
+    "atoms": [
+     1,
+     5
+    ],
+    "kind": "distance",
+    "value": 2.268503585011444
+   },
+   "actuator": [
+    1,
+    5
+   ],
+   "actuator_kind": "distance",
+   "family": "pyrimidine",
+   "candidate": "parent_pyrimidine",
+   "ladder_point": "zero",
+   "site_label": "N3",
+   "projection": 0.1,
+   "upper_bound": 0.26
+  }
+ ],
+ "cost": {
+  "n_units": 50,
+  "central_core_h": 6.819999999999996,
+  "upper_bound_core_h": 17.340000000000007,
+  "by_arm": {
+   "functional": {
+    "n": 36,
+    "central": 3.600000000000002,
+    "upper_bound": 9.359999999999994
+   },
+   "descriptor": {
+    "n": 14,
+    "central": 3.22,
+    "upper_bound": 7.980000000000001
+   }
+  },
+  "basis": "measured analogues: Stage-25 triazine actuator demo 0.227 alloc core-h (14 SCF incl. 11 optimisation steps + property point); Stage-31 pyrimidine REF clamp-ladder cations 0.091-0.103. Upper bound = 2.5 x central per unit (about 25-30 optimisation steps against 9-14 measured for these analogues)."
+ }
+}

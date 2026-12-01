@@ -1,0 +1,3 @@
+label,variant,target,DFT_field,harmonic_energy,DFT_energy,field_tolerance,energy_tolerance,field_pass,energy_pass,predicted_field,source
+tv_probe_frozen_-5,probe_frozen,-5.0,-4.7840508168968015,1.1255891110198368,1.161052448303575,1.0,0.22511782220396737,True,True,-5.0,archive/ksi/tv_final_summary.csv; tv_targets_summary.csv
+tv_probe_frozen_+5,probe_frozen,5.0,5.068729930907846,1.1238754541253635,1.1139005595794174,1.0,0.22477509082507272,True,True,5.0,archive/ksi/tv_final_summary.csv; tv_targets_summary.csv

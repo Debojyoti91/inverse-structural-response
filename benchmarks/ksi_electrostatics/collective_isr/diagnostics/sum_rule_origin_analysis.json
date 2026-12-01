@@ -1,0 +1,136 @@
+{
+  "status": "FAIL",
+  "scope": "Formal rigid-body precision of recovered analytical full Hessian; diagnostic, not a replacement for finite-difference validation. The coordinate origin changes rotation residuals when translational invariance is already violated.",
+  "precision_limits": {
+    "translation_Eh_bohr2": 1e-06,
+    "rotation_Eh_bohr": 1e-05
+  },
+  "origin_centroid_bohr": [
+    16.915998558537343,
+    -38.50042918413826,
+    -69.55540912372173
+  ],
+  "rows": [
+    {
+      "origin": "original",
+      "generator": "translation",
+      "axis": "x",
+      "residual_max_abs": 0.0002189354018232864,
+      "residual_norm": 0.00045102768504382755,
+      "generator_norm": 7.874007874011811,
+      "normalized_residual_norm": 5.728057328116802e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "original",
+      "generator": "translation",
+      "axis": "y",
+      "residual_max_abs": 0.00022057703383899182,
+      "residual_norm": 0.0004697702317557185,
+      "generator_norm": 7.874007874011811,
+      "normalized_residual_norm": 5.966087909388517e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "original",
+      "generator": "translation",
+      "axis": "z",
+      "residual_max_abs": 0.0001643862106057853,
+      "residual_norm": 0.0004325096080554027,
+      "generator_norm": 7.874007874011811,
+      "normalized_residual_norm": 5.492877515183876e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "original",
+      "generator": "rotation",
+      "axis": "x",
+      "residual_max_abs": 0.014558852968385412,
+      "residual_norm": 0.03677108464603646,
+      "generator_norm": 628.8565800944639,
+      "normalized_residual_norm": 5.847292659403021e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "original",
+      "generator": "rotation",
+      "axis": "y",
+      "residual_max_abs": 0.013724858631616498,
+      "residual_norm": 0.03086105607410203,
+      "generator_norm": 566.8259699072289,
+      "normalized_residual_norm": 5.4445381320748216e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "original",
+      "generator": "rotation",
+      "axis": "z",
+      "residual_max_abs": 0.008792985237791828,
+      "residual_norm": 0.01992857697522575,
+      "generator_norm": 336.99776517895623,
+      "normalized_residual_norm": 5.913563540886706e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "centroid",
+      "generator": "translation",
+      "axis": "x",
+      "residual_max_abs": 0.0002189354018232864,
+      "residual_norm": 0.00045102768504382755,
+      "generator_norm": 7.874007874011811,
+      "normalized_residual_norm": 5.728057328116802e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "centroid",
+      "generator": "translation",
+      "axis": "y",
+      "residual_max_abs": 0.00022057703383899182,
+      "residual_norm": 0.0004697702317557185,
+      "generator_norm": 7.874007874011811,
+      "normalized_residual_norm": 5.966087909388517e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "centroid",
+      "generator": "translation",
+      "axis": "z",
+      "residual_max_abs": 0.0001643862106057853,
+      "residual_norm": 0.0004325096080554027,
+      "generator_norm": 7.874007874011811,
+      "normalized_residual_norm": 5.492877515183876e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "centroid",
+      "generator": "rotation",
+      "axis": "x",
+      "residual_max_abs": 0.00214533367146285,
+      "residual_norm": 0.0029792413940994493,
+      "generator_norm": 60.0486736970382,
+      "normalized_residual_norm": 4.96137751373249e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "centroid",
+      "generator": "rotation",
+      "axis": "y",
+      "residual_max_abs": 0.002469491665114393,
+      "residual_norm": 0.0037196110326643468,
+      "generator_norm": 59.97592462000498,
+      "normalized_residual_norm": 6.201840248784876e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    },
+    {
+      "origin": "centroid",
+      "generator": "rotation",
+      "axis": "z",
+      "residual_max_abs": 0.0009494378053648041,
+      "residual_norm": 0.0024381832979230135,
+      "generator_norm": 62.64648713777485,
+      "normalized_residual_norm": 3.891971296907448e-05,
+      "unit_note": "raw translation:Eh/bohr2; raw rotation:Eh/bohr; normalized generator:Eh/bohr2"
+    }
+  ],
+  "grid_attribution": "Missing XC grid response is known; these residuals alone do not uniquely decompose grid, DF, and response errors."
+}

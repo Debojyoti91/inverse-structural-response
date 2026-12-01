@@ -1,0 +1,102 @@
+{
+ "uid": "T2_L19_N2_s1",
+ "threads": 4,
+ "neutral_seed": "stage30/p2/run/units/T1_L19_s1",
+ "start_heavy_graph": [
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   5
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   4,
+   11
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ]
+ ],
+ "status": "DONE",
+ "charge": 1,
+ "E_Lgeo_Eh": -617.248708534857,
+ "opt_steps": 9,
+ "theta_N1N2C3_deg": 124.50363179101777,
+ "L_geo_stability": {
+  "level": "L_geo",
+  "converged": true,
+  "internal_stable": true,
+  "external_stable": true,
+  "wall_s": 76.4830231666565
+ },
+ "L_E": {
+  "E_Eh": -617.790452313693,
+  "converged": true,
+  "nbf": 257,
+  "incore": true,
+  "homo_lumo_gap_eV": 4.847738351435714,
+  "wall_s": 22.73033618927002
+ },
+ "graph_preserved": true,
+ "ring_planarity_A": 3.24948055227863e-05,
+ "ring_angles_deg": {
+  "C6N1N2": 115.97876899382861,
+  "N1N2C3": 124.50363179101777,
+  "N2C3N4": 120.95121863364216,
+  "C3N4C5": 117.25896607171424,
+  "N4C5C6": 120.50304379573018,
+  "C5C6N1": 120.80437035391914
+ },
+ "timing_s": {
+  "opt": 94.34020495414734,
+  "stab": 76.4830231666565,
+  "sp_b3lyp": 22.73033618927002
+ },
+ "mapping": {
+  "proton_on_site": true,
+  "d_site_A": 1.028199350203896,
+  "d_nearest_other_heavy_A": 1.9783785577001887
+ },
+ "wall_s": 194.11088800430298,
+ "cpu_s": 716.411661,
+ "alloc_core_h": 0.21567876444922554
+}

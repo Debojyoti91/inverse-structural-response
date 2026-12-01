@@ -1,0 +1,14 @@
+No.,Family, (kJ ),,Acond1 (kJ ),Screening class,Flag, (kJ )
+1,"1,2,4-triazine",22.91,1.226,16.65,Target attained,Geometry-dominance candidate (not validated),6.66
+2,"1,2,4-triazine",13.42,0.533,7.24,Target attained,Geometry-dominance candidate (not validated),6.66
+3,"1,2,4-triazine",23.37,0.721,9.79,Target attained,E2 candidate; unvalidated,6.66
+4,"1,2,4-triazine",13.81,0.474,6.44,Target attained,E2 candidate; unvalidated,6.66
+5,"1,2,4-triazine",1.58,0.126,1.71,Partial,—,6.66
+6,"1,2,4-triazine",15.46,0.287,3.89,Target attained,E2 candidate; unvalidated,6.66
+7,pyrimidine,+2.47,0.562,3.54,OPPOSITE,—,3.22
+8,pyrimidine,3.15,0.768,4.84,PARTIAL (misses  3.218 by 0.07),—,3.22
+9,pyrimidine,+5.45,0.448,+2.82,OPPOSITE,—,3.22
+10,pyrimidine,+0.40,0.380,2.39,NONE,—,3.22
+11,pyrimidine,+7.19,0.226,+1.43,OPPOSITE,—,3.22
+12,pyrimidine,+43.56,0.145,0.91,OPPOSITE,—,3.22
+13,pyrimidine,+2.33,0.428,2.69,OPPOSITE (matched reference; not counted),—,3.22

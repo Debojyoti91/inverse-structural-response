@@ -1,0 +1,15 @@
+{
+ "written": "2026-10-21T23:32:59",
+ "note": "Amendment 3 freeze before Option-3 QM; A1 and A2 freezes unchanged and binding. ledger.jsonl is append-only (13 lines at freeze).",
+ "files": {
+  "stage30/p4/P4_AMENDMENT_3.md": "7edc00e49f9ed1d7a4d613eb938582102aca2b5434f176088b41395154816ad2",
+  "stage30/p4/code/p4_option3.py": "b0401fe514d6cc95d91bb8f5621fc42e34d7d2623b1fe71014eb7acd55ff9e98",
+  "stage30/p4/code/p4_option3_tests.py": "79d0175205343d96d8bc07da99758fb16c9d7751b878eef842b82e5a14057468",
+  "stage30/p4/run/NOQM_TESTS_OPTION3.json": "153e1f0e69aa579e6e765b57ee21c2e9e97f861f7cc08681305d253d4f25eddb",
+  "stage30/p4/run/OPTION3_PROJECTION.json": "66820783b0f3fbcf47273579b0c6ea72d78408918a464fdda60d0f81de5a1e10",
+  "stage30/p4/run/P4_RESULTS.json": "905c1d59de1a0c20ee1685d23343805bd25c5e31286348cfa8cc0e2a58e17dc4",
+  "stage30/p4/P4_OPTION2_REPORT.md": "6dfb877989deeb3936c9e54129af353b85f09c34de69a5287214554184d1ac78",
+  "stage30/p4/run/ledger.jsonl": "f03566fa8ab2f70a296690565abd1b36203f9f422079900bfc6b495314d2b702",
+  "stage30/p4/code/p4.py": "3da0a3c6386db94d46d5cc1f0a5b16dae91b4b3fe185f31fefe57050bccb9cfd"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "uid": "T1_Q06_s2",
+ "kind": "opt_lgeo",
+ "charge": 0,
+ "start": {
+  "xyz": "stage31/library/group2/build/Q06/neutral_start2.xyz"
+ },
+ "candidate": "Q06",
+ "family": "pyrimidine",
+ "actuator": [
+  0,
+  3
+ ],
+ "actuator_kind": "distance",
+ "stability": false,
+ "sp": []
+}

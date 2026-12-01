@@ -1,0 +1,62 @@
+{
+ "status": "ADDITIVE HYPOTHESIS (component sum), recorded before any P4 QM; NOT an ISR-certified prediction",
+ "components": {
+  "L02": {
+   "dtheta_par": 1.2343819641763645,
+   "N_par": -12.110011851521978,
+   "source": "stage30/p2/run/P2_RESULTS.json",
+   "A_pred": -6.546421308812931,
+   "rest_est": -5.563590542709047
+  },
+  "P5": {
+   "dtheta_par": 0.6215134674391294,
+   "N_par": -1.5722,
+   "source": "Stage 28 (P5, P5H1, P5H2; N_par as frozen in p2_replay DEV)",
+   "A_pred": -3.2961345232166788,
+   "rest_est": 1.7239345232166787
+  },
+  "M": {
+   "dtheta_par": -0.35835591411479584,
+   "N_par": 1.3974,
+   "source": "Stage 28 (M, MH1, MH2)",
+   "A_pred": 1.9005047549164082,
+   "rest_est": -0.5031047549164083
+  }
+ },
+ "prediction": {
+  "L21_additive": {
+   "dtheta_par": 1.8558954316154939,
+   "theta": 120.27085076614722,
+   "rho_par": 0.7245544214034714,
+   "N_par": -13.682211851521979,
+   "A_pred": -9.84255583202961,
+   "rest": -3.8396560194923683,
+   "gamma_pred": 0.7193687642641454
+  },
+  "L23_additive": {
+   "dtheta_par": 0.8760260500615686,
+   "theta": 119.2909813845933,
+   "rho_par": 0.34200663303762685,
+   "N_par": -10.712611851521979,
+   "A_pred": -4.645916553896523,
+   "rest": -6.066695297625456,
+   "gamma_pred": 0.43368663200809066
+  },
+  "matched_L21_minus_L23": {
+   "dtheta": 0.9798693815539252,
+   "N": -2.9696,
+   "equals_P5_minus_M": {
+    "dtheta": 0.9798693815539252,
+    "N": -2.9696
+   }
+  },
+  "sensitivity": {
+   "dtheta_needed_for_rho_0.5": 1.280715,
+   "max_geometric_nonadditivity_deficit_keeping_rho_0.5": 0.5751804316154938,
+   "rest_window_for_flag_at_additive_geometry": [
+    -9.84255583202961,
+    3.1825558320296103
+   ]
+  }
+ }
+}

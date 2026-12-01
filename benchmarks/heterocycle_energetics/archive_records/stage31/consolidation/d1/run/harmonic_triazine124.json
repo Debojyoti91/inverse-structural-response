@@ -1,0 +1,164 @@
+{
+ "name": "triazine124",
+ "property": "fminus",
+ "delta": 0.01,
+ "kappa": 0.10377375653772417,
+ "dE_isr1_kcal": 0.30234498631254886,
+ "app_band": {
+  "fminus": 0.0008,
+  "ip": 0.008
+ },
+ "frozen_screen_top": {
+  "label": "Angle(N1-N2-C3)",
+  "kind": "Angle",
+  "atoms": [
+   0,
+   1,
+   2
+  ],
+  "retention": 0.7955813062255238,
+  "dc_isr1": 0.03556676859663992
+ },
+ "frozen_screen_top_setting": 0.04470538500380223,
+ "value0": {
+  "gap": 4.440231549023549,
+  "ip": 9.409408511476864,
+  "fminus": 0.19322407
+ },
+ "coords": [
+  {
+   "label": "Angle(N1-N2-C3)",
+   "role": "ISR_TOP=HEURISTIC",
+   "new_qm": false,
+   "kind": "Angle",
+   "atoms0": [
+    0,
+    1,
+    2
+   ],
+   "retention": 0.7955813062255238,
+   "dc_star": 2.561429882225309,
+   "dc_star_internal": 0.04470538500380222,
+   "unit": "deg",
+   "harmonic_strain_kcal": 0.38003027967935044,
+   "strain_check_dE1_over_r_kcal": 0.38003027967935055,
+   "constraint_force_Eh_per_internal_unit": 0.02709368345493166,
+   "property_change_check": 0.01,
+   "pred_d_ip_eV": -0.05289649898503433,
+   "pred_cart_rms_A": 0.011548383434274855,
+   "pred_cart_max_atom_A": 0.02514665537675976,
+   "pred_cart_rms_A_unaligned_diag": 0.011612611129678119,
+   "pred_d_target_angle_deg": 2.5614298822253088,
+   "pred_d_other_angle_deg": -1.6398429965273447,
+   "Lambda_deg": 4.201272878752653,
+   "identity_check": {
+    "dc_star_compliance_internal": 0.04470621651381149,
+    "rel_diff_dc": 1.8599772917735852e-05,
+    "strain_compliance_kcal": 0.38004461211767976,
+    "rel_diff_strain": 3.771393779836709e-05,
+    "retention_compliance": 0.7955974311662573,
+    "abs_diff_retention": 1.612494073344184e-05
+   }
+  },
+  {
+   "label": "Angle(N2-N1-C6)",
+   "role": "ALT_N",
+   "new_qm": true,
+   "kind": "Angle",
+   "atoms0": [
+    1,
+    0,
+    5
+   ],
+   "retention": 0.5185596434176122,
+   "dc_star": -3.270429263323843,
+   "dc_star_internal": -0.05707975859857369,
+   "unit": "deg",
+   "harmonic_strain_kcal": 0.5830476593201857,
+   "strain_check_dE1_over_r_kcal": 0.5830476593201855,
+   "constraint_force_Eh_per_internal_unit": -0.03255604342112108,
+   "property_change_check": 0.010000000000000002,
+   "pred_d_ip_eV": 0.09615213905152224,
+   "pred_cart_rms_A": 0.01568247782223638,
+   "pred_cart_max_atom_A": 0.030224545287608144,
+   "pred_cart_rms_A_unaligned_diag": 0.0157503407370357,
+   "pred_d_target_angle_deg": 1.9704518910310045,
+   "pred_d_other_angle_deg": -3.2704292633238428,
+   "Lambda_deg": 5.240881154354847,
+   "identity_check": {
+    "dc_star_compliance_internal": -0.0570787855969224,
+    "rel_diff_dc": 1.7046351897428364e-05,
+    "strain_compliance_kcal": 0.5830283785410758,
+    "rel_diff_strain": 3.306895894638074e-05,
+    "retention_compliance": 0.5186068607603815,
+    "abs_diff_retention": 4.721734276935674e-05
+   }
+  },
+  {
+   "label": "Separation(N2...C5)",
+   "role": "MID",
+   "new_qm": true,
+   "kind": "Separation",
+   "atoms0": [
+    1,
+    4
+   ],
+   "retention": 0.392880995400759,
+   "dc_star": -0.06469451499249632,
+   "dc_star_internal": -0.12225491509738635,
+   "unit": "A",
+   "harmonic_strain_kcal": 0.7695586955132337,
+   "strain_check_dE1_over_r_kcal": 0.7695586955132337,
+   "constraint_force_Eh_per_internal_unit": -0.020062502875276635,
+   "property_change_check": 0.010000000000000002,
+   "pred_d_ip_eV": -0.0623283563181864,
+   "pred_cart_rms_A": 0.02016667250557862,
+   "pred_cart_max_atom_A": 0.035716452458446235,
+   "pred_cart_rms_A_unaligned_diag": 0.020220171303167944,
+   "pred_d_target_angle_deg": 2.5552835885574128,
+   "pred_d_other_angle_deg": -1.3800268513729967,
+   "Lambda_deg": 3.9353104399304097,
+   "identity_check": {
+    "dc_star_compliance_internal": -0.12226090010876153,
+    "rel_diff_dc": 4.895518000573661e-05,
+    "strain_compliance_kcal": 0.7696358780691709,
+    "rel_diff_strain": 0.00010029456672653679,
+    "retention_compliance": 0.39286437358917914,
+    "abs_diff_retention": 1.662181157985332e-05
+   }
+  },
+  {
+   "label": "Separation(N1...N4)",
+   "role": "LOW",
+   "new_qm": true,
+   "kind": "Separation",
+   "atoms0": [
+    0,
+    3
+   ],
+   "retention": 0.19507518783528494,
+   "dc_star": 0.0979710228907754,
+   "dc_star_internal": 0.18513840140705998,
+   "unit": "A",
+   "harmonic_strain_kcal": 1.5498895050037784,
+   "strain_check_dE1_over_r_kcal": 1.5498895050037784,
+   "constraint_force_Eh_per_internal_unit": 0.026681725914210648,
+   "property_change_check": 0.010000000000000004,
+   "pred_d_ip_eV": 0.19328310691466202,
+   "pred_cart_rms_A": 0.027669927134214,
+   "pred_cart_max_atom_A": 0.052541275067160303,
+   "pred_cart_rms_A_unaligned_diag": 0.027715053989739214,
+   "pred_d_target_angle_deg": 1.9744972220545425,
+   "pred_d_other_angle_deg": -3.752686448141481,
+   "Lambda_deg": 5.727183670196023,
+   "identity_check": {
+    "dc_star_compliance_internal": 0.18513942203570327,
+    "rel_diff_dc": 5.512787382508057e-06,
+    "strain_compliance_kcal": 1.5499069514100356,
+    "rel_diff_strain": 1.1256548419033309e-05,
+    "retention_compliance": 0.19508430287013476,
+    "abs_diff_retention": 9.115034849821457e-06
+   }
+  }
+ ]
+}

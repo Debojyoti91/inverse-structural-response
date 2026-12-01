@@ -1,0 +1,56 @@
+{
+ "uid": "T2N_Q06",
+ "kind": "opt_full",
+ "backend": "frozen-stage30",
+ "maxmem_mb": 20000,
+ "threads": 4,
+ "charge": 0,
+ "site": null,
+ "candidate": "Q06",
+ "family": "pyrimidine",
+ "start_time": "2026-10-22T15:42:34",
+ "power_start": {
+  "ok": true,
+  "ac": true,
+  "pct": 100
+ },
+ "status": "DONE",
+ "E_Lgeo_Eh": -378.60565854333606,
+ "opt_steps": 2,
+ "actuator": 2.7351447804590237,
+ "clamp": null,
+ "graph_preserved": true,
+ "ring_planarity_A": 9.615596387327573e-06,
+ "conformer": "6@3:syn-2",
+ "timing_s": {
+  "opt": 24.378607988357544,
+  "stab": 67.9046277999878,
+  "sp_b3lyp": 18.628530979156494
+ },
+ "L_geo_stability": {
+  "level": "L_geo",
+  "converged": true,
+  "internal_stable": true,
+  "external_stable": true,
+  "wall_s": 67.9046277999878
+ },
+ "L_E": {
+  "E_Eh": -378.93209772302737,
+  "converged": true,
+  "nbf": 238,
+  "incore": true,
+  "homo_lumo_gap_eV": 6.0819331181973295,
+  "wall_s": 18.628530979156494
+ },
+ "wall_s": 111.53867387771606,
+ "cpu_s": 405.239747,
+ "alloc_core_h": 0.12393185986412895,
+ "cpu_core_h": 0.1125665963888889,
+ "cpu_over_wall": 3.6331770220280655,
+ "end_time": "2026-10-22T15:44:26",
+ "power_end": {
+  "ok": true,
+  "ac": true,
+  "pct": 100
+ }
+}

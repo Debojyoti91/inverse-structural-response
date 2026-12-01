@@ -1,0 +1,17 @@
+{
+ "written": "2026-10-21T15:21:23",
+ "note": "Frozen before any P2 QM (amendment, P2 + replay code, inputs).",
+ "files": {
+  "stage30/BENCHMARK_AND_BASELINES.md": "42ad5ad24e2e4b243213084ee59b00773ecdae52f196f2e9bd2c7f72eeaf4f47",
+  "stage30/CANDIDATE_LIBRARY_L1.csv": "0c351fc12d70287ec2ad3f0f913275b76dcb451c5964ee227d82ce959402ff11",
+  "stage30/COST_PROJECTION.json": "51e5a0c53e6ecdaa76a833cd06b3a3991c3bf782c7d4a376503271ac0c77bc9e",
+  "stage30/PILOT_PLAN_AND_COST.md": "17e4d8d0522c43f8261e6fb5642de63172c0964f0e5e5401e4ba631f6891b4a5",
+  "stage30/g0/code/g0.py": "6ab1ff321925b26ab7f282f3321183a2b5f0ca43561a4d563c47e5d0900147e9",
+  "stage30/p0/CLASSIFICATION.json": "5c119a1e595ba525de6c6e681812ccc9cf411df0eee25400ac07954d09ecb7f2",
+  "stage30/p2/P2_AMENDMENT_1.md": "548f380baf27c20a98257a75f6cf36e115b60ecd5619ff42882ee8c5a16f20f6",
+  "stage30/p2/code/p2.py": "6c4afa47b1215c5415fda81c1e012d1c6d89725eba5f888e642c07e8514bbc73",
+  "stage30/p2/code/p2_replay.py": "e9771fd32b0050c37cae328e5d78d9a0b4ccf6842d465fbe3df68f4df6969076",
+  "stage30/p2/code/p2_tests.py": "dedcedd06bfc22673c64f14774d2b9365e6bab1102da8fdda491b856548cc006",
+  "stage30/p2/run/NOQM_TESTS.json": "929904fba6342ddfc2eb662e71350b983756468e443ed0723605f4c4b6a12843"
+ }
+}

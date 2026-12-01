@@ -1,0 +1,38 @@
+{
+ "written": "2026-10-23",
+ "status": "pre-run estimate (zero QM)",
+ "n_units": 50,
+ "by_arm": {
+  "functional": {
+   "n": 36,
+   "central": 3.600000000000002,
+   "upper_bound": 9.359999999999994
+  },
+  "descriptor": {
+   "n": 14,
+   "central": 3.22,
+   "upper_bound": 7.980000000000001
+  }
+ },
+ "central_alloc_core_h": 6.82,
+ "conservative_upper_bound_alloc_core_h": 17.34,
+ "basis": "measured analogues: Stage-25 triazine actuator demo 0.227 alloc core-h (14 SCF incl. 11 optimisation steps + property point); Stage-31 pyrimidine REF clamp-ladder cations 0.091-0.103. Upper bound = 2.5 x central per unit (about 25-30 optimisation steps against 9-14 measured for these analogues).",
+ "why_above_the_earlier_5_core_h": "The earlier ~5 core-h figure (NATURE_EVIDENCE_ASSESSMENT D1) assumed the descriptor check at L_geo. The frozen protocol measures target attainment at the ISR level (aug-cc-pVDZ constrained optimisation + Multiwfn), matching the level at which the ISR target is defined; this adds ~3.2 core-h central.",
+ "wall_time_estimate_h": {
+  "central": 0.9,
+  "upper_bound": 2.2,
+  "lanes_x_threads": "2 x 4"
+ },
+ "memory": "aug-cc-pVDZ single points at 165-175 basis functions run in core at ISR31_MAXMEM_MB=48000 (about 1 GB of integrals per job)",
+ "recommended_authorisation": {
+  "ceiling": 18.0,
+  "stop": 17.5,
+  "rationale": "stop >= conservative upper bound (17.34) so the frozen guard never refuses a unit unless measured costs exceed their upper bounds; expected spend about 6.8"
+ },
+ "reduced_option_not_recommended": {
+  "description": "descriptor arm at + only (7 DA units) with the full functional arm",
+  "central": 5.21,
+  "upper_bound": 13.35,
+  "loss": "no -0.010 e attainment / strain symmetry check for E1 (H_MAP verdict thresholds would need rescaling, which the frozen rules do not allow)"
+ }
+}

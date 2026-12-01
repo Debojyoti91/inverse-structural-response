@@ -1,0 +1,1028 @@
+{
+  "symbols": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "O",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "O",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "O",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "C",
+    "C",
+    "O",
+    "O",
+    "H",
+    "H",
+    "H",
+    "H",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "O",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+  ],
+  "mapping": [
+    {
+      "local_index": 0,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1107,
+        "name": "CG",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 16,
+        "xyz": [
+          6.328,
+          -16.369,
+          -37.232
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 0,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 1,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1108,
+        "name": "CD1",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 16,
+        "xyz": [
+          7.463,
+          -16.726,
+          -37.947
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 1,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 2,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1110,
+        "name": "CE1",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 16,
+        "xyz": [
+          8.015,
+          -17.991,
+          -37.834
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 2,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 3,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1112,
+        "name": "CZ",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 16,
+        "xyz": [
+          7.438,
+          -18.902,
+          -36.976
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 3,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 4,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1111,
+        "name": "CE2",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 16,
+        "xyz": [
+          6.322,
+          -18.561,
+          -36.253
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 4,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 5,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1109,
+        "name": "CD2",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 16,
+        "xyz": [
+          5.776,
+          -17.312,
+          -36.376
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 5,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 6,
+      "element": "O",
+      "pdb_atom": {
+        "serial": 1113,
+        "name": "OH",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 16,
+        "xyz": [
+          7.965,
+          -20.169,
+          -36.845
+        ],
+        "occ": 1.0,
+        "element": "O"
+      },
+      "parent_heavy_index": null,
+      "global_index": 6,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 7,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 0,
+      "global_index": 7,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 8,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 1,
+      "global_index": 8,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 9,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 2,
+      "global_index": 9,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 10,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 4,
+      "global_index": 10,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 11,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 5,
+      "global_index": 11,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 12,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 6,
+      "global_index": 12,
+      "fragment": "Tyr16"
+    },
+    {
+      "local_index": 0,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1232,
+        "name": "CG",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 32,
+        "xyz": [
+          14.501,
+          -16.342,
+          -38.651
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 13,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 1,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1233,
+        "name": "CD1",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 32,
+        "xyz": [
+          13.41,
+          -16.924,
+          -39.281
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 14,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 2,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1235,
+        "name": "CE1",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 32,
+        "xyz": [
+          12.549,
+          -17.762,
+          -38.591
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 15,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 3,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1237,
+        "name": "CZ",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 32,
+        "xyz": [
+          12.783,
+          -18.018,
+          -37.246
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 16,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 4,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1236,
+        "name": "CE2",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 32,
+        "xyz": [
+          13.863,
+          -17.451,
+          -36.603
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 17,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 5,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1234,
+        "name": "CD2",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 32,
+        "xyz": [
+          14.71,
+          -16.614,
+          -37.303
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 18,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 6,
+      "element": "O",
+      "pdb_atom": {
+        "serial": 1238,
+        "name": "OH",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 32,
+        "xyz": [
+          11.944,
+          -18.85,
+          -36.537
+        ],
+        "occ": 1.0,
+        "element": "O"
+      },
+      "parent_heavy_index": null,
+      "global_index": 19,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 7,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 0,
+      "global_index": 20,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 8,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 1,
+      "global_index": 21,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 9,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 2,
+      "global_index": 22,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 10,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 4,
+      "global_index": 23,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 11,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 5,
+      "global_index": 24,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 12,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 6,
+      "global_index": 25,
+      "fragment": "Tyr32"
+    },
+    {
+      "local_index": 0,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1426,
+        "name": "CG",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 57,
+        "xyz": [
+          10.769,
+          -22.717,
+          -41.167
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 26,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 1,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1427,
+        "name": "CD1",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 57,
+        "xyz": [
+          9.644,
+          -22.742,
+          -40.355
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 27,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 2,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1429,
+        "name": "CE1",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 57,
+        "xyz": [
+          9.582,
+          -22.005,
+          -39.19
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 28,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 3,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1431,
+        "name": "CZ",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 57,
+        "xyz": [
+          10.657,
+          -21.237,
+          -38.807
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 29,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 4,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1430,
+        "name": "CE2",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 57,
+        "xyz": [
+          11.793,
+          -21.194,
+          -39.589
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 30,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 5,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1428,
+        "name": "CD2",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 57,
+        "xyz": [
+          11.842,
+          -21.932,
+          -40.772
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 31,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 6,
+      "element": "O",
+      "pdb_atom": {
+        "serial": 1432,
+        "name": "OH",
+        "alt": "",
+        "res": "TYR",
+        "chain": "B",
+        "seq": 57,
+        "xyz": [
+          10.588,
+          -20.505,
+          -37.637
+        ],
+        "occ": 1.0,
+        "element": "O"
+      },
+      "parent_heavy_index": null,
+      "global_index": 32,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 7,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 0,
+      "global_index": 33,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 8,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 1,
+      "global_index": 34,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 9,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 2,
+      "global_index": 35,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 10,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 4,
+      "global_index": 36,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 11,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 5,
+      "global_index": 37,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 12,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 6,
+      "global_index": 38,
+      "fragment": "Tyr57"
+    },
+    {
+      "local_index": 0,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1766,
+        "name": "CB",
+        "alt": "",
+        "res": "ASP",
+        "chain": "B",
+        "seq": 103,
+        "xyz": [
+          6.764,
+          -19.128,
+          -30.827
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 39,
+      "fragment": "Asp103"
+    },
+    {
+      "local_index": 1,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1767,
+        "name": "CG",
+        "alt": "",
+        "res": "ASP",
+        "chain": "B",
+        "seq": 103,
+        "xyz": [
+          6.906,
+          -20.28,
+          -31.764
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 40,
+      "fragment": "Asp103"
+    },
+    {
+      "local_index": 2,
+      "element": "O",
+      "pdb_atom": {
+        "serial": 1768,
+        "name": "OD1",
+        "alt": "",
+        "res": "ASP",
+        "chain": "B",
+        "seq": 103,
+        "xyz": [
+          7.011,
+          -21.445,
+          -31.339
+        ],
+        "occ": 1.0,
+        "element": "O"
+      },
+      "parent_heavy_index": null,
+      "global_index": 41,
+      "fragment": "Asp103"
+    },
+    {
+      "local_index": 3,
+      "element": "O",
+      "pdb_atom": {
+        "serial": 1769,
+        "name": "OD2",
+        "alt": "",
+        "res": "ASP",
+        "chain": "B",
+        "seq": 103,
+        "xyz": [
+          6.907,
+          -20.01,
+          -32.992
+        ],
+        "occ": 1.0,
+        "element": "O"
+      },
+      "parent_heavy_index": null,
+      "global_index": 42,
+      "fragment": "Asp103"
+    },
+    {
+      "local_index": 4,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 0,
+      "global_index": 43,
+      "fragment": "Asp103"
+    },
+    {
+      "local_index": 5,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 0,
+      "global_index": 44,
+      "fragment": "Asp103"
+    },
+    {
+      "local_index": 6,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 0,
+      "global_index": 45,
+      "fragment": "Asp103"
+    },
+    {
+      "local_index": 7,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 3,
+      "global_index": 46,
+      "fragment": "Asp103"
+    },
+    {
+      "local_index": 0,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1988,
+        "name": "C1",
+        "alt": "",
+        "res": "6VW",
+        "chain": "B",
+        "seq": 201,
+        "xyz": [
+          6.834,
+          -22.838,
+          -35.38
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 47,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 1,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1985,
+        "name": "C2",
+        "alt": "",
+        "res": "6VW",
+        "chain": "B",
+        "seq": 201,
+        "xyz": [
+          6.63,
+          -23.938,
+          -34.413
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 48,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 2,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1990,
+        "name": "C3",
+        "alt": "",
+        "res": "6VW",
+        "chain": "B",
+        "seq": 201,
+        "xyz": [
+          6.472,
+          -25.209,
+          -34.773
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 49,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 3,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1986,
+        "name": "C4",
+        "alt": "",
+        "res": "6VW",
+        "chain": "B",
+        "seq": 201,
+        "xyz": [
+          6.385,
+          -25.623,
+          -36.236
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 50,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 4,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1987,
+        "name": "C5",
+        "alt": "",
+        "res": "6VW",
+        "chain": "B",
+        "seq": 201,
+        "xyz": [
+          5.866,
+          -24.438,
+          -37.055
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 51,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 5,
+      "element": "C",
+      "pdb_atom": {
+        "serial": 1984,
+        "name": "C6",
+        "alt": "",
+        "res": "6VW",
+        "chain": "B",
+        "seq": 201,
+        "xyz": [
+          6.75,
+          -23.213,
+          -36.844
+        ],
+        "occ": 1.0,
+        "element": "C"
+      },
+      "parent_heavy_index": null,
+      "global_index": 52,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 6,
+      "element": "O",
+      "pdb_atom": {
+        "serial": 1989,
+        "name": "O1",
+        "alt": "",
+        "res": "6VW",
+        "chain": "B",
+        "seq": 201,
+        "xyz": [
+          7.06,
+          -21.725,
+          -35.011
+        ],
+        "occ": 1.0,
+        "element": "O"
+      },
+      "parent_heavy_index": null,
+      "global_index": 53,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 7,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 1,
+      "global_index": 54,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 8,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 2,
+      "global_index": 55,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 9,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 3,
+      "global_index": 56,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 10,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 3,
+      "global_index": 57,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 11,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 4,
+      "global_index": 58,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 12,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 4,
+      "global_index": 59,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 13,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 5,
+      "global_index": 60,
+      "fragment": "probe"
+    },
+    {
+      "local_index": 14,
+      "element": "H",
+      "pdb_atom": null,
+      "parent_heavy_index": 5,
+      "global_index": 61,
+      "fragment": "probe"
+    }
+  ],
+  "offsets": {
+    "Tyr16": 0,
+    "Tyr32": 13,
+    "Tyr57": 26,
+    "Asp103": 39,
+    "probe": 47
+  },
+  "alignment_rmsd_A": {
+    "Tyr16": 0.030468629384719868,
+    "Tyr32": 0.027171647612218866,
+    "Tyr57": 0.019334675716427094,
+    "Asp103": 0.04238438289059135,
+    "probe": 0.058353466497442864
+  },
+  "charge": 0,
+  "spin": 0
+}

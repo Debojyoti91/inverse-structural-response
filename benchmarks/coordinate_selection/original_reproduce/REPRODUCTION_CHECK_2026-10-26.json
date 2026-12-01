@@ -1,0 +1,41 @@
+{
+ "mirror": {
+  "files": 321,
+  "mismatched": [],
+  "pass": true
+ },
+ "stage32_evaluator": {
+  "units": 22,
+  "primary_verdict": "ISR_HIGHER_PRIMARY_SUCCESS",
+  "evidence_scope": "raw energies/geometries checked; state/optimizer diagnostics enforced from provenance-linked QM records",
+  "differences": [],
+  "pass": true
+ },
+ "figures": {
+  "Figure2_full_ISR_closure": {
+   "pass": true,
+   "match": "byte-identical"
+  },
+  "Figure3_collective_mechanism": {
+   "pass": true,
+   "match": "byte-identical"
+  },
+  "Figure4_nonlinear_limits": {
+   "pass": true,
+   "match": "byte-identical"
+  },
+  "Figure5_prospective_heterocycles": {
+   "pass": true,
+   "match": "byte-identical"
+  },
+  "ExtendedData_selection_replay": {
+   "pass": true,
+   "match": "byte-identical"
+  },
+  "Figure1_ISR_schematic": {
+   "pass": true,
+   "match": "byte-identical"
+  }
+ },
+ "all_pass": true
+}

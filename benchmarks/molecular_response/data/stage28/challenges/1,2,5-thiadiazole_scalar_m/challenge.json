@@ -1,0 +1,209 @@
+{
+ "tag": "1,2,5-thiadiazole_scalar_m",
+ "name": "1,2,5-thiadiazole",
+ "app": "C",
+ "kind": "scalar",
+ "rows": [
+  "fminus"
+ ],
+ "targets": [
+  -0.01
+ ],
+ "attempts": [
+  {
+   "route": "isr1",
+   "fraction": 1.0,
+   "targets": [
+    -0.01
+   ],
+   "Q": [
+    -9.734542206635318e-12,
+    1.8315034198810466e-11,
+    -0.11753906701086517,
+    -7.85673710136079e-08,
+    -0.0756809409360842,
+    3.972782175779367e-11,
+    3.2064934481772445e-07,
+    2.096487504727445e-12,
+    0.004720293040786822,
+    5.679757034446709e-07,
+    0.05685024847023624,
+    -0.031239414938019534,
+    -2.275447317421547e-07,
+    -5.5745111585385e-08,
+    0.0010006290163474313
+   ],
+   "predicted_dE_Eh": 0.0003296075098075448,
+   "first_order_pred": {
+    "fminus": -0.009999999999999998,
+    "ip": 0.015134115288184839
+   },
+   "second_order_pred": null,
+   "gate2": {
+    "gate2": "PASS",
+    "gate2_reasons": [],
+    "rule": "TR23",
+    "fractions": {
+     "bond": 0.3141802999955168,
+     "angle": 0.18430965633977722,
+     "torsion": 3.2216050405522724e-11
+    },
+    "stage14_envelope_diagnostic": {
+     "gate2": "PASS",
+     "gate2_reasons": [],
+     "domain_fractions": {
+      "rms_displacement_A": 0.07921544274581639,
+      "max_atom_displacement_A": 0.09474896546167479,
+      "max_abs_dihedral_change_deg": 1.5841148192935665e-11
+     }
+    }
+   },
+   "strain": {
+    "dE_harm_Eh": 0.0003296075098075448,
+    "dE_harm_kcal_mol": 0.20683183510578226,
+    "dE_over_kT298": 0.3491604976774839,
+    "strain_class": "THERMAL(<=kT)",
+    "max_atom_holding_force_Eh_bohr": 0.010743008051704705,
+    "max_atom_holding_force_nN": 0.8850867289626877,
+    "energy_share_below_200_cm1": 0.0,
+    "energy_share_below_500_cm1": 0.0,
+    "top_modes": [
+     {
+      "mode": 3,
+      "freq_cm1": 680.7459287526601,
+      "energy_share": 0.3675351965849324
+     },
+     {
+      "mode": 11,
+      "freq_cm1": 1307.3404684441675,
+      "energy_share": 0.3171074867521086
+     },
+     {
+      "mode": 5,
+      "freq_cm1": 788.1500356054107,
+      "energy_share": 0.20424676966894567
+     }
+    ]
+   },
+   "admissible_isr2": null,
+   "isr2_reasons": null,
+   "outcome": "CERTIFIED",
+   "QM": true,
+   "failures": [],
+   "category": "CERTIFIED",
+   "achieved_delta": {
+    "fminus": -0.010018930000000037,
+    "ip": 0.015071014772434665
+   },
+   "closure_error": {
+    "fminus": -1.8930000000036765e-05
+   },
+   "dE_QM_Eh": 0.00033022067975707614,
+   "energy_ratio": 1.001860303334379,
+   "n_scf": 6,
+   "cost": {
+    "wall_s": 162.7278389930725,
+    "cpu_s": 589.0145949999999
+   },
+   "result": "stage28/phaseB/run/challenges/1,2,5-thiadiazole_scalar_m/isr1/s23_result.json"
+  }
+ ],
+ "written": "2026-10-21T11:03:42",
+ "isr1_full_candidate": {
+  "Q": [
+   -9.734542206635318e-12,
+   1.8315034198810466e-11,
+   -0.11753906701086517,
+   -7.85673710136079e-08,
+   -0.0756809409360842,
+   3.972782175779367e-11,
+   3.2064934481772445e-07,
+   2.096487504727445e-12,
+   0.004720293040786822,
+   5.679757034446709e-07,
+   0.05685024847023624,
+   -0.031239414938019534,
+   -2.275447317421547e-07,
+   -5.5745111585385e-08,
+   0.0010006290163474313
+  ],
+  "predicted_dE_Eh": 0.0003296075098075448,
+  "first_order_pred": {
+   "fminus": -0.009999999999999998,
+   "ip": 0.015134115288184839
+  },
+  "second_order_pred": null,
+  "gate2": {
+   "gate2": "PASS",
+   "gate2_reasons": [],
+   "rule": "TR23",
+   "fractions": {
+    "bond": 0.3141802999955168,
+    "angle": 0.18430965633977722,
+    "torsion": 3.2216050405522724e-11
+   },
+   "stage14_envelope_diagnostic": {
+    "gate2": "PASS",
+    "gate2_reasons": [],
+    "domain_fractions": {
+     "rms_displacement_A": 0.07921544274581639,
+     "max_atom_displacement_A": 0.09474896546167479,
+     "max_abs_dihedral_change_deg": 1.5841148192935665e-11
+    }
+   }
+  },
+  "strain": {
+   "dE_harm_Eh": 0.0003296075098075448,
+   "dE_harm_kcal_mol": 0.20683183510578226,
+   "dE_over_kT298": 0.3491604976774839,
+   "strain_class": "THERMAL(<=kT)",
+   "max_atom_holding_force_Eh_bohr": 0.010743008051704705,
+   "max_atom_holding_force_nN": 0.8850867289626877,
+   "energy_share_below_200_cm1": 0.0,
+   "energy_share_below_500_cm1": 0.0,
+   "top_modes": [
+    {
+     "mode": 3,
+     "freq_cm1": 680.7459287526601,
+     "energy_share": 0.3675351965849324
+    },
+    {
+     "mode": 11,
+     "freq_cm1": 1307.3404684441675,
+     "energy_share": 0.3171074867521086
+    },
+    {
+     "mode": 5,
+     "freq_cm1": 788.1500356054107,
+     "energy_share": 0.20424676966894567
+    }
+   ]
+  },
+  "structure": {
+   "rms_displacement_A": 0.007102557860578047,
+   "max_atom_displacement_A": 0.011199351301536986,
+   "max_abs_pair_distance_change_A": 0.01570901499977584,
+   "max_abs_covalent_bond_change_A": 0.01570901499977584,
+   "shortest_pair_distance_A": 1.0896922629549544,
+   "max_abs_angle_change_deg": 0.9215482816988861,
+   "max_abs_dihedral_change_deg": 4.832407560828409e-10,
+   "max_abs_out_of_plane_change_deg": 2.2926292428012673e-10,
+   "n_dihedral_primitives": 10,
+   "connectivity_preserved": true,
+   "geometry_valid": true,
+   "geometry_flags": {
+    "short_contact": false,
+    "excessive_motion": false,
+    "bond_breaking": false
+   }
+  },
+  "alt_gradient_first_order": {
+   "ip": 0.015131157428824302
+  }
+ },
+ "accepted": {
+  "route": "isr1",
+  "fraction": 1.0
+ },
+ "outcome": "ISR1_CERTIFIED"
+}

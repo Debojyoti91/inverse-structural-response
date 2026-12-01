@@ -1,0 +1,39 @@
+{
+ "uid": "T1SP_T01_s2",
+ "kind": "sp",
+ "backend": "frozen-stage30",
+ "maxmem_mb": 20000,
+ "threads": 4,
+ "charge": 0,
+ "site": null,
+ "candidate": "T01",
+ "family": "124triazine",
+ "start_time": "2026-10-22T14:34:49",
+ "power_start": {
+  "ok": true,
+  "ac": true,
+  "pct": 84
+ },
+ "L_E": {
+  "E_Eh": -515.069483853021,
+  "converged": true,
+  "nbf": 393,
+  "incore": false,
+  "homo_lumo_gap_eV": 4.2716609944345105,
+  "wall_s": 214.13179302215576
+ },
+ "status": "DONE",
+ "species_unit": "T1_T01_s2",
+ "actuator": 121.55505006510437,
+ "wall_s": 214.5056712627411,
+ "cpu_s": 831.36836,
+ "alloc_core_h": 0.23833963473637898,
+ "cpu_core_h": 0.23093565555555556,
+ "cpu_over_wall": 3.8757406976978417,
+ "end_time": "2026-10-22T14:38:23",
+ "power_end": {
+  "ok": true,
+  "ac": true,
+  "pct": 86
+ }
+}

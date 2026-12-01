@@ -1,0 +1,7 @@
+{
+ "written_utc": "2026-11-29T21:05:47Z",
+ "written_before": "freezing predictions and any endpoint evaluation",
+ "issue": "SCF-tightness check at conv_tol 1e-12 Eh did not converge in 200 cycles: energy change stalled at 1.37e-10 Eh/cycle (numerical noise floor of integral screening / DFT grid) while the orbital gradient reached 3.1e-9 (log: raw/tightref_sp0_000_scf_1e-12_UNCONVERGED_200cycles.log). No density or field from that run was saved or used.",
+ "change": "SCF-tightness check redefined on the density-relevant criterion: conv_tol 1e-10 Eh (at the energy noise floor) and orbital-gradient threshold 1e-8, i.e. 32x tighter than the production criterion (conv_tol 1e-11 -> conv_tol_grad 3.2e-7). Same 5 orientations, density 40, paired with the production reference. Label: tightgrad_sp0_000.",
+ "unchanged": "all other protocol elements, acceptance thresholds and validation criteria"
+}

@@ -1,0 +1,377 @@
+{
+ "n": 62,
+ "n_pass": 62,
+ "results": {
+  "T1_retention_triazine124_Angle(N1-N2-C3)": {
+   "pass": true,
+   "detail": "0.7955813062255238 vs 0.7955813062255238"
+  },
+  "T1_retention_triazine124_Angle(N2-N1-C6)": {
+   "pass": true,
+   "detail": "0.5185596434176122 vs 0.5185596434176122"
+  },
+  "T1_retention_triazine124_Separation(N2...C5)": {
+   "pass": true,
+   "detail": "0.392880995400759 vs 0.39288099540075905"
+  },
+  "T1_retention_triazine124_Separation(N1...N4)": {
+   "pass": true,
+   "detail": "0.19507518783528494 vs 0.19507518783528494"
+  },
+  "T1_retention_pyrimidine_Separation(N1...C4)": {
+   "pass": true,
+   "detail": "0.5846019971003114 vs 0.5846019971003114"
+  },
+  "T1_retention_pyrimidine_Angle(C2-N3-C4)": {
+   "pass": true,
+   "detail": "0.4519762442520552 vs 0.4519762442520552"
+  },
+  "T1_retention_pyrimidine_Angle(C2-N1-C6)": {
+   "pass": true,
+   "detail": "0.4939880020854816 vs 0.4939880020854816"
+  },
+  "T1_retention_pyrimidine_Separation(C2...C6)": {
+   "pass": true,
+   "detail": "0.21566931642763698 vs 0.21566931642763706"
+  },
+  "T2_triazine_top_dcstar": {
+   "pass": true,
+   "detail": 2.561429882225309
+  },
+  "T2_pyrimidine_top_dcstar": {
+   "pass": true,
+   "detail": 0.043222923782815975
+  },
+  "T3_strain_identity_triazine124_Angle(N1-N2-C3)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T4_property_check_triazine124_Angle(N1-N2-C3)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T5_compliance_identity_triazine124_Angle(N1-N2-C3)": {
+   "pass": true,
+   "detail": {
+    "dc_star_compliance_internal": 0.04470621651381149,
+    "rel_diff_dc": 1.8599772917735852e-05,
+    "strain_compliance_kcal": 0.38004461211767976,
+    "rel_diff_strain": 3.771393779836709e-05,
+    "retention_compliance": 0.7955974311662573,
+    "abs_diff_retention": 1.612494073344184e-05
+   }
+  },
+  "T3_strain_identity_triazine124_Angle(N2-N1-C6)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T4_property_check_triazine124_Angle(N2-N1-C6)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T5_compliance_identity_triazine124_Angle(N2-N1-C6)": {
+   "pass": true,
+   "detail": {
+    "dc_star_compliance_internal": -0.0570787855969224,
+    "rel_diff_dc": 1.7046351897428364e-05,
+    "strain_compliance_kcal": 0.5830283785410758,
+    "rel_diff_strain": 3.306895894638074e-05,
+    "retention_compliance": 0.5186068607603815,
+    "abs_diff_retention": 4.721734276935674e-05
+   }
+  },
+  "T3_strain_identity_triazine124_Separation(N2...C5)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T4_property_check_triazine124_Separation(N2...C5)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T5_compliance_identity_triazine124_Separation(N2...C5)": {
+   "pass": true,
+   "detail": {
+    "dc_star_compliance_internal": -0.12226090010876153,
+    "rel_diff_dc": 4.895518000573661e-05,
+    "strain_compliance_kcal": 0.7696358780691709,
+    "rel_diff_strain": 0.00010029456672653679,
+    "retention_compliance": 0.39286437358917914,
+    "abs_diff_retention": 1.662181157985332e-05
+   }
+  },
+  "T3_strain_identity_triazine124_Separation(N1...N4)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T4_property_check_triazine124_Separation(N1...N4)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T5_compliance_identity_triazine124_Separation(N1...N4)": {
+   "pass": true,
+   "detail": {
+    "dc_star_compliance_internal": 0.18513942203570327,
+    "rel_diff_dc": 5.512787382508057e-06,
+    "strain_compliance_kcal": 1.5499069514100356,
+    "rel_diff_strain": 1.1256548419033309e-05,
+    "retention_compliance": 0.19508430287013476,
+    "abs_diff_retention": 9.115034849821457e-06
+   }
+  },
+  "T3_strain_identity_pyrimidine_Separation(N1...C4)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T4_property_check_pyrimidine_Separation(N1...C4)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T5_compliance_identity_pyrimidine_Separation(N1...C4)": {
+   "pass": true,
+   "detail": {
+    "dc_star_compliance_internal": 0.08167929417901022,
+    "rel_diff_dc": 2.3760366990617775e-06,
+    "strain_compliance_kcal": 0.3108509170307629,
+    "rel_diff_strain": 9.255281001234384e-07,
+    "retention_compliance": 0.5846078075518888,
+    "abs_diff_retention": 5.810451577437092e-06
+   }
+  },
+  "T3_strain_identity_pyrimidine_Angle(C2-N3-C4)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T4_property_check_pyrimidine_Angle(C2-N3-C4)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T5_compliance_identity_pyrimidine_Angle(C2-N3-C4)": {
+   "pass": true,
+   "detail": {
+    "dc_star_compliance_internal": 0.04833693927383379,
+    "rel_diff_dc": 2.139700052420007e-05,
+    "strain_compliance_kcal": 0.4020835880881181,
+    "rel_diff_strain": 4.399485803787061e-05,
+    "retention_compliance": 0.4519604342593123,
+    "abs_diff_retention": 1.5809992742865653e-05
+   }
+  },
+  "T3_strain_identity_pyrimidine_Angle(C2-N1-C6)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T4_property_check_pyrimidine_Angle(C2-N1-C6)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T5_compliance_identity_pyrimidine_Angle(C2-N1-C6)": {
+   "pass": true,
+   "detail": {
+    "dc_star_compliance_internal": -0.04623460291256005,
+    "rel_diff_dc": 7.200352893359879e-06,
+    "strain_compliance_kcal": 0.3678681876078617,
+    "rel_diff_strain": 9.707347606306327e-06,
+    "retention_compliance": 0.49399725010895384,
+    "abs_diff_retention": 9.248023472241407e-06
+   }
+  },
+  "T3_strain_identity_pyrimidine_Separation(C2...C6)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T4_property_check_pyrimidine_Separation(C2...C6)": {
+   "pass": true,
+   "detail": ""
+  },
+  "T5_compliance_identity_pyrimidine_Separation(C2...C6)": {
+   "pass": true,
+   "detail": {
+    "dc_star_compliance_internal": -0.10450180649924477,
+    "rel_diff_dc": 6.1698794809298e-06,
+    "strain_compliance_kcal": 0.842617925701605,
+    "rel_diff_strain": 1.4290654209951249e-05,
+    "retention_compliance": 0.2156681783496767,
+    "abs_diff_retention": 1.1380779602887525e-06
+   }
+  },
+  "T6_triazine_ladder": {
+   "pass": true,
+   "detail": ""
+  },
+  "T6_pyrimidine_ladder": {
+   "pass": true,
+   "detail": ""
+  },
+  "T7_unit_count": {
+   "pass": true,
+   "detail": 50
+  },
+  "T7_unique_uids": {
+   "pass": true,
+   "detail": ""
+  },
+  "T7_no_existing_units_repeated": {
+   "pass": true,
+   "detail": ""
+  },
+  "T7_discriminating_frozen": {
+   "pass": true,
+   "detail": {
+    "triazine124": [
+     "Angle(N2-N1-C6)",
+     "Separation(N1...N4)"
+    ],
+    "pyrimidine": []
+   }
+  },
+  "T8_functional_starts_and_constraints": {
+   "pass": true,
+   "detail": ""
+  },
+  "T9_descriptor_clamps_triazine124": {
+   "pass": true,
+   "detail": [
+    [
+     "DA_triazine124_A_N2N1C6_m",
+     0.0
+    ],
+    [
+     "DA_triazine124_A_N2N1C6_p",
+     0.0
+    ],
+    [
+     "DA_triazine124_S_N1_N4_m",
+     0.0
+    ],
+    [
+     "DA_triazine124_S_N1_N4_p",
+     0.0
+    ],
+    [
+     "DA_triazine124_S_N2_C5_m",
+     0.0
+    ],
+    [
+     "DA_triazine124_S_N2_C5_p",
+     0.0
+    ]
+   ]
+  },
+  "T9_descriptor_clamps_pyrimidine": {
+   "pass": true,
+   "detail": [
+    [
+     "DA_pyrimidine_A_C2N1C6_m",
+     1.4210854715202004e-14
+    ],
+    [
+     "DA_pyrimidine_A_C2N1C6_p",
+     1.4210854715202004e-14
+    ],
+    [
+     "DA_pyrimidine_A_C2N3C4_m",
+     0.0
+    ],
+    [
+     "DA_pyrimidine_A_C2N3C4_p",
+     0.0
+    ],
+    [
+     "DA_pyrimidine_S_C2_C6_m",
+     0.0
+    ],
+    [
+     "DA_pyrimidine_S_C2_C6_p",
+     0.0
+    ],
+    [
+     "DA_pyrimidine_S_N1_C4_m",
+     0.0
+    ],
+    [
+     "DA_pyrimidine_S_N1_C4_p",
+     0.0
+    ]
+   ]
+  },
+  "T10_mech_DESC": {
+   "pass": true,
+   "detail": "DESCRIPTOR_MEDIATION_FAVOURED"
+  },
+  "T10_hmap_supported": {
+   "pass": true,
+   "detail": 14
+  },
+  "T10_hsel_supported_under_DESC": {
+   "pass": true,
+   "detail": {
+    "triazine124": "H_SEL_SUPPORTED",
+    "pyrimidine": "H_SEL_SUPPORTED"
+   }
+  },
+  "T10_mech_LPA": {
+   "pass": true,
+   "detail": "LOCAL_ANGLE_FAVOURED"
+  },
+  "T10_mech_MID": {
+   "pass": true,
+   "detail": "COMBINED"
+  },
+  "T10_mech_NEITHER": {
+   "pass": true,
+   "detail": "NEITHER_MODEL"
+  },
+  "T10_failure_makes_inconclusive": {
+   "pass": true,
+   "detail": "INCONCLUSIVE"
+  },
+  "T10_hmap_not_supported_on_strain": {
+   "pass": true,
+   "detail": 0
+  },
+  "T10_hsel_fail_detected": {
+   "pass": true,
+   "detail": "H_SEL_FAIL"
+  },
+  "T11_driver_refuses": {
+   "pass": true,
+   "detail": "REFUSED: run/APPROVAL_D1.json absent (budget authorisation required)\n"
+  },
+  "T11_no_approval_file": {
+   "pass": true,
+   "detail": ""
+  },
+  "T11_no_unit_results": {
+   "pass": true,
+   "detail": ""
+  },
+  "T12_compile_d1_common.py": {
+   "pass": true,
+   "detail": ""
+  },
+  "T12_compile_d1_predict.py": {
+   "pass": true,
+   "detail": ""
+  },
+  "T12_compile_d1_specs.py": {
+   "pass": true,
+   "detail": ""
+  },
+  "T12_compile_d1_desc_unit.py": {
+   "pass": true,
+   "detail": ""
+  },
+  "T12_compile_d1_run.py": {
+   "pass": true,
+   "detail": ""
+  },
+  "T12_compile_d1_analyse.py": {
+   "pass": true,
+   "detail": ""
+  },
+  "T12_compile_d1_preflight.py": {
+   "pass": true,
+   "detail": ""
+  }
+ }
+}

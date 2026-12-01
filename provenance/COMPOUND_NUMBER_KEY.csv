@@ -1,0 +1,24 @@
+manuscript_number,archive_id,aliases,canonical_smiles,formula_S26,formula_master,smiles_match,role
+1,T01,,CC(C)(C)c1nnc2c(n1)CC2,C9H13N3,C9H13N3,True,prospective triazine
+2,T02,,CC(C)c1nnc2c(n1)CCC2,C9H13N3,C9H13N3,True,prospective triazine
+3,T03,,CC(C)(C)c1nnc2c(n1)COC2,C9H13N3O,C9H13N3O,True,prospective triazine
+4,T04,,C1Cc2nnc(C3CC3)nc2C1,C9H11N3,C9H11N3,True,prospective triazine
+5,T05,,Cc1nnc2c(n1)CCCCC2,C9H13N3,C9H13N3,True,prospective triazine (geometry control)
+6,T06,,COc1nnc2c(n1)CCC2,C7H9N3O,C7H9N3O,True,prospective triazine (chemistry control)
+7,Q01,,Cc1ccncn1,C5H6N2,C5H6N2,True,prospective pyrimidine
+8,Q02,,CC(C)(C)c1ccncn1,C8H12N2,C8H12N2,True,prospective pyrimidine
+9,Q03,,c1ncc2c(n1)CCC2,C7H8N2,C7H8N2,True,prospective pyrimidine
+10,Q04,,c1ncc2c(n1)CCCC2,C8H10N2,C8H10N2,True,prospective pyrimidine
+11,Q05,,FC(F)(F)c1ccncn1,C5H3F3N2,C5H3F3N2,True,prospective pyrimidine
+12,Q06,,COc1ccncn1,C5H6N2O,C5H6N2O,True,prospective pyrimidine
+13,Q07,matched reference,Cc1cncnc1C,C6H8N2,C6H8N2,True,matched pyrimidine reference (not a candidate)
+14,D0,"1,2,4-triazine parent",c1cnncn1,C3H3N3,C3H3N3,True,triazine parent
+15,D1,M,Cc1ncnnc1C,C5H7N3,C5H7N3,True,development
+16,D2,P5,c1nnc2c(n1)CCC2,C6H7N3,C6H7N3,True,development
+17,D3,T6,c1nnc2c(n1)CCCC2,C7H9N3,C7H9N3,True,development
+18,L02,,CC(C)(C)c1nccnn1,C7H11N3,C7H11N3,True,development
+19,L06,,COc1nccnn1,C4H5N3O,C4H5N3O,True,development
+20,L12,,c1nnc2c(n1)CC2,C5H5N3,C5H5N3,True,development
+21,L21,,CC(C)(C)c1nnc2c(n1)CCC2,C10H15N3,C10H15N3,True,development
+22,L23,,Cc1nnc(C(C)(C)C)nc1C,C9H15N3,C9H15N3,True,development
+23,Q00,pyrimidine parent,c1cncnc1,C4H4N2,C4H4N2,True,pyrimidine parent

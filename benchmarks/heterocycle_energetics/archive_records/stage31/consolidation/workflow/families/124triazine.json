@@ -1,0 +1,75 @@
+{
+ "family": {
+  "name": "124triazine",
+  "core_labels": [
+   "N1",
+   "N2",
+   "C3",
+   "N4",
+   "C5",
+   "C6"
+  ],
+  "sites": {
+   "N1": 0,
+   "N2": 1,
+   "N4": 3
+  },
+  "target_site": "N2",
+  "other_site": "N1",
+  "actuator": [
+   0,
+   1,
+   2
+  ],
+  "actuator_kind": "angle",
+  "status": "FROZEN",
+  "c0": 118.41495533453173,
+  "dc_star": 2.56143,
+  "s_B": -5.3034,
+  "s_B_pbe0": -5.34,
+  "delta_rel_parent": -11.072090867906809,
+  "delta_rel_parent_pbe0": -11.521093867534013,
+  "delta_s_parent": -3.44,
+  "delta_s_parent_pbe0": -3.5346720951795514,
+  "ddelta_plus": -13.31,
+  "tau": -6.66,
+  "parent_records": {
+   "tzH1": "stage27/run/sp/tzH1",
+   "tzH2": "stage27/run/sp/tzH2",
+   "tzsH1": "stage27/run/sp/tzsH1",
+   "tzsH2": "stage27/run/sp/tzsH2",
+   "tzpH1": "stage27/run/sp/tzpH1",
+   "tzpH2": "stage27/run/sp/tzpH2",
+   "tzmH1": "stage27/run/sp/tzmH1",
+   "tzmH2": "stage27/run/sp/tzmH2",
+   "tz": "stage27/run/sp/tz",
+   "isr_setup": "stage23/setup/triazine124",
+   "rel_other": "stage27/run/sp/tzH1",
+   "rel_target": "stage27/run/sp/tzH2",
+   "hess_other": "stage30/p4/run/units/HP_tzH1",
+   "hess_target": "stage30/p4/run/units/HP_tzH2"
+  },
+  "provenance": "Stage 25 actuator (r 0.796, dc* +2.561 deg), Stage 27 ladder (s_B central difference), Stage 30 frozen tau and delta_s(tz) = -3.44 (rounded)"
+ },
+ "chem": {
+  "labels": [
+   "N1",
+   "N2",
+   "C3",
+   "N4",
+   "C5",
+   "C6"
+  ],
+  "sites": [
+   1,
+   2,
+   4
+  ]
+ },
+ "group": {
+  "id": "G1",
+  "lib": "/Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage31/library/group1",
+  "parent": null
+ },
+ "source": "isr31.config.family(name) at export time; values are the frozen / measured ones, not refitted"
+}

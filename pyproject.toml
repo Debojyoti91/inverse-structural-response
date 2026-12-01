@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inverse-structural-response"
+version = "1.0.0"
+description = "Inverse structural response (ISR): local maps from electronic-property targets to collective nuclear displacements, compliance and harmonic energetic cost."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "PROPOSED: MIT (pending author and institutional confirmation; see LICENSE)" }
+authors = [{ name = "Author list to be confirmed (see CITATION.cff)" }]
+keywords = ["inverse structural response", "compliance", "normal modes", "conceptual DFT", "electronic structure"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+figures = ["matplotlib>=3.7", "pillow>=9"]
+structures = ["rdkit>=2024.9"]
+all = ["pytest>=7", "matplotlib>=3.7", "pillow>=9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "regression: reproduces archived manuscript results from released inputs (no quantum chemistry)",
+    "slow: takes more than a few seconds",
+]
+addopts = "-ra"

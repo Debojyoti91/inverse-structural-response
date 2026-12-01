@@ -1,0 +1,75 @@
+{
+ "id": "tzpH4",
+ "spec": {
+  "id": "tzpH4",
+  "stage": "B",
+  "start": "tzp",
+  "charge": 1,
+  "site": 3,
+  "add": "H",
+  "clamp": "theta_plus",
+  "hess": false,
+  "conf": false,
+  "pbe0": true,
+  "tag": null
+ },
+ "symbols": [
+  "N",
+  "N",
+  "C",
+  "N",
+  "C",
+  "C",
+  "H",
+  "H",
+  "H",
+  "H"
+ ],
+ "clamp_deg": 120.9763853372768,
+ "theta_N1N2C3_deg": 120.97656310030521,
+ "E_Lgeo_Eh": -280.4549679783346,
+ "opt_steps": 10,
+ "conformers": null,
+ "protocol": "A1",
+ "L_geo_stability": {
+  "level": "L_geo",
+  "converged": true,
+  "internal_stable": true,
+  "external_stable": true,
+  "wall_s": 17.037322282791138
+ },
+ "mapping": {
+  "ok": true,
+  "d_site_A": 1.0262982321937801,
+  "d_nearest_other_heavy_A": 2.0571200074555693,
+  "attached_atom": 9
+ },
+ "thermo": null,
+ "L_E": {
+  "E_Eh": -280.70011005781396,
+  "converged": true,
+  "nbf": 174,
+  "incore": true,
+  "homo_lumo_gap_eV": 3.81123276184604,
+  "wall_s": 6.269253253936768
+ },
+ "L_M": {
+  "E_Eh": -280.3752545546078,
+  "converged": true,
+  "nbf": 174,
+  "incore": true,
+  "homo_lumo_gap_eV": 4.295355795149125,
+  "wall_s": 6.254758834838867
+ },
+ "pucker": [],
+ "nbf": {
+  "svp": 104,
+  "aug": 174
+ },
+ "timing_s": {
+  "opt": 47.56288719177246,
+  "hess": 0.0,
+  "sp_b3lyp": 6.269253253936768,
+  "sp_pbe0": 6.254758834838867
+ }
+}

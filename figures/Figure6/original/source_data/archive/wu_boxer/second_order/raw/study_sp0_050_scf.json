@@ -1,0 +1,9 @@
+{
+ "energy_Eh": -1460.24460160264,
+ "converged": true,
+ "orbital_gradient_norm_last_cycle": 1.95e-07,
+ "conv_tol": 1e-11,
+ "grid_level": 4,
+ "recovered_from": "v1 SCF log + saved density",
+ "nao": 630
+}

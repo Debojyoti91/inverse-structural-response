@@ -1,0 +1,40 @@
+{
+ "cohort": [
+  "formyl cyanide",
+  "glyoxal",
+  "propynal",
+  "propene",
+  "cyclobutene",
+  "cyclopropene",
+  "dimethylamine",
+  "oxirane",
+  "aziridine",
+  "pyrrole",
+  "furan",
+  "oxazole"
+ ],
+ "central_sum": {
+  "setup_R0": 1.7867893206652021,
+  "neutral_hessian_stencil": 5.092510135600457,
+  "cation_stencil_W_IP": 11.316689190223236,
+  "validation_units": 23.34938442350169,
+  "reference_and_replicas": 4.5132607477994835,
+  "total_required": 46.05863381779007,
+  "optional_nonlinear_constrained": 9.18978998137778
+ },
+ "floor1_sum": {
+  "setup_R0": 2.1810828348427047,
+  "neutral_hessian_stencil": 5.946621287435354,
+  "cation_stencil_W_IP": 13.214713972078563,
+  "validation_units": 28.50192856048838,
+  "reference_and_replicas": 5.509208854309732,
+  "total_required": 55.35355550915473,
+  "optional_nonlinear_constrained": 11.217714899219617
+ },
+ "derivative_only_central": 18.195988646488896,
+ "derivative_only_floor": 21.342418094356624,
+ "full_central": 46.05863381779007,
+ "full_floor": 55.35355550915473,
+ "full_conservative_2.5x_of_floor": 138.38388877288682,
+ "derivative_only_conservative_2.5x_of_floor": 53.35604523589156
+}

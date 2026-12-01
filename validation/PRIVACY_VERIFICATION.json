@@ -1,0 +1,19 @@
+{
+ "tree": {
+  "files_scanned": 3184,
+  "files_with_local_paths": 211,
+  "hash_bound_files_with_paths": 211,
+  "violations_sanitized_with_paths": [],
+  "violations_other_with_paths": [],
+  "emails": {}
+ },
+ "sanitized_records": {
+  "records": 34,
+  "hash_mismatch": [],
+  "identical_to_original": []
+ },
+ "git_history": {
+  "git_present": false
+ },
+ "pass": true
+}

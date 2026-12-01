@@ -1,0 +1,167 @@
+{
+ "started": "2026-10-22T11:03:55",
+ "entries": [
+  {
+   "time": "2026-10-22T11:03:55",
+   "ac_wait": "not on AC power; waiting"
+  },
+  {
+   "time": "2026-10-22T11:04:20",
+   "ac_wait": "not on AC power; waiting"
+  },
+  {
+   "time": "2026-10-22T11:14:21",
+   "ac_wait": "not on AC power; waiting"
+  },
+  {
+   "time": "2026-10-22T11:24:21",
+   "ac_wait": "not on AC power; waiting"
+  },
+  {
+   "time": "2026-10-22T11:35:05",
+   "R1_isr_setup": 1,
+   "wall_s": 142.31585097312927
+  },
+  {
+   "time": "2026-10-22T11:46:05",
+   "R1_isr_setup": 0,
+   "wall_s": 575.8080439567566
+  },
+  {
+   "time": "2026-10-22T11:46:07",
+   "R2_actuator_screen": 0,
+   "stderr": ""
+  },
+  {
+   "time": "2026-10-22T11:54:18",
+   "R4": {
+    "status": "EVALUATED",
+    "gate": {
+     "pass": true,
+     "clauses": {
+      "both_methods": true,
+      "abs_ddelta_plus_ge_3": true,
+      "pbe0_same_sign": true,
+      "u_meth_lt_half": true,
+      "linear_0.5_to_2": true,
+      "above_noise": true,
+      "actuator_retention_ge_0.5": true,
+      "parent_symmetry_le_0.1": true
+     }
+    },
+    "missing": null
+   }
+  },
+  {
+   "time": "2026-10-22T11:55:34",
+   "R4": {
+    "status": "EVALUATED",
+    "gate": {
+     "pass": true,
+     "clauses": {
+      "both_methods": true,
+      "abs_ddelta_plus_ge_3": true,
+      "pbe0_same_sign": true,
+      "u_meth_lt_half": true,
+      "linear_0.5_to_2": true,
+      "above_noise": true,
+      "actuator_retention_ge_0.5": true,
+      "parent_symmetry_le_0.1": true
+     }
+    },
+    "missing": null
+   }
+  },
+  {
+   "time": "2026-10-22T13:03:50",
+   "R4": {
+    "status": "EVALUATED",
+    "gate": {
+     "pass": true,
+     "clauses": {
+      "both_methods": true,
+      "abs_ddelta_plus_ge_3": true,
+      "pbe0_same_sign": true,
+      "u_meth_lt_half": true,
+      "linear_0.5_to_2": true,
+      "above_noise": true,
+      "actuator_retention_ge_0.5": true,
+      "parent_symmetry_le_0.1": true
+     }
+    },
+    "missing": null
+   }
+  },
+  {
+   "time": "2026-10-22T13:36:49",
+   "R4": {
+    "status": "EVALUATED",
+    "gate": {
+     "pass": true,
+     "clauses": {
+      "both_methods": true,
+      "abs_ddelta_plus_ge_3": true,
+      "pbe0_same_sign": true,
+      "u_meth_lt_half": true,
+      "linear_0.5_to_2": true,
+      "above_noise": true,
+      "actuator_retention_ge_0.5": true,
+      "parent_symmetry_le_0.1": true
+     }
+    },
+    "missing": null
+   }
+  },
+  {
+   "time": "2026-10-22T16:31:12",
+   "bench": {
+    "abs_dE_Eh": 4.547473508864641e-13,
+    "gap_diff_eV": 1.7399415241925453e-12,
+    "speedup": 3.270001648264865,
+    "peak_rss_extrapolated_to_largest_GB": 38.14592356379788,
+    "two_lanes_largest_frac_ram": 0.5550962460081483
+   },
+   "adopt": true
+  },
+  {
+   "time": "2026-10-22T16:31:40",
+   "R4": {
+    "status": "EVALUATED",
+    "gate": {
+     "pass": true,
+     "clauses": {
+      "both_methods": true,
+      "abs_ddelta_plus_ge_3": true,
+      "pbe0_same_sign": true,
+      "u_meth_lt_half": true,
+      "linear_0.5_to_2": true,
+      "above_noise": true,
+      "actuator_retention_ge_0.5": true,
+      "parent_symmetry_le_0.1": true
+     }
+    },
+    "missing": null
+   }
+  },
+  {
+   "time": "2026-10-22T18:45:54",
+   "R4": {
+    "status": "EVALUATED",
+    "gate": {
+     "pass": true,
+     "clauses": {
+      "both_methods": true,
+      "abs_ddelta_plus_ge_3": true,
+      "pbe0_same_sign": true,
+      "u_meth_lt_half": true,
+      "linear_0.5_to_2": true,
+      "above_noise": true,
+      "actuator_retention_ge_0.5": true,
+      "parent_symmetry_le_0.1": true
+     }
+    },
+    "missing": null
+   }
+  }
+ ]
+}

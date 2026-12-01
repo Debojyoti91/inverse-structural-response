@@ -1,0 +1,43 @@
+{
+ "written_utc": "2026-11-29T22:20:59Z",
+ "written_before": "the stationary-reference optimization, any Hessian, field derivative or target endpoint",
+ "inputs_read_only": ["../KSI_ISR_Wu_Boxer_Table_S5_Benchmark (first-order FAIL; second-order strict NOT BENCHMARKABLE / amended PASS WITH QUALIFICATIONS)", "ISR manuscript source (HHMI_Fig1/ISR_manuscript_source.docx): Eqs. 3-5, 9-10, root bracketing, pole/locality rule frozen 2026-10-09"],
+ "system": "reconstructed WT 62-atom cluster (../KSI_ISR_Wu_Boxer_Table_S5_Benchmark/geometries/cluster_reference.xyz), neutral singlet, C26H30O6",
+ "method": "B3LYPG/6-31G(d,p) Cartesian d, no density fitting, DFT grid level 4, SCF conv_tol 1e-11 Eh; analytic gradients with DFT grid response",
+ "allowed_subspace_S": {
+   "probe": "fixed (all 15 atoms)",
+   "TYR16": "3 rigid translations + 3 rigid rotations about crystal C-beta + 3 Cartesian H16 (contains the Wu-Boxer translation in any direction)",
+   "ASP103": "translation along O_L->O103 + 3 rotations about C-beta (methyl C) + 3 Cartesian H103",
+   "TYR57": "translation along O16->O57 + 3 rotations about crystal C-beta + 3 Cartesian H57",
+   "TYR32": "translation along O57->O32 + 3 rotations about crystal C-beta + 3 Cartesian H32",
+   "dimension": 30,
+   "rationale": "fragments keep their B3LYP/6-311++G(d,p) internal geometries except the donor protons; side chains pivot about their C-beta anchors; non-actuator residues may shift only along their own H-bond axes; Tyr16 has full rigid-body freedom so that the prescribed baseline is contained. No restraint potentials (boundary = subspace restriction), so all reported energies are physical DFT energies.",
+   "units": "translations and H moves in A per atom; rotations in A-equivalent (1 unit = 1 A RMS displacement of the fragment about its pivot)"
+ },
+ "stationary_reference": {
+   "optimizer": "trust-region RFO with BFGS updates in S (nonlinear rigid-body parametrization), energy-acceptance; fresh SCF+gradient each step; checkpointed",
+   "convergence": "max |g_S| <= 1.5e-4 Eh/unit, rms |g_S| <= 1.0e-4, last step max <= 2e-3",
+   "checks": "projected Hessian (central FD of analytic gradients along tangent basis) positive definite; H-bond network preserved; composition/atom mapping unchanged; SCF singlet, HOMO-LUMO gap continuity"
+ },
+ "energy_hessian": "H_S = B^T (d grad/dq) by central differences of analytic gradients along the 30 tangent vectors, h = 0.01; symmetrized; asymmetry, eigenvalues, condition number and FD energy curvatures (E(+h)+E(-h)-2E0)/h^2 reported; no mode removed or regularized silently",
+ "field_observable": "validated Wu-Boxer MK protocol: density 40 pts/A^2, matched orientation seeds (None,1,...) at every geometry, field averaged over probe C and O nuclei projected on C->O",
+ "field_gradient": "central differences on the same +/-h geometries as the Hessian (shared SCF densities); orientation count from a pilot (precision of compliance), minimum 5",
+ "field_hessian": "reduced collective subspace V (n small), FD steps chosen per coordinate for ~3-4 MV/cm first-order field change, orientations 30 (second-order benchmark precision), off-diagonals from (+i+j),(-i-j) points; basis enlargement test",
+ "targets_MVcm": [3.00, 6.74, 11.84],
+ "methods": ["rigid Tyr16 translation along reference O_L->O16 (root-found in DFT)", "first-order minimum-energy ISR in S", "second-order minimum-energy ISR in V (and first-order in V for comparison)"],
+ "acceptance": {
+   "field_closure": "|F_DFT - F_target| <= max(0.5 MV/cm, 0.05*|dF_target|)",
+   "energy_closure": "|dE_DFT - dE_pred| <= max(0.20*dE_pred, 0.05 kcal/mol); 0.05 kcal/mol bounds the linear energy term from the residual projected gradient (1.5e-4 Eh/unit x 0.2 unit = 0.019 kcal/mol) with a factor ~2.5 margin",
+   "hbond_network": "all four donor H...A <= 2.2 A, angle >= 140 deg, O-H <= 1.10 A, H closer to donor O than to acceptor",
+   "valid_minimum": "H_S positive definite (all eigenvalues > 3 x their FD uncertainty); second order: real root on principal branch, tangent-space inertia of H - lambda K positive, manuscript pole/locality rule (min|1 - lambda Lambda_i| >= 0.10, cond(H - lambda K) <= 1000, |q2|/|q1| <= 1.5), KKT residual <= 1e-6 relative",
+   "energetic_advantage": "dE_rigid - dE_ISR > 2 x combined numerical SE, compared at achieved fields equal within max(0.5 MV/cm, 5%) (else separately labelled target-matched calculations)",
+   "numerical_equivalence": "a numerical-setting effect is acceptable if it is <= 25% of the statistical SE of the quantity or <= 1% of its magnitude (practical equivalence; no significance test)"
+ },
+ "verdict_rule": {
+   "PASS": "a stationary, positive-definite reference; first- or second-order ISR meets field closure, energy closure and network preservation at all three targets, and the energetic advantage over rigid translation is resolved at matched fields at all three targets",
+   "PASS WITH QUALIFICATIONS": "the above holds for the 3.00 and 6.74 MV/cm targets but not 11.84, or closure holds only at second order, or the advantage is resolved but energy closure fails at one target",
+   "FAIL": "ISR fails field or energy closure at the 3.00 and 6.74 MV/cm targets, or a predicted advantage is not realised in DFT at matched fields",
+   "NOT BENCHMARKABLE": "no stationary positive-definite reference within S, or unresolved field derivatives"
+ },
+ "scope_statement": "all minimum-energy statements are restricted to S (and V for second order); not full Cartesian space; external published corroboration and experimental validation are not established by this benchmark"
+}

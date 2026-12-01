@@ -1,0 +1,39 @@
+
+
+******** <class 'pyscf.dft.rks.RKS'> ********
+method = RKS
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-11
+SCF conv_tol_grad = 3.162277660168379e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /var/folders/pr/my_tw50x33n52vp_0r898ryw0000gp/T/tmp0wd18x_a
+max_memory 60000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lypg
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+small_rho_cutoff = 0
+init E= -1460.24365366715
+  HOMO = -0.188925508273489  LUMO = -0.0986398625535818  gap/eV = 2.45680
+cycle= 1 E= -1460.24365366788  delta_E= -7.27e-10  |g|= 7.99e-06  |ddm|= 0.000263
+  HOMO = -0.188925409257753  LUMO = -0.0986410006834344  gap/eV = 2.45676
+cycle= 2 E= -1460.24365366786  delta_E= 1.09e-11  |g|= 1.18e-05  |ddm|= 2.11e-05
+  HOMO = -0.188925462128358  LUMO = -0.0986406463127025  gap/eV = 2.45677
+cycle= 3 E= -1460.24365366789  delta_E= -2.73e-11  |g|= 2.15e-06  |ddm|= 1.21e-05
+  HOMO = -0.188925477490064  LUMO = -0.0986405152990955  gap/eV = 2.45678
+cycle= 4 E= -1460.2436536679  delta_E= -7.28e-12  |g|= 1.02e-06  |ddm|= 2.81e-06
+  HOMO = -0.188925473977997  LUMO = -0.0986405424212808  gap/eV = 2.45678
+cycle= 5 E= -1460.2436536679  delta_E=    0  |g|= 3.61e-07  |ddm|= 1.09e-06
+  HOMO = -0.188925471919443  LUMO = -0.0986405597464932  gap/eV = 2.45678
+cycle= 6 E= -1460.24365366789  delta_E= 6.37e-12  |g|= 9.44e-08  |ddm|= 3.71e-07
+  HOMO = -0.188925474179955  LUMO = -0.0986405499134957  gap/eV = 2.45678
+Extra cycle  E= -1460.24365366789  delta_E= 4.55e-12  |g|= 1.73e-07  |ddm|= 2.53e-07
+converged SCF energy = -1460.24365366789

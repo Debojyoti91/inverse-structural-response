@@ -1,0 +1,364 @@
+#INFO: **** input file is /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/qm_worker.py ****
+"""Gated scientific adapter. NEVER invoke before explicit human authorization.
+
+No electronic-structure package is imported until both authorization and the
+controller's per-unit lease have been verified. Original helpers are vendored.
+"""
+import json
+import os
+import sys
+import time
+import traceback
+from pathlib import Path
+from pilot_common import HERE, ROOT, atomic_json, now, require_authorization, sha, study
+
+
+class ScientificFailure(Exception):
+    def __init__(self, status, detail):
+        super().__init__(detail)
+        self.status = status
+
+
+def main():
+    require_authorization()
+    frozen = study()
+    unit_id = sys.argv[1]
+    spec = next(unit for unit in frozen['units'] if unit['unit_id'] == unit_id)
+    directory = HERE / 'runs' / unit_id
+    lease = json.loads((directory / 'status.json').read_text())
+    if lease['status'] != 'RUNNING' or lease['controller_pid'] != os.getppid():
+        raise PermissionError('No valid controller lease; direct or duplicate QM execution denied')
+    # Imports below this point can only occur in an explicitly authorized unit.
+    import numpy as np
+    import qm_helpers as Q
+    from pyscf import lib
+    from pyscf.scf import hf
+    lib.num_threads(4)
+    lib.param.TMPDIR = str(directory / 'tmp')
+    config = json.loads((HERE / 'inputs' / (unit_id + '.json')).read_text())
+    if config['unit'] != spec or config['configuration'] != frozen['configuration']:
+        raise RuntimeError('Per-unit input differs from frozen study')
+    model, symbols = config['model'], config['model']['symbols']
+    r0 = np.array(model['geometry_A'])
+    original_kernel = hf.kernel
+    counter = 0
+    cpu_start = time.process_time()
+
+    def event(data):
+        with (directory / 'scf_calls.jsonl').open('a') as handle:
+            handle.write(json.dumps({'UTC': now(), **data}) + '\n')
+            handle.flush(); os.fsync(handle.fileno())
+
+    def counted_kernel(*args, **kwargs):
+        nonlocal counter
+        counter += 1
+        event({'event': 'SCF_BEGIN', 'call': counter})
+        result = original_kernel(*args, **kwargs)
+        event({'event': 'SCF_END', 'call': counter, 'converged': bool(result[0]), 'E_Eh': float(result[1])})
+        return result
+
+    hf.kernel = counted_kernel  # Count actual solves, including scanner calls.
+
+    def save_orbitals(label, point):
+        point.mol.stdout.flush()
+        np.savez_compressed(directory / (label + '.npz'), C=point.mf.mo_coeff,
+                            occ=point.mf.mo_occ, eps=point.mf.mo_energy,
+                            dm=point.dm, E=point.e, geometry_A=point.coords)
+        if not point.converged:
+            raise ScientificFailure('SCF_NONCONVERGENCE', label)
+
+    def scf(label, xyz, charge=0, dm=None, mom=None):
+        point = Q.run_scf(symbols, xyz, charge, charge, charge == 0, dm0=dm,
+                          log=directory / (label + '.out'), mom_occ=mom)
+        save_orbitals(label, point)
+        return point
+
+    def archived_reference():
+        from types import SimpleNamespace
+        with np.load(ROOT / Path(model['source']).parent / 'r0_ref.npz') as data:
+            points = []
+            for prefix, charge in (('n', 0), ('c', 1)):
+                mol = Q.build_mol(symbols, r0, charge, charge)
+                points.append(Q.QMPoint(mol=mol, restricted=charge == 0, dm=data[prefix + '_dm'],
+                    mf=SimpleNamespace(mo_coeff=data[prefix + '_C'], mo_occ=data[prefix + '_occ'],
+                                       mo_energy=data[prefix + '_eps'])))
+        return {'n': points[0], 'c': points[1], 'hole': Q.hole(*points)}
+
+    def pack(label, neutral, cation, previous, n_label=None, c_label=None):
+        current = {'n': neutral, 'c': cation, 'hole': Q.hole(neutral, cation)}
+        state = {'neutral_converged': bool(neutral.converged), 'cation_converged': bool(cation.converged),
+                 'S2_cation': Q.s2_of(cation), 'hole_from_homo': int(current['hole']['hole_from_homo']),
+                 'neutral_occupied_overlap': min(Q.occupied_overlap(previous['n'], neutral)),
+                 'cation_occupied_overlap': min(Q.occupied_overlap(previous['c'], cation)),
+                 'hole_overlap': Q.hole_overlap(previous['n'], previous['hole'], neutral, current['hole'])}
+        result = {'geometry_A': neutral.coords.tolist(), 'neutral_E_Eh': neutral.e,
+                  'cation_E_Eh': cation.e, 'state': state}
+        for kind, point_label in (('neutral', n_label or label + '_N'), ('cation', c_label or label + '_C')):
+            path = directory / (point_label + '.out')
+            result[kind + '_log'] = str(path.relative_to(ROOT))
+            result[kind + '_sha256'] = sha(path)
+        atomic_json(directory / (label + '_point.json'), result)
+        return result, current
+
+    def pair(label, xyz, previous, fresh=False):
+        n = scf(label + '_N', xyz, dm=None if fresh else previous['n'].dm)
+        c = scf(label + '_C', xyz, charge=1, dm=None if fresh else previous['c'].dm)
+        return pack(label, n, c, previous)
+
+    def stable(current):
+        n, c = Q.stability(current['n']), Q.stability(current['c'])
+        current['n'].mol.stdout.flush()
+        current['c'].mol.stdout.flush()
+        output = {'neutral_internal_stable': n['internal_stable'],
+                  'neutral_external_stable': n['external_stable'],
+                  'cation_internal_stable': c['internal_stable']}
+        atomic_json(directory / 'stability.json', output)
+        return output
+
+    def optimize():
+        from pyscf.geomopt import geometric_solver
+        from geometric.optimize import Optimizer
+        from geometric.step import calc_drms_dmax
+        from optimizer_observer import observe
+        prediction = config['prediction']
+        constraints = directory / 'constraints.txt'
+        constraints.write_text('$set\ndistance ' + prediction['atoms_1based'].replace(';', ' ') + ' '
+                               + format(float(prediction['clamp_value_A']), '.16g') + '\n')
+        mf = Q.make_mf(Q.build_mol(symbols, r0, 0, 0, log=directory / 'optimization.out'), True)
+        mf.init_guess = 'atom' if spec['kind'] == 'replica' else 'minao'
+        trajectory = []
+        native_evaluate = Optimizer.evaluateStep
+
+        def capture(optimizer):
+            # Observe native convergence metrics before the native step decision;
+            # do not replace the optimizer, projectors or convergence logic.
+            trajectory.append(observe(optimizer, calc_drms_dmax, lib.param.BOHR))
+            atomic_json(directory / 'optimization_trace.json', trajectory)
+            return native_evaluate(optimizer)
+
+        Optimizer.evaluateStep = capture
+        native_callback_calls = []
+        def callback(env):
+            native_callback_calls.append({'energy_Eh': float(env['energy']),
+                'gradient_Eh_bohr': np.asarray(env['gradients']).tolist(),
+                'geometry_A': (np.asarray(env['coords']) * lib.param.BOHR).tolist()})
+            atomic_json(directory / 'optimization_scf_points.json', native_callback_calls)
+            if not env['g_scanner'].converged:
+                raise ScientificFailure('SCF_NONCONVERGENCE', 'Neutral optimizer SCF did not converge')
+        try:
+            kw = {key.removesuffix('_Eh_bohr').removesuffix('_Eh').removesuffix('_A'): value
+                  for key, value in config['criteria'].items() if key.startswith('convergence_')}
+            converged, mol = geometric_solver.kernel(mf, maxsteps=80, assert_convergence=True,
+                constraints=str(constraints), callback=callback, prefix=str(directory / 'geometric'), **kw)
+        finally:
+            Optimizer.evaluateStep = native_evaluate
+        if not converged or not trajectory:
+            raise ScientificFailure('CLAMP_NONCONVERGENCE', 'Optimizer did not converge within 80 steps')
+        details = {key: value for key, value in trajectory[-1].items() if key != 'geometry_A'}
+        details['converged'] = bool(converged)
+        xyz = np.asarray(mol.atom_coords()) * lib.param.BOHR
+        if np.max(np.abs(xyz - np.array(trajectory[-1]['geometry_A']))) > 1e-8:
+            raise RuntimeError('Optimizer-return geometry differs from recorded convergence step')
+        atomic_json(directory / 'optimization_final.json', details)
+        return xyz, details
+
+    record = {'unit_id': unit_id, 'configuration': frozen['configuration'], 'symbols': symbols,
+              'points': {}, 'status': 'FAILED_TECHNICAL', 'input_sha256': sha(HERE / 'inputs' / (unit_id + '.json'))}
+    try:
+        ref = archived_reference()
+        if spec['kind'] == 'reference':
+            n = scf('reference_N', r0)
+            nb = scf('reference_N_atom', r0, dm=n.mf.get_init_guess(n.mol, key='atom'))
+            cats = {'minao': scf('reference_C_minao', r0, charge=1)}
+            dm, _ = Q.koopmans_cation_guess(n, 0)
+            cats['homo'] = scf('reference_C_homo', r0, charge=1, dm=dm)
+            dm, mom = Q.koopmans_cation_guess(n, 1)
+            cats['homo1'] = scf('reference_C_homo1', r0, charge=1, dm=dm, mom=mom)
+            search = {key: {'energy_Eh': point.e, 'S2': Q.s2_of(point),
+                            'hole_from_homo': int(Q.hole(n, point)['hole_from_homo']),
+                            'converged': bool(point.converged)} for key, point in cats.items()}
+            atomic_json(directory / 'reference_state_search.json', search)
+            admissible = [key for key in cats if search[key]['S2'] <= frozen['criteria']['SCF_S2_cation_max']]
+            if not admissible:
+                raise ScientificFailure('STATE_FAIL', 'No spin-admissible cation reference')
+            chosen = min(admissible, key=lambda key: cats[key].e)
+            alternate = [cats[key].e for key in admissible if search[key]['hole_from_homo'] != search[chosen]['hole_from_homo']]
+            same = [cats[key].e for key in admissible if search[key]['hole_from_homo'] == search[chosen]['hole_from_homo']]
+            if not alternate or len(same) < 2:
+                raise ScientificFailure('STATE_FAIL', 'Missing distinct-hole reference or independent same-root check')
+            endpoint, current = pack('endpoint', n, cats[chosen], ref, 'reference_N', 'reference_C_' + chosen)
+            record['points']['endpoint'] = endpoint
+            record.update({'stability': stable(current),
+                'cation_state_gap_eV': (min(alternate) - cats[chosen].e) * Q.EV,
+                'neutral_repeat_energy_difference_Eh': nb.e - n.e,
+                'cation_same_root_energy_difference_Eh': max(same) - min(same)})
+        else:
+            xyz, record['optimization'] = optimize()
+            half, previous = pair('half', (r0 + xyz) / 2, ref)
+            record['points']['half'] = half
+            endpoint, current = pair('endpoint', xyz, previous)
+            record['points']['endpoint'] = endpoint
+            fresh, _ = pair('fresh', xyz, current, fresh=True)
+            record['points']['fresh'] = fresh
+            record['stability'] = stable(current)
+        record['status'] = 'DONE'
+    except ScientificFailure as exc:
+        record.update({'status': exc.status, 'error': str(exc)})
+    except Exception as exc:
+        traceback.print_exc()
+        record.update({'status': 'FAILED_TECHNICAL', 'error': f'{type(exc).__name__}: {exc}'})
+    finally:
+        # Stability or diagnostics may append to a log after its point checkpoint.
+        # Seal the final log bytes, without editing any scientific log contents.
+        for label, point in record['points'].items():
+            for kind in ('neutral', 'cation'):
+                point[kind + '_sha256'] = sha(ROOT / point[kind + '_log'])
+            atomic_json(directory / (label + '_point.json'), point)
+        record.update({'n_scf': counter, 'actual_process_cpu_s': time.process_time() - cpu_start,
+                       'worker_completed_UTC': now()})
+        atomic_json(directory / 'worker_record.json', record)
+        hf.kernel = original_kernel
+
+
+if __name__ == '__main__':
+    main()
+#INFO: ******************** input file end ********************
+
+
+System: uname_result(system='Darwin', node='EU-L260259', release='25.6.0', version='Darwin Kernel Version 25.6.0: Fri Jul 31 19:19:08 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T6050', machine='arm64')  Threads 4
+Python 3.11.17 (main, Oct  6 2026, 23:54:59) [Clang 21.1.8 ]
+numpy 2.4.6  scipy 1.17.1  h5py 3.16.0
+Date: Mon Oct 26 20:49:07 2026
+PySCF version 2.14.0
+PySCF path  /opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 8
+[INPUT] num. electrons = 29
+[INPUT] charge = 1
+[INPUT] spin (= nelec alpha-beta = 2S) = 1
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = Angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 C     -0.019367596850   0.013497873140   0.000000000000 AA   -0.036599453738   0.025507283499   0.000000000000 Bohr   0.0
+[INPUT]  2 C      1.329972220545  -0.009418969453   0.000000000000 AA    2.513283250110  -0.017799272642   0.000000000000 Bohr   0.0
+[INPUT]  3 C      2.121711168751  -1.269071377636   0.000000000000 AA    4.009453024371  -2.398197336257   0.000000000000 Bohr   0.0
+[INPUT]  4 O      3.341720692590  -1.335270069700   0.000000000000 AA    6.314936893786  -2.523294734062   0.000000000000 Bohr   0.0
+[INPUT]  5 H      1.507777816891  -2.201934389961   0.000000000000 AA    2.849287130619  -4.161052941287   0.000000000000 Bohr   0.0
+[INPUT]  6 H     -0.599472594778  -0.911830367412   0.000000000000 AA   -1.132839023313  -1.723109666470   0.000000000000 Bohr   0.0
+[INPUT]  7 H     -0.574862962263   0.950341320259  -0.000000000000 AA   -1.086333557833   1.795884820147  -0.000000000000 Bohr   0.0
+[INPUT]  8 H      1.911501685961   0.915904167411   0.000000000000 AA    3.612214673110   1.730808032754   0.000000000000 Bohr   0.0
+
+nuclear repulsion = 101.940012592381
+number of shells = 52
+number of NR pGTOs = 184
+number of NR cGTOs = 128
+basis = aug-cc-pvdz
+ecp = {}
+CPU time:       199.22
+
+
+******** <class 'pyscf.dft.uks.UKS'> ********
+method = UKS
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/runs/acrolein_d1_4_p/half_C.chk
+max_memory 12000 MB (current use 0 MB)
+number electrons alpha = 15  beta = 14
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lyp
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x134dc2020>
+grids dens level: 5
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x134dc1ee0>
+small_rho_cutoff = 0
+tot grids = 266072
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+init E= -191.607132035206
+  alpha nocc = 15  HOMO = -0.533549474173043  LUMO = -0.329840737397538
+  beta  nocc = 14  HOMO = -0.529240889838858  LUMO = -0.450492814452065
+  HOMO = -0.529240889839  LUMO = -0.450492814452  gap/eV = 2.14284
+cycle= 1 E= -191.58170146774  delta_E= 0.0254  |g|= 0.0231  |ddm|= 0.229
+  alpha nocc = 15  HOMO = -0.551993042413014  LUMO = -0.346183442976602
+  beta  nocc = 14  HOMO = -0.547789596335355  LUMO = -0.459828825909514
+  HOMO = -0.547789596335  LUMO = -0.45982882591  gap/eV = 2.39353
+cycle= 2 E= -191.581237092219  delta_E= 0.000464  |g|= 0.0391  |ddm|= 0.119
+  alpha nocc = 15  HOMO = -0.547518610407873  LUMO = -0.343772790001026
+  beta  nocc = 14  HOMO = -0.543244872798312  LUMO = -0.463278257469937
+  HOMO = -0.543244872798  LUMO = -0.46327825747  gap/eV = 2.17600
+cycle= 3 E= -191.581965326753  delta_E= -0.000728  |g|= 0.0107  |ddm|= 0.0632
+  alpha nocc = 15  HOMO = -0.546426069624613  LUMO = -0.342166984503953
+  beta  nocc = 14  HOMO = -0.542145885676699  LUMO = -0.460712229943992
+  HOMO = -0.542145885677  LUMO = -0.460712229944  gap/eV = 2.21592
+cycle= 4 E= -191.582015412096  delta_E= -5.01e-05  |g|= 0.00118  |ddm|= 0.0113
+  alpha nocc = 15  HOMO = -0.546409877166556  LUMO = -0.342121546719566
+  beta  nocc = 14  HOMO = -0.542149252276964  LUMO = -0.460696357587667
+  HOMO = -0.542149252277  LUMO = -0.460696357588  gap/eV = 2.21645
+cycle= 5 E= -191.582015710546  delta_E= -2.98e-07  |g|= 0.000814  |ddm|= 0.00243
+  alpha nocc = 15  HOMO = -0.546408162352571  LUMO = -0.34214677896808
+  beta  nocc = 14  HOMO = -0.542136741615675  LUMO = -0.460762266616282
+  HOMO = -0.542136741616  LUMO = -0.460762266616  gap/eV = 2.21431
+cycle= 6 E= -191.582016087255  delta_E= -3.77e-07  |g|= 0.000145  |ddm|= 0.00125
+  alpha nocc = 15  HOMO = -0.546379507184176  LUMO = -0.342126925553027
+  beta  nocc = 14  HOMO = -0.542110562042316  LUMO = -0.460735370192922
+  HOMO = -0.542110562042  LUMO = -0.460735370193  gap/eV = 2.21433
+cycle= 7 E= -191.582016108658  delta_E= -2.14e-08  |g|= 6.19e-05  |ddm|= 0.000358
+  alpha nocc = 15  HOMO = -0.546390007693597  LUMO = -0.342126809673958
+  beta  nocc = 14  HOMO = -0.54212129048401  LUMO = -0.460735064201095
+  HOMO = -0.542121290484  LUMO = -0.460735064201  gap/eV = 2.21463
+cycle= 8 E= -191.582016112348  delta_E= -3.69e-09  |g|= 3.38e-05  |ddm|= 0.000168
+  alpha nocc = 15  HOMO = -0.546387490789972  LUMO = -0.342131131202301
+  beta  nocc = 14  HOMO = -0.542118989436347  LUMO = -0.460739474416954
+  HOMO = -0.542118989436  LUMO = -0.460739474417  gap/eV = 2.21445
+cycle= 9 E= -191.582016113687  delta_E= -1.34e-09  |g|= 9.43e-06  |ddm|= 9.78e-05
+  alpha nocc = 15  HOMO = -0.546387867621355  LUMO = -0.342131332994741
+  beta  nocc = 14  HOMO = -0.542119484883202  LUMO = -0.460739735492123
+  HOMO = -0.542119484883  LUMO = -0.460739735492  gap/eV = 2.21446
+cycle= 10 E= -191.582016113893  delta_E= -2.06e-10  |g|= 4.34e-06  |ddm|= 3.42e-05
+  alpha nocc = 15  HOMO = -0.546387814186096  LUMO = -0.342131700914615
+  beta  nocc = 14  HOMO = -0.542119566284665  LUMO = -0.460739280829423
+  HOMO = -0.542119566285  LUMO = -0.460739280829  gap/eV = 2.21447
+cycle= 11 E= -191.582016113992  delta_E= -9.81e-11  |g|= 2.14e-06  |ddm|= 2.89e-05
+  alpha nocc = 15  HOMO = -0.546388088586585  LUMO = -0.342132162423188
+  beta  nocc = 14  HOMO = -0.542119912286925  LUMO = -0.460739189030236
+  HOMO = -0.542119912287  LUMO = -0.46073918903  gap/eV = 2.21448
+cycle= 12 E= -191.582016114019  delta_E= -2.7e-11  |g|= 9.74e-07  |ddm|= 1.93e-05
+  alpha nocc = 15  HOMO = -0.546387994378503  LUMO = -0.342132163142041
+  beta  nocc = 14  HOMO = -0.542119833673207  LUMO = -0.460739226047723
+  HOMO = -0.542119833673  LUMO = -0.460739226048  gap/eV = 2.21448
+cycle= 13 E= -191.58201611402  delta_E= -1.65e-12  |g|= 3.79e-07  |ddm|= 4.61e-06
+  alpha nocc = 15  HOMO = -0.5463880000966  LUMO = -0.342132179594927
+  beta  nocc = 14  HOMO = -0.542119842750987  LUMO = -0.460739185063732
+  HOMO = -0.542119842751  LUMO = -0.460739185064  gap/eV = 2.21448
+cycle= 14 E= -191.582016114019  delta_E= 6.82e-13  |g|= 2.62e-07  |ddm|= 1.58e-06
+  alpha nocc = 15  HOMO = -0.546388006111477  LUMO = -0.342132181339372
+  beta  nocc = 14  HOMO = -0.542119854736182  LUMO = -0.460739182363877
+  HOMO = -0.542119854736  LUMO = -0.460739182364  gap/eV = 2.21448
+cycle= 15 E= -191.58201611402  delta_E= -5.12e-13  |g|= 1.4e-07  |ddm|= 5.61e-07
+  alpha nocc = 15  HOMO = -0.546388009946518  LUMO = -0.342132186308618
+  beta  nocc = 14  HOMO = -0.542119858186459  LUMO = -0.460739196078235
+  HOMO = -0.542119858186  LUMO = -0.460739196078  gap/eV = 2.21448
+cycle= 16 E= -191.58201611402  delta_E= 5.68e-14  |g|= 3.1e-08  |ddm|= 2.64e-07
+  alpha nocc = 15  HOMO = -0.546388002690679  LUMO = -0.342132183768547
+  beta  nocc = 14  HOMO = -0.542119852296463  LUMO = -0.460739191259384
+  HOMO = -0.542119852296  LUMO = -0.460739191259  gap/eV = 2.21448
+Extra cycle  E= -191.58201611402  delta_E= -2.27e-13  |g|= 3.8e-08  |ddm|= 1.03e-07
+converged SCF energy = -191.58201611402  <S^2> = 0.75916174  2S+1 = 2.0091408

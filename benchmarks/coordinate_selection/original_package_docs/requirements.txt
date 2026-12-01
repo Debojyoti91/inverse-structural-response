@@ -1,0 +1,10 @@
+# Versions used for every QM result in the paper and for the zero-QM reproduction in this package (2026-10-26).
+# Python 3.11.17 (conda-forge / miniforge environment "rl_cdftrsp")
+pyscf==2.14.0
+pyscf-dispersion==1.5.0
+geometric==1.1.1
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
+# Needed only for SI table extraction in document_build (optional):
+pandas==3.0.6

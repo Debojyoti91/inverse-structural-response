@@ -1,0 +1,1839 @@
+[
+  {
+    "challenge": "stage23/run/challenges/acrylonitrile_coupled_m/challenge.json",
+    "properties": [
+      "gap",
+      "ip"
+    ],
+    "targets": [
+      -0.1,
+      0.0
+    ],
+    "achieved_delta": {
+      "gap": -0.12297717032914868,
+      "ip": -0.013422914737251546
+    },
+    "closure_error": {
+      "gap": -0.022977170329148672,
+      "ip": -0.013422914737251546
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage23/run/challenges/acrylonitrile_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage23/run/challenges/acrylonitrile_coupled_m/isr1/qm/fresh_Nm1.out",
+      "stage23/run/challenges/acrylonitrile_coupled_m/isr1/qm/s1.00_N.out",
+      "stage23/run/challenges/acrylonitrile_coupled_m/isr1/qm/s0.50_N.out",
+      "stage23/run/challenges/acrylonitrile_coupled_m/isr1/qm/s1.00_Nm1.out",
+      "stage23/run/challenges/acrylonitrile_coupled_m/isr1/qm/s0.50_Nm1.out",
+      "stage23/run/challenges/acrylonitrile_coupled_m/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/acrylonitrile_coupled_p/challenge.json",
+    "properties": [
+      "gap",
+      "ip"
+    ],
+    "targets": [
+      0.1,
+      0.0
+    ],
+    "achieved_delta": {
+      "gap": 0.07535780280477322,
+      "ip": -0.013552591361600363
+    },
+    "closure_error": {
+      "gap": -0.024642197195226784,
+      "ip": -0.013552591361600363
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage23/run/challenges/acrylonitrile_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage23/run/challenges/acrylonitrile_coupled_p/isr1/qm/fresh_Nm1.out",
+      "stage23/run/challenges/acrylonitrile_coupled_p/isr1/qm/s1.00_N.out",
+      "stage23/run/challenges/acrylonitrile_coupled_p/isr1/qm/s0.50_N.out",
+      "stage23/run/challenges/acrylonitrile_coupled_p/isr1/qm/s1.00_Nm1.out",
+      "stage23/run/challenges/acrylonitrile_coupled_p/isr1/qm/s0.50_Nm1.out",
+      "stage23/run/challenges/acrylonitrile_coupled_p/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/butadiene_coupled_m/challenge.json",
+    "properties": [
+      "gap",
+      "ip"
+    ],
+    "targets": [
+      -0.1,
+      0.0
+    ],
+    "achieved_delta": {
+      "gap": -0.09978947284596895,
+      "ip": -0.0008052551910697758
+    },
+    "closure_error": {
+      "gap": 0.00021052715403105382,
+      "ip": -0.0008052551910697758
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage23/run/challenges/butadiene_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage23/run/challenges/butadiene_coupled_m/isr1/qm/fresh_Nm1.out",
+      "stage23/run/challenges/butadiene_coupled_m/isr1/qm/s1.00_N.out",
+      "stage23/run/challenges/butadiene_coupled_m/isr1/qm/s0.50_N.out",
+      "stage23/run/challenges/butadiene_coupled_m/isr1/qm/s1.00_Nm1.out",
+      "stage23/run/challenges/butadiene_coupled_m/isr1/qm/s0.50_Nm1.out",
+      "stage23/run/challenges/butadiene_coupled_m/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/butadiene_coupled_p/challenge.json",
+    "properties": [
+      "gap",
+      "ip"
+    ],
+    "targets": [
+      0.1,
+      0.0
+    ],
+    "achieved_delta": {
+      "gap": 0.10007426624977889,
+      "ip": -0.0008006657203640799
+    },
+    "closure_error": {
+      "gap": 7.426624977888152e-05,
+      "ip": -0.0008006657203640799
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage23/run/challenges/butadiene_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage23/run/challenges/butadiene_coupled_p/isr1/qm/fresh_Nm1.out",
+      "stage23/run/challenges/butadiene_coupled_p/isr1/qm/s1.00_N.out",
+      "stage23/run/challenges/butadiene_coupled_p/isr1/qm/s0.50_N.out",
+      "stage23/run/challenges/butadiene_coupled_p/isr1/qm/s1.00_Nm1.out",
+      "stage23/run/challenges/butadiene_coupled_p/isr1/qm/s0.50_Nm1.out",
+      "stage23/run/challenges/butadiene_coupled_p/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      -0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": -0.021306186642841896,
+      "eta": -0.011679885902962539
+    },
+    "closure_error": {
+      "omega": 0.003693813357158106,
+      "eta": -0.011679885902962539
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00005.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00011.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00010.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00004.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00012.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00006.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00007.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00003.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00002.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00000.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00001.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00009.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr1/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      -0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": -0.02546131752742653,
+      "eta": 0.000898726249594084
+    },
+    "closure_error": {
+      "omega": -0.0004613175274265288,
+      "eta": 0.000898726249594084
+    },
+    "route": "isr2",
+    "outcome": "CERTIFIED",
+    "result": "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00005.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00011.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00010.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00004.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00012.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00006.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00007.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00003.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00002.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00000.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00001.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00009.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_m/isr2/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": 0.029449653534586062,
+      "eta": -0.014190229386734643
+    },
+    "closure_error": {
+      "omega": 0.004449653534586061,
+      "eta": -0.014190229386734643
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00005.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00011.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00010.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00004.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00012.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00006.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00007.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00003.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00002.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00000.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00001.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00009.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr1/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      0.004765625,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": 0.004770300297890273,
+      "eta": -0.00012788350926395964
+    },
+    "closure_error": {
+      "omega": 4.675297890273204e-06,
+      "eta": -0.00012788350926395964
+    },
+    "route": "isr2",
+    "outcome": "REJECTED_QM",
+    "result": "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00005.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00011.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00010.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00004.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00012.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00006.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00007.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00003.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00002.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00000.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00001.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00009.out",
+      "stage23/run/challenges/cyano_methyl_aminyl_coupled_p/isr2/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/ethyl_coupled_m/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      -0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": -0.013335462236578444,
+      "eta": 0.04625148812628055
+    },
+    "closure_error": {
+      "omega": 0.011664537763421558,
+      "eta": 0.04625148812628055
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage23/run/challenges/ethyl_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00005.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00011.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00010.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00004.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00012.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00006.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00007.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00003.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00002.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00000.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00001.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00009.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr1/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/ethyl_coupled_m/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      -0.01712890625,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": -0.017205588204040723,
+      "eta": 0.0004435807880689424
+    },
+    "closure_error": {
+      "omega": -7.668195404072348e-05,
+      "eta": 0.0004435807880689424
+    },
+    "route": "isr2",
+    "outcome": "CERTIFIED",
+    "result": "stage23/run/challenges/ethyl_coupled_m/isr2/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00005.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00011.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00010.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00004.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00012.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00006.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00007.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00003.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00002.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00000.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00001.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00009.out",
+      "stage23/run/challenges/ethyl_coupled_m/isr2/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/ethyl_coupled_p/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": 0.036936381140052155,
+      "eta": 0.04023879992128876
+    },
+    "closure_error": {
+      "omega": 0.011936381140052153,
+      "eta": 0.04023879992128876
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage23/run/challenges/ethyl_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00005.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00011.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00010.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00004.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00012.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00006.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00007.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00003.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00002.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00000.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00001.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00009.out",
+      "stage23/run/challenges/ethyl_coupled_p/isr1/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/ethyl_coupled_p/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      0.025,
+      0.0
+    ],
+    "achieved_delta": {},
+    "closure_error": null,
+    "route": "isr2",
+    "outcome": "INFEASIBLE_TRUST_REGION",
+    "result": null,
+    "QM_flag": false,
+    "result_exists": false
+  },
+  {
+    "challenge": "stage23/run/challenges/imidazole_coupled_m/challenge.json",
+    "properties": [
+      "fminus",
+      "ip"
+    ],
+    "targets": [
+      -0.01,
+      0.0
+    ],
+    "achieved_delta": {
+      "fminus": -0.010524069999999996,
+      "ip": -0.01196313640371649
+    },
+    "closure_error": {
+      "fminus": -0.0005240699999999963,
+      "ip": -0.01196313640371649
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage23/run/challenges/imidazole_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage23/run/challenges/imidazole_coupled_m/isr1/qm/fresh_Nm1.out",
+      "stage23/run/challenges/imidazole_coupled_m/isr1/qm/s1.00_N.out",
+      "stage23/run/challenges/imidazole_coupled_m/isr1/qm/s0.50_N.out",
+      "stage23/run/challenges/imidazole_coupled_m/isr1/qm/s1.00_Nm1.out",
+      "stage23/run/challenges/imidazole_coupled_m/isr1/qm/s0.50_Nm1.out",
+      "stage23/run/challenges/imidazole_coupled_m/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/imidazole_coupled_p/challenge.json",
+    "properties": [
+      "fminus",
+      "ip"
+    ],
+    "targets": [
+      0.01,
+      0.0
+    ],
+    "achieved_delta": {
+      "fminus": 0.009264809999999984,
+      "ip": -0.012353897960320381
+    },
+    "closure_error": {
+      "fminus": -0.0007351900000000158,
+      "ip": -0.012353897960320381
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage23/run/challenges/imidazole_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage23/run/challenges/imidazole_coupled_p/isr1/qm/fresh_Nm1.out",
+      "stage23/run/challenges/imidazole_coupled_p/isr1/qm/s1.00_N.out",
+      "stage23/run/challenges/imidazole_coupled_p/isr1/qm/s0.50_N.out",
+      "stage23/run/challenges/imidazole_coupled_p/isr1/qm/s1.00_Nm1.out",
+      "stage23/run/challenges/imidazole_coupled_p/isr1/qm/s0.50_Nm1.out",
+      "stage23/run/challenges/imidazole_coupled_p/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/triazine124_coupled_m/challenge.json",
+    "properties": [
+      "fminus",
+      "ip"
+    ],
+    "targets": [
+      -0.01,
+      0.0
+    ],
+    "achieved_delta": {
+      "fminus": -0.009782800000000008,
+      "ip": -0.006697544213482232
+    },
+    "closure_error": {
+      "fminus": 0.00021719999999999205,
+      "ip": -0.006697544213482232
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage23/run/challenges/triazine124_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage23/run/challenges/triazine124_coupled_m/isr1/qm/fresh_Nm1.out",
+      "stage23/run/challenges/triazine124_coupled_m/isr1/qm/s1.00_N.out",
+      "stage23/run/challenges/triazine124_coupled_m/isr1/qm/s0.50_N.out",
+      "stage23/run/challenges/triazine124_coupled_m/isr1/qm/s1.00_Nm1.out",
+      "stage23/run/challenges/triazine124_coupled_m/isr1/qm/s0.50_Nm1.out",
+      "stage23/run/challenges/triazine124_coupled_m/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage23/run/challenges/triazine124_coupled_p/challenge.json",
+    "properties": [
+      "fminus",
+      "ip"
+    ],
+    "targets": [
+      0.01,
+      0.0
+    ],
+    "achieved_delta": {
+      "fminus": 0.010119830000000024,
+      "ip": -0.00675169067377368
+    },
+    "closure_error": {
+      "fminus": 0.00011983000000002388,
+      "ip": -0.00675169067377368
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage23/run/challenges/triazine124_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage23/run/challenges/triazine124_coupled_p/isr1/qm/fresh_Nm1.out",
+      "stage23/run/challenges/triazine124_coupled_p/isr1/qm/s1.00_N.out",
+      "stage23/run/challenges/triazine124_coupled_p/isr1/qm/s0.50_N.out",
+      "stage23/run/challenges/triazine124_coupled_p/isr1/qm/s1.00_Nm1.out",
+      "stage23/run/challenges/triazine124_coupled_p/isr1/qm/s0.50_Nm1.out",
+      "stage23/run/challenges/triazine124_coupled_p/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_m/challenge.json",
+    "properties": [
+      "fminus",
+      "ip"
+    ],
+    "targets": [
+      -0.01,
+      0.0
+    ],
+    "achieved_delta": {
+      "fminus": -0.010002430000000007,
+      "ip": -0.009018685538224602
+    },
+    "closure_error": {
+      "fminus": -2.4300000000063854e-06,
+      "ip": -0.009018685538224602
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_m/isr1/qm/fresh_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_m/isr1/qm/s1.00_N.out",
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_m/isr1/qm/s0.50_N.out",
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_m/isr1/qm/s1.00_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_m/isr1/qm/s0.50_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_m/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_p/challenge.json",
+    "properties": [
+      "fminus",
+      "ip"
+    ],
+    "targets": [
+      0.01,
+      0.0
+    ],
+    "achieved_delta": {
+      "fminus": 0.009790480000000046,
+      "ip": -0.009244629404854265
+    },
+    "closure_error": {
+      "fminus": -0.0002095199999999544,
+      "ip": -0.009244629404854265
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_p/isr1/qm/fresh_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_p/isr1/qm/s1.00_N.out",
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_p/isr1/qm/s0.50_N.out",
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_p/isr1/qm/s1.00_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_p/isr1/qm/s0.50_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,3-triazine_coupled_p/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_m/challenge.json",
+    "properties": [
+      "fminus",
+      "ip"
+    ],
+    "targets": [
+      -0.01,
+      0.0
+    ],
+    "achieved_delta": {
+      "fminus": -0.01002766000000005,
+      "ip": -0.0005857003548630502
+    },
+    "closure_error": {
+      "fminus": -2.7660000000049104e-05,
+      "ip": -0.0005857003548630502
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_m/isr1/qm/fresh_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_m/isr1/qm/s1.00_N.out",
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_m/isr1/qm/s0.50_N.out",
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_m/isr1/qm/s1.00_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_m/isr1/qm/s0.50_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_m/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_p/challenge.json",
+    "properties": [
+      "fminus",
+      "ip"
+    ],
+    "targets": [
+      0.01,
+      0.0
+    ],
+    "achieved_delta": {
+      "fminus": 0.009958929999999921,
+      "ip": -0.000646372111434701
+    },
+    "closure_error": {
+      "fminus": -4.107000000007875e-05,
+      "ip": -0.000646372111434701
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_p/isr1/qm/fresh_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_p/isr1/qm/s1.00_N.out",
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_p/isr1/qm/s0.50_N.out",
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_p/isr1/qm/s1.00_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_p/isr1/qm/s0.50_Nm1.out",
+      "stage28/phaseB/run/challenges/1,2,5-thiadiazole_coupled_p/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      -0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": -0.023788886879065996,
+      "eta": 0.001631155838542675
+    },
+    "closure_error": {
+      "omega": 0.0012111131209340056,
+      "eta": 0.001631155838542675
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00005.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00011.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00010.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00004.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00012.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00006.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00007.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00003.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00002.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00000.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00001.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00009.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_m/isr1/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": 0.026229988138477767,
+      "eta": 0.0016064008223750648
+    },
+    "closure_error": {
+      "omega": 0.0012299881384777653,
+      "eta": 0.0016064008223750648
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00005.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00011.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00010.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00004.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00012.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00006.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00007.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00003.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00002.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00000.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00001.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00009.out",
+      "stage28/phaseB/run/challenges/222trifluoro_1hydroxyethyl_coupled_p/isr1/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      -0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": -0.022962719967050793,
+      "eta": -0.0014594258257192294
+    },
+    "closure_error": {
+      "omega": 0.0020372800329492083,
+      "eta": -0.0014594258257192294
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00005.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00011.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00010.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00004.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00012.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00006.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00007.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00003.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00002.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00000.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00001.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00009.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_m/isr1/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": 0.027307091976765063,
+      "eta": -0.0021896768837734726
+    },
+    "closure_error": {
+      "omega": 0.002307091976765062,
+      "eta": -0.0021896768837734726
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00005.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00011.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00010.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00004.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00012.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00006.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00007.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00003.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00002.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00000.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00001.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00009.out",
+      "stage28/phaseB/run/challenges/222trifluoroethyl_coupled_p/isr1/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/acrolein_coupled_m/challenge.json",
+    "properties": [
+      "gap",
+      "ip"
+    ],
+    "targets": [
+      -0.1,
+      0.0
+    ],
+    "achieved_delta": {
+      "gap": -0.10160708473772573,
+      "ip": -0.0028370993109394504
+    },
+    "closure_error": {
+      "gap": -0.0016070847377257225,
+      "ip": -0.0028370993109394504
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage28/phaseB/run/challenges/acrolein_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/acrolein_coupled_m/isr1/qm/fresh_Nm1.out",
+      "stage28/phaseB/run/challenges/acrolein_coupled_m/isr1/qm/s1.00_N.out",
+      "stage28/phaseB/run/challenges/acrolein_coupled_m/isr1/qm/s0.50_N.out",
+      "stage28/phaseB/run/challenges/acrolein_coupled_m/isr1/qm/s1.00_Nm1.out",
+      "stage28/phaseB/run/challenges/acrolein_coupled_m/isr1/qm/s0.50_Nm1.out",
+      "stage28/phaseB/run/challenges/acrolein_coupled_m/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/acrolein_coupled_p/challenge.json",
+    "properties": [
+      "gap",
+      "ip"
+    ],
+    "targets": [
+      0.1,
+      0.0
+    ],
+    "achieved_delta": {
+      "gap": 0.09829822237383645,
+      "ip": -0.0029286194091096007
+    },
+    "closure_error": {
+      "gap": -0.001701777626163553,
+      "ip": -0.0029286194091096007
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage28/phaseB/run/challenges/acrolein_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/acrolein_coupled_p/isr1/qm/fresh_Nm1.out",
+      "stage28/phaseB/run/challenges/acrolein_coupled_p/isr1/qm/s1.00_N.out",
+      "stage28/phaseB/run/challenges/acrolein_coupled_p/isr1/qm/s0.50_N.out",
+      "stage28/phaseB/run/challenges/acrolein_coupled_p/isr1/qm/s1.00_Nm1.out",
+      "stage28/phaseB/run/challenges/acrolein_coupled_p/isr1/qm/s0.50_Nm1.out",
+      "stage28/phaseB/run/challenges/acrolein_coupled_p/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      -0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": -0.02242835127319398,
+      "eta": -0.0011479003218752837
+    },
+    "closure_error": {
+      "omega": 0.002571648726806021,
+      "eta": -0.0011479003218752837
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00005.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00011.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00010.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00004.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00012.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00006.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00007.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00003.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00002.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00000.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00001.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00009.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_m/isr1/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/challenge.json",
+    "properties": [
+      "omega",
+      "eta"
+    ],
+    "targets": [
+      0.025,
+      0.0
+    ],
+    "achieved_delta": {
+      "omega": 0.027945482015482304,
+      "eta": -0.002557721896097931
+    },
+    "closure_error": {
+      "omega": 0.002945482015482302,
+      "eta": -0.002557721896097931
+    },
+    "route": "isr1",
+    "outcome": "REJECTED_QM",
+    "result": "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "gate1",
+      "repro_spread",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category",
+      "stage20_result"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00005.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00011.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00010.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00004.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00012.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00006.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00007.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00003.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00002.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00000.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00001.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00009.out",
+      "stage28/phaseB/run/challenges/ethyloxidanyl_coupled_p/isr1/qm/qm_00008.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_m/challenge.json",
+    "properties": [
+      "gap",
+      "ip"
+    ],
+    "targets": [
+      -0.075859375,
+      0.0
+    ],
+    "achieved_delta": {
+      "gap": -0.0704378729842432,
+      "ip": 0.002261966576114105
+    },
+    "closure_error": {
+      "gap": 0.005421502015756807,
+      "ip": 0.002261966576114105
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_m/isr1/qm/fresh_Nm1.out",
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_m/isr1/qm/s1.00_N.out",
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_m/isr1/qm/s0.50_N.out",
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_m/isr1/qm/s1.00_Nm1.out",
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_m/isr1/qm/s0.50_Nm1.out",
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_m/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_p/challenge.json",
+    "properties": [
+      "gap",
+      "ip"
+    ],
+    "targets": [
+      0.075546875,
+      0.0
+    ],
+    "achieved_delta": {
+      "gap": 0.08108475225083911,
+      "ip": 0.0022780988193851215
+    },
+    "closure_error": {
+      "gap": 0.00553787725083911,
+      "ip": 0.0022780988193851215
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_p/isr1/qm/fresh_Nm1.out",
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_p/isr1/qm/s1.00_N.out",
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_p/isr1/qm/s0.50_N.out",
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_p/isr1/qm/s1.00_Nm1.out",
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_p/isr1/qm/s0.50_Nm1.out",
+      "stage28/phaseB/run/challenges/methylenemalononitrile_coupled_p/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/vinylacetylene_coupled_m/challenge.json",
+    "properties": [
+      "gap",
+      "ip"
+    ],
+    "targets": [
+      -0.1,
+      0.0
+    ],
+    "achieved_delta": {
+      "gap": -0.10260235777541649,
+      "ip": -0.0031887167882356238
+    },
+    "closure_error": {
+      "gap": -0.0026023577754164806,
+      "ip": -0.0031887167882356238
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage28/phaseB/run/challenges/vinylacetylene_coupled_m/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_m/isr1/qm/fresh_Nm1.out",
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_m/isr1/qm/s1.00_N.out",
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_m/isr1/qm/s0.50_N.out",
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_m/isr1/qm/s1.00_Nm1.out",
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_m/isr1/qm/s0.50_Nm1.out",
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_m/isr1/qm/fresh_N.out"
+    ]
+  },
+  {
+    "challenge": "stage28/phaseB/run/challenges/vinylacetylene_coupled_p/challenge.json",
+    "properties": [
+      "gap",
+      "ip"
+    ],
+    "targets": [
+      0.1,
+      0.0
+    ],
+    "achieved_delta": {
+      "gap": 0.09718476660001851,
+      "ip": -0.003303127053625232
+    },
+    "closure_error": {
+      "gap": -0.0028152333999814927,
+      "ip": -0.003303127053625232
+    },
+    "route": "isr1",
+    "outcome": "CERTIFIED",
+    "result": "stage28/phaseB/run/challenges/vinylacetylene_coupled_p/isr1/s23_result.json",
+    "QM_flag": true,
+    "result_exists": true,
+    "result_keys": [
+      "app",
+      "route",
+      "rows",
+      "targets",
+      "achieved_delta",
+      "closure_error",
+      "dE_QM_Eh",
+      "dE_harm_Eh",
+      "energy_ratio",
+      "structure",
+      "gate2_realised",
+      "stability",
+      "path",
+      "root_check",
+      "endpoint_props",
+      "fresh_props",
+      "hole_endpoint",
+      "mwfn_endpoint",
+      "n_scf",
+      "cost",
+      "failures",
+      "accepted",
+      "category"
+    ],
+    "output_files": [
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_p/isr1/qm/fresh_Nm1.out",
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_p/isr1/qm/s1.00_N.out",
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_p/isr1/qm/s0.50_N.out",
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_p/isr1/qm/s1.00_Nm1.out",
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_p/isr1/qm/s0.50_Nm1.out",
+      "stage28/phaseB/run/challenges/vinylacetylene_coupled_p/isr1/qm/fresh_N.out"
+    ]
+  }
+]

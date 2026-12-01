@@ -1,0 +1,9 @@
+{
+  "origin": "ksi_v2.py STAB_NROOTS=5, STAB_DAVIDSON_TOL=1e-6, STAB_NEG=-1e-5",
+  "nroots": 5,
+  "tol": 1e-06,
+  "negative_eigenvalue_limit": -1e-05,
+  "convergence_evidence": "Capture Davidson1 convergence flags and independently evaluate returned eigenpair residuals; require convergence and the standard sqrt(tol) residual limit for all requested roots; all real/complex/spin channels tested by original routines are retained. Retry unconverged solver with larger subspace before stopping.",
+  "declared_epoch": 1795809276.356609,
+  "before_target_calculations": true
+}

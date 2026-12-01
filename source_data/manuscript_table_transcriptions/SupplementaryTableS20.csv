@@ -1,0 +1,5 @@
+Molecule,Target (eV),ISR QM E (kcal ),Gradient QM E (kcal ),ISR  gradient (kcal ),Ratio,Resolution (kcal ),Finding
+acrolein,0.025,0.3864,0.5071,—,—,0.005,not comparable: gradient missed target
+acrolein,+0.025,0.3618,0.4378,—,—,0.005,not comparable: gradient missed target
+vinylacetylene,0.025,0.0592,0.0902,0.0310,0.657,0.005,ISR lower (resolved)
+vinylacetylene,+0.025,0.0615,0.0856,0.0241,0.718,0.005,ISR lower (resolved)

@@ -1,0 +1,185 @@
+{
+ "seed": 20261028,
+ "rng": "numpy.random.default_rng",
+ "written_before_any_stage28_QM": true,
+ "A": {
+  "pool_rule": "Stage-16 prospective/production radicals, TIER1_VALID, never in an ISR challenge or development set (17 stored-W radicals, B1-B6), R0 alpha frontier spacings >= 0.25 eV, <= 9 atoms (cost), no stencil density trigger, complete stencil with alpha-frontier regression <= 1e-9 Eh",
+  "eligible": [
+   "222trifluoro_1hydroxyethyl",
+   "222trifluoroethyl",
+   "ethyloxidanyl",
+   "methyldisulfanyl_sulfanyl"
+  ],
+  "strata": {
+   "carbon-centred": [
+    "222trifluoro_1hydroxyethyl",
+    "222trifluoroethyl"
+   ],
+   "heteroatom-centred": [
+    "ethyloxidanyl",
+    "methyldisulfanyl_sulfanyl"
+   ]
+  },
+  "permutations": {
+   "carbon-centred": [
+    "222trifluoro_1hydroxyethyl",
+    "222trifluoroethyl"
+   ],
+   "heteroatom-centred": [
+    "ethyloxidanyl",
+    "methyldisulfanyl_sulfanyl"
+   ]
+  },
+  "selection": {
+   "B1": [
+    "222trifluoro_1hydroxyethyl",
+    "ethyloxidanyl"
+   ],
+   "B2": [
+    "222trifluoroethyl",
+    "methyldisulfanyl_sulfanyl"
+   ],
+   "reserve_not_drawn": []
+  },
+  "census": true
+ },
+ "B": {
+  "eligible_by_stratum": {
+   "rigid": [
+    "cyclopropenone",
+    "fumaronitrile",
+    "furan",
+    "maleonitrile",
+    "methylenemalononitrile",
+    "propynal",
+    "thiophene",
+    "vinylacetylene"
+   ],
+   "flexible": [
+    "E_crotononitrile",
+    "acrolein",
+    "acrylamide",
+    "acrylic_acid",
+    "glyoxal",
+    "methacrylonitrile",
+    "nitroethylene",
+    "propiolic_acid"
+   ]
+  },
+  "draws": {
+   "rigid": [
+    "vinylacetylene",
+    "methylenemalononitrile"
+   ],
+   "flexible": [
+    "nitroethylene",
+    "acrolein"
+   ]
+  },
+  "selection": {
+   "B1": [
+    "vinylacetylene",
+    "nitroethylene"
+   ],
+   "B2": [
+    "methylenemalononitrile",
+    "acrolein"
+   ]
+  },
+  "excluded_documented": {
+   "acrylonitrile": "Stage-23 system",
+   "trans-1,3-butadiene": "Stage-23 system",
+   "benzene": "D6h degenerate frontier (E4)",
+   "ketene": "cumulene (E7)",
+   "allene": "cumulene, D2d degenerate (E4, E7)",
+   "1,3-butadiyne": "linear (E4)",
+   "cyanoacetylene": "linear (E4)",
+   "cyclopentadiene": "11 atoms (E3)",
+   "p-benzoquinone": "12 atoms (E3)",
+   "1,3,5-hexatriene": "14 atoms (E3)",
+   "methyl propiolate": "174 basis functions (E3)",
+   "formyl cyanide": "not isolable at room temperature (E5)",
+   "cyclobutadiene": "transient (E5)",
+   "fumaraldehyde": "unstable (E5)"
+  }
+ },
+ "C": {
+  "eligible_by_stratum": {
+   "NH-azole": [
+    "1H-1,2,4-triazole",
+    "2H-1,2,3-triazole",
+    "2H-tetrazole",
+    "pyrazole"
+   ],
+   "O/S-azole": [
+    "1,2,4-oxadiazole",
+    "1,2,5-oxadiazole",
+    "1,2,5-thiadiazole",
+    "1,3,4-oxadiazole",
+    "1,3,4-thiadiazole",
+    "isothiazole",
+    "isoxazole",
+    "oxazole",
+    "thiazole"
+   ],
+   "azine": [
+    "1,2,3-triazine",
+    "1,2,4,5-tetrazine"
+   ]
+  },
+  "one_per_stratum": {
+   "NH-azole": "2H-tetrazole",
+   "O/S-azole": "1,2,5-oxadiazole",
+   "azine": "1,2,3-triazine"
+  },
+  "pooled_extra": "1,2,5-thiadiazole",
+  "selection": {
+   "B1": [
+    "1,2,5-oxadiazole",
+    "1,2,3-triazine"
+   ],
+   "B2": [
+    "2H-tetrazole",
+    "1,2,5-thiadiazole"
+   ],
+   "strata_order": [
+    "O/S-azole",
+    "azine",
+    "NH-azole"
+   ]
+  },
+  "excluded_documented": {
+   "imidazole": "Stage-23 system",
+   "1,2,4-triazine": "Stage-23 system and Phase-A parent",
+   "pyridine": "a priori n/pi cation near-degeneracy (Stage-23 precedent)",
+   "1,3,5-triazine": "D3h degenerate frontier (E4)",
+   "pyrimidine": "10 atoms (E3)",
+   "pyrazine": "10 atoms (E3)",
+   "pyridazine": "10 atoms (E3)",
+   "pyrrole": "10 atoms (E3)",
+   "1,2,3-oxadiazole": "not isolable (E5)",
+   "1H-tetrazole / 1H-1,2,3-triazole / 4H-1,2,4-triazole": "minor gas-phase tautomers (E6)"
+  }
+ },
+ "cco_subset": {
+  "A": "ethyloxidanyl",
+  "B": "vinylacetylene",
+  "C": "1,2,3-triazine"
+ },
+ "phase_B1": [
+  "222trifluoro_1hydroxyethyl",
+  "ethyloxidanyl",
+  "vinylacetylene",
+  "nitroethylene",
+  "1,2,5-oxadiazole",
+  "1,2,3-triazine"
+ ],
+ "phase_B2": [
+  "222trifluoroethyl",
+  "methyldisulfanyl_sulfanyl",
+  "methylenemalononitrile",
+  "acrolein",
+  "2H-tetrazole",
+  "1,2,5-thiadiazole"
+ ]
+}

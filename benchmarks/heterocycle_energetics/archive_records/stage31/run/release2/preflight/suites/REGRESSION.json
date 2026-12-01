@@ -1,0 +1,305 @@
+{
+ "n": 39,
+ "n_pass": 39,
+ "results": {
+  "R1_s_B_central_difference": {
+   "pass": true,
+   "detail": {
+    "s_B": -5.303371529916173,
+    "ddelta_plus": -13.307529543177225,
+    "ddelta_minus": 13.860900332569145,
+    "tau": -6.653764771588612,
+    "linearity_plus_over_minus": 0.9600768509898555
+   }
+  },
+  "R1_ddelta_plus_-13.31": {
+   "pass": true,
+   "detail": -13.307529543177225
+  },
+  "R1_tau_is_frozen_half": {
+   "pass": true,
+   "detail": -6.653764771588612
+  },
+  "R1_delta_rel_parent": {
+   "pass": true,
+   "detail": ""
+  },
+  "R1_delta_s_parent_frozen_rounding": {
+   "pass": true,
+   "detail": -3.4428793996339664
+  },
+  "R1_reference_gate_passes_for_triazine": {
+   "pass": true,
+   "detail": {
+    "pass": true,
+    "clauses": {
+     "both_methods": true,
+     "abs_ddelta_plus_ge_3": true,
+     "pbe0_same_sign": true,
+     "u_meth_lt_half": true,
+     "linear_0.5_to_2": true,
+     "above_noise": true
+    }
+   }
+  },
+  "R2_actuator_is_N1N2C3": {
+   "pass": true,
+   "detail": "Angle(N1-N2-C3)"
+  },
+  "R2_retention_0.796": {
+   "pass": true,
+   "detail": 0.7955813062255238
+  },
+  "R2_dc_star_2.561": {
+   "pass": true,
+   "detail": 2.5614298822253097
+  },
+  "R3_L21_dtheta_+1.691": {
+   "pass": true,
+   "detail": 1.6907654105384609
+  },
+  "R3_L21_N_-17.28": {
+   "pass": true,
+   "detail": -17.278657962568104
+  },
+  "R3_L21_A_-9.33": {
+   "pass": true,
+   "detail": -9.328733146889135
+  },
+  "R3_L21_C_-7.58": {
+   "pass": true,
+   "detail": -7.576704335575924
+  },
+  "R3_L21_R_-0.37": {
+   "pass": true,
+   "detail": -0.3732204801030452
+  },
+  "R3_L21_gamma_0.540": {
+   "pass": true,
+   "detail": 0.5398991731359336
+  },
+  "R3_L21_gamma_PBE0_0.529": {
+   "pass": true,
+   "detail": 0.5286422954461973
+  },
+  "R3_L21_identity_exact": {
+   "pass": true,
+   "detail": 0.0
+  },
+  "R3_L21_physically_consistent": {
+   "pass": true,
+   "detail": {
+    "clamp_held_X_t": true,
+    "clamp_held_X_o": true,
+    "clamp_held_CF_t": true,
+    "clamp_held_CF_o": true,
+    "clamp_cost_nonneg_t": true,
+    "same_conformer_family_t": true,
+    "clamp_cost_nonneg_o": true,
+    "same_conformer_family_o": true,
+    "cf_neutral_strain_nonneg": true,
+    "clamp_held_CF_neutral": true
+   }
+  },
+  "R3_L21_E1_PASS": {
+   "pass": true,
+   "detail": {
+    "verdict": "E1 (PASS)",
+    "failed": [],
+    "unperformed": []
+   }
+  },
+  "R3_L21_V6_same_as_frozen": {
+   "pass": true,
+   "detail": {
+    "ddG298": -16.777093731104735,
+    "qrrho": -16.82322034999433
+   }
+  },
+  "R4_P5_A_-5.30": {
+   "pass": true,
+   "detail": -5.30171223229263
+  },
+  "R4_P5_A_pred_-5.20": {
+   "pass": true,
+   "detail": "(-5.196611381169655, -5.303371529916173)"
+  },
+  "R4_P5_N_-2.97": {
+   "pass": true,
+   "detail": -2.9695106801809743
+  },
+  "R4_P5_rho_0.38_PARTIAL": {
+   "pass": true,
+   "detail": "(0.3825477883658445, 'PARTIAL')"
+  },
+  "R4_P5_Q2_AGREE_Q3_PARTIAL": {
+   "pass": true,
+   "detail": "('AGREE', 'PARTIAL')"
+  },
+  "R4_P5_verdict_GEOMETRIC_CONTRIBUTION_ONLY": {
+   "pass": true,
+   "detail": "GEOMETRIC_CONTRIBUTION_ONLY"
+  },
+  "R4_P5_C_R_not_identified": {
+   "pass": true,
+   "detail": "matched-frame delta_s(M; theta_M) clamp units (Ms*) were not run in Stage 28: only A and N (and their aggregate rest = N - A) are identified"
+  },
+  "R5_P2_19_classes_flags_N_exact": {
+   "pass": true,
+   "detail": []
+  },
+  "R5_P2_E1_flag_0_E2_flag_7": {
+   "pass": true,
+   "detail": [
+    "E2_CANDIDATE_UNCERTIFIED",
+    "E2_CANDIDATE_UNCERTIFIED",
+    "E2_CANDIDATE_UNCERTIFIED",
+    "E2_CANDIDATE_UNCERTIFIED",
+    null,
+    "E2_CANDIDATE_UNCERTIFIED",
+    null,
+    "E2_CANDIDATE_UNCERTIFIED",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "E2_CANDIDATE_UNCERTIFIED",
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "R6_one_distinct_N1H_minimum": {
+   "pass": true,
+   "detail": [
+    [
+     "T2_L21_N1_s1",
+     "CV_L21_N1_synN4"
+    ]
+   ]
+  },
+  "R6_population_N_equals_lowest_conformer_N": {
+   "pass": true,
+   "detail": -17.278657962568104
+  },
+  "R6_bogus_value_differs_by_RTln2": {
+   "pass": true,
+   "detail": -15.560413789224597
+  },
+  "R6_pipeline_never_reads_population_sensitivity": {
+   "pass": true,
+   "detail": ""
+  },
+  "R6_exclusion_registered": {
+   "pass": true,
+   "detail": ""
+  },
+  "R7_Lgeo_ranking_agrees_12_of_12": {
+   "pass": true,
+   "detail": [
+    {
+     "pair": "L04_s1",
+     "dLgeo": 0.0009533131212109766,
+     "dLE": 0.001005457809535983,
+     "same": true
+    },
+    {
+     "pair": "L13_s1",
+     "dLgeo": 0.005692123973827097,
+     "dLE": 0.0004780610805823244,
+     "same": true
+    },
+    {
+     "pair": "T1_L06_s1",
+     "dLgeo": 4.427188678292304,
+     "dLE": 3.5810648897510595,
+     "same": true
+    },
+    {
+     "pair": "T1_L08_s1",
+     "dLgeo": 2.7212438069049414,
+     "dLE": 2.3261726779625054,
+     "same": true
+    },
+    {
+     "pair": "T1_L21_s1",
+     "dLgeo": -1.795332321827073,
+     "dLE": -1.7303626465429254,
+     "same": true
+    },
+    {
+     "pair": "T1_L23_s1",
+     "dLgeo": -1.6189359414265416,
+     "dLE": -1.6410519395165066,
+     "same": true
+    },
+    {
+     "pair": "T2_L06_N1_s1",
+     "dLgeo": -2.8044115042714957,
+     "dLE": -2.0524872462226575,
+     "same": true
+    },
+    {
+     "pair": "T2_L06_N2_s1",
+     "dLgeo": -28.796313706149252,
+     "dLE": -23.93054922887508,
+     "same": true
+    },
+    {
+     "pair": "T2_L08_N1_s1",
+     "dLgeo": -1.3326591585291483,
+     "dLE": -0.6209048150524529,
+     "same": true
+    },
+    {
+     "pair": "T2_L08_N2_s1",
+     "dLgeo": -11.318071030215506,
+     "dLE": -7.638898647680016,
+     "same": true
+    },
+    {
+     "pair": "T2_L21_N2_s1",
+     "dLgeo": 0.004608833132430573,
+     "dLE": 0.0029531143622450145,
+     "same": true
+    },
+    {
+     "pair": "T2_L23_N2_s1",
+     "dLgeo": 7.253647569606646,
+     "dLE": 7.659593165292852,
+     "same": true
+    }
+   ]
+  },
+  "R7_margin_3kJ_covers_small_gap_differences": {
+   "pass": true,
+   "detail": 0.8461237885412447
+  },
+  "R8_cost_model_median_10pct_each_20pct": {
+   "pass": true,
+   "detail": [
+    1.023,
+    1.032,
+    1.028,
+    1.111,
+    1.074,
+    0.838,
+    1.01,
+    1.014,
+    0.959,
+    0.98
+   ]
+  },
+  "R8_direct_scf_boundary": {
+   "pass": true,
+   "detail": "411 bf direct, 361 bf in-core (measured)"
+  },
+  "R9_constraint_text_identical": {
+   "pass": true,
+   "detail": ""
+  }
+ }
+}

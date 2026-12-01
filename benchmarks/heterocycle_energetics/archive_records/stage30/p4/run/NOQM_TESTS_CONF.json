@@ -1,0 +1,78 @@
+{
+ "n": 18,
+ "n_pass": 18,
+ "results": {
+  "constants": {
+   "pass": true,
+   "detail": "5.708009502430057"
+  },
+  "spent_is_option3_total": {
+   "pass": true,
+   "detail": "35.30751363356908"
+  },
+  "no_conf_unit_yet": {
+   "pass": true,
+   "detail": ""
+  },
+  "start_is_synN4_N1H": {
+   "pass": true,
+   "detail": "('syn-N4', [58.89374987807614, -59.778039649314145, 179.58801692862434])"
+  },
+  "same_identity_and_map_as_original_N1H": {
+   "pass": true,
+   "detail": ""
+  },
+  "clamps": {
+   "pass": true,
+   "detail": ""
+  },
+  "converged_branch_within_6": {
+   "pass": true,
+   "detail": "{'converged_or_not_competitive': [2.323811830414666, 3.557576602300008], 'higher_competitive': [8.108876798417832, 10.8175521396531], 'lower': [8.108876798417834, 10.8175521396531]}"
+  },
+  "lower_branch_central_fits": {
+   "pass": true,
+   "detail": "{'converged_or_not_competitive': [37.63132546398374, 38.86509023586909], 'higher_competitive': [43.41639043198691, 46.12506577322218], 'lower': [43.41639043198691, 46.12506577322218]}"
+  },
+  "classify_converged": {
+   "pass": true,
+   "detail": "{'class': 'CONVERGED_TO_ORIGINAL', 'dE_LE_kJ': 0.0030000000478132734, 'dE_Lgeo_kJ': 0.0030000000478132734, 'final_rotamer': 'syn-N2', 'dihedrals': [121.4626970122202, 0.4473684811060625, -120.54315909302932], 'theta': 116.66059478175647, 'theta_original': 116.66059478175647, 'competitive': False, 'competitive_threshold_kJ': np.float64(5.708009502430057), 'dE_PBE0_kJ': 0.0030000000478132734}"
+  },
+  "report_converged": {
+   "pass": true,
+   "detail": "E1_CONCLUSION_CONFORMATIONALLY_VALIDATED (lowest N1H+ unchanged)"
+  },
+  "classify_higher_comp": {
+   "pass": true,
+   "detail": "{'class': 'DISTINCT_HIGHER', 'dE_LE_kJ': 1.9999999999376477, 'dE_Lgeo_kJ': 1.9999999999376477, 'final_rotamer': 'syn-N4', 'dihedrals': [121.4626970122202, 0.4473684811060625, -120.54315909302932], 'theta': 116.66059478175647, 'theta_original': 116.66059478175647, 'competitive': True, 'competitive_threshold_kJ': np.float64(5.708009502430057), 'dE_PBE0_kJ': 1.9999999999376477}"
+  },
+  "report_higher_comp": {
+   "pass": true,
+   "detail": "E1_CONCLUSION_CONFORMATIONALLY_VALIDATED (lowest N1H+ unchanged)"
+  },
+  "classify_higher_noncomp": {
+   "pass": true,
+   "detail": "{'class': 'DISTINCT_HIGHER', 'dE_LE_kJ': 6.999999999931009, 'dE_Lgeo_kJ': 6.999999999931009, 'final_rotamer': 'syn-N4', 'dihedrals': [121.4626970122202, 0.4473684811060625, -120.54315909302932], 'theta': 116.66059478175647, 'theta_original': 116.66059478175647, 'competitive': False, 'competitive_threshold_kJ': np.float64(5.708009502430057), 'dE_PBE0_kJ': 6.999999999931009}"
+  },
+  "report_higher_noncomp": {
+   "pass": true,
+   "detail": "E1_CONCLUSION_CONFORMATIONALLY_VALIDATED (lowest N1H+ unchanged)"
+  },
+  "classify_lower": {
+   "pass": true,
+   "detail": "{'class': 'DISTINCT_LOWER', 'dE_LE_kJ': -1.0000000001180662, 'dE_Lgeo_kJ': -1.0000000001180662, 'final_rotamer': 'syn-N4', 'dihedrals': [121.4626970122202, 0.4473684811060625, -120.54315909302932], 'theta': 116.66059478175647, 'theta_original': 116.66059478175647, 'competitive': True, 'competitive_threshold_kJ': np.float64(5.708009502430057), 'dE_PBE0_kJ': -1.0000000001180662}"
+  },
+  "report_lower_without_pair_unresolved": {
+   "pass": true,
+   "detail": "E1_UNRESOLVED_UNDER_CONFORMATIONAL_REASSESSMENT (clamped syn-N4 units missing)"
+  },
+  "report_lower_full": {
+   "pass": true,
+   "detail": "('REVISED_E1_PASS', {'N_par': -16.278657962555783, 'A_par': -9.328733146656305, 'gamma': 0.573065247031683})"
+  },
+  "real_run_untouched": {
+   "pass": true,
+   "detail": ""
+  }
+ }
+}

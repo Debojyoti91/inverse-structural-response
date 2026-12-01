@@ -1,0 +1,147 @@
+{
+ "written": "2026-10-22T10:43:55",
+ "rule": "Provisional, non-gating (Stage-30 V8 classes). (i) needs the primary synthesis paper opened and verified - not done here; a PubChem record with PubMed links is reported as 'literature-linked, (i) unverified'; patent/vendor-only records as (iii); no record as (iv) unless the ring system or substitution pattern is documented (ii): 1,2,4-triazine P5/T6 ring systems (ChemistryOpen 2025, doi:10.1002/open.202400306) and 4-alkyl/4-alkoxy/annulated pyrimidines (well-established classes).",
+ "records": {
+  "T01": {
+   "inchikey": "NGWGIMVTEIZGQG-UHFFFAOYSA-N",
+   "smiles": "CC(C)(C)c1nnc2c(n1)CC2",
+   "pubchem_cids": []
+  },
+  "T02": {
+   "inchikey": "MHRVMPRPXGHOLK-UHFFFAOYSA-N",
+   "smiles": "CC(C)c1nnc2c(n1)CCC2",
+   "pubchem_cids": []
+  },
+  "T03": {
+   "inchikey": "RWYZBCUPIOKKAC-UHFFFAOYSA-N",
+   "smiles": "CC(C)(C)c1nnc2c(n1)COC2",
+   "pubchem_cids": []
+  },
+  "T04": {
+   "inchikey": "CMAHSWHDSDKKRZ-UHFFFAOYSA-N",
+   "smiles": "C1Cc2nnc(C3CC3)nc2C1",
+   "pubchem_cids": []
+  },
+  "T05": {
+   "inchikey": "DUVPAPQEGSUYSF-UHFFFAOYSA-N",
+   "smiles": "Cc1nnc2c(n1)CCCCC2",
+   "pubchem_cids": [
+    13117517
+   ],
+   "n_pubmed_links": null,
+   "n_patent_links": null,
+   "n_synonyms": null,
+   "cas_like": []
+  },
+  "T06": {
+   "inchikey": "BSVODATZXTXGHN-UHFFFAOYSA-N",
+   "smiles": "COc1nnc2c(n1)CCC2",
+   "pubchem_cids": []
+  },
+  "Q00": {
+   "inchikey": "CZPWVGJYEJSRLH-UHFFFAOYSA-N",
+   "smiles": "c1cncnc1",
+   "pubchem_cids": [
+    9260
+   ],
+   "n_pubmed_links": 7022,
+   "n_patent_links": null,
+   "n_synonyms": 66,
+   "cas_like": [
+    "289-95-2",
+    "206-026-0"
+   ]
+  },
+  "Q01": {
+   "inchikey": "LVILGAOSPDLNRM-UHFFFAOYSA-N",
+   "smiles": "Cc1ccncn1",
+   "pubchem_cids": [
+    18922
+   ],
+   "n_pubmed_links": 7,
+   "n_patent_links": 12698,
+   "n_synonyms": 33,
+   "cas_like": [
+    "3438-46-8"
+   ]
+  },
+  "Q02": {
+   "inchikey": "MFTBXLQLZDEFDK-UHFFFAOYSA-N",
+   "smiles": "CC(C)(C)c1ccncn1",
+   "pubchem_cids": [
+    11480473
+   ],
+   "n_pubmed_links": null,
+   "n_patent_links": 1568,
+   "n_synonyms": 15,
+   "cas_like": [
+    "3438-47-9"
+   ]
+  },
+  "Q03": {
+   "inchikey": "BJUPTJXRJDXLHF-UHFFFAOYSA-N",
+   "smiles": "c1ncc2c(n1)CCC2",
+   "pubchem_cids": [
+    11829418
+   ],
+   "n_pubmed_links": 1,
+   "n_patent_links": 1925,
+   "n_synonyms": 14,
+   "cas_like": [
+    "5661-00-7"
+   ]
+  },
+  "Q04": {
+   "inchikey": "SMSHIXOEBWOYJS-UHFFFAOYSA-N",
+   "smiles": "c1ncc2c(n1)CCCC2",
+   "pubchem_cids": [
+    637537
+   ],
+   "n_pubmed_links": 1,
+   "n_patent_links": 4944,
+   "n_synonyms": 28,
+   "cas_like": [
+    "5632-33-7"
+   ]
+  },
+  "Q05": {
+   "inchikey": "BKDUWMJFLCNPKP-UHFFFAOYSA-N",
+   "smiles": "FC(F)(F)c1ccncn1",
+   "pubchem_cids": [
+    15074799
+   ],
+   "n_pubmed_links": 1,
+   "n_patent_links": 1576,
+   "n_synonyms": 27,
+   "cas_like": [
+    "136547-16-5"
+   ]
+  },
+  "Q06": {
+   "inchikey": "PENVYHXKYYCYML-UHFFFAOYSA-N",
+   "smiles": "COc1ccncn1",
+   "pubchem_cids": [
+    303830
+   ],
+   "n_pubmed_links": 1,
+   "n_patent_links": 2103,
+   "n_synonyms": 27,
+   "cas_like": [
+    "6104-41-2"
+   ]
+  },
+  "Q07": {
+   "inchikey": "XPCYMUBTCGGWOH-UHFFFAOYSA-N",
+   "smiles": "Cc1cncnc1C",
+   "pubchem_cids": [
+    572516
+   ],
+   "n_pubmed_links": 1,
+   "n_patent_links": 1691,
+   "n_synonyms": 13,
+   "cas_like": [
+    "694-81-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "started": "2026-10-21T23:33:07",
+ "amendment": "P4_AMENDMENT_3",
+ "ceiling": 39.1,
+ "stop": 38.6,
+ "decisions": [
+  {
+   "phase": "C",
+   "uid": "CS_L21_N1",
+   "time": "23:33:07",
+   "spent": 23.097106909751886,
+   "reserved": 0,
+   "projection": 2.2269321620464324,
+   "launch": true
+  },
+  {
+   "phase": "C",
+   "uid": "CS_L21_N2",
+   "time": "23:33:07",
+   "spent": 23.097106909751886,
+   "reserved": 2.2269321620464324,
+   "projection": 2.2269321620464324,
+   "launch": true
+  },
+  {
+   "phase": "C",
+   "uid": "CF_L21_neutral",
+   "time": "00:02:54",
+   "spent": 25.08089783324135,
+   "reserved": 1.9837909234894646,
+   "projection": 1.6658658880334882,
+   "launch": true
+  },
+  {
+   "phase": "C",
+   "uid": "CF_L21_N1",
+   "time": "00:24:01",
+   "spent": 28.476565027766753,
+   "reserved": 0,
+   "projection": 1.9837909234894646,
+   "launch": true
+  },
+  {
+   "phase": "C",
+   "uid": "CF_L21_N2",
+   "time": "00:24:01",
+   "spent": 28.476565027766753,
+   "reserved": 1.9837909234894646,
+   "projection": 1.9837909234894646,
+   "launch": true
+  },
+  {
+   "phase": "P",
+   "uid": "PB_L21_N1",
+   "time": "00:56:22",
+   "spent": 32.76801772223578,
+   "reserved": 0,
+   "projection": 0.43095285097757974,
+   "launch": true
+  },
+  {
+   "phase": "P",
+   "uid": "PB_L21_N2",
+   "time": "00:56:22",
+   "spent": 32.76801772223578,
+   "reserved": 0.43095285097757974,
+   "projection": 0.43095285097757974,
+   "launch": true
+  },
+  {
+   "phase": "HP",
+   "uid": "HP_tzH1",
+   "time": "01:02:58",
+   "spent": 33.63134093893899,
+   "reserved": 0,
+   "projection": 0.05,
+   "launch": true
+  },
+  {
+   "phase": "HP",
+   "uid": "HP_tzH2",
+   "time": "01:02:58",
+   "spent": 33.63134093893899,
+   "reserved": 0.05,
+   "projection": 0.05,
+   "launch": true
+  },
+  {
+   "phase": "R",
+   "uid": "RP_L21_N2",
+   "time": "01:04:03",
+   "spent": 33.75787825134065,
+   "reserved": 0,
+   "projection": 1.879468799492997,
+   "launch": true
+  }
+ ],
+ "ac_waits": [],
+ "blocks": {
+  "C": {
+   "time": "23:33:07",
+   "spent": 23.097106909751886,
+   "block_projection": 10.777769628710217,
+   "launch": true
+  }
+ },
+ "gate": {
+  "units": {
+   "CS_L21_N1": {
+    "status": "DONE",
+    "state_ok": true,
+    "tBu_rotamer": "syn-N2",
+    "theta": 120.10564440303314,
+    "clamp_deg": 120.10572074507019
+   },
+   "CS_L21_N2": {
+    "status": "DONE",
+    "state_ok": true,
+    "tBu_rotamer": "syn-N2",
+    "theta": 120.10572172997436,
+    "clamp_deg": 120.10572074507019
+   },
+   "CF_L21_neutral": {
+    "status": "DONE",
+    "state_ok": true,
+    "tBu_rotamer": "syn-N2",
+    "theta": 118.41505409624075,
+    "clamp_deg": 118.41495533453173
+   },
+   "CF_L21_N1": {
+    "status": "DONE",
+    "state_ok": true,
+    "tBu_rotamer": "syn-N2",
+    "theta": 118.41488388331483,
+    "clamp_deg": 118.41495533453173
+   },
+   "CF_L21_N2": {
+    "status": "DONE",
+    "state_ok": true,
+    "tBu_rotamer": "syn-N2",
+    "theta": 118.41495706933115,
+    "clamp_deg": 118.41495533453173
+   }
+  },
+  "kept_relaxed_rotamers": {
+   "N1": "syn-N2",
+   "N2": "syn-N2",
+   "neutral": "syn-N2"
+  },
+  "determinate": true,
+  "decomposition": {
+   "method": "L_E",
+   "delta_s_X_thetaX": -20.34543748246506,
+   "delta_s_CF_theta0": -11.016704335575923,
+   "A_par": -9.328733146889135,
+   "C_par": -7.576704335575924,
+   "delta_rel_L21": -28.35074883040362,
+   "R_par": -0.3732204800194321,
+   "N_par": -17.27865796248449,
+   "sum_ACR": -17.278657962484495,
+   "C_par_unrounded_parent": -7.57382493599755,
+   "R_par_unrounded_parent": -0.3760998795978061,
+   "strain_CF_neutral_kJ": 0.4442603758070618,
+   "clamp_cost_kJ": {
+    "N1": 3.7935585789382458,
+    "N2": 11.7988699269481
+   }
+  },
+  "A_pred": -8.966805278249673,
+  "gamma": 0.5398991731385463,
+  "V4_pass": true,
+  "V4_threshold_A": -8.639328981242246,
+  "V2_AGREE": true,
+  "V2_band": [
+   -11.208506597812091,
+   -6.725103958687255
+  ],
+  "decision": "CONTINUE",
+  "reason": "V4 passes (frozen point rule)",
+  "verdict_at_gate": "open"
+ },
+ "finished": "2026-10-22T01:27:25"
+}

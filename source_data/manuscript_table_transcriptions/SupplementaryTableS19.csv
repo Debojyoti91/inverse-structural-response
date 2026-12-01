@@ -1,0 +1,17 @@
+Molecule,Clamp,Selected by,Target (meV), (meV),Signed error (meV),Predicted E (kcal ),QM E (kcal ),Steps,Outcome
+acrolein,,"ISR, compliance",25,24.904,+0.096,0.3733,0.3864,6,success
+acrolein,,"ISR, compliance",+25,+25.527,+0.527,0.3733,0.3618,7,success
+vinylacetylene,C1=C2,"ISR, compliance, heuristic alt.",25,24.992,+0.008,0.0603,0.0592,6,success
+vinylacetylene,C1=C2,"ISR, compliance, heuristic alt.",+25,+25.000,+0.000,0.0603,0.0615,6,success
+acrolein,C2–C3,gradient,25,29.182,4.182,0.4709,0.5071,8,fail (target miss)
+acrolein,C2–C3,gradient,+25,+20.721,4.279,0.4709,0.4378,7,fail (target miss)
+vinylacetylene,C2–C3,gradient,25,25.246,0.246,0.0879,0.0902,5,success
+vinylacetylene,C2–C3,gradient,+25,+24.762,0.238,0.0879,0.0856,5,success
+acrolein,C3=O4,"heuristic, heuristic alt.",25,42.330,17.330,1.9355,1.7465,8,fail (target miss)
+acrolein,C3=O4,"heuristic, heuristic alt.",+25,+5.888,19.112,1.9355,2.1518,8,fail (target miss)
+vinylacetylene,C3C4,heuristic,25,25.159,0.159,0.1535,0.1503,4,success
+vinylacetylene,C3C4,heuristic,+25,+25.013,+0.013,0.1535,0.1569,4,success
+acrolein,,control,25,32.182,7.182,1.4178,1.4726,8,fail (target miss)
+acrolein,,control,+25,+19.485,5.515,1.4178,1.3656,9,fail (target miss)
+vinylacetylene,,control,25,26.404,1.404,0.5247,0.5266,7,success
+vinylacetylene,,control,+25,+23.601,1.399,0.5247,0.5245,7,success

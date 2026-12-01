@@ -1,0 +1,8 @@
+System,Study,Acond1, (B3LYP), (PBE0),Status
+16,Development,5.20,5.30,5.34,determinate
+21,Development,8.97,9.33,9.41,determinate
+1,Prospective,16.65,17.18,17.35,determinate
+2,Prospective,7.24,7.59,7.65,determinate
+3,Prospective,9.79,10.05,10.15,determinate
+6,Prospective control,3.89,3.77,3.78,indeterminate decomposition
+12,Prospective control,0.92,0.96,0.99,not resolved (|A| < 1 kJ/mol)

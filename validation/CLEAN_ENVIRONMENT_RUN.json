@@ -1,0 +1,112 @@
+{
+ "repository_root_basename": "isr-repo",
+ "platform": "macOS-27.2.1-arm64-arm-64bit",
+ "python": [
+  "cleanenv",
+  "bin",
+  "python"
+ ],
+ "date": "2026-12-01T00:01:11-0600",
+ "steps": {
+  "versions": {
+   "cmd": "<scratch>/cleanenv/bin/python -c import sys,numpy,scipy,isr;print(sys.version.split()[0],numpy.__version__,scipy.__version__,isr.__version__,isr.__file__)",
+   "returncode": 0,
+   "seconds": 0.7,
+   "stdout_tail": "3.11.17 2.4.6 1.17.1 1.0.0 <scratch>/cleanenv/lib/python3.11/site-packages/isr/__init__.py\n",
+   "stderr_tail": ""
+  },
+  "unit_tests": {
+   "cmd": "<scratch>/cleanenv/bin/python -m pytest -q -p no:cacheprovider tests -m not regression",
+   "returncode": 0,
+   "seconds": 10.9,
+   "stdout_tail": "...............................................................          [100%]\n63 passed, 59 deselected in 10.39s\n",
+   "stderr_tail": "",
+   "counts": {
+    "passed": 63,
+    "deselected": 59
+   }
+  },
+  "regression_tests": {
+   "cmd": "<scratch>/cleanenv/bin/python -m pytest -q -p no:cacheprovider tests -m regression",
+   "returncode": 0,
+   "seconds": 11.1,
+   "stdout_tail": "...........................................................              [100%]\n59 passed, 63 deselected in 10.73s\n",
+   "stderr_tail": "",
+   "counts": {
+    "passed": 59,
+    "deselected": 63
+   }
+  },
+  "example:ksi_probe_fixed_response.py": {
+   "cmd": "<scratch>/cleanenv/bin/python examples/ksi_probe_fixed_response.py",
+   "returncode": 0,
+   "seconds": 0.5,
+   "stdout_tail": "chi unrestricted 13240.3, probe fixed 6974.0 (MV/cm)^2/Eh\nharmonic cost of +5 MV/cm: 0.592 vs 1.125 kcal/mol (penalty 1.90x; reported 1.90 includes the residual reference-gradient term)\n",
+   "stderr_tail": ""
+  },
+  "example:multi_property_and_second_order.py": {
+   "cmd": "<scratch>/cleanenv/bin/python examples/multi_property_and_second_order.py",
+   "returncode": 0,
+   "seconds": 1.6,
+   "stdout_tail": "selective-control energy penalty factor 1/(1-cos^2): 1.108 | check: 1.108\npoles: [-150.      -2.5     33.333   50.   ] | principal branch: [-2.5   33.333]\n  lambda=   3.6141  E=3.744e-03  margin=0.892  LOCAL_MINIMUM  <- production root\n  lambda=  72.1914  E=1.253e+00  margin=0.444  SADDLE_INDEX_1\nVar(P)/(kT chi) = 1.0\n",
+   "stderr_tail": ""
+  },
+  "example:quickstart.py": {
+   "cmd": "<scratch>/cleanenv/bin/python examples/quickstart.py",
+   "returncode": 0,
+   "seconds": 0.5,
+   "stdout_tail": "compliance chi = g^T H^-1 g      : 1.623314\ndisplacement q* = H^-1 g dP / chi: [ 0.008695 -0.016897  0.056041]\nattained linear change g.q*      : 0.05\nminimum energy dP^2 / (2 chi)    : 0.00077003\nunweighted step energy (higher)  : 0.00113169\n",
+   "stderr_tail": ""
+  },
+  "example:triazine_mode_decomposition.py": {
+   "cmd": "<scratch>/cleanenv/bin/python examples/triazine_mode_decomposition.py",
+   "returncode": 0,
+   "seconds": 0.5,
+   "stdout_tail": "harmonic cost: 0.3023 kcal/mol\nantisymmetric modes: 6, their compliance share: 1.0e-19\nsix leading modes: 90.03 % of compliance\nN1-N2-C3 opening: 2.038 deg; clamp retention 79.6 %\nrelaxed clamp for the full target: 2.561 deg at 0.380 kcal/mol\n",
+   "stderr_tail": ""
+  },
+  "numerical_reproduction": {
+   "cmd": "<scratch>/cleanenv/bin/python tools/reproduce_manuscript_numbers.py",
+   "returncode": 0,
+   "seconds": 8.7,
+   "stdout_tail": "95/95 manuscript numbers reproduced at printed precision (1 against a corrected value recorded in docs/MANUSCRIPT_CORRECTION_LOG.md)\n",
+   "stderr_tail": ""
+  },
+  "l21_audit": {
+   "cmd": "<scratch>/cleanenv/bin/python benchmarks/heterocycle_energetics/l21_dependency_audit.py --out <scratch>/clean3/l21_check.json",
+   "returncode": 0,
+   "seconds": 1.1,
+   "stdout_tail": "s_B frozen -5.3034 recomputed -5.30337\nL21-P5 increment 1.0693 deg; L21 excess -3.596 kJ/mol\nT02 upper bound 1.6907999999999999 = L21 observed: True\nT03 alternative gamma 0.433 vs QM 0.430\nPREDICTIONS.json byte-identical: True\nwrote <scratch>/clean3/l21_check.json\n",
+   "stderr_tail": ""
+  },
+  "figures": {
+   "cmd": "<scratch>/cleanenv/bin/python figures/reproduce_figures.py --out <scratch>/clean3/figs",
+   "returncode": 0,
+   "seconds": 64.1,
+   "stdout_tail": "Figure1                rc=0 BYTE_IDENTICAL\nFigure2                rc=0 BYTE_IDENTICAL\nFigure3                rc=0 BYTE_IDENTICAL\nFigure4                rc=0 BYTE_IDENTICAL\nFigure5 (archive-ID)   rc=0 BYTE_IDENTICAL\nExtendedData01         rc=0 BYTE_IDENTICAL\nExtendedData02         rc=0 BYTE_IDENTICAL\nExtendedData03         rc=0 BYTE_IDENTICAL\nExtendedData04         rc=0 BYTE_IDENTICAL\nExtendedData05         rc=0 BYTE_IDENTICAL\nExtendedData06         rc=0 BYTE_IDENTICAL\nExtendedData07         rc=0 BYTE_IDENTICAL\nExtendedData08         rc=0 BYTE_IDENTICAL\nExtendedData09         rc=0 BYTE_IDENTICAL\nExtendedData10         rc=0 BYTE_IDENTICAL\nFigure6                rc=0 BYTE_IDENTICAL\nFigure5_publication    rc=0 BYTE_IDENTICAL | archive-ID mode: BYTE_IDENTICAL | r(manuscript, 300 px)=0.921\nSupplementaryFigure1   rc=0 BYTE_IDENTICAL | archive-ID mode: BYTE_IDENTICAL | r(manuscript, 300 px)=0.945\n",
+   "stderr_tail": "",
+   "comparisons": {
+    "Figure1": "BYTE_IDENTICAL",
+    "Figure2": "BYTE_IDENTICAL",
+    "Figure3": "BYTE_IDENTICAL",
+    "Figure4": "BYTE_IDENTICAL",
+    "Figure5": "BYTE_IDENTICAL",
+    "ExtendedData01": "BYTE_IDENTICAL",
+    "ExtendedData02": "BYTE_IDENTICAL",
+    "ExtendedData03": "BYTE_IDENTICAL",
+    "ExtendedData04": "BYTE_IDENTICAL",
+    "ExtendedData05": "BYTE_IDENTICAL",
+    "ExtendedData06": "BYTE_IDENTICAL",
+    "ExtendedData07": "BYTE_IDENTICAL",
+    "ExtendedData08": "BYTE_IDENTICAL",
+    "ExtendedData09": "BYTE_IDENTICAL",
+    "ExtendedData10": "BYTE_IDENTICAL",
+    "Figure6": "BYTE_IDENTICAL",
+    "Figure5_publication": "BYTE_IDENTICAL",
+    "SupplementaryFigure1": "BYTE_IDENTICAL"
+   }
+  }
+ },
+ "all_returncodes_zero": true,
+ "note": "Clean venv (Python 3.11.17); non-editable install; pandas 3.0.6 and RDKit 2024.9.6 added; publication repository (privacy Option 2 applied) copied to a different absolute path. Paths redacted."
+}

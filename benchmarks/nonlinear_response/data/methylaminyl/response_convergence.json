@@ -1,0 +1,19 @@
+{
+  "H_relative_scale_difference_cartesian": 7.621432503495805e-05,
+  "H_symmetry_003": 0.0,
+  "H_symmetry_006": 0.0,
+  "R0_omega_eV": 1.0799972498907764,
+  "SCF_converged": true,
+  "frozen_K_vs_006_projected_relative_difference": 7.51947952698804e-05,
+  "frozen_b_vs_006_relative_difference": 0.0001615416603019136,
+  "g_relative_scale_difference_cartesian": 0.00012104882229641313,
+  "kappa_003_Eh": 0.00026903799831981263,
+  "kappa_006_Eh": 0.00026904978311651287,
+  "lowest_frequency_006_cm1": 257.058485672552,
+  "num_imaginary_006": 0,
+  "radical": "methylaminyl",
+  "response_scales_A": [
+    0.003,
+    0.006
+  ]
+}

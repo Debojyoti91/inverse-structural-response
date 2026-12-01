@@ -1,0 +1,3 @@
+{"unit": "setup_pyrimidine_R0opt", "kind": "setup", "n_scf": -1, "wall_s": 40.91333889961243, "cpu_s": 449.30856500000004, "threads": 4, "alloc_core_h": 0.04545926544401381, "cpu_core_h": 0.12480793472222224, "time": "2026-10-22T11:33:24"}
+{"unit": "setup_pyrimidine_R0state", "kind": "setup", "n_scf": 7, "wall_s": 99.90198683738708, "cpu_s": 1304.039528, "threads": 4, "alloc_core_h": 0.11100220759709677, "cpu_core_h": 0.3622332022222222, "time": "2026-10-22T11:35:04"}
+{"unit": "setup_pyrimidine_stencil", "kind": "setup", "n_scf": 120, "wall_s": 575.2056910991669, "cpu_s": 8454.663170000002, "threads": 16, "alloc_core_h": 2.5564697382185195, "cpu_core_h": 2.348517547222223, "time": "2026-10-22T11:46:05", "n_points": 60, "workers": 4, "threads_per_worker": 4}

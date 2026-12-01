@@ -1,0 +1,159 @@
+{
+  "F_relative_two_scale_difference": 0.001718193364373065,
+  "F_richardson_vs_003": 0.0005727311214576884,
+  "H_relative_scale_difference": 7.621432503495805e-05,
+  "M": 12,
+  "R0_reference_reproducibility_eV": 1.5307088929716883e-11,
+  "classification": "STABLE",
+  "classification_reasons": [
+    "all STABLE conditions met"
+  ],
+  "d_pred_eV": 1.3410919910238872e-05,
+  "d_pred_fraction_of_PASS_band": 0.006705459955119436,
+  "diagonal_relative_difference": 0.0009459475634652791,
+  "diagonal_share_of_squared_difference": 0.25910183283724453,
+  "endpoints": [
+    {
+      "QM_closure_change_006_minus_003_eV": -9.448619121554813e-06,
+      "d_pred_eV": 5.923690520272261e-06,
+      "diagnostic_QM_DeltaE_Eh_with_W006": 0.00774165628025969,
+      "diagnostic_QM_closure_error_eV_with_W006": 0.011401616670535034,
+      "diagnostic_SCF_converged": true,
+      "diagonal_part_of_model_shift_eV": 7.81968269007836e-07,
+      "endpoint_Q_relative_change": 0.00031911780434304643,
+      "endpoint_Q_relative_change_richardson": 0.00010645504908718416,
+      "endpoint_cartesian_RMS_shift_A": 3.968023273839017e-05,
+      "endpoint_direction_cosine": 0.9999999491510403,
+      "lambda_003": -3.839497382079773,
+      "lambda_006": -3.840906790890575,
+      "offdiagonal_part_of_model_shift_eV": 5.141722251264427e-06,
+      "predicted_DeltaE_003_Eh": 0.005020390294221836,
+      "predicted_DeltaE_006_Eh": 0.0050212225743733125,
+      "primary_QM_DeltaE_Eh": 0.007740162450858179,
+      "primary_QM_closure_error_eV_with_W003": 0.011411065289656588,
+      "primary_status_with_W003": "FAIL",
+      "radical": "methylaminyl",
+      "richardson_model_shift_eV": -1.97456350675641e-06,
+      "signed_model_shift_eV": 5.923690520272261e-06,
+      "target_eV": -0.05
+    },
+    {
+      "QM_closure_change_006_minus_003_eV": 3.208775930008123e-05,
+      "d_pred_eV": 1.3410919910238872e-05,
+      "diagnostic_QM_DeltaE_Eh_with_W006": 0.01770300707269712,
+      "diagnostic_QM_closure_error_eV_with_W006": 0.044262732600523644,
+      "diagnostic_SCF_converged": true,
+      "diagonal_part_of_model_shift_eV": -3.744011152820038e-06,
+      "endpoint_Q_relative_change": 0.0001632866293011545,
+      "endpoint_Q_relative_change_richardson": 5.449980860132966e-05,
+      "endpoint_cartesian_RMS_shift_A": 3.6116549277141855e-05,
+      "endpoint_direction_cosine": 0.9999999893616045,
+      "lambda_003": 2.187789247812723,
+      "lambda_006": 2.188594302355763,
+      "offdiagonal_part_of_model_shift_eV": -9.666908757418841e-06,
+      "predicted_DeltaE_003_Eh": 0.003344777920034288,
+      "predicted_DeltaE_006_Eh": 0.003345853434668906,
+      "primary_QM_DeltaE_Eh": 0.017696440419754822,
+      "primary_QM_closure_error_eV_with_W003": 0.04423064484122356,
+      "primary_status_with_W003": "FAIL",
+      "radical": "methylaminyl",
+      "richardson_model_shift_eV": 4.470306636746723e-06,
+      "signed_model_shift_eV": -1.3410919910238872e-05,
+      "target_eV": 0.05
+    }
+  ],
+  "g_relative_scale_difference": 0.00012104882229641313,
+  "kappa_003_Eh": 0.00026903799831981263,
+  "kappa_006_Eh": 0.00026904978311651287,
+  "kappa_depends_on_W": false,
+  "kappa_relative_two_scale_difference": 4.380346558418039e-05,
+  "largest_contributing_elements": [
+    {
+      "W_003_Eh_per_Q2": 2.4617044613049317e-05,
+      "W_006_Eh_per_Q2": 3.950665992448128e-05,
+      "i_mode": 1,
+      "j_mode": 9,
+      "kind": "mixed",
+      "relative_to_element": 0.6048498325237258,
+      "share_of_squared_Frobenius_difference": 0.25450138689209495
+    },
+    {
+      "W_003_Eh_per_Q2": -5.714626057538122e-05,
+      "W_006_Eh_per_Q2": -6.885013822010724e-05,
+      "i_mode": 7,
+      "j_mode": 9,
+      "kind": "mixed",
+      "relative_to_element": 0.2048056605433968,
+      "share_of_squared_Frobenius_difference": 0.15724713601915374
+    },
+    {
+      "W_003_Eh_per_Q2": 0.019565150491399154,
+      "W_006_Eh_per_Q2": 0.019580538975384663,
+      "i_mode": 12,
+      "j_mode": 12,
+      "kind": "diagonal",
+      "relative_to_element": 0.0007865252042029678,
+      "share_of_squared_Frobenius_difference": 0.13592047281233113
+    }
+  ],
+  "max_abs_element_difference": 1.5388483985509516e-05,
+  "offdiagonal_relative_difference": 0.003881636460329209,
+  "offdiagonal_share_of_squared_difference": 0.7408981671627556,
+  "radical": "methylaminyl",
+  "tuning_Lambda_003": [
+    -0.2551487477169581,
+    -0.02348262178743335,
+    -0.015842341762009604,
+    -0.008582999539226525,
+    -0.001991694144384062,
+    0.01376100592382521,
+    0.022113333403666637,
+    0.026352496569809723,
+    0.03239171407778938,
+    0.04468950643519756,
+    0.06288827839197275,
+    0.45389866191222006
+  ],
+  "tuning_Lambda_006": [
+    -0.25503524578490044,
+    -0.023482805265260035,
+    -0.01582768866249019,
+    -0.00858516403063635,
+    -0.001944648988161956,
+    0.013806162628054149,
+    0.022160421520970815,
+    0.026363150065613468,
+    0.03239477208749008,
+    0.04467626940885419,
+    0.06291136219184947,
+    0.4537453581493939
+  ],
+  "tuning_Lambda_max_relative_change": 0.023620673061051242,
+  "tuning_extreme_mode_overlaps": {
+    "largest_positive": 0.9999993772227453,
+    "most_negative": 0.9999994421856642
+  },
+  "tuning_inertia_003_pos_neg": [
+    7,
+    5
+  ],
+  "tuning_inertia_006_pos_neg": [
+    7,
+    5
+  ],
+  "tuning_matched_mode_overlaps": [
+    0.9999994421856642,
+    0.9999865790674684,
+    0.999972723390919,
+    0.999989508221348,
+    0.9999890680810557,
+    0.9999895003373622,
+    0.9999763228939409,
+    0.9999711666309007,
+    0.9999951619595969,
+    0.9999984826628768,
+    0.9999995876367016,
+    0.9999993772227453
+  ],
+  "tuning_modes_qualitatively_same": true
+}

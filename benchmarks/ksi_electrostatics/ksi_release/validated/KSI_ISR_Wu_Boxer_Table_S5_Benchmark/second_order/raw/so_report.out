@@ -1,0 +1,94 @@
+1 extra bytes in post.stringData array
+'created' timestamp seems very low; regarding as unix timestamp
+1 extra bytes in post.stringData array
+'created' timestamp seems very low; regarding as unix timestamp
+1 extra bytes in post.stringData array
+{
+ "verdict": "PASS WITH QUALIFICATIONS",
+ "gates": {
+  "second_order_vs_own_DFT": true,
+  "linear_new_k_vs_own_DFT": false,
+  "second_order_vs_published_20pct": false,
+  "reference_reconstruction": false
+ },
+ "derivatives": {
+  "Ftot": {
+   "k": [
+    78.36314120894605,
+    1.1026463961482762
+   ],
+   "k2": [
+    -210.74633084369825,
+    24.11550847197504
+   ],
+   "k2_choice": "k2_05",
+   "k_first_order": 78.49920160767724
+  },
+  "F16": {
+   "k": [
+    86.91558047134754,
+    0.8408497094371957
+   ],
+   "k2": [
+    -233.2631237070889,
+    18.983645673842766
+   ],
+   "k2_choice": "k2_05",
+   "k_first_order": 87.28249810250837
+  },
+  "F103": {
+   "k": [
+    -8.552439262401458,
+    0.33054642752744084
+   ],
+   "k2": [
+    22.516792863390254,
+    6.523004956984548
+   ],
+   "k2_choice": "k2_05",
+   "k_first_order": -8.783296494831099
+  }
+ },
+ "endpoints": {
+  "0.10": {
+   "Total": [
+    6.738055800173216,
+    0.04270988221158566
+   ],
+   "Tyr16": [
+    7.560370922287754,
+    0.033168032619073674
+   ],
+   "Asp103": [
+    -0.8223151221145383,
+    0.012623923655034636
+   ]
+  },
+  "0.20": {
+   "Total": [
+    11.842756013993261,
+    0.047157317900283845
+   ],
+   "Tyr16": [
+    13.401793137582674,
+    0.03433060614255024
+   ],
+   "Asp103": [
+    -1.5590371235894092,
+    0.016416904630946617
+   ]
+  }
+ },
+ "own_DFT_required_s_A": {
+  "8.7": 0.1348038782596385,
+  "14.7": 0.27831391171095266
+ }
+}
+0.1 first-order frozen linear              pred   7.850±0.000  DFT   6.738±0.043  err +1.112±0.204 (+16.5%)  vs pub -0.850
+0.1 linear (second-order protocol k)       pred   7.836±0.110  DFT   6.738±0.043  err +1.098±0.128 (+16.3%)  vs pub -0.864
+0.1 second order (k_R + k2)                pred   6.783±0.145  DFT   6.738±0.043  err +0.045±0.137 (+0.7%)  vs pub -1.917
+0.1 second order (first-order k + k2)      pred   6.796±0.121  DFT   6.738±0.043  err +0.058±0.099 (+0.9%)  vs pub -1.904
+0.2 first-order frozen linear              pred  15.700±0.000  DFT  11.843±0.047  err +3.857±0.402 (+32.6%)  vs pub +1.000
+0.2 linear (second-order protocol k)       pred  15.673±0.221  DFT  11.843±0.047  err +3.830±0.233 (+32.3%)  vs pub +0.973
+0.2 second order (k_R + k2)                pred  11.458±0.485  DFT  11.843±0.047  err -0.385±0.476 (-3.3%)  vs pub -3.242
+0.2 second order (first-order k + k2)      pred  11.485±0.482  DFT  11.843±0.047  err -0.358±0.469 (-3.0%)  vs pub -3.215

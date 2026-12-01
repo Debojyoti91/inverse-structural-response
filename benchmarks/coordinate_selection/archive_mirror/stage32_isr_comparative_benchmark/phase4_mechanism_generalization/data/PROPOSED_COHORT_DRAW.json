@@ -1,0 +1,35 @@
+{
+ "seed": 2026102701,
+ "method": "per stratum: sorted names, random.Random(seed).shuffle in sorted-stratum order; take first 3 eligible; later entries are ordered reserves",
+ "order": {
+  "S1 carbonyl/acyl": [
+   "formyl cyanide",
+   "glyoxal",
+   "propynal",
+   "methyl formate",
+   "formamide",
+   "formic acid",
+   "ketene",
+   "acetaldehyde",
+   "acetone"
+  ],
+  "S2 unsaturated hydrocarbon": [
+   "propene",
+   "cyclobutene",
+   "cyclopropene",
+   "isobutene"
+  ],
+  "S3 saturated heteroatom": [
+   "dimethylamine",
+   "oxirane",
+   "aziridine",
+   "dimethyl ether"
+  ],
+  "S4 heteroaromatic": [
+   "pyrrole",
+   "furan",
+   "oxazole",
+   "isoxazole"
+  ]
+ }
+}

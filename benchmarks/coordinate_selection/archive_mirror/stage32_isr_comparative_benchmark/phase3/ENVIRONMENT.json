@@ -1,0 +1,9 @@
+{
+  "pyscf": "2.14.0",
+  "pyscf-dispersion": "1.5.0",
+  "geometric": "1.1.1",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "python": "/opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/bin/python",
+  "helper_original_sha256": "099865c89cb7a6994cf4295f8420392ff77e2a0f86c78c3d0d47c45a7e010e11"
+}

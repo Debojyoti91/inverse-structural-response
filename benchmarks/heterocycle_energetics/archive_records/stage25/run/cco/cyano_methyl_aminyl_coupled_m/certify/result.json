@@ -1,0 +1,193 @@
+{
+ "property": "omega",
+ "route": "cco",
+ "target_eV": 1.2571660819671433,
+ "requested_delta_eV": -0.02499999999999991,
+ "gate1_summary": {
+  "path_gate": "PASS",
+  "path_descriptor_active_reasons": [],
+  "path_route_if_failed": null,
+  "detector_events": [],
+  "n_path_points": 11
+ },
+ "trace_target_crossings": [],
+ "trace": [
+  {
+   "s": 0.0,
+   "eta_eV": 7.539460751495583,
+   "omega_eV": 1.2821660819202805
+  },
+  {
+   "s": 0.1,
+   "eta_eV": 7.540281223651625,
+   "omega_eV": 1.279417780007853
+  },
+  {
+   "s": 0.2,
+   "eta_eV": 7.540902230756346,
+   "omega_eV": 1.2767333220058958
+  },
+  {
+   "s": 0.30000000000000004,
+   "eta_eV": 7.541330126290565,
+   "omega_eV": 1.2741094005616858
+  },
+  {
+   "s": 0.4,
+   "eta_eV": 7.541570958799978,
+   "omega_eV": 1.2715428876325392
+  },
+  {
+   "s": 0.5,
+   "eta_eV": 7.541630485637113,
+   "omega_eV": 1.2690308257319338
+  },
+  {
+   "s": 0.6000000000000001,
+   "eta_eV": 7.541514186606612,
+   "omega_eV": 1.2665704194277467
+  },
+  {
+   "s": 0.7000000000000001,
+   "eta_eV": 7.541227277479909,
+   "omega_eV": 1.2641590271053278
+  },
+  {
+   "s": 0.8,
+   "eta_eV": 7.540774723179519,
+   "omega_eV": 1.261794153052605
+  },
+  {
+   "s": 0.9,
+   "eta_eV": 7.540161250681427,
+   "omega_eV": 1.2594734398461305
+  },
+  {
+   "s": 1.0,
+   "eta_eV": 7.539391361450771,
+   "omega_eV": 1.2571946610867015
+  }
+ ],
+ "gate2": {
+  "gate2": "PASS",
+  "gate2_reasons": [],
+  "domain_fractions": {
+   "rms_displacement_A": 0.2285309536896815,
+   "max_atom_displacement_A": 0.28656563751204533,
+   "max_abs_dihedral_change_deg": 0.04062741678106501
+  },
+  "rule": "stage14_envelope"
+ },
+ "endpoint": {
+  "evaluation_id": "qm_00011",
+  "energy_total_hartree": -187.47423163886407,
+  "deltaE_QM_hartree": 0.0005550374648919387,
+  "S2": 0.7714182657426143,
+  "SCF_converged": true,
+  "geometry_valid": true,
+  "rms_displacement_A": 0.020490377447265718,
+  "max_atom_displacement_A": 0.03387212968298274,
+  "alpha_HOMO_eV": -8.123655388269627,
+  "alpha_LUMO_eV": -0.584264026818288,
+  "omega_pub_eV": 1.2571946610864775,
+  "eta_eV": 7.539391361451339,
+  "value_eV": 1.2571946610864775,
+  "endpoint_descriptor_active_reasons": [],
+  "connectivity_preserved": true,
+  "structure": {
+   "rms_displacement_A": 0.020490377447265718,
+   "max_atom_displacement_A": 0.03387212968298274,
+   "max_abs_pair_distance_change_A": 0.04356238783549893,
+   "max_abs_covalent_bond_change_A": 0.014190864174177698,
+   "shortest_pair_distance_A": 1.0925037945988691,
+   "max_abs_angle_change_deg": 1.247479164218773,
+   "max_abs_dihedral_change_deg": 1.2393560974153237,
+   "max_abs_out_of_plane_change_deg": 0.0,
+   "n_dihedral_primitives": 3,
+   "connectivity_preserved": true,
+   "geometry_valid": true,
+   "geometry_flags": {
+    "short_contact": false,
+    "excessive_motion": false,
+    "bond_breaking": false
+   }
+  },
+  "frontier_margins": {
+   "HOMO-3": 0.9611860422245512,
+   "HOMO-2": 0.9703146402517541,
+   "HOMO-1": 0.9603584724722107,
+   "HOMO": 0.9979847812336605,
+   "LUMO": 0.9823189655499146,
+   "LUMO+1": 0.9568887184624668,
+   "LUMO+2": 0.9958419642636037,
+   "LUMO+3": 0.957749917315236
+  },
+  "HOMO_HOMOminus1_gap_eV": 0.29987409999696624,
+  "LUMOplus1_LUMO_gap_eV": 0.8381196460707312,
+  "closure_error_eV": 2.8579119334182224e-05
+ },
+ "certification": {
+  "certified": true,
+  "failed": []
+ },
+ "stability": {
+  "evaluation_id": "qm_00011",
+  "internal_stable": true
+ },
+ "reproducibility": {
+  "eta_followed_eV": 7.539391577291086,
+  "abs_diff_eV": 5.1447464066711746e-08,
+  "energy_diff_Eh": 1.1368683772161603e-12,
+  "SCF_converged": true
+ },
+ "energy_check": {
+  "deltaE_QM_Eh": 0.0005550374648919387,
+  "predicted_dE_Eh": 0.0005645710598766366,
+  "ratio": 0.983113560608684,
+  "pass": true
+ },
+ "accepted": true,
+ "failures": [],
+ "coords": [
+  [
+   1.5420155870953902,
+   -0.2911252976758848,
+   0.0007841886494141476
+  ],
+  [
+   0.4178949999782787,
+   0.6084775782899036,
+   -0.0007911582348724432
+  ],
+  [
+   -0.7701490765934672,
+   0.1405013249786894,
+   8.691803415200213e-05
+  ],
+  [
+   -1.8856147868160036,
+   -0.27536233397738086,
+   0.0005818355749163541
+  ],
+  [
+   2.142926432325141,
+   -0.04914528097118934,
+   -0.8869812787291711
+  ],
+  [
+   1.2804230849814024,
+   -1.3516350179522203,
+   0.022068860365926864
+  ],
+  [
+   2.1696489101985295,
+   -0.01707535268556331,
+   0.8594611163998361
+  ]
+ ],
+ "n_scf": 13,
+ "cost": {
+  "wall_s": 138.6454508304596,
+  "cpu_s": 493.68346700000006
+ }
+}

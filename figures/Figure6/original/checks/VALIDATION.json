@@ -1,0 +1,36 @@
+{
+  "input_hashes_verified": 149,
+  "FROZEN_PREDICTIONS_frozen_input_hashes": 5,
+  "SECOND_ORDER_FROZEN_PREDICTIONS_frozen_input_hashes": 17,
+  "png": {
+    "pixels": [
+      4322,
+      3425
+    ],
+    "dpi": [
+      599.9988,
+      599.9988
+    ]
+  },
+  "tiff": {
+    "pixels": [
+      4322,
+      3425
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ]
+  },
+  "svg_page": {
+    "width": "518.740157pt",
+    "height": "411.023622pt"
+  },
+  "panel_c_endpoint_count": 8,
+  "panel_b_response_count": 2,
+  "MAE_ISR2": 0.21479052779045738,
+  "MAE_display": "0.21",
+  "distance_intervals_inside_published_domain": true,
+  "nonnegative_absolute_errors": true,
+  "QC_calculations_performed": 0
+}

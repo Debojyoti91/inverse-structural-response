@@ -1,0 +1,5 @@
+Molecule,Target (eV),Compliance/ISR choice,Gradient choice,ISR signed error (meV),Gradient signed error (meV),ISR success,Gradient success,Outcome
+acrolein,0.025,,C2–C3,+0.096,4.182,1,0,Only ISR succeeded
+acrolein,+0.025,,C2–C3,+0.527,4.279,1,0,Only ISR succeeded
+vinylacetylene,0.025,C1=C2,C2–C3,+0.008,0.246,1,1,Both succeeded
+vinylacetylene,+0.025,C1=C2,C2–C3,+0.000,0.238,1,1,Both succeeded

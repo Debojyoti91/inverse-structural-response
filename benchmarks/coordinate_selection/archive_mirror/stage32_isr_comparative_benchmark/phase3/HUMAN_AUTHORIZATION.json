@@ -1,0 +1,11 @@
+{
+  "phrase": "AUTHORIZE STAGE 32 PHASE III 22-UNIT QM PILOT",
+  "approved_by": "user",
+  "approved_UTC": "2026-10-27T01:18:49.323084+00:00",
+  "phase2_manifest_sha256": "07d08674935ed0f863cea90fb3679f89360b4f8376ecec2a6373da8fcd0382a5",
+  "preparation_manifest_sha256": "4254d8bca610c7033f2d57040a2efc097d83d7d49d754414c75854e48a08528e",
+  "maximum_QM_units": 22,
+  "ceiling_allocated_core_h": 13.0,
+  "live_stop_allocated_core_h": 12.5,
+  "scope": "Exactly the frozen units; no new systems, targets, retries or method changes."
+}

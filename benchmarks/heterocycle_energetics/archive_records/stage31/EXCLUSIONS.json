@@ -1,0 +1,13 @@
+{
+ "written": "2026-10-22T10:37:47",
+ "excluded": [
+  {
+   "file": "stage30/p4/run/P4_CONF_RESULTS.json",
+   "sha256_at_exclusion": "59b73b76c9165da72b862ad73e25f01465e91469b5118ae27206b61512197343",
+   "field": "population_sensitivity",
+   "pointer": "/population_sensitivity/relaxed_Eel (weights 0.50/0.50, N_pop -15.56)",
+   "reason": "The frozen Amendment-4 report code averaged CV_L21_N1_synN4 with T2_L21_N1_s1 as two rotamers, but CV relaxed into the same minimum (permutation-invariant geometry match 7e-4 A, dE 0.00008 kJ/mol). The average double-counts one minimum and adds -RT ln 2 = -1.72 kJ/mol. Documented in stage30/p4/P4_CONF_REPORT.md section 4.",
+   "action": "File preserved unchanged. Stage-31 code never reads this field (tests/test_regression.py R6); populations are computed only over distinct minima (certify.distinct_minima). Correct value: one distinct N1H+ minimum, N unchanged at -17.279 kJ/mol."
+  }
+ ]
+}

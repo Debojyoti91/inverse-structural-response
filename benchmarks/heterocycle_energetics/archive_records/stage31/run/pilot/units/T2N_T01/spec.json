@@ -1,0 +1,20 @@
+{
+ "uid": "T2N_T01",
+ "kind": "opt_full",
+ "charge": 0,
+ "start": {
+  "from_unit": "T1_T01_s2"
+ },
+ "candidate": "T01",
+ "family": "124triazine",
+ "actuator": [
+  0,
+  1,
+  2
+ ],
+ "actuator_kind": "angle",
+ "stability": true,
+ "sp": [
+  "b3lyp"
+ ]
+}

@@ -1,0 +1,10 @@
+challenge,ISR_certified,CCO_certified,ISR_alloc_core_h,CCO_alloc_core_h,accounting,ISR_route
+ethyl_coupled_p,False,True,0.07371366779009501,0.08712087684207492,total_alloc_first_target_incl_setup,ISR (Stage 23)
+cyano_methyl_aminyl_coupled_m,True,True,0.33916833334498936,0.24048768043518065,total_alloc_first_target_incl_setup,ISR (Stage 23)
+acrylonitrile_coupled_p,False,False,0.5213321985138787,0.385995222460361,total_alloc_first_target_incl_setup,ISR (Stage 23)
+butadiene_coupled_p,True,True,1.1308902944458854,0.8258059423678346,total_alloc_first_target_incl_setup,ISR (Stage 23)
+imidazole_coupled_p,True,True,2.974838947190179,1.8423204065193126,total_alloc_first_target_incl_setup,"reduced ISR-2 (Stage 24, after ISR-1 rejection)"
+triazine124_coupled_p,True,True,3.0238241312238907,2.61332163911925,total_alloc_first_target_incl_setup,ISR (Stage 23)
+"1,2,3-triazine_coupled_p",True,True,1.1143085610866548,0.3847899855507745,alloc_excl_setup,ISR (ISR2R_ONLY_CERTIFIED)
+ethyloxidanyl_coupled_p,True,True,0.38471253991127013,0.2279925567573971,alloc_excl_setup,ISR (ISR2R_ONLY_CERTIFIED)
+vinylacetylene_coupled_p,True,True,0.17620079967710706,0.28972422891192967,alloc_excl_setup,ISR (ISR1_CERTIFIED)

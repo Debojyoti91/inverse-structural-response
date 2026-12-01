@@ -1,0 +1,70 @@
+{
+ "required_unit": "T1SP_T01_s2",
+ "benchmark_unit": "BENCH_T1SP_T01_s2_incore",
+ "nbf_aug": 393,
+ "direct": {
+  "incore": false,
+  "E_Eh": -515.069483853021,
+  "gap_eV": 4.2716609944345105,
+  "wall_s": 214.13179302215576,
+  "maxmem_mb": 20000
+ },
+ "incore": {
+  "incore": true,
+  "E_Eh": -515.0694838530214,
+  "gap_eV": 4.271660994432771,
+  "wall_s": 65.48369574546814,
+  "maxmem_mb": 48000,
+  "peak_rss_GB": 25.648349184
+ },
+ "swap_before": "total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)",
+ "swap_after": "total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)",
+ "ram_GB": 137.438953472,
+ "criteria": {
+  "max_abs_dE_Eh": 1e-08,
+  "max_gap_diff_eV": 0.0001,
+  "min_speedup": 1.5,
+  "max_peak_rss_frac_ram_at_largest": 0.3
+ },
+ "power": {
+  "direct_unit": {
+   "power_start": {
+    "ok": true,
+    "ac": true,
+    "pct": 84
+   },
+   "power_end": {
+    "ok": true,
+    "ac": true,
+    "pct": 86
+   }
+  },
+  "incore_unit": {
+   "power_start": {
+    "ok": true,
+    "ac": true,
+    "pct": 100
+   },
+   "power_end": {
+    "ok": true,
+    "ac": true,
+    "pct": 100
+   }
+  }
+ },
+ "evaluation": {
+  "abs_dE_Eh": 4.547473508864641e-13,
+  "gap_diff_eV": 1.7399415241925453e-12,
+  "speedup": 3.270001648264865,
+  "peak_rss_extrapolated_to_largest_GB": 38.14592356379788,
+  "two_lanes_largest_frac_ram": 0.5550962460081483
+ },
+ "clauses": {
+  "ran_in_core": true,
+  "numerically_equivalent": true,
+  "faster": true,
+  "memory_safe": true,
+  "no_swap_growth": true
+ },
+ "adopt": true
+}

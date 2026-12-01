@@ -1,0 +1,15 @@
+{
+ "written_before_stage_C_QM": true,
+ "formula": "ddelta_C_pred(i-j) = s_B(i-j) * [theta(P5) - theta(M)] (constrained pair P5s vs CF1)",
+ "s_B_kJ_per_deg": {
+  "N2-N1": -5.303371529916173,
+  "N4-N1": -2.313002932952059,
+  "N2-N4": -2.9903685969641143
+ },
+ "numeric_with_stage26_aug_dtheta_0.930": {
+  "N2-N1": -4.932135522822041,
+  "N4-N1": -2.1510927276454153,
+  "N2-N4": -2.7810427951766266
+ },
+ "note": "evaluation uses the realised L_geo clamp difference theta(P5) - theta(M) of the P5s/CF1 pair; the Stage-26 value gives the pre-QM number"
+}

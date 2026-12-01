@@ -1,0 +1,29 @@
+{
+ "n_files": 3183,
+ "total_bytes": 90829097,
+ "secrets": [],
+ "emails": [],
+ "absolute_paths_nonverbatim": [],
+ "absolute_paths_verbatim_files": 211,
+ "absolute_paths_verbatim_examples": [
+  "benchmarks/ksi_electrostatics/collective_isr/records/KSI_ISR_NUMERICAL_VALIDATION.md",
+  "benchmarks/ksi_electrostatics/collective_isr/inputs/structure_provenance_verification.json",
+  "benchmarks/ksi_electrostatics/collective_isr/inputs/reference_optimization.json",
+  "benchmarks/ksi_electrostatics/ksi_release/validated/KSI_ISR_Wu_Boxer_Table_S5_Benchmark/EXTERNAL_BENCHMARK_REPORT.md",
+  "benchmarks/ksi_electrostatics/ksi_release/validated/KSI_ISR_Wu_Boxer_Table_S5_Benchmark/raw/03_hopt_A.out"
+ ],
+ "user_name_in_verbatim_paths": true,
+ "internal_urls": [],
+ "junk_files": [],
+ "large_files": [],
+ "binary_files": 394,
+ "duplicate_binary_groups": [],
+ "blocking": {
+  "secrets": false,
+  "emails": false,
+  "absolute_paths_nonverbatim": false,
+  "junk_files": false,
+  "files_ge_50MB": false
+ },
+ "pass": true
+}

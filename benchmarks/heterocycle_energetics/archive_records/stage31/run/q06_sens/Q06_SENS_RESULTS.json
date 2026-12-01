@@ -1,0 +1,158 @@
+{
+ "written": "2026-10-23T04:14:01",
+ "label": "Q06-SENS (preregistered sensitivity; outside every Group-2 classification and count)",
+ "frozen": {
+  "N": 43.55675880250055,
+  "class": "APPARENT_OPPOSITE",
+  "kept_cations": {
+   "target": "T2_Q06_N3_s1",
+   "other": "T2_Q06_N1_s1"
+  },
+  "A": -0.9624754382530227,
+  "C": 46.04072526434902,
+  "R": -1.5214910235954449,
+  "gamma": -0.022097039924783565
+ },
+ "S1_units": {
+  "T2S_Q06_N3_s2": {
+   "status": "DONE",
+   "state_ok": true,
+   "conformer": "6@3:syn-4",
+   "E_LE_kJ": -995819.8961834541,
+   "mapping": {
+    "proton_on_site": true,
+    "d_site_A": 1.0233326203911206,
+    "d_nearest_other_heavy_A": 2.0474431004363405
+   },
+   "opt_steps": 10
+  },
+  "T2S_Q06_N1_s2": {
+   "status": "DONE",
+   "state_ok": true,
+   "conformer": "6@3:syn-4",
+   "E_LE_kJ": -995831.8896468082,
+   "mapping": {
+    "proton_on_site": true,
+    "d_site_A": 1.020264757821184,
+    "d_nearest_other_heavy_A": 2.0638136294425
+   },
+   "opt_steps": 10
+  }
+ },
+ "sensitivity": {
+  "kept": {
+   "N3": "T2S_Q06_N3_s2",
+   "N1": "T2_Q06_N1_s1"
+  },
+  "distinct_minima": {
+   "N3": [
+    [
+     "T2S_Q06_N3_s2"
+    ],
+    [
+     "T2_Q06_N3_s1"
+    ]
+   ],
+   "N1": [
+    [
+     "T2_Q06_N1_s1"
+    ],
+    [
+     "T2S_Q06_N1_s2"
+    ]
+   ]
+  },
+  "delta": 29.69134300108999,
+  "N": 29.691032975446433,
+  "class": "APPARENT_OPPOSITE",
+  "N_minus_N_frozen": -13.86572582705412
+ },
+ "reading_rotamer_artefact": "CONFIRMED",
+ "reading_detail": {
+  "target_kept_switched_to_anti": true,
+  "abs_N_change": 13.86572582705412,
+  "threshold_kJ": 10.0
+ },
+ "per_site_seeds": {
+  "N3": {
+   "T2_Q06_N3_s1": {
+    "E_LE_kJ": -995806.030457627,
+    "conformer": "6@3:syn-2",
+    "state_ok": true
+   },
+   "T2S_Q06_N3_s2": {
+    "E_LE_kJ": -995819.8961834541,
+    "conformer": "6@3:syn-4",
+    "state_ok": true
+   }
+  },
+  "N1": {
+   "T2_Q06_N1_s1": {
+    "E_LE_kJ": -995849.5875264552,
+    "conformer": "6@3:syn-2",
+    "state_ok": true
+   },
+   "T2S_Q06_N1_s2": {
+    "E_LE_kJ": -995831.8896468082,
+    "conformer": "6@3:syn-4",
+    "state_ok": true
+   }
+  }
+ },
+ "S2_decision": {
+  "time": "2026-10-23T04:08:00",
+  "kept": {
+   "N3": "T2S_Q06_N3_s2",
+   "N1": "T2_Q06_N1_s1"
+  },
+  "changed_sites": [
+   "N3"
+  ],
+  "s2_units": [
+   "SENS_CFN_Q06_s2",
+   "SENS_CS_Q06_N3",
+   "SENS_CF_Q06_N3"
+  ],
+  "rule": "only if a site's lowest distinct L_E cation minimum over {frozen T2_Q06_<site>_s1, T2S_Q06_<site>_s2} is the anti-seeded unit: the frozen Campaign.t3c_specs logic applied to the sensitivity kept cations, uids prefixed SENS_, run in run/q06_sens/; the frozen Release-2 Q06 C-block units are reused for a site whose kept cation is unchanged"
+ },
+ "S2_decomposition": {
+  "determinate": true,
+  "consistency": {
+   "clamp_held_X_t": true,
+   "clamp_held_X_o": true,
+   "clamp_held_CF_t": true,
+   "clamp_held_CF_o": true,
+   "clamp_cost_nonneg_t": true,
+   "same_conformer_family_t": true,
+   "clamp_cost_nonneg_o": true,
+   "same_conformer_family_o": true,
+   "cf_neutral_strain_nonneg": true,
+   "clamp_held_CF_neutral": true
+  },
+  "A": -0.9811979155056179,
+  "C": 32.32026134512853,
+  "R": -1.648030454176478,
+  "N": 29.691032975446433,
+  "gamma": -0.03304694438610601,
+  "rest": 30.67223089095205,
+  "A_pbe0": -1.0147803287254646,
+  "units": {
+   "neutral": "T2N_Q06",
+   "rel_t": "T2S_Q06_N3_s2",
+   "rel_o": "T2_Q06_N1_s1",
+   "X_t": "SENS_CS_Q06_N3",
+   "X_o": "CS_Q06_N1",
+   "CF_t": "SENS_CF_Q06_N3",
+   "CF_o": "CF_Q06_N1",
+   "CF_neutral": "CFN_Q06_s1"
+  }
+ },
+ "reading_A": "A-stable",
+ "specificity": "unchanged: rho = 0.145 < 0.5 is fixed by the unchanged kept neutral; Q06 cannot be E1-eligible",
+ "cost": {
+  "alloc_core_h": 1.0782821157243516,
+  "cpu_core_h": 0.9764262491666668,
+  "rows": 5
+ },
+ "status": "DONE"
+}

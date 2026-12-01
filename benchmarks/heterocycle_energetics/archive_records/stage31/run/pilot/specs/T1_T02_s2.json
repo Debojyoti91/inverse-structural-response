@@ -1,0 +1,18 @@
+{
+ "uid": "T1_T02_s2",
+ "kind": "opt_lgeo",
+ "charge": 0,
+ "start": {
+  "xyz": "stage31/library/group1/build/T02/neutral_start2.xyz"
+ },
+ "candidate": "T02",
+ "family": "124triazine",
+ "actuator": [
+  0,
+  1,
+  2
+ ],
+ "actuator_kind": "angle",
+ "stability": false,
+ "sp": []
+}

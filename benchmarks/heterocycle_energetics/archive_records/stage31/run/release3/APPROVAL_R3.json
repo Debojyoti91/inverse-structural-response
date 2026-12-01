@@ -1,0 +1,40 @@
+{
+ "release": "R3",
+ "tier": "3b",
+ "approved": "2026-10-23",
+ "recorded": "2026-10-23T02:34:30",
+ "approved_by": "user (Stage 31 Release 3 brief)",
+ "title": "Stage 31 Release 3 - Tier-3b final certification (T01, T02)",
+ "scope": {
+  "order": [
+   [
+    "G1",
+    "T01"
+   ],
+   [
+    "G1",
+    "T02"
+   ]
+  ],
+  "units": "frozen Campaign.t3cert_specs: PB_ x2, HS_ x3, RP_ x1 per candidate"
+ },
+ "ceiling": 32.0,
+ "stop": 31.5,
+ "condition_on_budget": "the updated measured-cost projection must make this a reasonable bounded campaign (checked in RELEASE3_EXECUTION.md section 3)",
+ "conditions": [
+  "frozen Tier-3b protocol; predictions, identities, levels, references, site mappings, thresholds and criteria unchanged",
+  "both candidates evaluated; no outcome-dependent selection or omission; every failed test preserved",
+  "no E1 declaration unless every mandatory criterion passes",
+  "checkpoint-safe execution with conservative measured-cost reservations including concurrent commitments; never knowingly exceed the authorization; if the remaining work cannot fit, stop and report incomplete certification",
+  "validated memory configuration; avoid sleep-related charging artefacts"
+ ],
+ "not_authorized": [
+  "any other candidate",
+  "library expansion",
+  "changes to the ISR formulation",
+  "model training",
+  "further campaigns"
+ ],
+ "t06": "frozen Tier-3a INDETERMINATE preserved; exploratory decomposition documented separately (T06_TIER3A_EXPLORATORY_NOTE.md); never counted as an H_A success",
+ "stop_after": "report each certification clause for T01 and T02 with all numerical evidence, method sensitivity, conformational robustness and thermal corrections; stop for review"
+}

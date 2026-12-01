@@ -1,0 +1,22 @@
+{
+ "uid": "REF_N3",
+ "kind": "opt_full",
+ "charge": 1,
+ "start": {
+  "from_unit": "REF_neutral",
+  "attach_site": 2
+ },
+ "candidate": "parent",
+ "family": "pyrimidine",
+ "actuator": [
+  0,
+  3
+ ],
+ "actuator_kind": "distance",
+ "site": 2,
+ "stability": true,
+ "sp": [
+  "b3lyp",
+  "pbe0"
+ ]
+}

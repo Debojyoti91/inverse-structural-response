@@ -1,0 +1,10 @@
+{
+ "energy_Eh": -1460.244602035355,
+ "converged": true,
+ "cycles": 12,
+ "orbital_gradient_norm": 1.954161797100252e-07,
+ "conv_tol": 1e-11,
+ "grid_level": 5,
+ "seconds": 131.40368920800393,
+ "nao": 630
+}

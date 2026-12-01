@@ -1,0 +1,14 @@
+geometry,output,symbol_order_matches,max_abs_coordinate_difference_A,last_SCF_Eh,status,verification
+stage27/run/sp/tz/opt.xyz,stage27/run/sp/tz/sp_b3lyp.out,True,4.800004838045879e-11,-280.373583530467,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage27/run/sp/tz/opt.xyz,stage27/run/sp/tz/sp_pbe0.out,True,4.800004838045879e-11,-280.048667294166,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage28/phaseA/run/sp/M/opt.xyz,stage28/phaseA/run/sp/M/sp_b3lyp.out,True,5.00000006675716e-11,-359.035758629151,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage28/phaseA/run/sp/M/opt.xyz,stage28/phaseA/run/sp/M/sp_pbe0.out,True,5.00000006675716e-11,-358.610399150421,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage28/phaseA/run/sp/P5/opt.xyz,stage28/phaseA/run/sp/P5/sp_b3lyp.out,True,5.000000413701855e-11,-397.143564196436,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage28/phaseA/run/sp/P5/opt.xyz,stage28/phaseA/run/sp/P5/sp_pbe0.out,True,5.000000413701855e-11,-396.67938938671,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage28/phaseA/run/sp/T6/opt.xyz,stage28/phaseA/run/sp/T6/sp_b3lyp.out,True,4.899991523643621e-11,-436.47643870249,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage28/phaseA/run/sp/T6/opt.xyz,stage28/phaseA/run/sp/T6/sp_pbe0.out,True,4.899991523643621e-11,-435.96119032072,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage30/g0/run/units/L02_s1/opt.xyz,stage30/g0/run/units/L02_s1/sp_b3lyp.out,True,4.899991523643621e-11,-437.673075496095,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage30/p2/run/units/T1_L06_s1/opt.xyz,stage30/p2/run/units/T1_L06_s1/sp_b3lyp.out,True,5.000000413701855e-11,-394.931786977367,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage30/g0/run/units/L12_s1/opt.xyz,stage30/g0/run/units/L12_s1/sp_b3lyp.out,True,4.900002625873867e-11,-357.770379962624,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage30/p4/run/units/T1_L21_s2/opt.xyz,stage30/p4/run/units/T1_L21_s2/sp_b3lyp.out,True,5.000000413701855e-11,-554.442918423515,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals
+stage30/p4/run/units/T1_L23_s2/opt.xyz,stage30/p4/run/units/T1_L23_s2/sp_b3lyp.out,True,4.800004838045879e-11,-516.335362824403,PASS,Independently parsed actual PySCF input coordinate block; xyz rounded to 10 decimals

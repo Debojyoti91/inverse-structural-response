@@ -1,0 +1,377 @@
+{
+ "parent_calibration": {
+  "s_B_frozen_kJ_per_mol_deg": -5.3034,
+  "s_B_recomputed_from_stage27_ladder": -5.303371529916173,
+  "relaxed_target_angle_frozen_deg": 2.56143,
+  "relaxed_target_angle_from_stage25_replay_deg": 2.5614298829514577,
+  "tau_frozen_kJ_per_mol": -6.66,
+  "tau_recomputed_half_ddelta_plus": -6.653764771588612,
+  "uses_L21": false,
+  "note": "Central difference of the clamped-cation N2-over-N1 selectivity at theta0 +/- 2.56143 deg (Stage 27); dc* is the Stage-25 relaxed single-angle clamp reaching the full +0.010 e Fukui target. No L21 input."
+ },
+ "development_increments": {
+  "theta0_parent_deg": 118.41495533453173,
+  "P5_dtheta_par_recorded_amendment1": 0.6215,
+  "P5_dtheta_par_from_archived_geometry": 0.6215134724249936,
+  "L21_dtheta_par_P4_record": 1.6907654105384609,
+  "L21_dtheta_par_from_archived_geometry": 1.6907654150748215,
+  "L21_minus_P5_increment_deg": 1.0692654105384607,
+  "L23_minus_M_increment_deg": 1.0451812720093727,
+  "L02_tBu_synN4_dtheta_par": 1.2343819641763645,
+  "P2_components_dtheta_par": {
+   "L01": 0.748006936168693,
+   "L02": 1.2343819641763645,
+   "L06": 0.12619281492827383,
+   "L12": 2.0404339062382917,
+   "L13": -0.42821418270865763,
+   "L16": 0.7705029683934299
+  },
+  "P2_components_N_par": {
+   "L01": -6.972298777940708,
+   "L02": -12.110011851521978,
+   "L06": -12.846479265442436,
+   "L12": -6.355952114355347,
+   "L13": 4.948870281888293,
+   "L16": -6.85904981762366
+  },
+  "P5_N_par_recorded_amendment1": -1.5722,
+  "L21_additive_prediction_frozen_P4": {
+   "dtheta_par": 1.8558954316154939,
+   "theta": 120.27085076614722,
+   "rho_par": 0.7245544214034714,
+   "N_par": -13.682211851521979,
+   "A_pred": -9.84255583202961,
+   "rest": -3.8396560194923683,
+   "gamma_pred": 0.7193687642641454
+  },
+  "L21_N_par_observed": -17.278657962555783,
+  "L21_N_par_additive": -13.682211851521979,
+  "L21_energetic_excess_common_mode_kJ": -3.5964461110338046,
+  "geometries": {
+   "D2": {
+    "geometry": "audit/verified_reference_geometries/D2_P5_original_order.xyz",
+    "archive_source": "stage28/phaseA/run/sp/P5/opt.xyz",
+    "theta_N1N2C3_deg": 119.03646880695672,
+    "dtheta_par_deg": 0.6215134724249936
+   },
+   "L21": {
+    "geometry": "audit/verified_reference_geometries/L21_L21_original_order.xyz",
+    "archive_source": "stage30/p4/run/units/T1_L21_s2/opt.xyz",
+    "theta_N1N2C3_deg": 120.10572074960655,
+    "dtheta_par_deg": 1.6907654150748215
+   },
+   "L23": {
+    "geometry": "audit/verified_reference_geometries/L23_L23_original_order.xyz",
+    "archive_source": "stage30/p4/run/units/T1_L23_s2/opt.xyz",
+    "theta_N1N2C3_deg": 119.10178069368642,
+    "dtheta_par_deg": 0.686825359154696
+   },
+   "D1": {
+    "geometry": "audit/verified_reference_geometries/D1_M_original_order.xyz",
+    "archive_source": "stage28/phaseA/run/sp/M/opt.xyz",
+    "theta_N1N2C3_deg": 118.05659942167705,
+    "dtheta_par_deg": -0.3583559128546767
+   },
+   "D0": {
+    "geometry": "audit/verified_reference_geometries/D0_D0_original_order.xyz",
+    "archive_source": "stage27/run/sp/tz/opt.xyz",
+    "theta_N1N2C3_deg": 118.41495533727677,
+    "dtheta_par_deg": 2.745039751061995e-09
+   }
+  }
+ },
+ "frozen_forecasts": {
+  "T01": {
+   "frozen": {
+    "dtheta_par": 3.1095,
+    "A_pred": -16.4909223,
+    "N_additive": -18.47,
+    "gamma_pred": 0.8928490687601517,
+    "N_with_L21_common_mode": -22.066,
+    "gamma_with_common_mode": 0.7473453412489804,
+    "predicted_class_additive": "E1",
+    "predicted_class_with_common_mode": "E1"
+   },
+   "frozen_component_labels": {
+    "tBu_synN4": "L02 (P2; syn-N4 rotamer only)",
+    "tBu_synN2": "L21 - P5 (kept syn-N2 rotamer; L23 - M gives 1.045)",
+    "cyclobuta": "L12"
+   },
+   "dtheta_recomputed_L21minusP5_plus_L12": 3.1096993167767524,
+   "dtheta_if_L02_used_instead": 3.274815870414656,
+   "A_pred_recomputed_sB_x_frozen_dtheta": -16.4909223,
+   "N_additive_recomputed_L02_plus_L12": -18.465963965877325,
+   "N_with_common_mode_recomputed": -22.066,
+   "gamma_with_common_mode_recomputed": 0.7473453412489804,
+   "L21_dependence": [
+    "angle increment (L21 - P5) in dtheta_par and hence A_pred",
+    "alternative N and gamma via the L21 common-mode excess (-3.596 kJ/mol)"
+   ]
+  },
+  "T02": {
+   "frozen": {
+    "dtheta_par_range": [
+     1.3695,
+     1.6907999999999999
+    ],
+    "rho_range": [
+     0.5346622784928731,
+     0.6601000222531944
+    ],
+    "A_pred_range": [
+     -8.96698872,
+     -7.2630063
+    ],
+    "N_range": [
+     -13.682,
+     -8.544
+    ],
+    "predicted_class": "E1 if rho >= 0.5 (lower end of the range is 0.53); bracketed by Me (L01) and tBu (L02) components",
+    "note": "iPr never computed; prediction is a bracket, not a value"
+   },
+   "lower_bound_recomputed_L01_plus_P5": 1.3695069361686931,
+   "upper_bound_frozen_deg": 1.6907999999999999,
+   "upper_bound_equals_L21_observed_dtheta": true,
+   "upper_bound_if_label_were_L02_plus_P5": 1.8558819641763646,
+   "N_range_recomputed": [
+    -13.682211851521979,
+    -8.544498777940708
+   ],
+   "A_pred_upper_equals_sB_x_upper": -8.96698872,
+   "L21_A_pred_P4": -8.966805278249673,
+   "source_label_discrepancy": "The frozen predicted_class text says the bracket is 'bracketed by Me (L01) and tBu (L02) components'. The N range follows that label (L02+P5 and L01+P5), but the upper angle bound 1.6908 deg equals the observed L21 (3-tBu-P5) angle increment, not L02+P5 (1.8559 deg). The angle upper bound therefore derives from L21. The frozen file is not edited; see provenance/T02_SOURCE_LABEL_ERRATUM.md.",
+   "L21_dependence": [
+    "upper angle bound (1.6908 deg) and hence A_pred upper bound (-8.967 kJ/mol)"
+   ]
+  },
+  "T03": {
+   "frozen": {
+    "dtheta_par": 1.8405,
+    "A_pred": -9.7609077,
+    "N_additive": -18.97,
+    "gamma_pred": 0.5145444227727992,
+    "N_with_L21_common_mode": -22.566,
+    "gamma_with_common_mode": 0.4325493086944962,
+    "predicted_class_additive": "E1",
+    "predicted_class_with_common_mode": "E2"
+   },
+   "frozen_component_labels": {
+    "tBu_synN4": "L02 (P2; syn-N4 rotamer only)",
+    "tBu_synN2": "L21 - P5 (kept syn-N2 rotamer; L23 - M gives 1.045)",
+    "dihydrofuro": "L16"
+   },
+   "dtheta_recomputed_L21minusP5_plus_L16": 1.8397683789318906,
+   "A_pred_recomputed_sB_x_frozen_dtheta": -9.7609077,
+   "N_additive_recomputed_L02_plus_L16": -18.96906166914564,
+   "N_with_common_mode_recomputed": -22.566,
+   "gamma_with_common_mode_recomputed": 0.4325493086944962,
+   "L21_dependence": [
+    "angle increment (L21 - P5)",
+    "alternative N and gamma via the L21 common-mode excess"
+   ]
+  },
+  "T05": {
+   "frozen_dtheta": 0.32,
+   "recomputed_L01_plus_L13": 0.31979275346003533,
+   "L21_dependence": []
+  },
+  "T06": {
+   "frozen_dtheta": 0.7475,
+   "recomputed_L06_plus_P5": 0.7476928149282739,
+   "L21_dependence": []
+  },
+  "T04": {
+   "frozen": {
+    "dtheta_par_sign": null,
+    "predicted_class": null,
+    "note": "cyclopropyl ipso effect at a carbon flanked by two N is not predicted (open question); the P5 part contributes +0.62 deg"
+   },
+   "L21_dependence": []
+  },
+  "rounding_note": "Frozen angle sums agree with sums of full-precision archived components to <= 7e-4 deg. The archive does not record the exact rounding of each component used when the sums were written; the frozen values are authoritative and are not replaced."
+ },
+ "qm_observed_and_conditional": {
+  "L21": {
+   "A_QM": -9.328733146889135,
+   "C_QM": -7.576704335575924,
+   "R_QM": -0.3732204800194321,
+   "N_QM": -17.27865796248449,
+   "gamma_QM": 0.5398991731363186,
+   "verdict": "E1 (PASS), development",
+   "A_conditional_sB_at_observed_angle": -8.966805278249673
+  },
+  "T01": {
+   "A_QM": -17.182162409182638,
+   "C_QM": -5.527768146889285,
+   "R_QM": -0.2005179031379516,
+   "N_QM": -22.910448459209874,
+   "gamma_QM": 0.7499705839357109,
+   "verdict": "E1 (PASS)",
+   "A_conditional_sB_at_observed_angle": -16.65077451305739
+  },
+  "T02": {
+   "A_QM": -7.587825556052849,
+   "C_QM": -4.704274697173387,
+   "R_QM": -1.127581025063991,
+   "N_QM": -13.419681278290227,
+   "gamma_QM": 0.5654251691005584,
+   "verdict": "E1 (PASS)",
+   "A_conditional_sB_at_observed_angle": -7.237886728468381
+  },
+  "T03": {
+   "A_QM": -10.051688013132662,
+   "C_QM": -12.667435022713617,
+   "R_QM": -0.6475870127882803,
+   "N_QM": -23.36671004863456,
+   "gamma_QM": 0.4301712989210492,
+   "verdict": "NOT_E1 (FAIL, V4)",
+   "A_conditional_sB_at_observed_angle": -9.789738986638758
+  },
+  "T06": {
+   "A_QM": -3.770909772021696,
+   "C_QM": -15.334334640940652,
+   "R_QM": 3.6485420939885085,
+   "N_QM": -15.45670231897384,
+   "gamma_QM": 0.24396599573459626,
+   "verdict": "decomposition INDETERMINATE",
+   "A_conditional_sB_at_observed_angle": -3.8876221832501816
+  },
+  "Q06": {
+   "A_QM": -0.9624754382530227,
+   "C_QM": 46.04072526434902,
+   "R_QM": -1.5214910235954449,
+   "N_QM": 43.55675880250055,
+   "gamma_QM": -0.022097039924783565,
+   "verdict": "NOT_E1 (FAIL)",
+   "A_conditional_sB_at_observed_angle": -0.9185634578717408
+  }
+ },
+ "frozen_forecast_vs_qm": {
+  "T01": {
+   "forecast_low": -16.4909223,
+   "forecast_high": -16.4909223,
+   "A_QM": -17.182162409182638,
+   "interval_contains_QM": null,
+   "point_relative_error_pct": 4.023009983965804
+  },
+  "T02": {
+   "forecast_low": -8.96698872,
+   "forecast_high": -7.2630063,
+   "A_QM": -7.587825556052849,
+   "interval_contains_QM": true,
+   "point_relative_error_pct": null
+  },
+  "T03": {
+   "forecast_low": -9.7609077,
+   "forecast_high": -9.7609077,
+   "A_QM": -10.051688013132662,
+   "interval_contains_QM": null,
+   "point_relative_error_pct": 2.892850561545013
+  }
+ },
+ "T03_alternative_gamma_vs_QM": {
+  "frozen_alternative_gamma": 0.4325493086944962,
+  "QM_gamma": 0.4301712989210492
+ },
+ "validation_counts": {
+  "triazine_E1_candidates_frozen": [
+   "T01",
+   "T02",
+   "T03",
+   "T04"
+  ],
+  "triazine_controls_not_counted": [
+   "T05",
+   "T06"
+  ],
+  "certified_geometry_dominated": [
+   "T01",
+   "T02 (retained conformer pair)"
+  ],
+  "not_certified": {
+   "T03": "gamma 0.430 < 0.5",
+   "T04": "rho < 0.5, not eligible"
+  },
+  "controls": {
+   "T05": "target not met",
+   "T06": "decomposition indeterminate"
+  },
+  "pyrimidines_target_met": 0,
+  "pyrimidines_total": 6,
+  "development_compounds_not_counted": [
+   "L21 (21)",
+   "P5 (16)"
+  ],
+  "prospective_certified_over_candidates": "2 of 4 triazine E1 candidates"
+ },
+ "chronology_and_hashes": {
+  "PREDICTIONS_frozen_field": "2026-10-22T10:34:11",
+  "stage31_freeze_written": "2026-10-22T10:46:02",
+  "earliest_stage31_unit_start_time": "2026-10-22T11:46:07",
+  "n_stage31_units_with_start_time": 152,
+  "freeze_manifests": {
+   "stage31/library/group1/PREDICTIONS.json": [
+    {
+     "manifest": "stage31/freeze/FREEZE_SHA256.json",
+     "written": "2026-10-22T10:46:02",
+     "listed_sha256": "b28201bc6dc5186fe6b81c8e121203544764db76ec89b2080056dfdeaf65cb06",
+     "matches_release_copy": true
+    }
+   ],
+   "stage31/library/group2/PREDICTIONS.json": [
+    {
+     "manifest": "stage31/freeze/FREEZE_SHA256.json",
+     "written": "2026-10-22T10:46:02",
+     "listed_sha256": "4fec49ac45dc6e9df5e35e4715dbedbcd58f9d0e3f639f3188e5e30e2185ac7c",
+     "matches_release_copy": true
+    }
+   ],
+   "stage30/p4/run/P4_RESULTS.json": [
+    {
+     "manifest": "stage30/p4/freeze/FREEZE_SHA256_A3.json",
+     "written": "2026-10-21T23:32:59",
+     "listed_sha256": "905c1d59de1a0c20ee1685d23343805bd25c5e31286348cfa8cc0e2a58e17dc4",
+     "matches_release_copy": true
+    },
+    {
+     "manifest": "stage30/p4/freeze/FREEZE_SHA256_A4.json",
+     "written": "2026-10-22T01:44:41",
+     "listed_sha256": "905c1d59de1a0c20ee1685d23343805bd25c5e31286348cfa8cc0e2a58e17dc4",
+     "matches_release_copy": true
+    }
+   ],
+   "stage30/p2/run/P2_RESULTS.json": [
+    {
+     "manifest": "stage30/p4/freeze/FREEZE_SHA256.json",
+     "written": "2026-10-21T19:27:00",
+     "listed_sha256": "db8dffb39243f625ee903c5230b0db50cf46daf03d43e0865edab7be1d18016d",
+     "matches_release_copy": true
+    }
+   ],
+   "stage31/STAGE31_PROTOCOL.md": [
+    {
+     "manifest": "stage31/freeze/FREEZE_SHA256.json",
+     "written": "2026-10-22T10:46:02",
+     "listed_sha256": "8dc5ebabd2036924dfb6ae2c359352f6d073045f2b840b7480a05509c64829e7",
+     "matches_release_copy": true
+    }
+   ],
+   "stage31/consolidation/SCIENTIFIC_AUDIT.md": []
+  },
+  "release_sha256": {
+   "stage31/library/group1/PREDICTIONS.json": "b28201bc6dc5186fe6b81c8e121203544764db76ec89b2080056dfdeaf65cb06",
+   "stage31/library/group2/PREDICTIONS.json": "4fec49ac45dc6e9df5e35e4715dbedbcd58f9d0e3f639f3188e5e30e2185ac7c",
+   "stage30/p4/run/P4_RESULTS.json": "905c1d59de1a0c20ee1685d23343805bd25c5e31286348cfa8cc0e2a58e17dc4",
+   "stage30/p2/run/P2_RESULTS.json": "db8dffb39243f625ee903c5230b0db50cf46daf03d43e0865edab7be1d18016d",
+   "stage31/STAGE31_PROTOCOL.md": "8dc5ebabd2036924dfb6ae2c359352f6d073045f2b840b7480a05509c64829e7",
+   "stage31/consolidation/SCIENTIFIC_AUDIT.md": "c42f66377757f1378426bab44629d103694091507a8b48c24f32b0fb76b6fd2f"
+  },
+  "PREDICTIONS_group1_sha256_expected": "b28201bc6dc5186fe6b81c8e121203544764db76ec89b2080056dfdeaf65cb06",
+  "PREDICTIONS_group1_byte_identical": true
+ },
+ "matched_reference_linkage": {
+  "status": "UNRESOLVED",
+  "statement": "SI Sections S9/S16 state that the exact historical matched-reference linkage of the L21 development decomposition remains unresolved. This audit verifies that the L21 and P5 angle increments are reproduced from specific archived optimized geometries, that the L21 decomposition uses the parent frame (theta0 from the Stage-27 triazine reference) with same-composition clamped cations, and that the canonical SMILES of L21/L23 match compounds 21/22. It does not identify, from the archived records, the single historical reference geometry against which the development decomposition was matched, and therefore does not resolve the issue. L23 (22), the Amendment-1 matched chemical reference, has an optimized syn-N2 conformer but no Hessian certification of all species as minima.",
+  "no_refit_or_replacement": true
+ }
+}

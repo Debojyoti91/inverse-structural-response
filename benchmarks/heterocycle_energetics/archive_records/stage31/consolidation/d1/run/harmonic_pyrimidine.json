@@ -1,0 +1,163 @@
+{
+ "name": "pyrimidine",
+ "property": "fminus",
+ "delta": 0.01,
+ "kappa": 0.17265432420110063,
+ "dE_isr1_kcal": 0.18172423508753327,
+ "app_band": {
+  "fminus": 0.0008,
+  "ip": 0.008
+ },
+ "frozen_screen_top": {
+  "label": "Separation(N1...C4)",
+  "kind": "Separation",
+  "atoms": [
+   0,
+   3
+  ],
+  "retention": 0.5846019971003114,
+  "dc_isr1": 0.04774999195452647
+ },
+ "frozen_screen_top_setting": 0.08167948825247187,
+ "value0": {
+  "gap": 5.626107380933512,
+  "ip": 9.59126099459449,
+  "fminus": 0.20849721
+ },
+ "coords": [
+  {
+   "label": "Separation(N1...C4)",
+   "role": "ISR_TOP",
+   "new_qm": false,
+   "kind": "Separation",
+   "atoms0": [
+    0,
+    3
+   ],
+   "retention": 0.5846019971003114,
+   "dc_star": 0.043222923782815975,
+   "dc_star_internal": 0.08167948825247187,
+   "unit": "A",
+   "harmonic_strain_kcal": 0.31085120473228783,
+   "strain_check_dE1_over_r_kcal": 0.3108512047322879,
+   "constraint_force_Eh_per_internal_unit": 0.012129677030962061,
+   "property_change_check": 0.009999999999999997,
+   "pred_d_ip_eV": 0.04686363787213044,
+   "pred_cart_rms_A": 0.013075721100527045,
+   "pred_cart_max_atom_A": 0.024925266003161247,
+   "pred_cart_rms_A_unaligned_diag": 0.013083649262026842,
+   "pred_d_target_angle_deg": 0.9579772911976537,
+   "pred_d_other_angle_deg": -1.7652833876834721,
+   "Lambda_deg": 2.7232606788811258,
+   "identity_check": {
+    "dc_star_compliance_internal": 0.08167929417901022,
+    "rel_diff_dc": 2.3760366990617775e-06,
+    "strain_compliance_kcal": 0.3108509170307629,
+    "rel_diff_strain": 9.255281001234384e-07,
+    "retention_compliance": 0.5846078075518888,
+    "abs_diff_retention": 5.810451577437092e-06
+   }
+  },
+  {
+   "label": "Angle(C2-N3-C4)",
+   "role": "HEURISTIC",
+   "new_qm": true,
+   "kind": "Angle",
+   "atoms0": [
+    1,
+    2,
+    3
+   ],
+   "retention": 0.4519762442520552,
+   "dc_star": 2.769443357189865,
+   "dc_star_internal": 0.04833590503044852,
+   "unit": "deg",
+   "harmonic_strain_kcal": 0.4020658992559585,
+   "strain_check_dE1_over_r_kcal": 0.4020658992559584,
+   "constraint_force_Eh_per_internal_unit": 0.02651166945952256,
+   "property_change_check": 0.009999999999999992,
+   "pred_d_ip_eV": -0.10538201885808406,
+   "pred_cart_rms_A": 0.013256336237100791,
+   "pred_cart_max_atom_A": 0.029172404210769682,
+   "pred_cart_rms_A_unaligned_diag": 0.013258718579279674,
+   "pred_d_target_angle_deg": 2.7694433571898647,
+   "pred_d_other_angle_deg": -0.27924956408962953,
+   "Lambda_deg": 3.048692921279494,
+   "identity_check": {
+    "dc_star_compliance_internal": 0.04833693927383379,
+    "rel_diff_dc": 2.139700052420007e-05,
+    "strain_compliance_kcal": 0.4020835880881181,
+    "rel_diff_strain": 4.399485803787061e-05,
+    "retention_compliance": 0.4519604342593123,
+    "abs_diff_retention": 1.5809992742865653e-05
+   }
+  },
+  {
+   "label": "Angle(C2-N1-C6)",
+   "role": "ALT_N",
+   "new_qm": true,
+   "kind": "Angle",
+   "atoms0": [
+    1,
+    0,
+    5
+   ],
+   "retention": 0.4939880020854816,
+   "dc_star": -2.64906668856795,
+   "dc_star_internal": -0.04623493582041396,
+   "unit": "deg",
+   "harmonic_strain_kcal": 0.36787175866689764,
+   "strain_check_dE1_over_r_kcal": 0.36787175866689775,
+   "constraint_force_Eh_per_internal_unit": -0.025359219336860323,
+   "property_change_check": 0.01,
+   "pred_d_ip_eV": 0.10080310514949546,
+   "pred_cart_rms_A": 0.012680158834093977,
+   "pred_cart_max_atom_A": 0.02790450175779729,
+   "pred_cart_rms_A_unaligned_diag": 0.012682441881713791,
+   "pred_d_target_angle_deg": 0.2671107135023506,
+   "pred_d_other_angle_deg": -2.649066688567949,
+   "Lambda_deg": 2.9161774020702995,
+   "identity_check": {
+    "dc_star_compliance_internal": -0.04623460291256005,
+    "rel_diff_dc": 7.200352893359879e-06,
+    "strain_compliance_kcal": 0.3678681876078617,
+    "rel_diff_strain": 9.707347606306327e-06,
+    "retention_compliance": 0.49399725010895384,
+    "abs_diff_retention": 9.248023472241407e-06
+   }
+  },
+  {
+   "label": "Separation(C2...C6)",
+   "role": "LOW",
+   "new_qm": true,
+   "kind": "Separation",
+   "atoms0": [
+    1,
+    5
+   ],
+   "retention": 0.21566931642763698,
+   "dc_star": -0.055299633307299034,
+   "dc_star_internal": -0.10450116173967122,
+   "unit": "A",
+   "harmonic_strain_kcal": 0.842605884312277,
+   "strain_check_dE1_over_r_kcal": 0.8426058843122767,
+   "constraint_force_Eh_per_internal_unit": -0.025698812735657904,
+   "property_change_check": 0.010000000000000002,
+   "pred_d_ip_eV": 0.10169277645392734,
+   "pred_cart_rms_A": 0.018885985982228824,
+   "pred_cart_max_atom_A": 0.02847046192796468,
+   "pred_cart_rms_A_unaligned_diag": 0.018916915261859367,
+   "pred_d_target_angle_deg": 0.04866134912987142,
+   "pred_d_other_angle_deg": -2.4585155446755036,
+   "Lambda_deg": 2.507176893805375,
+   "identity_check": {
+    "dc_star_compliance_internal": -0.10450180649924477,
+    "rel_diff_dc": 6.1698794809298e-06,
+    "strain_compliance_kcal": 0.842617925701605,
+    "rel_diff_strain": 1.4290654209951249e-05,
+    "retention_compliance": 0.2156681783496767,
+    "abs_diff_retention": 1.1380779602887525e-06
+   }
+  }
+ ]
+}

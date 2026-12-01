@@ -1,0 +1,19 @@
+molecule,application,provenance,phase,full_fraction,n_evaluated
+"1,2,3-triazine",C,prospective independent,B1,1.0,4
+"1,2,5-oxadiazole",C,prospective independent,B1,0.0,4
+"1,2,5-thiadiazole",C,prospective independent,B2,1.0,4
+222trifluoro_1hydroxyethyl,A,prospective independent,B1,1.0,4
+222trifluoroethyl,A,prospective independent,B2,0.75,4
+2H-tetrazole,C,prospective independent,B2,0.0,4
+acrolein,B,prospective independent,B2,1.0,4
+acrylonitrile,B,purposive pilot,S23/S24,0.5,4
+butadiene,B,purposive pilot,S23/S24,1.0,4
+cyano_methyl_aminyl,A,development-exposed,S23/S24,0.5,4
+ethyl,A,development-exposed,S23/S24,0.0,4
+ethyloxidanyl,A,prospective independent,B1,1.0,4
+imidazole,C,purposive pilot,S23/S24,1.0,4
+methyldisulfanyl_sulfanyl,A,prospective independent,B2,0.5,4
+methylenemalononitrile,B,prospective independent,B2,0.5,4
+nitroethylene,B,prospective independent,B1,0.0,4
+triazine124,C,purposive pilot,S23/S24,1.0,4
+vinylacetylene,B,prospective independent,B1,1.0,4

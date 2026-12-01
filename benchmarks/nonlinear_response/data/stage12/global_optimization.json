@@ -1,0 +1,596 @@
+{
+  "m005": {
+    "converged_solution_counts_by_root": {
+      "root_0": 280,
+      "root_1": 43,
+      "root_2": 2,
+      "root_3": 1,
+      "root_4": 1,
+      "root_5": 1
+    },
+    "converged_unmatched_to_any_root": 0,
+    "lowest_enumerated_root_energy_Eh": 0.0050203902942280035,
+    "lowest_feasible_energy_Eh": 0.005020390294227993,
+    "lowest_feasible_relative_to_lowest_root": -2.1094237467877974e-15,
+    "lowest_feasible_start": "random_093",
+    "n_constrained_local_minima": 2,
+    "n_converged": 328,
+    "n_feasible": 328,
+    "n_real_stationary_roots": 6,
+    "n_roots_robust_under_W006_b006": 6,
+    "n_starts": 329,
+    "named_starts": [
+      {
+        "constraint_residual_eV": 3.540317290109084e-17,
+        "distance_to_nearest_root": 2.135394889357072e-09,
+        "harmonic_energy_Eh": 0.005020390294227997,
+        "iterations": 27,
+        "matched_root_index": 0,
+        "start": "zero",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 6.550640089341905e-10,
+        "harmonic_energy_Eh": 0.0050203902942280035,
+        "iterations": 22,
+        "matched_root_index": 0,
+        "start": "linear_ISR",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 1.060759015368046e-09,
+        "harmonic_energy_Eh": 0.005020390294228001,
+        "iterations": 96,
+        "matched_root_index": 0,
+        "start": "stage11_quadratic",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 1.1039714940760528e-16,
+        "harmonic_energy_Eh": 0.0050203902942280035,
+        "iterations": 1,
+        "matched_root_index": 0,
+        "start": "root_0",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 3.540317290109084e-17,
+        "distance_to_nearest_root": 2.9587066048599526e-10,
+        "harmonic_energy_Eh": 0.005020390294227998,
+        "iterations": 41,
+        "matched_root_index": 0,
+        "start": "root_0_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 5.652130268947756e-14,
+        "harmonic_energy_Eh": 0.005273387624302652,
+        "iterations": 1,
+        "matched_root_index": 1,
+        "start": "root_1",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -5.900528816848473e-18,
+        "distance_to_nearest_root": 1.19016656529558e-09,
+        "harmonic_energy_Eh": 0.005273387624302653,
+        "iterations": 45,
+        "matched_root_index": 1,
+        "start": "root_1_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 4.705659699457165e-15,
+        "harmonic_energy_Eh": 0.00621091645172763,
+        "iterations": 1,
+        "matched_root_index": 2,
+        "start": "root_2",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 1.1801057633696945e-17,
+        "distance_to_nearest_root": 6.954872331098976e-10,
+        "harmonic_energy_Eh": 0.005020390294228002,
+        "iterations": 37,
+        "matched_root_index": 0,
+        "start": "root_2_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 1.3711735059312215e-12,
+        "harmonic_energy_Eh": 1.410262958959101,
+        "iterations": 2,
+        "matched_root_index": 3,
+        "start": "root_3",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 3.3221306869322844e-09,
+        "harmonic_energy_Eh": 0.0050203902942280035,
+        "iterations": 65,
+        "matched_root_index": 0,
+        "start": "root_3_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -2.360211526739389e-17,
+        "distance_to_nearest_root": 1.8985037008162662e-13,
+        "harmonic_energy_Eh": 2.206474858359879,
+        "iterations": 2,
+        "matched_root_index": 4,
+        "start": "root_4",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -1.1801057633696945e-17,
+        "distance_to_nearest_root": 1.5059132639952172e-10,
+        "harmonic_energy_Eh": 0.005020390294228004,
+        "iterations": 70,
+        "matched_root_index": 0,
+        "start": "root_4_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 9.440846106957556e-17,
+        "distance_to_nearest_root": 1.9747479933639282e-14,
+        "harmonic_energy_Eh": 3.234914172724499,
+        "iterations": 1,
+        "matched_root_index": 5,
+        "start": "root_5",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -5.900528816848473e-18,
+        "distance_to_nearest_root": 4.011405932930705e-11,
+        "harmonic_energy_Eh": 0.005273387624302654,
+        "iterations": 75,
+        "matched_root_index": 1,
+        "start": "root_5_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 4.4775534080152257e-11,
+        "harmonic_energy_Eh": 0.005020390294228003,
+        "iterations": 26,
+        "matched_root_index": 0,
+        "start": "reduced_A_kappa80_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -5.900528816848473e-18,
+        "distance_to_nearest_root": 3.7547566596174734e-10,
+        "harmonic_energy_Eh": 0.0050203902942280035,
+        "iterations": 25,
+        "matched_root_index": 0,
+        "start": "reduced_B_kappa90_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 3.540317290109084e-17,
+        "distance_to_nearest_root": 6.798898679789837e-10,
+        "harmonic_energy_Eh": 0.005020390294227997,
+        "iterations": 26,
+        "matched_root_index": 0,
+        "start": "reduced_C_kappa95_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 4.4775534080152257e-11,
+        "harmonic_energy_Eh": 0.005020390294228003,
+        "iterations": 26,
+        "matched_root_index": 0,
+        "start": "reduced_D_top3_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 9.329240775218946e-11,
+        "harmonic_energy_Eh": 0.0050203902942280035,
+        "iterations": 30,
+        "matched_root_index": 0,
+        "start": "reduced_DIAGNOSTIC_ONLY_torsion_excluded_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 5.900528816848473e-18,
+        "distance_to_nearest_root": 7.076626595223129e-10,
+        "harmonic_energy_Eh": 0.005020390294228001,
+        "iterations": 21,
+        "matched_root_index": 0,
+        "start": "trust_displacement_minnorm_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 2.445224819152156e-10,
+        "harmonic_energy_Eh": 0.005020390294228002,
+        "iterations": 378,
+        "matched_root_index": 0,
+        "start": "trust_displacement_1.00_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 2.360211526739389e-17,
+        "distance_to_nearest_root": 1.3687433135419043e-09,
+        "harmonic_energy_Eh": 0.005020390294227999,
+        "iterations": 23,
+        "matched_root_index": 0,
+        "start": "trust_displacement_1.05_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 3.540317290109084e-17,
+        "distance_to_nearest_root": 6.740738144736929e-10,
+        "harmonic_energy_Eh": 0.005020390294227997,
+        "iterations": 23,
+        "matched_root_index": 0,
+        "start": "trust_displacement_1.10_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 1.5598644520328163e-11,
+        "harmonic_energy_Eh": 0.005020390294228003,
+        "iterations": 22,
+        "matched_root_index": 0,
+        "start": "trust_displacement_1.25_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 4.212230568790089e-09,
+        "harmonic_energy_Eh": 0.005020390294228003,
+        "iterations": 234,
+        "matched_root_index": 0,
+        "start": "trust_displacement_1.50_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 5.900528816848473e-18,
+        "distance_to_nearest_root": 1.339482996675864e-08,
+        "harmonic_energy_Eh": 0.0050203902942280035,
+        "iterations": 297,
+        "matched_root_index": 0,
+        "start": "trust_displacement_2.00_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 5.652130268947756e-14,
+        "harmonic_energy_Eh": 0.005273387624302652,
+        "iterations": 1,
+        "matched_root_index": 1,
+        "start": "root1_m005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 4.705659699457165e-15,
+        "harmonic_energy_Eh": 0.00621091645172763,
+        "iterations": 1,
+        "matched_root_index": 2,
+        "start": "root2_m005",
+        "success": true
+      }
+    ],
+    "optimizer_found_point_below_lowest_root": false,
+    "pole_partner_root": {
+      "energy_above_stage11_root_Eh": 0.00025299733007464863,
+      "harmonic_energy_Eh": 0.005273387624302652,
+      "lambda": -4.001404371032527,
+      "stage11_torsion_Q1": 0.9137306884436858,
+      "torsion_Q1": -0.9157267918505815
+    },
+    "stage11_endpoint_verdict": "GLOBAL MINIMUM OF THE QUADRATIC SURROGATE",
+    "stage11_root_energy_Eh": 0.0050203902942280035,
+    "stage11_root_pole_margin": 0.020357051099786916,
+    "stored_stage11_lambda": -3.839497382079773,
+    "target_eV": -0.05
+  },
+  "p005": {
+    "converged_solution_counts_by_root": {
+      "root_0": 208,
+      "root_1": 80,
+      "root_2": 2,
+      "root_3": 1,
+      "root_4": 1,
+      "root_5": 1
+    },
+    "converged_unmatched_to_any_root": 0,
+    "lowest_enumerated_root_energy_Eh": 0.003344777920037714,
+    "lowest_feasible_energy_Eh": 0.003344777920034288,
+    "lowest_feasible_relative_to_lowest_root": -1.0242917625191694e-12,
+    "lowest_feasible_start": "stage11_quadratic",
+    "n_constrained_local_minima": 2,
+    "n_converged": 293,
+    "n_feasible": 298,
+    "n_real_stationary_roots": 6,
+    "n_roots_robust_under_W006_b006": 6,
+    "n_starts": 329,
+    "named_starts": [
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 1.76598704115342e-12,
+        "harmonic_energy_Eh": 0.0033447779200377137,
+        "iterations": 26,
+        "matched_root_index": 0,
+        "start": "zero",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 7.507328191809868e-10,
+        "harmonic_energy_Eh": 0.0033447779200377146,
+        "iterations": 27,
+        "matched_root_index": 0,
+        "start": "linear_ISR",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -4.261361911527967e-14,
+        "distance_to_nearest_root": 6.325523957122063e-13,
+        "harmonic_energy_Eh": 0.003344777920034288,
+        "iterations": 33,
+        "matched_root_index": 0,
+        "start": "stage11_quadratic",
+        "success": false
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 0.0,
+        "harmonic_energy_Eh": 0.003344777920037714,
+        "iterations": 1,
+        "matched_root_index": 0,
+        "start": "root_0",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 8.816286966818463e-10,
+        "harmonic_energy_Eh": 0.0034200734917827916,
+        "iterations": 32,
+        "matched_root_index": 1,
+        "start": "root_0_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -1.1801057633696945e-17,
+        "distance_to_nearest_root": 2.8454775311560335e-18,
+        "harmonic_energy_Eh": 0.0034200734917827916,
+        "iterations": 1,
+        "matched_root_index": 1,
+        "start": "root_1",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -5.900528816848473e-18,
+        "distance_to_nearest_root": 4.4491959381187965e-10,
+        "harmonic_energy_Eh": 0.003344777920037714,
+        "iterations": 40,
+        "matched_root_index": 0,
+        "start": "root_1_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 8.4079441708871e-18,
+        "harmonic_energy_Eh": 0.005681981544633131,
+        "iterations": 1,
+        "matched_root_index": 2,
+        "start": "root_2",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 5.900528816848473e-18,
+        "distance_to_nearest_root": 3.9220390085873254e-10,
+        "harmonic_energy_Eh": 0.003344777920037713,
+        "iterations": 48,
+        "matched_root_index": 0,
+        "start": "root_2_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -4.720423053478778e-17,
+        "distance_to_nearest_root": 9.198364266639554e-13,
+        "harmonic_energy_Eh": 0.6618896491659597,
+        "iterations": 2,
+        "matched_root_index": 3,
+        "start": "root_3",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -5.900528816848473e-18,
+        "distance_to_nearest_root": 1.6286740353482333e-09,
+        "harmonic_energy_Eh": 0.0033447779200377155,
+        "iterations": 81,
+        "matched_root_index": 0,
+        "start": "root_3_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -4.720423053478778e-17,
+        "distance_to_nearest_root": 4.953248532134074e-12,
+        "harmonic_energy_Eh": 0.6651794398531665,
+        "iterations": 2,
+        "matched_root_index": 4,
+        "start": "root_4",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -1.1801057633696945e-17,
+        "distance_to_nearest_root": 1.2967197844183774e-10,
+        "harmonic_energy_Eh": 0.003344777920037713,
+        "iterations": 81,
+        "matched_root_index": 0,
+        "start": "root_4_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 4.720423053478778e-17,
+        "distance_to_nearest_root": 1.1331609252311917e-13,
+        "harmonic_energy_Eh": 1.0977485563825249,
+        "iterations": 2,
+        "matched_root_index": 5,
+        "start": "root_5",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 1.662918135242734e-09,
+        "harmonic_energy_Eh": 0.003420073491782791,
+        "iterations": 67,
+        "matched_root_index": 1,
+        "start": "root_5_torsion_mirrored",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 1.1801057633696945e-17,
+        "distance_to_nearest_root": 7.201130221910583e-11,
+        "harmonic_energy_Eh": 0.0033447779200377146,
+        "iterations": 32,
+        "matched_root_index": 0,
+        "start": "reduced_A_kappa80_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 1.1636148466626121e-10,
+        "harmonic_energy_Eh": 0.0033447779200377133,
+        "iterations": 35,
+        "matched_root_index": 0,
+        "start": "reduced_B_kappa90_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 1.1801057633696945e-17,
+        "distance_to_nearest_root": 7.045151426211413e-10,
+        "harmonic_energy_Eh": 0.003344777920037715,
+        "iterations": 30,
+        "matched_root_index": 0,
+        "start": "reduced_C_kappa95_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 1.1801057633696945e-17,
+        "distance_to_nearest_root": 7.201130221910583e-11,
+        "harmonic_energy_Eh": 0.0033447779200377146,
+        "iterations": 32,
+        "matched_root_index": 0,
+        "start": "reduced_D_top3_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -2.360211526739389e-17,
+        "distance_to_nearest_root": 4.239544583959677e-09,
+        "harmonic_energy_Eh": 0.003344777920037713,
+        "iterations": 50,
+        "matched_root_index": 0,
+        "start": "reduced_DIAGNOSTIC_ONLY_torsion_excluded_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 4.2070919854578195e-11,
+        "harmonic_energy_Eh": 0.003344777920037713,
+        "iterations": 29,
+        "matched_root_index": 0,
+        "start": "trust_displacement_minnorm_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -1.1801057633696945e-17,
+        "distance_to_nearest_root": 2.2303226237541033e-09,
+        "harmonic_energy_Eh": 0.0033447779200377133,
+        "iterations": 23,
+        "matched_root_index": 0,
+        "start": "trust_displacement_1.00_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 1.3237288523836474e-10,
+        "harmonic_energy_Eh": 0.003344777920037715,
+        "iterations": 23,
+        "matched_root_index": 0,
+        "start": "trust_displacement_1.05_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -2.360211526739389e-17,
+        "distance_to_nearest_root": 2.614833640329899e-09,
+        "harmonic_energy_Eh": 0.0033447779200377124,
+        "iterations": 20,
+        "matched_root_index": 0,
+        "start": "trust_displacement_1.10_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 1.4154087666245466e-11,
+        "harmonic_energy_Eh": 0.003344777920037714,
+        "iterations": 405,
+        "matched_root_index": 0,
+        "start": "trust_displacement_1.25_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -5.900528816848473e-18,
+        "distance_to_nearest_root": 5.530196039105917e-09,
+        "harmonic_energy_Eh": 0.003344777920037714,
+        "iterations": 128,
+        "matched_root_index": 0,
+        "start": "trust_displacement_1.50_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": -2.413036128982801e-10,
+        "distance_to_nearest_root": 3.377884378746955e-09,
+        "harmonic_energy_Eh": 0.003344777900636958,
+        "iterations": 1000,
+        "matched_root_index": 0,
+        "start": "trust_displacement_2.00_p005",
+        "success": false
+      },
+      {
+        "constraint_residual_eV": -1.1801057633696945e-17,
+        "distance_to_nearest_root": 2.8454775311560335e-18,
+        "harmonic_energy_Eh": 0.0034200734917827916,
+        "iterations": 1,
+        "matched_root_index": 1,
+        "start": "root1_p005",
+        "success": true
+      },
+      {
+        "constraint_residual_eV": 0.0,
+        "distance_to_nearest_root": 8.4079441708871e-18,
+        "harmonic_energy_Eh": 0.005681981544633131,
+        "iterations": 1,
+        "matched_root_index": 2,
+        "start": "root2_p005",
+        "success": true
+      }
+    ],
+    "optimizer_found_point_below_lowest_root": false,
+    "pole_partner_root": {
+      "energy_above_stage11_root_Eh": 7.529557174507746e-05,
+      "harmonic_energy_Eh": 0.0034200734917827916,
+      "lambda": 2.218537086233383,
+      "stage11_torsion_Q1": -1.191506222757212,
+      "torsion_Q1": 1.190272491730324
+    },
+    "stage11_endpoint_verdict": "GLOBAL MINIMUM OF THE QUADRATIC SURROGATE",
+    "stage11_root_energy_Eh": 0.003344777920037714,
+    "stage11_root_pole_margin": 0.006965387871858075,
+    "stored_stage11_lambda": 2.187789247812723,
+    "target_eV": 0.05
+  }
+}

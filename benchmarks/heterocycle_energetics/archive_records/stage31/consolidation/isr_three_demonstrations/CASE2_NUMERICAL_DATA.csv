@@ -1,0 +1,50 @@
+quantity,value,unit,source_file,record_or_dataset,method,status,limitation
+total compliance kappa_f = J^T K^-1 J,0.10377375653772417,e^2/Eh,stage23/setup/triazine124/system.npz,"J_fminus, K",sum J_i^2/K_i,VERIFIED,
+"harmonic deformation energy, ISR-1 (+-0.010 e)",0.3023449737852969,kcal/mol,stage23/setup/triazine124/system.npz,,Delta^2/(2 kappa),VERIFIED,positive; not a reaction energy
+harmonic deformation energy / k_B T (298.15 K),0.5103009142450619,-,stage23/setup/triazine124/system.npz,,ratio,VERIFIED,
+modes with plane parity -1 (out-of-plane),1 2 5 6 7 8,mode index,stage23/setup/triazine124/system.npz,"N, r0, masses",mass-weighted reflection overlap,VERIFIED,
+max |parity| deviation from +-1,1.7763568394002505e-15,-,stage23/setup/triazine124/system.npz,,,VERIFIED,
+max |J_i| over out-of-plane modes,1.7987425410296836e-11,e/(bohr amu^1/2),stage23/setup/triazine124/system.npz,J_fminus,,VERIFIED,symmetry-enforced zero (see MODE_CHARACTER_ANALYSIS.md section 1)
+min |J_i| over in-plane modes,0.0024553843551013465,e/(bohr amu^1/2),stage23/setup/triazine124/system.npz,J_fminus,,VERIFIED,
+compliance share carried by out-of-plane modes,1.0289610496844037e-19,-,stage23/setup/triazine124/system.npz,,,VERIFIED,
+max |out-of-plane Cartesian gradient component|,0.0,e/bohr,stage23/setup/triazine124/system.npz,gcart_fminus,projection on plane normal,VERIFIED,
+in-plane modes needed for 90 % of kappa,6,count,stage23/setup/triazine124/system.npz,,cumulative ranked shares,VERIFIED,top-6 cumulative 0.9003
+"opening of angle N1-N2-C3, linearised (sum of modal contributions)",2.037825732247344,deg,stage23/setup/triazine124/system.npz,"N, r0",Wilson row x Q,VERIFIED,
+"opening of angle N1-N2-C3, finite (+0.010 e geometry)",2.046427745829533,deg,stage23/setup/triazine124/system.npz,,angle at r0 + N Q,VERIFIED,
+retention r = (u.K^-1 J)^2 / ((u.K^-1 u)(J.K^-1 J)) for angle N1-N2-C3,0.7955813062894467,-,stage23/setup/triazine124/system.npz,,numerical Wilson row; Stage-25 formula,VERIFIED,screen value 0.795581
+"harmonic property change with angle clamped at ISR-1 value, rest relaxed",0.007955813062894466,e,stage23/setup/triazine124/system.npz,,r * Delta,VERIFIED,harmonic
+"QM property change, angle clamped at ISR-1 value, rest QM-relaxed",0.007885249999999983,e,stage25/run/demo/triazine124_p_isr_value/constrained_mwfn/*.log,Hirshfeld atom 2,raw Multiwfn,VERIFIED,QM constrained optimisation (geomeTRIC $set)
+QM retention vs target (QM / 0.010 e),0.7885249999999983,-,same,,ratio,VERIFIED,
+QM retention vs QM ISR-1 response (0.010055 e),0.7842235339164662,-,same + Case 1,,ratio,VERIFIED,
+harmonic energy at ISR-1-value clamp = r dE_ISR,0.24054000919415489,kcal/mol,stage23/setup/triazine124/system.npz,,closed form,VERIFIED,
+QM energy at ISR-1-value clamp,0.23800008521808558,kcal/mol,stage25/run/demo/triazine124_p_isr_value/constrained_N.out,,raw SCF,VERIFIED,
+full-target clamp change,2.5614298829514577,deg,stage23/setup/triazine124/system.npz,,Delta (u.K^-1 u)/(u.K^-1 J),VERIFIED,
+"harmonic energy, full-target clamp (others relaxed)",0.38003026390278016,kcal/mol,stage23/setup/triazine124/system.npz,,dE_ISR / r,VERIFIED,same target as ISR-1 (+-0.010 e)
+"QM energy, full-target clamp +",0.3750292907632705,kcal/mol,stage25/run/demo/triazine124_p_full/constrained_N.out,,raw SCF,VERIFIED,QM-relaxed constrained minimum
+"QM energy, full-target clamp -",0.38483211323659555,kcal/mol,stage25/run/demo/triazine124_m_full/constrained_N.out,,raw SCF,VERIFIED,
+"QM Delta f-, full-target clamp +",0.009871810000000009,e,stage25/run/demo/triazine124_p_full/constrained_mwfn,,raw Multiwfn,VERIFIED,
+"QM Delta f-, full-target clamp -",-0.010004440000000003,e,stage25/run/demo/triazine124_m_full/constrained_mwfn,,raw Multiwfn,VERIFIED,
+"ratio QM / pre-QM harmonic (0.380 kcal/mol), +",0.9868405917668174,-,stage25/run/demo/triazine124_p_full/demo.json,prediction.predicted_dE_kcal,ratio,VERIFIED,
+"ratio QM / pre-QM harmonic (0.380 kcal/mol), -",1.0126354394119075,-,stage25/run/demo/triazine124_m_full/demo.json,,ratio,VERIFIED,
+"certification ratio (denominator = harmonic energy of realised q), +",0.9945625532709356,-,stage25/run/demo/triazine124_p_full/demo.json,certification.energy_ratio,rebuilt from parsed geometry,VERIFIED,record 0.994569
+"certification ratio (denominator = harmonic energy of realised q), -",1.004245497988695,-,stage25/run/demo/triazine124_m_full/demo.json,,rebuilt,VERIFIED,record 1.004241
+"QM constraint force, full clamp +",0.026534800566210586,Eh/rad,stage25/run/demo/triazine124_p_full/demo.json,constrained_point,record (gradient projected on Wilson row),VERIFIED (record),
+predicted constraint force,0.027093683445073888,Eh/rad,stage23/setup/triazine124/system.npz,,dc_full/(u.K^-1 u),VERIFIED,
+angle-only unrelaxed displacement: harmonic energy,0.5565702373132176,kcal/mol,stage23/setup/triazine124/system.npz,,min-norm Cartesian angle displacement,VERIFIED (model only),never evaluated by QM
+angle-only unrelaxed displacement: harmonic Delta f-,0.011041554096013958,e,stage23/setup/triazine124/system.npz,,J.q,VERIFIED (model only),never evaluated by QM
+unweighted Cartesian gradient step / ISR-1 harmonic energy,1.4170898978931858,-,stage23/setup/triazine124/system.npz,gcart_fminus,Delta g/|g|^2,VERIFIED (model only),M4 record 1.4171
+K-metric cos^2 between unweighted step and ISR-1,0.7056715325447726,-,stage23/setup/triazine124/system.npz,,,VERIFIED (model only),= dE_ISR/dE_euclid
+IP cross-talk odd part,-12.057760994024669,meV,Case-1 raw energies,,(IP+ - IP-)/2,VERIFIED,
+IP cross-talk first-order prediction,-12.086682769247702,meV,stage23/setup/triazine124/system.npz,J_ip,J_ip.Q,VERIFIED,
+IP cross-talk even part (second order),-6.795900722727843,meV,Case-1 raw energies,,(IP+ + IP-)/2,VERIFIED,not modelled by ISR-1
+compliance share carried by PED category: ring stretch,0.42275518563432285,-,stage23/setup/triazine124/system.npz,"J, K, N, r0",sum_k (c_k/kappa) PED_k(category),VERIFIED,PED uses diagonal F; see MODE_CHARACTER_ANALYSIS.md
+compliance share carried by PED category: ring deformation,0.45212891510487824,-,stage23/setup/triazine124/system.npz,"J, K, N, r0",sum_k (c_k/kappa) PED_k(category),VERIFIED,PED uses diagonal F; see MODE_CHARACTER_ANALYSIS.md
+compliance share carried by PED category: C-H stretch,0.004266744253086035,-,stage23/setup/triazine124/system.npz,"J, K, N, r0",sum_k (c_k/kappa) PED_k(category),VERIFIED,PED uses diagonal F; see MODE_CHARACTER_ANALYSIS.md
+compliance share carried by PED category: C-H in-plane bend,0.12084915500771269,-,stage23/setup/triazine124/system.npz,"J, K, N, r0",sum_k (c_k/kappa) PED_k(category),VERIFIED,PED uses diagonal F; see MODE_CHARACTER_ANALYSIS.md
+compliance share carried by PED category: out-of-plane,7.631589484681394e-19,-,stage23/setup/triazine124/system.npz,"J, K, N, r0",sum_k (c_k/kappa) PED_k(category),VERIFIED,PED uses diagonal F; see MODE_CHARACTER_ANALYSIS.md
+mode 3 (634.9 cm-1) compliance share,0.28679386565378717,-,stage23/setup/triazine124/system.npz,,J_k^2/K_k / kappa,VERIFIED,character: in-plane ring deformation (angle bending)
+mode 18 (1600.7 cm-1) compliance share,0.20355147101957902,-,stage23/setup/triazine124/system.npz,,J_k^2/K_k / kappa,VERIFIED,character: ring bond stretching
+mode 10 (1068.9 cm-1) compliance share,0.13955428749244103,-,stage23/setup/triazine124/system.npz,,J_k^2/K_k / kappa,VERIFIED,character: in-plane ring deformation (angle bending)
+mode 9 (1024.0 cm-1) compliance share,0.11187729700639859,-,stage23/setup/triazine124/system.npz,,J_k^2/K_k / kappa,VERIFIED,character: ring bond stretching
+mode 11 (1102.6 cm-1) compliance share,0.08639641131618522,-,stage23/setup/triazine124/system.npz,,J_k^2/K_k / kappa,VERIFIED,character: ring bond stretching
+mode 4 (727.4 cm-1) compliance share,0.07212957616285424,-,stage23/setup/triazine124/system.npz,,J_k^2/K_k / kappa,VERIFIED,character: in-plane ring deformation (angle bending)

@@ -1,0 +1,192 @@
+{
+ "L01": {
+  "cost_t1": 0.14426785866419475,
+  "cost_t2": 0.2561890575620863,
+  "valid": true,
+  "N_par": -6.972298777940708,
+  "dtheta_par": 0.748006936168693,
+  "EP1": true,
+  "EP2": false,
+  "class": "APPARENT_TARGET_MET"
+ },
+ "L02": {
+  "cost_t1": 0.6854172166188558,
+  "cost_t2": 1.1334541527430217,
+  "valid": true,
+  "N_par": -12.110011851521978,
+  "dtheta_par": 1.2343819641763645,
+  "EP1": true,
+  "EP2": false,
+  "class": "APPARENT_TARGET_MET"
+ },
+ "L03": {
+  "cost_t1": 0.5775653364923266,
+  "cost_t2": 1.8947485902574326,
+  "valid": true,
+  "N_par": -23.343724626916774,
+  "dtheta_par": 1.4312774692900945,
+  "EP1": true,
+  "EP2": false,
+  "class": "APPARENT_TARGET_MET"
+ },
+ "L04": {
+  "cost_t1": 1.1510818431112502,
+  "cost_t2": 1.234812420209249,
+  "valid": true,
+  "N_par": -8.488129915552214,
+  "dtheta_par": 1.1087440645508337,
+  "EP1": true,
+  "EP2": false,
+  "class": "APPARENT_TARGET_MET"
+ },
+ "L05": {
+  "cost_t1": 0.06614294555452135,
+  "cost_t2": 0.16487886349360148,
+  "valid": true,
+  "N_par": 5.9199200255196684,
+  "dtheta_par": -0.8685542678322804,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_OPPOSITE"
+ },
+ "L06": {
+  "cost_t1": 0.3004929402139452,
+  "cost_t2": 0.7439311623573303,
+  "valid": true,
+  "N_par": -12.846479265442436,
+  "dtheta_par": 0.12619281492827383,
+  "EP1": true,
+  "EP2": false,
+  "class": "APPARENT_TARGET_MET"
+ },
+ "L07": {
+  "cost_t1": 0.07207621812820435,
+  "cost_t2": 0.18885326120588514,
+  "valid": true,
+  "N_par": -3.82299604496702,
+  "dtheta_par": -0.5752301535004705,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_PARTIAL"
+ },
+ "L08": {
+  "cost_t1": 0.3215817756123013,
+  "cost_t2": 0.7693992675675285,
+  "valid": true,
+  "N_par": -8.543147668361389,
+  "dtheta_par": 0.1300222360390677,
+  "EP1": true,
+  "EP2": false,
+  "class": "APPARENT_TARGET_MET"
+ },
+ "L09": {
+  "cost_t1": 0.3046992105907864,
+  "cost_t2": 0.23861814975738527,
+  "valid": true,
+  "N_par": 3.7696205659810884,
+  "dtheta_par": -0.06285816909819175,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_OPPOSITE"
+ },
+ "L10": {
+  "cost_t1": 0.09051659345626831,
+  "cost_t2": 0.2468399288919237,
+  "valid": true,
+  "N_par": 3.051633503701556,
+  "dtheta_par": -0.3278645360116599,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_OPPOSITE"
+ },
+ "L11": {
+  "cost_t1": 0.29504039976331925,
+  "cost_t2": 0.4193772734536065,
+  "valid": true,
+  "N_par": -1.9768865152225565,
+  "dtheta_par": -0.23298949804041058,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_PARTIAL"
+ },
+ "L12": {
+  "cost_t1": 0.1485308125283983,
+  "cost_t2": 0.34517691082424584,
+  "valid": true,
+  "N_par": -6.355952114355347,
+  "dtheta_par": 2.0404339062382917,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_PARTIAL"
+ },
+ "L13": {
+  "cost_t1": 1.1646106600761414,
+  "cost_t2": 1.3557131301032173,
+  "valid": true,
+  "N_par": 4.948870281888293,
+  "dtheta_par": -0.42821418270865763,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_OPPOSITE"
+ },
+ "L14": {
+  "cost_t1": 0.2901480722427368,
+  "cost_t2": 0.6541810125774807,
+  "valid": true,
+  "N_par": -5.287348554459555,
+  "dtheta_par": 0.46652005272967756,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_PARTIAL"
+ },
+ "L16": {
+  "cost_t1": 0.23317462338341607,
+  "cost_t2": 0.6426222811804877,
+  "valid": true,
+  "N_par": -6.85904981762366,
+  "dtheta_par": 0.7705029683934299,
+  "EP1": true,
+  "EP2": false,
+  "class": "APPARENT_TARGET_MET"
+ },
+ "L17": {
+  "cost_t1": 0.10628493971294826,
+  "cost_t2": 0.2619467033280267,
+  "valid": true,
+  "N_par": 6.300360510143624,
+  "dtheta_par": 0.20197493644548103,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_OPPOSITE"
+ },
+ "L18": {
+  "cost_t1": 0.10280200799306234,
+  "cost_t2": 0.252185763253106,
+  "valid": true,
+  "N_par": -5.388365582683932,
+  "dtheta_par": -0.5272188793716026,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_PARTIAL"
+ },
+ "L19": {
+  "cost_t1": 0.2430900820096334,
+  "cost_t2": 0.7025149832831489,
+  "valid": true,
+  "N_par": -0.4644415760290226,
+  "dtheta_par": -0.22249553281818635,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_NONE"
+ },
+ "L20": {
+  "cost_t1": 0.27439659118652343,
+  "cost_t2": 0.43109535217285155,
+  "valid": true,
+  "N_par": 1.0851434829413993,
+  "dtheta_par": 0.15321328680882118,
+  "EP1": false,
+  "EP2": false,
+  "class": "APPARENT_OPPOSITE"
+ }
+}

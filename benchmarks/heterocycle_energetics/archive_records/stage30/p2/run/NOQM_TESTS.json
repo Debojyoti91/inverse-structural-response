@@ -1,0 +1,86 @@
+{
+ "results": {
+  "identity:attach": {
+   "pass": true,
+   "detail": ""
+  },
+  "identity:unit": {
+   "pass": true,
+   "detail": ""
+  },
+  "identity:hessian_thermo": {
+   "pass": true,
+   "detail": ""
+  },
+  "delta_tz": {
+   "pass": true,
+   "detail": "-11.07209086791913"
+  },
+  "delta_M": {
+   "pass": true,
+   "detail": "-9.674707312901955"
+  },
+  "dev_M_consistent": {
+   "pass": true,
+   "detail": ""
+  },
+  "attach_L05_N1": {
+   "pass": true,
+   "detail": "(np.float64(1.0200000000000002), np.float64(2.038175411741728))"
+  },
+  "attach_L05_N2": {
+   "pass": true,
+   "detail": "(np.float64(1.02), np.float64(2.046942325615549))"
+  },
+  "attach_parent_N2": {
+   "pass": true,
+   "detail": ""
+  },
+  "t1_units": {
+   "pass": true,
+   "detail": "['T1_L07_s1', 'T1_L10_s1', 'T1_L01_s1', 'T1_L17_s1', 'T1_L18_s1', 'T1_L11_s1', 'T1_L19_s1', 'T1_L20_s1', 'T1_L06_s1', 'T1_L06_s2', 'T1_L08_s1', 'T1_L08_s2', 'T1_L16_s1']"
+  },
+  "t2_units": {
+   "pass": true,
+   "detail": "42"
+  },
+  "core_19": {
+   "pass": true,
+   "detail": ""
+  },
+  "projection_fits": {
+   "pass": true,
+   "detail": "19.25"
+  },
+  "replay_A4_complete": {
+   "pass": true,
+   "detail": ""
+  },
+  "replay_A2_complete": {
+   "pass": true,
+   "detail": ""
+  },
+  "replay_A5_complete": {
+   "pass": true,
+   "detail": ""
+  },
+  "replay_counts_equal": {
+   "pass": true,
+   "detail": ""
+  },
+  "no_leakage_A2": {
+   "pass": true,
+   "detail": "(['L05', 'L16', 'L19', 'L20', 'L18'], ['L05', 'L16', 'L19', 'L20', 'L18'])"
+  },
+  "no_leakage_A4": {
+   "pass": true,
+   "detail": "(['L18', 'L01', 'L12', 'L16', 'L14'], ['L18', 'L01', 'L12', 'L16', 'L14'])"
+  },
+  "no_leakage_A5": {
+   "pass": true,
+   "detail": "(['L05', 'L16', 'L18', 'L19', 'L01'], ['L05', 'L16', 'L18', 'L19', 'L01'])"
+  }
+ },
+ "passed": 20,
+ "total": 20
+}

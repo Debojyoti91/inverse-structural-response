@@ -1,0 +1,30 @@
+{
+ "uid": "REF_N1_zero",
+ "kind": "opt_clamped",
+ "charge": 1,
+ "start": {
+  "from_unit": "REF_neutral",
+  "attach_site": 0
+ },
+ "candidate": "parent",
+ "family": "pyrimidine",
+ "actuator": [
+  0,
+  3
+ ],
+ "actuator_kind": "distance",
+ "site": 0,
+ "stability": true,
+ "sp": [
+  "b3lyp",
+  "pbe0"
+ ],
+ "clamp": {
+  "atoms": [
+   0,
+   3
+  ],
+  "kind": "distance",
+  "value": 2.7288387348041203
+ }
+}

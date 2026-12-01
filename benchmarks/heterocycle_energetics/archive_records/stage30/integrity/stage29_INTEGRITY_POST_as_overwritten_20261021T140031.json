@@ -1,0 +1,19 @@
+{
+ "written": "2026-10-21T14:00:31",
+ "n_pre": 288077,
+ "n_now": 288086,
+ "changed": [],
+ "missing": [],
+ "added": [
+  "stage30/ARCHITECTURE.md",
+  "stage30/BENCHMARK_AND_BASELINES.md",
+  "stage30/CANDIDATE_LIBRARY_L1.csv",
+  "stage30/CANDIDATE_SPACE.md",
+  "stage30/COST_PROJECTION.json",
+  "stage30/MATHEMATICAL_FORMULATION.md",
+  "stage30/NOVELTY_ASSESSMENT.md",
+  "stage30/PILOT_PLAN_AND_COST.md",
+  "stage30/tools/cost_projection.py"
+ ],
+ "verdict": "FAIL"
+}

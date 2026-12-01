@@ -1,0 +1,57 @@
+{
+ "written_utc": "2026-11-29T06:20:55Z",
+ "written_before": "any field, charge or SCF of the 62-atom cluster was computed",
+ "reference_structure": "5KP4 chain B (WT pKSI : 19NT); fragments optimized at B3LYP/6-311++G(d,p) (5D), Kabsch-aligned on heavy atoms, aligned heavy atoms frozen, H-only optimization B3LYP/6-31G(d,p) (6D)",
+ "hydroxyl_start_choice": "two H-bond-network starts (A: Tyr32->Tyr57->Tyr16->L; B: Tyr57->Tyr32, Tyr32 free); reference = lower B3LYP/6-31G(d,p) electronic energy after H-only optimization; no field enters the choice",
+ "functional": "B3LYPG (Gaussian B3LYP, VWN3), PySCF grid level 4, no density fitting, SCF conv_tol 1e-10 Eh",
+ "observable": "Coulomb field (MV/cm) from Merz-Kollman ESP charges on the hydroxyl O and H of Tyr16 and of Asp103, projected on the probe C->O unit vector; total = Tyr16 + Asp103",
+ "mk_fit": "Singh-Kollman radii H 1.20, C 1.50, O 1.40 A; layers 1.4/1.6/1.8/2.0; total-charge constraint (0) only; all 62 atoms fitted; ESP recomputed and refitted at every geometry",
+ "field_position_primary": "CO_average: mean of fields at the probe C and O nuclei (Gaussian prop=efg evaluates fields at nuclei; SI method 1 reports the field 'at the position of the C=O probe'). Alternatives midpoint, O, C reported as convention sensitivity only, never selected by agreement",
+ "sign_convention": "projection on unit vector C->O; a donor H beyond O gives a negative value, matching the sign of the VSE fields in SI Table S4",
+ "grid_density_rule": "evaluate reference at densities 1,2,5,10,20,40 pts/A^2 x 5 grid orientations; primary density = smallest density with orientation SD of total field <= 0.01 MV/cm and |orientation mean - mean at 40| <= 0.02 MV/cm (fallback 40). Density 1 (Singh-Kollman / Gaussian-like) reported separately",
+ "translation": "rigid translation of all 13 Tyr16 phenol atoms by s along the reference O_L -> O16 unit vector (SI p. S7); all other atoms fixed; no re-optimization",
+ "fd_steps_A": [
+  0.005,
+  0.01
+ ],
+ "k_primary": "central difference at h = 0.010 A, averaged over the 5 grid orientations",
+ "k_convergence_check": "|k(0.005) - k(0.010)| <= max(0.01*|k|, 3 x combined orientation standard error)",
+ "second_derivative": "(F(+h)+F(-h)-2F(0))/h^2 at h = 0.010 A (h = 0.005 reported); used only for the separately labelled second-order prediction",
+ "forward": "dF_ISR = k s at s = 0.10 and 0.20 A, and dF_ISR2 = k s + 0.5 F'' s^2; per-residue analogues from k16, k103",
+ "inverse": "s_ISR = dF_target / k for 8.7 and 14.7 MV/cm (published WT totals); reciprocal of forward, not an independent test",
+ "published_endpoint_values_used_for": "comparison only; never used to fit k, F'', conventions or grid",
+ "verdict_rule": {
+  "PASS": "reference reconstruction reproduces published reference total within 10% and Tyr16 O-OL within 0.03 A, AND linear ISR prediction agrees with our own DFT endpoint within 10% (or 1 MV/cm) at both s, AND with published shifts within 20% at both s",
+  "PASS WITH QUALIFICATIONS": "ISR (linear or second-order) agrees with our own DFT endpoints within 10% at both s, but agreement with the published values is limited by documented reference-reconstruction differences",
+  "FAIL": "ISR predictions disagree with our own DFT endpoints by more than 10% (and 1 MV/cm) at s = 0.10 A with converged numerics",
+  "NOT BENCHMARKABLE": "the observable or reference cannot be reconstructed with converged numerics"
+ },
+ "primary_density_pts_per_A2": 40,
+ "primary_density_selected_utc": "2026-11-29T07:30:52Z",
+ "primary_density_selection_stats": {
+  "1": {
+   "mean_Ftot_MVcm": -62.65555064644241,
+   "orientation_sd_MVcm": 2.114694582704054
+  },
+  "2": {
+   "mean_Ftot_MVcm": -64.31954650231883,
+   "orientation_sd_MVcm": 3.0110418972371127
+  },
+  "5": {
+   "mean_Ftot_MVcm": -65.02009704435802,
+   "orientation_sd_MVcm": 0.7170009752606301
+  },
+  "10": {
+   "mean_Ftot_MVcm": -65.2960444658433,
+   "orientation_sd_MVcm": 0.6786870026911797
+  },
+  "20": {
+   "mean_Ftot_MVcm": -64.85813082303757,
+   "orientation_sd_MVcm": 0.2667175736196612
+  },
+  "40": {
+   "mean_Ftot_MVcm": -64.72772982030315,
+   "orientation_sd_MVcm": 0.30623090821561566
+  }
+ }
+}

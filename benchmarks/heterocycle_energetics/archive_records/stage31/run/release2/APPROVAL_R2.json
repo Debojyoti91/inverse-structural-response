@@ -1,0 +1,59 @@
+{
+ "release": "R2",
+ "tier": "3a",
+ "approved": "2026-10-22",
+ "recorded": "2026-10-22T22:45:41",
+ "approved_by": "user (Stage 31 Release 2 brief)",
+ "title": "Stage 31 Release 2 - Tier 3a mechanistic validation",
+ "scope": {
+  "order": [
+   [
+    "G1",
+    "T01"
+   ],
+   [
+    "G1",
+    "T02"
+   ],
+   [
+    "G1",
+    "T03"
+   ],
+   [
+    "G1",
+    "T06"
+   ],
+   [
+    "G2",
+    "Q06"
+   ]
+  ],
+  "roles": {
+   "T01": "provisional E1 candidate (E1_CANDIDATE_UNCERTIFIED)",
+   "T02": "provisional E1 candidate (E1_CANDIDATE_UNCERTIFIED; thin)",
+   "T03": "E2 candidate eligible for mechanistic examination",
+   "T06": "chemistry negative control (mandatory)",
+   "Q06": "chemistry negative control (mandatory), frozen conformer provenance incl. the rotamer-window limitation"
+  }
+ },
+ "ceiling": 52.0,
+ "stop": 51.5,
+ "conditions": [
+  "frozen Tier-3a counterfactual protocol; identities, references, QM settings, conformer rules, response definitions, predictions and gates unchanged",
+  "checkpoint-safe measured-cost launch guard accounting for outstanding and concurrent commitments; never exceed the ceiling",
+  "preserve failures, skipped units and budget omissions; no selection of favourable candidates",
+  "battery/sleep safeguards and corrected sleep-log parser implemented and tested before QM",
+  "Release-1 sleep-accounting correction documented without modifying the Release-1 ledger",
+  "verify Release-1 report, R1-B2 freeze, project integrity and restart mechanisms before QM"
+ ],
+ "not_authorized": [
+  "Tier 3b certification",
+  "Q06 anti-methoxy rotamer sensitivity QM (protocol prepared only)",
+  "replacement of the frozen Q06 result",
+  "additional scaffold families or libraries",
+  "model training",
+  "any further release"
+ ],
+ "no_promotion": "No candidate is promoted to certified E1 on Tier-2 results; Tier 3a cannot certify E1.",
+ "stop_after": "Tier 3a: report counterfactual results, prediction-measurement agreement, controls, negative findings, uncertainties, costs and candidates eligible for further certification; then stop for scientific review"
+}

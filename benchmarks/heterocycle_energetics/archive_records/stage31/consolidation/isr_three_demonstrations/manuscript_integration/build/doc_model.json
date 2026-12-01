@@ -1,0 +1,5250 @@
+{
+"blocks": [
+{
+"type": "title",
+"runs": [
+{
+"t": "Inverse structural response maps prescribed electronic changes onto molecular deformation and energetic accessibility"
+}
+]
+},
+{
+"type": "subtitle",
+"runs": [
+{
+"t": "[AUTHOR NAME] · [INDEPENDENT AFFILIATION] · Correspondence: [EMAIL]"
+}
+]
+},
+{
+"type": "note",
+"runs": [
+{
+"t": "REVISED COPY prepared 2026-10-26 from the 2026-10-23 manuscript (original file unchanged). Integration deliverables: stage31/consolidation/isr_three_demonstrations/manuscript_integration/."
+}
+]
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Summary"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Electronic-structure theory predicts how a molecule's electronic properties respond to a given geometry. Chemistry often needs the converse: which nuclear motion, at what energetic cost, produces a prescribed electronic change? Here we formulate inverse structural response (ISR). From the electronic-property gradient and the energy Hessian of a reference minimum, ISR obtains the minimum-harmonic-energy displacement, its distribution over normal modes, and the higher-order conditions under which this local answer fails. The first-order solution is standard constrained Hessian-weighted compliance; the contribution is its use as a tested inverse map."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "For 1,2,4-triazine, a full 21-mode prediction changed the Fukui index of the reactive nitrogen by +0.010 and −0.010 e. Independent quantum-chemical calculations at the predicted geometries reproduced these changes to within 0.55 % and 1.57 %, and the deformation energy to better than 0.1 %. Symmetry excluded every out-of-plane mode; six in-plane modes combined into a counter-rotation of adjacent ring angles, and holding one ring angle alone retains 79.6 % of the response."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "For the methylaminyl radical, an antisymmetric torsional response pole made the second-order prediction fail where first order succeeded. For one target the lowest-energy constrained solution found was a rotated conformer. A diagnostic frozen in advance flagged six of nine second-order failures in an independent cohort. In prospective triazine designs, parent-derived geometric energetics transferred within 2–5 %; no pyrimidine design reached its target."
+}
+]
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Introduction"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The coupling of electronic structure to nuclear motion underlies molecular bonding, reactivity and response. A change in a bond length, valence angle or torsion can redistribute charge, shift orbital energies or alter the response of an electronic descriptor. Density-functional and wavefunction methods routinely calculate such properties at a specified geometry, while energy gradients and Hessians enable optimization and vibrational analysis. These are principally forward calculations: the nuclear structure or perturbation is chosen and its electronic consequences are evaluated. Yet the scientific question is often reversed. If an electronic property must change by a specified amount, what combination of nuclear motions can produce it, and how much structural energy must be invested?"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The reverse question is not solved by inverting a single scalar derivative. A molecule has many internal coordinates, and different combinations of displacements can produce the same first-order property change. A large derivative along a stiff bond stretch does not imply that stretching that bond is the least costly way to reach a target. A softer collective displacement may achieve the same electronic effect with lower deformation energy, even when no individual coordinate has an exceptionally large electronic sensitivity. The structural answer must therefore incorporate both the electronic-property gradient and the energetic curvature of the molecular potential."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The inverse problem also has a physical boundary. A harmonic displacement may mathematically satisfy a target without corresponding to a stable molecular structure after full relaxation. Soft modes can magnify response but also expose anharmonicity, competing conformers or loss of a continuously followed structural branch. Moreover, the electronic observable itself may cease to be differentiable or may change electronic-state identity as the geometry evolves. An inverse methodology should report these conditions rather than treating every computed displacement as a realizable molecular transformation."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Inverse molecular design has developed through several distinct traditions. Property-conditioned generative models search chemical and structural spaces, including the mapping of quantum properties to molecular structures reported by Fallani and colleagues⁵, and earlier inverse and alchemical design in composition space⁷⁻¹¹. Constrained geometry optimization directly minimizes molecular energy subject to selected conditions, and electronic-structure response methods evaluate derivatives and susceptibilities⁶. These approaches share mathematical ingredients but answer different operational questions. A generative model may propose a new molecular identity; an optimizer may return a feasible stationary structure; a local inverse-response analysis asks which nuclear degrees of freedom support a specified electronic change near a known state and how the required displacement is distributed among them."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "We formulate this last task as inverse structural response (ISR). ISR is not intended to replace quantum-chemical geometry optimization or claim an unprecedented minimization theorem. Its local first-order solution is the standard constrained minimum of a quadratic energy model, and its higher-order equations are constrained Taylor approximations. We make that equivalence explicit. The methodological objective is to connect electronic target specification, structural response, mode-resolved energetic accessibility, nonlinear failure diagnostics and independent quantum-chemical evaluation within a common interpretation."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "We test the formulation in three ways, each of which could have failed. For 1,2,4-triazine we predict, from reference derivatives alone, the full multidimensional displacement that changes a condensed reactivity index by a prescribed amount, and verify the result by independent quantum-chemical calculations at the predicted geometry. For the same molecule we decompose the response into normal modes and internal coordinates and test the resulting single-coordinate picture with constrained calculations. For an open-shell radical we identify, and explain mechanistically, a case in which the second-order inverse prediction fails although the first-order one succeeds, and we test a failure diagnostic frozen before an independent cohort. Finally, a prospective study of nitrogen heterocycles asks whether geometric energetics along an ISR-selected coordinate transfer to new compositions; there, ISR selects the coordinate but does not generate the geometries. Successes and failures are reported together, and every number is traceable to archived calculations."
+}
+]
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Results"
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "An electronic target fixes a minimum-cost nuclear response"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Let P(R) be a differentiable electronic observable on a defined electronic state. R₀ is a verified minimum of the Born–Oppenheimer energy, and q = R − R₀ is a displacement in mass-weighted vibrational coordinates, with rigid translations and rotations removed. To first order the property responds as"
+}
+]
+},
+{
+"type": "eq",
+"n": 1
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "where g is the nuclear gradient of P. Because R₀ is stationary, the deformation energy is"
+}
+]
+},
+{
+"type": "eq",
+"n": 2
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "with H the energy Hessian on the vibrational subspace. A prescribed change ΔP is consistent with an (n − 1)-dimensional family of displacements. The physically distinguished member is the one that costs the least energy:"
+}
+]
+},
+{
+"type": "eq",
+"n": 3
+},
+{
+"type": "eq",
+"n": 4
+},
+{
+"type": "eq",
+"n": 5
+},
+{
+"type": "eq",
+"n": 6
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Equations (3)–(6) are the constrained quadratic minimisation of numerical optimisation⁴. They are also the first step of an exact-Hessian sequential quadratic programme started at a minimum, and the relaxed-compliance construction of vibrational response theory⁶. We use them as such. What they add here is a map from an electronic request to three physical quantities:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "a collective displacement, q*;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "a property compliance, χ_P;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "a closed-form energetic price, ΔE_min."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "All three are computable before any calculation at the displaced geometry. Fig. 1a shows the geometry of the solution: the Hessian metric moves the response away from the steepest property gradient towards soft collective coordinates."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "In the normal-mode basis {eᵢ, kᵢ} the compliance is a sum of independent channels:"
+}
+]
+},
+{
+"type": "eq",
+"n": 7
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Mode i carries amplitude qᵢ* ∝ (eᵢᵀg)/kᵢ and receives exactly the fraction (eᵢᵀg)²/(kᵢχ_P) of the minimum energy. A mode therefore participates only if it both couples to the observable and is soft enough to be affordable. Neither a ranking of property derivatives nor a ranking of frequencies identifies the response."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "For m simultaneous targets with gradients G = [g₁ … g_m] and requested changes Δp,"
+}
+]
+},
+{
+"type": "eq",
+"n": 8
+},
+{
+"type": "eq",
+"n": 9
+},
+{
+"type": "eq",
+"n": 10
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Holding one property fixed while changing another raises the cost of the first target by 1/(1 − cos²θ_H), where θ_H is the angle between the two gradients in the H⁻¹ metric. Near-collinear gradients make M ill-conditioned and the joint target locally inaccessible."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "When the target is large, the property's own curvature matters:"
+}
+]
+},
+{
+"type": "eq",
+"n": 11
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "K_P is the nuclear Hessian of P. Minimising Eq. (2) subject to Eq. (11) gives the second-order stationarity conditions"
+}
+]
+},
+{
+"type": "eq",
+"n": 12
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "with Lagrange multiplier λ. Writing K_P vᵢ = Λᵢ H vᵢ (with vᵢᵀHvᵢ = 1), the solution branch is"
+}
+]
+},
+{
+"type": "eq",
+"n": 13
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "It has poles at λ = 1/Λᵢ. Equation (13) makes the failure mechanism of second-order inversion explicit, and we return to it in the fourth section. A tuning mode vᵢ with large curvature Λᵢ but negligible first-order coupling vᵢᵀg places a pole close to the origin. If the multiplier required by the target lies beyond that pole, the second-order surrogate can satisfy Eq. (12) only near the singularity, with a displacement the expansion cannot support."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Finally, the response can be read in terms of a single internal coordinate c with mode-space gradient u_c. Clamping c and relaxing every other coordinate on the harmonic surface retains the fraction"
+}
+]
+},
+{
+"type": "eq",
+"n": 14
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "of the property response at the same energy, and reaches the full target at energy ΔE_c. Here r_c is the squared cosine between u_c and g in the H⁻¹ metric. This is relaxed-compliance theory⁶ written in the inverse direction; the forward problem of clamped coordinates is familiar from force-modified potential-energy surfaces¹³⁻¹⁶."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Three claims follow from these equations and must be kept apart (Fig. 1c):"
+}
+]
+},
+{
+"type": "number",
+"level": 0,
+"start": 1,
+"runs": [
+{
+"t": "Algebraic attainment.",
+"b": true
+},
+{
+"t": " Eqs. (4) and (12) satisfy their own constraints by construction."
+}
+]
+},
+{
+"type": "number",
+"level": 0,
+"start": 2,
+"runs": [
+{
+"t": "Independent closure.",
+"b": true
+},
+{
+"t": " A fresh quantum-chemical (QM) calculation at q* reproduces ΔP."
+}
+]
+},
+{
+"type": "number",
+"level": 0,
+"start": 3,
+"runs": [
+{
+"t": "Physical realizability.",
+"b": true
+},
+{
+"t": " The displaced structure is the relevant, lowest accessible solution."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Only the second and third are tests. The rest of this paper reports what each test showed."
+}
+]
+},
+{
+"type": "figure",
+"file": "Figure1_ISR_schematic.png",
+"caption": "Fig. 1 | Inverse structural response as a constrained electronic-to-nuclear map. (full legend in Figure legends)"
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Full inverse predictions reach independently computed electronic targets"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The cleanest test of Eq. (4) is a molecule in which the full vibrational space is used, the target is fixed before any QM at the displaced geometry, and the closure is checked against raw output. We took 1,2,4-triazine at the B3LYP-D3(BJ)/aug-cc-pVDZ minimum (21 vibrational modes, lowest frequency 319.6 cm⁻¹). The observable was the Hirshfeld²³ condensed Fukui function²⁴ for electrophilic attack at N2, f⁻(N2) = q_N2(N−1) − q_N2(N) = 0.19322 e. The targets were ΔP = +0.010 and −0.010 e, with a certification band of 8 % of the target."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Pre-registration.",
+"b": true
+},
+{
+"t": " The criteria were hash-frozen (2026-10-20 13:23:46) before the reference calculation and before either endpoint calculation (14:03:35 and 14:09:02). All 20 frozen files still match their recorded hashes."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Gradient.",
+"b": true
+},
+{
+"t": " The property gradient was assembled from central differences of raw eight-decimal Hirshfeld charges and reproduces Nᵀ∇f⁻ exactly."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Compliance.",
+"b": true
+},
+{
+"t": " χ_P = 0.10377 e² E_h⁻¹. Equation (6) therefore prices a change of 0.010 e at ΔE_min = 4.818 × 10⁻⁴ E_h (0.302 kcal mol⁻¹, 0.51 k_BT at 298 K)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The predicted displacement is small and strictly planar: largest atomic displacement 0.019 Å (on N2), out-of-plane component below 10⁻¹¹ Å (Fig. 2a). Fresh neutral and vertical-cation calculations were run at exactly this geometry; the coordinates in the QM outputs agree with R₀ + q* to 5 × 10⁻¹³ Å. They gave:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Δf⁻ = +0.010055 e and −0.009843 e, errors of 0.55 % and 1.57 % of the target, or 7 % and 20 % of the band (Fig. 2b);"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "QM deformation energies of 4.8173 × 10⁻⁴ and 4.8156 × 10⁻⁴ E_h, i.e. 0.99982 and 0.99947 of the prediction (Fig. 2c). Here the ratio is [E(q*) − E(R₀)] / ΔE_min, from the converged SCF energies."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "A fresh-guess SCF at each endpoint converged to the same root within 10⁻¹² E_h. Both endpoints passed internal and external stability, cation spin, and orbital-continuity checks along the path. The unconstrained ionization potential moved by −18.85 and +5.26 meV, against a first-order prediction g_IPᵀq* = ∓12.09 meV; we analyse this cross-talk below."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "These closures test the prediction, not structural optimality. The displaced triazine is not a stationary point: holding it requires up to 1.3 nN on individual atoms. The electronic change persists only while the geometry is held. When a clamped variant was released (see below) it relaxed back to R₀ (r.m.s. 0.0019 Å). No constrained QM optimisation was performed for this scalar target. The nearest available evidence is the coupled triazine target, where a converged constrained optimiser found a strain 2 % lower than first-order ISR (0.297 versus 0.304 kcal mol⁻¹). We therefore treat ΔE_min as an accurate local price and an upper bound, not as the global constrained minimum."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The 1,2,4-triazine was chosen for its chemistry, not drawn at random. Two other bodies of evidence bear on generality."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Prospective heterocycles (Stage 28).",
+"b": true
+},
+{
+"t": " In a later, seeded cohort that explicitly excluded this molecule, the same protocol was applied to 1,2,3-triazine and 1,2,5-thiadiazole (reactive atom S). All four f⁻ targets were certified, with errors of 0.19–5.67 % and energy ratios 0.998–1.002."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "Across that cohort's three application domains, 31 of 48 prospective challenges were certified (65 %; Wilson 95 % interval 50–77 %)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "Three of 12 molecules failed the predeclared electronic-state definition before any inversion, all through near-degenerate cations. Given a valid state, 31 of 36 were certified, including all 18 scalar targets."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Open-shell radicals.",
+"b": true
+},
+{
+"t": " In earlier prospective radical cohorts, the global electrophilicity ω was controlled at ±0.05 eV with the second-order equations. Second-order closure passed 8 of 10 paths in one cohort, and all 14 paths that had a quadratic root in another."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "These results are consistent with the triazine closure. They are not a population-level accuracy estimate: the cohorts are small, purposively stratified, and limited to molecules of up to nine atoms with second-order validation."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The relevant baseline is conventional constrained optimisation, not a weaker method. Equation (4) is identical to the first exact-Hessian step of such an optimiser. On nine matched coupled targets, a seeded quasi-Newton constrained optimiser was compared with ISR:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "certification:",
+"b": true
+},
+{
+"t": " the optimiser certified 8 of 9 and ISR 7 of 9;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "cost:",
+"b": true
+},
+{
+"t": " the optimiser was cheaper in six of the seven targets both certified;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "break-even:",
+"b": true
+},
+{
+"t": " ISR's reusable Hessian pays off only after 2.6–7.8 targets per molecule."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The advantage of ISR is different in kind. Before any displaced-geometry calculation it states the displacement, its cost, its mode content and its likely failure."
+}
+]
+},
+{
+"type": "figure",
+"file": "Figure2_full_ISR_closure.png",
+"caption": "Fig. 2 | A full 21-mode inverse prediction reaches independently computed electronic targets. (full legend in Figure legends)"
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Symmetry and stiffness channel the response into a single ring coordinate"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Why does the triazine respond as it does? Equation (7) decomposes the 21-mode solution exactly (Fig. 3a)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Out-of-plane modes are excluded by symmetry.",
+"b": true
+},
+{
+"t": " f⁻ is invariant under reflection through the molecular plane, so its derivative along any mirror-antisymmetric displacement vanishes at the planar minimum. The six out-of-plane modes (319.6–1015.1 cm⁻¹) have couplings below 2 × 10⁻¹¹ in mode units, against at least 2.5 × 10⁻³ for every in-plane mode. They carry 10⁻¹⁹ of the compliance."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The two softest modes are out of plane.",
+"b": true
+},
+{
+"t": " They therefore contribute nothing, which illustrates that compliance is not softness."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Six in-plane modes carry 90.0 % of χ_P.",
+"b": true
+},
+{
+"t": " The asymmetric in-plane ring deformation at 634.9 cm⁻¹ alone carries 28.7 %. It is followed by ring-stretching modes at 1600.7 cm⁻¹ (20.4 %), 1024.0 cm⁻¹ (11.2 %) and 1102.6 cm⁻¹ (8.6 %), and by the trigonal and second asymmetric ring deformations at 1068.9 cm⁻¹ (14.0 %) and 727.4 cm⁻¹ (7.2 %)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Mode characters.",
+"b": true
+},
+{
+"t": " These assignments come from a potential-energy distribution over 21 natural internal coordinates¹⁹. That PED uses the diagonal of the internal force-constant matrix, which captures 0.87–1.75 of each mode's force constant. The labels of the six dominant modes are unambiguous (leading category ≥ 64 %); the percentages are approximate."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "By internal-coordinate class",
+"b": true
+},
+{
+"t": ", the compliance is:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "ring-angle deformation, 45 %;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "ring-bond stretching, 42 %;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "in-plane C–H bending, 12 %;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "C–H stretching, 0.4 %;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "out-of-plane motion, 0."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "In internal coordinates the collective response has a simple form (Fig. 3c,d). At ΔP = +0.010 e:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the ring angle at the reactive nitrogen, ∠N1–N2–C3, opens by 2.05°;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the adjacent angle at N1 closes by 1.70°;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the other four ring angles change by 0.4–0.7°, and no ring bond changes by more than 0.0063 Å."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The response is thus an in-plane counter-rotation of the two adjacent ring nitrogens, built from several delocalised modes. The asymmetric deformation contributes 0.65° of the 2.04° (linear) opening at N2, and the trigonal and second asymmetric deformations 0.38° and 0.30°."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "This suggests asking how much of the electronic response a single coordinate can carry. For the angle at N2, Eq. (14) gives r = 0.796 (Fig. 3e). The meaning of r is precise:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The harmonic statement.",
+"b": true
+},
+{
+"t": " If only ∠N1–N2–C3 is held at the value it takes in the full solution (+2.04°), and all other coordinates relax to minimum energy, the property change is 0.796 × ΔP, and the energy is 0.796 × ΔE_min."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The QM test (independent).",
+"b": true
+},
+{
+"t": " Exactly this clamp was applied in an independent constrained QM optimisation, with only the angle fixed and the remaining 20 internal coordinates relaxed on the QM surface. It gave Δf⁻ = 0.007885 e, 78.9 % of the target, at 0.238 kcal mol⁻¹ against a predicted 0.2405."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The full target through the angle alone.",
+"b": true
+},
+{
+"t": " The angle must instead be set to ±2.561°. The predicted cost is ΔE_min/r = 0.380 kcal mol⁻¹, for the same Δf⁻ = ±0.010 e."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "The QM constrained optima gave Δf⁻ = +0.00987 and −0.01000 e at 0.375 and 0.385 kcal mol⁻¹, i.e. 0.987 and 1.013 of the pre-QM prediction."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "Measured against the harmonic energy of the QM-relaxed structure itself, the ratios are 0.995 and 1.004."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "The predicted holding force, 0.0271 E_h rad⁻¹, matched the QM values 0.0265 and 0.0276 E_h rad⁻¹."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Two contrasts sharpen this picture."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The second-ranked angle carries much less.",
+"b": true
+},
+{
+"t": " The analogous angle at N1 has r = 0.519, so the reactive-site angle is not simply the largest internal coordinate."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Relaxation of the rest of the ring is essential.",
+"b": true
+},
+{
+"t": " A 2.56° opening applied to the three angle atoms alone, with nothing relaxed, is a different object from the clamped calculation. It would cost 0.557 kcal mol⁻¹ in the harmonic model and overshoot to Δf⁻ = 0.011 e (never computed by QM)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The Hessian weighting also has a quantitative energetic consequence (Fig. 3d). The minimum-norm Cartesian step along ∇f⁻ that produces the same first-order change:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "costs 1.417 times ΔE_min (0.428 kcal mol⁻¹);"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "overlaps the ISR solution with cos² = 0.706 in the H metric;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "opens the reactive angle by only 1.80°."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Across 25 property cases on ten molecules, the corresponding strain ratio ranges from 1.10 to 2.24 (median 1.27). Both figures come from the harmonic model; the unweighted steps were not evaluated by QM. The ratio is an expression of the minimisation in Eq. (3), not an advantage over any optimiser that is given the same Hessian."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The cross-talk on the ionization potential separates cleanly by order. The odd part of the QM response, (ΔIP₊ − ΔIP₋)/2 = −12.06 meV, equals the first-order prediction of −12.09 meV. The even part, −6.80 meV, is the second-order curvature of the IP along q*, which first-order ISR does not model (Fig. 3f)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "These results identify the structural channel through which f⁻(N2) responds to nuclear motion. They do not establish that f⁻ governs the chemistry of this nitrogen. For the protonation selectivity of the same ring, the measured dependence on the N1–N2–C3 angle (−5.30 kJ mol⁻¹ per degree) is accounted for, within 6 %, by the cations' own angle preferences (harmonic estimate −5.63 kJ mol⁻¹ per degree). f⁻ predicted its sign but not its magnitude."
+}
+]
+},
+{
+"type": "figure",
+"file": "Figure3_collective_mechanism.png",
+"caption": "Fig. 3 | Symmetry and stiffness channel the triazine response into a counter-rotation of adjacent ring angles. (full legend in Figure legends)"
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "A torsional response pole and a conformational branch bound local inverse prediction"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Local inversion must eventually fail. The question is whether it fails in a recognisable way. The methylaminyl radical CH₃NH• shows a clean case, and it was selected for a prospective cohort before any second-order tensor was computed. The observable was the global electrophilicity²⁵ ω = μ²/2η from the energy-ordered α frontier orbitals (UKS B3LYP-D3(BJ)/aug-cc-pVDZ; 12 modes), with targets ±0.05 eV and a 2 meV certification band. Recomputed from the stored final-SCF orbital energies:"
+}
+]
+},
+{
+"type": "table",
+"rows": [
+[
+[],
+[
+{
+"t": "ΔP = −0.05 eV"
+}
+],
+[
+{
+"t": "ΔP = +0.05 eV"
+}
+]
+],
+[
+[
+{
+"t": "First order, Eq. (4)"
+}
+],
+[
+{
+"t": "closure 0.35 meV"
+}
+],
+[
+{
+"t": "closure 1.84 meV"
+}
+]
+],
+[
+[
+{
+"t": "Second order, Eqs. (12)–(13)"
+}
+],
+[
+{
+"t": "11.41 meV"
+}
+],
+[
+{
+"t": "44.23 meV"
+}
+]
+],
+[
+[
+{
+"t": "QM / harmonic energy, second order"
+}
+],
+[
+{
+"t": "1.54"
+}
+],
+[
+{
+"t": "5.29"
+}
+]
+]
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The higher-order prediction is markedly worse (Fig. 4a)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Three routine explanations are excluded by the archived data."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "No electronic event.",
+"b": true
+},
+{
+"t": " The paths show no electronic event: minimum frontier spacing 0.55 eV, adjacent occupied-subspace overlap ≥ 0.9992, ⟨S²⟩ range < 10⁻³."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "No finite-difference error.",
+"b": true
+},
+{
+"t": " The property Hessian K_P is stable between finite-difference scales of 0.003 and 0.006 Å (relative difference 1.7 × 10⁻³). The QM endpoint predicted from the second tensor fails by the same 11.40 and 44.26 meV."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "No root-selection error.",
+"b": true
+},
+{
+"t": " An independent enumeration of the real stationary points of the surrogate finds six per target sign, matching the archived analysis to 2 × 10⁻¹². The selected solutions are the lowest-energy ones."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The failure therefore belongs to the second-order model itself."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Equation (13) locates it (Fig. 4b,c)."
+}
+]
+},
+{
+"type": "number",
+"level": 0,
+"start": 1,
+"runs": [
+{
+"t": "The torsion barely moves ω at first order but is strongly curved.",
+"b": true
+},
+{
+"t": " The C–N torsion at 257 cm⁻¹ carries only 0.07 % of χ_P, because ω is nearly even in mirror-antisymmetric coordinates. Its curvature-to-stiffness ratio, (K_P)₁₁/k₁ = 0.21, is 4.7 times that of any other mode."
+}
+]
+},
+{
+"type": "number",
+"level": 0,
+"start": 2,
+"runs": [
+{
+"t": "It sets the nearest poles.",
+"b": true
+},
+{
+"t": " The torsion dominates the two tuning modes with poles closest to the origin, at λ = +2.20 and −3.92. Both are mirror-antisymmetric, with parity −1.000, and together carry 0.08 % of χ_P."
+}
+]
+},
+{
+"type": "number",
+"level": 0,
+"start": 3,
+"runs": [
+{
+"t": "The first-order solution lies beyond both.",
+"b": true
+},
+{
+"t": " It requires λ = ±6.83."
+}
+]
+},
+{
+"type": "number",
+"level": 0,
+"start": 4,
+"runs": [
+{
+"t": "The second-order solution is therefore pinned near the poles.",
+"b": true
+},
+{
+"t": " It can reach the target only within 0.7–2 % of the poles (pole margins 0.0070 and 0.0204; condition numbers of H − λK_P of 1.5 × 10⁴ and 3.9 × 10³). There the torsional amplitude diverges."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "The resulting displacements are 2.2–2.6 times larger than the linear ones."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "They rotate the methyl group by 30–40° along rectilinear normal coordinates, an extrapolation that also distorts covalent bonds by up to 0.30 Å."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The Taylor expansion was locally correct; it was being evaluated far outside its range."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "What is the physically correct answer? Full-dimensional constrained QM minimisation was run from four starting structures for each target, and all four converged consistently. Its results differ by sign (Fig. 4d,e):"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "At −0.05 eV",
+"b": true
+},
+{
+"t": ", the lowest-energy constrained solution found is a different conformer: the methyl group rotated by 60.4°, a conformational change outside the local displacement envelope. Its energy, 2.705 × 10⁻³ E_h, is 42.5 % of that of the first-order ISR structure."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "At +0.05 eV",
+"b": true
+},
+{
+"t": ", the solution is local and symmetric (methyl rotation 0.5°). The first-order structure lies only 11 % above it."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The second-order surrogate places a torsional global minimum at both signs, so it cannot distinguish these cases. First-order ISR closes both targets but does not find the lower conformational branch at −0.05 eV. This is consistent with the general result that an accepted ISR energy bounds the constrained minimum from above. The multistart search is local; we do not claim the rotated conformer is the global constrained minimum."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Can such failures be recognised before the displaced-geometry calculation? After the methylaminyl diagnosis, a pole/locality rule was frozen. A second-order solution is labelled unsafe if any of the following holds:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "its pole margin minᵢ|1 − λΛᵢ| is below 0.10;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the condition number of H − λK_P exceeds 1000;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "its displacement exceeds 1.5 times the first-order displacement."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "In the next prospective cohort the rule never fired, so its sensitivity remained untested. We therefore applied it, unchanged and after locking the decision criteria in a read-only record, to an independent set of 16 second-order paths from a later radical cohort:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "6 true positives, 3 false negatives, 1 false positive and 5 true negatives;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "1 path without a quadratic root, which is not classifiable;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "sensitivity 6/9 and specificity 5/6 (Fig. 4f)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "All four failures attributed to response poles were flagged, with margins between 10⁻⁸ and 10⁻². The three missed failures were:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "two non-local or curvature-driven failures whose metrics lay just inside the thresholds (condition number 848; displacement ratio 1.16);"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "one electronic-state change, which is the responsibility of a separate event check."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The diagnostic therefore recognises pole breakdown reliably but does not detect every nonlinear failure. In practice it must operate alongside structural-locality and electronic-event gates, followed by nonlinear constrained QM where it fires. With those gates in place, no failure escaped classification in the prospective radical cohorts."
+}
+]
+},
+{
+"type": "figure",
+"file": "Figure4_nonlinear_limits.png",
+"caption": "Fig. 4 | A torsional response pole and a conformational branch bound local inverse prediction. (full legend in Figure legends)"
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Prospective heterocycles separate transferable geometric energetics from chemical effects"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The final question is whether the structural picture of the preceding sections has measurable chemical consequences in new molecules. We address it with a separate, prospectively frozen application in which "
+},
+{
+"t": "ISR enters only through the choice of coordinate and its scale, not through full inverse geometries.",
+"b": true
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The functional target was the N2-over-N1 protonation selectivity of 1,2,4-triazines."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Coordinate and scale.",
+"b": true
+},
+{
+"t": " Equation (14) singled out ∠N1–N2–C3 as the coordinate with the largest retention, and fixed the clamp change Δc* = 2.561° required for Δf⁻ = 0.010 e."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Slope.",
+"b": true
+},
+{
+"t": " A clamp ladder on the parent molecule gave the slope of the selectivity, s_B = −5.303 kJ mol⁻¹ deg⁻¹."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Target scale.",
+"b": true
+},
+{
+"t": " τ = −6.66 kJ mol⁻¹, half the selectivity change at Δc*."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "New compositions.",
+"b": true
+},
+{
+"t": " Six new triazines (T01–T06) and seven pyrimidines were frozen with their predictions before any QM. The pyrimidines are Q01–Q06 plus the matched reference Q07, which was not counted. Predictions were frozen on 2026-10-22 at 10:34; the first QM followed at 11:46."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Provenance of the predictions.",
+"b": true
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "The predicted angle changes Δc were empirical sums of increments measured on development molecules; they were not ISR solutions."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "The predicted geometric energy term is the parent-calibrated first-order sensitivity"
+}
+]
+},
+{
+"type": "eq",
+"n": 15
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "This application therefore tests transfer of a parent-derived sensitivity along an ISR-selected coordinate. It is not a prospective test of full inverse-geometry prediction.",
+"b": true
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The observed geometric term was obtained from same-composition counterfactuals: protonated species with the actuator clamped at the parent value. The net selectivity N decomposes exactly as"
+}
+]
+},
+{
+"type": "eq",
+"n": 16
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "into a geometry-associated term A, a chemistry term C and a residual R, in the spirit of distortion/interaction analysis¹⁸. These are signed reaction-energy differences. They are distinct from the positive deformation energies of Eqs. (6) and (14)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Geometry and transfer.",
+"b": true
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The empirical angle predictions held to within 0.031° for the five molecules with a prediction."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "For the three determinate prospective triazines (Fig. 5a), A_pred and the counterfactual A agreed within 2.7–4.8 %:"
+}
+]
+},
+{
+"type": "table",
+"rows": [
+[
+[],
+[
+{
+"t": "A_pred"
+}
+],
+[
+{
+"t": "A"
+}
+],
+[
+{
+"t": "error"
+}
+]
+],
+[
+[
+{
+"t": "T01"
+}
+],
+[
+{
+"t": "−16.65"
+}
+],
+[
+{
+"t": "−17.18"
+}
+],
+[
+{
+"t": "3.2 %"
+}
+]
+],
+[
+[
+{
+"t": "T02"
+}
+],
+[
+{
+"t": "−7.24"
+}
+],
+[
+{
+"t": "−7.59"
+}
+],
+[
+{
+"t": "4.8 %"
+}
+]
+],
+[
+[
+{
+"t": "T03"
+}
+],
+[
+{
+"t": "−9.79"
+}
+],
+[
+{
+"t": "−10.05"
+}
+],
+[
+{
+"t": "2.7 %"
+}
+]
+]
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "(kJ mol⁻¹)"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Two development molecules behaved the same way: P5, −5.20 vs −5.30, and L21, −8.97 vs −9.33."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "In all five cases the measured slope is steeper than the parent's by 2–5 %. Adding the parent's own second-order curvature makes every one of these predictions worse, so the residual is a composition dependence of the slope, not curvature along the coordinate."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Certification.",
+"b": true
+},
+{
+"t": " Whether the functional target was reached through geometry was decided by seven frozen clauses. They cover:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the actuator setting reached, ρ = Δc/Δc* ≥ 0.5;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "agreement of A with A_pred;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the net target;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "a geometric share γ = A/N ≥ 0.5;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "PBE0 consistency;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the free-energy sign over 250–400 K;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "verified minima with replicate reproducibility."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The thresholds are operational conventions, not physical boundaries. Outcomes:"
+}
+]
+},
+{
+"type": "table",
+"rows": [
+[
+[
+{
+"t": "Molecule"
+}
+],
+[
+{
+"t": "Outcome"
+}
+],
+[
+{
+"t": "Key values"
+}
+]
+],
+[
+[
+{
+"t": "T01",
+"b": true
+}
+],
+[
+{
+"t": "passed every clause",
+"b": true
+},
+{
+"t": " with wide margins"
+}
+],
+[
+{
+"t": "N = −22.91 kJ mol⁻¹; A = −17.18, C = −5.53, R = −0.20; γ = 0.750 (PBE0: N = −23.69, γ = 0.732); ΔΔG(298 K) = −22.00, within −22.11 to −21.78 over 250–400 K; quasi-RRHO −22.13"
+}
+]
+],
+[
+[
+{
+"t": "T02",
+"b": true
+}
+],
+[
+{
+"t": "passed every clause for its kept conformer pair",
+"b": true
+},
+{
+"t": ", with thin margins"
+}
+],
+[
+{
+"t": "ρ = 0.533 (0.084° above threshold); γ = 0.565 (0.88 kJ mol⁻¹ inside); PBE0 γ = 0.534"
+}
+]
+],
+[
+[
+{
+"t": "T03"
+}
+],
+[
+{
+"t": "met the selectivity target, but chemistry-dominated: frozen verdict NOT_E1"
+}
+],
+[
+{
+"t": "N = −23.37 kJ mol⁻¹; γ = 0.430. A declared boundary case: its two frozen prediction variants straddled the threshold"
+}
+]
+],
+[
+[
+{
+"t": "T04"
+}
+],
+[
+{
+"t": "not E1 (Tier 2)"
+}
+],
+[
+{
+"t": "ρ = 0.474, below threshold"
+}
+]
+],
+[
+[
+{
+"t": "T05 (geometry control)"
+}
+],
+[
+{
+"t": "did not meet the target, as designed for a geometry control"
+}
+],
+[
+{
+"t": "—"
+}
+]
+],
+[
+[
+{
+"t": "T06 (chemistry control)"
+}
+],
+[
+{
+"t": "decomposition "
+},
+{
+"t": "indeterminate",
+"b": true
+}
+],
+[
+{
+"t": "clamped-neutral strain −0.069 kJ mol⁻¹ against a −0.05 floor; not counted, despite A agreeing with A_pred to 3 %"
+}
+]
+]
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "T02 conformers.",
+"b": true
+},
+{
+"t": " Its two N2-protonated rotamers lie 0.58 kJ mol⁻¹ apart (electronic populations 56:44). Every cation pairing still meets the target:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "N ranges from −12.84 to −14.95 kJ mol⁻¹;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the electronic Boltzmann value is −13.80 kJ mol⁻¹."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The geometric share was measured only for the kept pair, so the ensemble mechanism of T02 is unresolved (Fig. 5d)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The pyrimidines delimit the transfer.",
+"b": true
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Reference.",
+"b": true
+},
+{
+"t": " The pyrimidine reference passed its own gate. ISR selected a cross-ring distance rather than the ring angle at the target nitrogen, with s_B = −145.7 kJ mol⁻¹ Å⁻¹ and τ = −3.22 kJ mol⁻¹."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "No candidate reached the target.",
+"b": true
+},
+{
+"t": " The closest, Q02, missed by 0.07 kJ mol⁻¹. In the alkyl members the chemistry term opposed the geometric lever (Fig. 5c)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Q06, the methoxy control.",
+"b": true
+},
+{
+"t": " It exposed a conformational artefact: the neutral rotamer window excluded the cation-relevant rotamer. A separately labelled sensitivity calculation moved its net value from +43.6 to +29.7 kJ mol⁻¹, while A stayed at −0.96 to −0.98 kJ mol⁻¹. The artefact sits entirely in the chemistry term."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "No selection advantage.",
+"b": true
+},
+{
+"t": " In a replay of candidate selection with certified outcomes (n = 6, descriptive):"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "ISR-guided ordering reached the second certified E1 molecule after 52.6 allocated core-hours, against 48.1 for chemistry-only ordering and 38.2 for the library order;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "geometric and sensitivity heuristics took 68.8 and 72.2 core-hours (Extended Data Fig. 1)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The heterocycle study therefore shows two things. First, a parent-calibrated geometric sensitivity along an ISR-selected coordinate transfers quantitatively within one ring family. Second, two prospectively designed molecules achieved a protonation-selectivity target predominantly through that coordinate. It does not show:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "prospective inverse-geometry generation;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "transfer to a second scaffold family;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "an efficiency advantage in choosing which molecules to compute."
+}
+]
+},
+{
+"type": "figure",
+"file": "Figure5_prospective_heterocycles.png",
+"caption": "Fig. 5 | Prospective heterocycles: transferable geometric energetics and chemical limits. (full legend in Figure legends)"
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Discussion"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The inverse question of this paper is which nuclear motion produces a prescribed electronic change, and at what cost. It has a precise local answer. That answer is not a new minimisation principle: Eqs. (3)–(10) are the constrained harmonic minimum familiar from numerical optimisation⁴ and from compliance analysis of vibrational response⁶. Read as an inverse map, however, the same equations turn an electronic request into three quantities that can be checked independently:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "a collective displacement;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "a price in energy;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "a decomposition over modes and internal coordinates."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Read together with their second-order extension, Eqs. (12)–(13), they also predict where the answer stops being local. The three demonstrations test these four elements separately, and each test could have failed."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The first test is whether the map is quantitatively right. In 1,2,4-triazine, a full 21-mode first-order solution reached two prescribed changes of a condensed reactivity index with errors of 0.55 % and 1.57 %. The predicted deformation energy agreed with the QM energy of the unrelaxed displaced structure to better than 0.1 %. Two features make this more than an internal consistency check:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the criteria were frozen before the displaced-geometry calculations, and the closure was recomputed from raw charges and energies;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "an independent, seeded cohort of other heterocycles reproduced the result."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The test is deliberately local. The target is a 5 % change of f⁻, reached with atomic displacements below 0.02 Å, which is the regime the harmonic model describes. In that regime ISR-1 is identical to the first step of an exact-Hessian constrained optimiser, and on matched coupled targets the converged optimiser was slightly more robust (8/9 against 7/9 certified) and cheaper for a single target. ISR's practical value is therefore not that it optimises better. It provides, before any displaced-geometry calculation, the information an optimiser only reveals by running: the displacement, its cost, its mode content and its likely failure."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The second test concerns the physics. The triazine decomposition shows how a molecule distributes an electronic demand over its nuclear degrees of freedom, and the picture is not the obvious one."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Symmetry removes half of the problem exactly.",
+"b": true
+},
+{
+"t": " For a planar molecule and a reflection-invariant observable, no out-of-plane motion contributes, including the two softest modes."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The remainder is distributed.",
+"b": true
+},
+{
+"t": " Six in-plane modes are needed for 90 % of the compliance, and no single mode exceeds 29 %."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The distributed response is nonetheless chemically local in internal coordinates.",
+"b": true
+},
+{
+"t": " The Hessian weighting combines asymmetric and trigonal ring deformations with smaller ring stretches into a counter-rotation of the two adjacent nitrogens. The angle at the reactive nitrogen opens by 2.05° while its neighbour closes by 1.70°."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "One coordinate retains most of the response.",
+"b": true
+},
+{
+"t": " That single angle, held fixed while everything else relaxes, retains 79.6 % of the response; the QM value is 78.9 %. Using it alone to reach the full target costs exactly 1/0.796 of the minimum."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The second-ranked angle retains only 52 %, and opening the reactive angle without relaxing the ring would cost 47 % more for a different property change. The response is therefore organised: it is selected by symmetry, distributed over soft collective modes, and expressed through one coordinate at the reactive site."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The appropriate language for this result is compliance. A property responds through the motions that are both coupled to it and cheap, and the H⁻¹ metric makes that trade-off quantitative. That is a statement about electronic–nuclear coupling, and it is testable mode by mode. The tested regime here is a single small heterocycle at one level of theory, analysed through approximate potential-energy distributions."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The third test concerns failure, and here the inverse view is most informative. The methylaminyl radical breaks the expectation that more terms mean a better answer: the first-order solution closed both targets and the second-order solution failed both. The archive excludes the usual explanations. There was no electronic event, no finite-difference error and no root-selection error."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "What remains is a structural mechanism. The methyl torsion is almost invisible to the property at first order but strongly curved at second order. It creates mirror-antisymmetric response poles inside the multiplier the target requires. The second-order model can then meet the target only next to a pole, where it prescribes a large torsional displacement that the expansion cannot support. At one target sign, a full constrained QM search found a different answer altogether: a methyl rotation of 60° at less than half of the first-order energy."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "This is a general lesson about local inverse problems. Their reliability is governed not by the size of the requested change alone but by the position of the required multiplier relative to the poles of the generalised problem K_P v = ΛHv. Soft modes with negligible first-order coupling are precisely the ones that can bring those poles close. Such modes are common in molecules with internal rotors and should be expected wherever conformational flexibility is present; we have tested this only in small radicals."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "That lesson is useful only if failures can be recognised in advance. The pole rule frozen after the methylaminyl diagnosis was applied unchanged to an independent cohort. It caught all four pole-type failures and six of nine failures overall; it missed two curvature- or locality-driven failures just inside its thresholds and one electronic-state change. We regard this as the right kind of result for a diagnostic. It identifies the mechanism it was designed for, it fails transparently on mechanisms it was not designed for, and the misses are named. It is not a universal failure predictor. Combined with locality and electronic-event checks, and with nonlinear constrained QM where any check fires, it formed part of a classification in which no prospective failure escaped. That combined classification, not the pole rule alone, is the operational safeguard."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The heterocycle application asks a different question and should be read differently. Composition-space inverse design⁵,⁷⁻¹¹ and forward strain–reactivity analysis¹² address neighbouring problems. There ISR did two things:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "it chose a coordinate, the reactive-site ring angle, the same coordinate that Case 2 identifies as carrying the response;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "it fixed that coordinate's scale."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "A parent-calibrated slope then predicted the geometric part of protonation selectivity in new compositions to 2–5 %, and two prospectively designed triazines were certified to reach the target predominantly through that geometry. The geometries of the new molecules came from empirical additivity, not from inverse solutions. The geometric energy term is a first-order sensitivity identical to what a conventional analysis along the same coordinate would give. In the pyrimidine family, where ISR chose a different coordinate from the obvious ring angle, no design reached the target, and on this small library the heuristic angle correlated with the outcome at least as well."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The heterocycle results therefore support transfer within a family, not a design method that outperforms chemical intuition. A direct test of whether ISR's coordinate choice adds predictive power would require the paired-coordinate experiment we describe in the Supplementary Information. That experiment was not performed."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Several limitations frame these conclusions."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Level of theory.",
+"b": true
+},
+{
+"t": " All quantities are gas-phase density-functional results. PBE0 cross-checks agree to within a few per cent, but there are no correlated-wavefunction or solvent calculations."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Observables.",
+"b": true
+},
+{
+"t": " The observables are conceptual-DFT descriptors (ω, f⁻, frontier gaps, ionization potentials). A change in a descriptor is not a measured change in reactivity."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Optimality.",
+"b": true
+},
+{
+"t": " The inverse solutions are local and upper-bound the constrained minimum. They do not locate it, as the methylaminyl conformer shows."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Sample size.",
+"b": true
+},
+{
+"t": " The validated cohorts are small and purposively stratified, so the success fractions describe these cohorts rather than chemical space."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Radical populations.",
+"b": true
+},
+{
+"t": " The larger radical populations assembled during this work characterise descriptors and harmonic compliances. They are not independent inverse validations."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Within those limits, the results suggest a concrete use for inverse response. In any problem where an electronic property must change and the question is how a structure should accommodate it, ISR supplies three things:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the minimum structural price and its mode-by-mode composition;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the single coordinate, if any, that carries most of the effect;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "a pre-computation warning when the request lies beyond the reach of a local description."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Examples include tuning a reactive site by strain, rigidifying a scaffold, or interpreting how an environment perturbs a chromophore or a protonation site. The most interesting cases may be those in which the warning fires. There the electronic target is reachable only through a conformational change, and the inverse problem becomes a question about which conformational branch an electronic demand selects."
+}
+]
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Methods"
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Electronic-structure levels"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "All calculations used PySCF 2.14.0 (Python 3.11.17), with dispersion from the PySCF D3(BJ) interface, and geomeTRIC 1.1.1 for (constrained) optimisations."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Closed-shell inverse-response calculations (Figs. 2, 3).",
+"b": true
+},
+{
+"t": " RKS B3LYP-D3(BJ)/aug-cc-pVDZ for neutral species and UKS for vertical cations. Integration grid level 5, SCF convergence 10⁻¹⁰ E_h (energy) and 10⁻⁷ (gradient), at most 200 cycles."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Radical calculations (Fig. 4).",
+"b": true
+},
+{
+"t": " Neutral doublets, UKS B3LYP-D3(BJ)/aug-cc-pVDZ."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Heterocycle application (Fig. 5).",
+"b": true
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "Geometries, Hessians and thermochemistry at B3LYP-D3(BJ)/def2-SVP (L_geo)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "Electronic energies at B3LYP-D3(BJ)/aug-cc-pVDZ (L_E) and PBE0-D3(BJ)/aug-cc-pVDZ (L_M) on L_geo geometries."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Observables"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Electrophilicity (radicals).",
+"b": true
+},
+{
+"t": " ω = μ²/2η with μ = (ε_H + ε_L)/2 and η = ε_L − ε_H. Here ε_H and ε_L are the energy-ordered α HOMO and LUMO of the converged UKS solution. Tracked orbitals serve only as labels for event detection."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Condensed Fukui function for electrophilic attack.",
+"b": true
+},
+{
+"t": " f⁻_k = q_k(N−1) − q_k(N)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "The q are Hirshfeld charges from Multiwfn 2026.7.15: standard Hirshfeld with the built-in free-atom densities, 75 × 434 integration grid."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "Charges were read from the eight-decimal \"Hirshfeld charge of atom\" output, not from the four-decimal CDFT summary."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "The vertical cation used the neutral geometry. The reactive atom k was fixed as the heavy atom with the largest f⁻ at R₀ before any displaced calculation."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Vertical ionization potential.",
+"b": true
+},
+{
+"t": " IP = E_UKS(N−1) − E_RKS(N) at the same geometry."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Derivatives"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Reference minima.",
+"b": true
+},
+{
+"t": " Verified minima (no imaginary frequency; rigid-body frequencies ≤ 4.4 cm⁻¹ for 1,2,4-triazine)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Hessian and property gradients.",
+"b": true
+},
+{
+"t": " Central differences of analytic energy gradients and of property values at ±0.003 Å per Cartesian coordinate. A ±0.006 Å scale served as a convergence check for the radical Hessians, gradients and property Hessians. The Hessian was symmetrised and projected onto the vibrational subspace."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Normal modes.",
+"b": true
+},
+{
+"t": " Integer nominal masses (the PySCF default), with columns of N satisfying NᵀMN = 1. Mode-space quantities are kᵢ, gᵢ = eᵢᵀg and (K_P)ᵢⱼ."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Property Hessian K_P (radicals).",
+"b": true
+},
+{
+"t": " Built in the full vibrational space by the two-scale central stencil, including every mixed pair. The 0.003 Å tensor is predictive; the 0.006 Å tensor is diagnostic."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Inverse solutions"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "First order.",
+"b": true
+},
+{
+"t": " Eqs. (4)–(10) were solved in mode space. Cartesian displacements were x = R₀ + N·q."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Second order.",
+"b": true
+},
+{
+"t": " The production root of Eq. (12) is the real stationary point on the principal branch with the lowest harmonic energy."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Root enumeration.",
+"b": true
+},
+{
+"t": " For the root analysis, all real roots of F(λ) = gᵀq(λ) + ½q(λ)ᵀK_Pq(λ) − ΔP were found from Eq. (13):"
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "each interval between consecutive poles 1/Λᵢ, and both outer intervals, was bracketed on 40,001 points;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "roots were refined by Brent's method;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "each was classified by the inertia of H − λK_P on the tangent space of the constraint."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Single-coordinate retention.",
+"b": true
+},
+{
+"t": " Eq. (14), with u_c = Nᵀ∂c/∂x evaluated by central differences (10⁻⁶ bohr)."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Independent closure and certification"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Closure.",
+"b": true
+},
+{
+"t": " For each predicted structure:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "the neutral and vertical-cation SCF were run at s = 0.5 and s = 1.0 along the displacement, with continuation guesses;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "a fresh-guess SCF at s = 1.0 tested the root;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "continuity was checked: HOMO and LUMO identity overlap ≥ 0.90 with assignment margin ≥ 0.10; occupied-subspace overlap ≥ 0.95; same cation hole (overlap ≥ 0.90); cation ⟨S²⟩ ≤ 0.80;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "neutral internal and external stability and cation internal stability were analysed;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "a structural-locality gate was applied."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Bands.",
+"b": true
+},
+{
+"t": " Closure was certified within 8 % of the target change (f⁻: 0.0008 e) or, for radicals, 2 meV. The energy ratio [E(q*) − E(R₀)] / ΔE_min had to lie in [0.5, 2]. The criteria were hash-frozen before the calculations they judge."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Clamped-coordinate (actuator) calculations"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Clamp.",
+"b": true
+},
+{
+"t": " A single valence angle was fixed with a geomeTRIC $set angle constraint, at the value given by Eq. (14) or at its value in the full solution. All other coordinates were optimised on the QM surface, starting from R₀."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Certification.",
+"b": true
+},
+{
+"t": " The constrained optimum was certified with the closure protocol above."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Constraint force.",
+"b": true
+},
+{
+"t": " The projection of the QM gradient onto the Wilson-B row of the clamped coordinate."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Release.",
+"b": true
+},
+{
+"t": " Release tests re-optimised without the constraint from the clamped optimum."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Two energy ratios",
+"b": true
+},
+{
+"t": " are reported:"
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "QM over the pre-QM harmonic prediction ΔE_min/r;"
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "QM over ½qᵀHq of the realised structure, where q is the Eckart mode projection of the QM-optimised geometry."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Nonlinear constrained QM (radicals)"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Formulation.",
+"b": true
+},
+{
+"t": " Full-dimensional minimisation of the QM energy subject to ω − ω₀ = ΔP, by SLSQP in Hessian-scaled Z-matrix internal coordinates covering all 12 internal degrees of freedom. A fresh SCF was run at every point."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Starts.",
+"b": true
+},
+{
+"t": " Four per target: R₀, the first-order solution, the second-order solution, and the surrogate's pole-partner root."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Convergence and confirmation.",
+"b": true
+},
+{
+"t": " Convergence 10⁻⁵ eV on the constraint. The lowest solution was confirmed by an independent fingerprinted single point."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Pole/locality diagnostic"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The rule.",
+"b": true
+},
+{
+"t": " A second-order root (λ, q₂) is labelled unsafe if minᵢ|1 − λΛᵢ| < 0.10, cond(H − λK_P) > 1000, or ‖q₂‖/‖q₁‖ > 1.50. The rule was frozen on 2026-10-09."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The validation.",
+"b": true
+},
+{
+"t": " It was applied without modification to the 16 second-order paths of a later radical cohort. Before application, the rule, the inputs and the outcome definitions were written to a read-only record (SHA-256 aebc5f5d…003a)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Outcome classes.",
+"b": true
+},
+{
+"t": " Pass: |closure| ≤ 2 meV with valid geometry, converged SCF and no path event. Partial: 2–10 meV. Fail: otherwise."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Metrics.",
+"b": true
+},
+{
+"t": " Recomputed from the archived H, g and K_P agree with the stored values to 3 × 10⁻¹²."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Mode characters"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "PED.",
+"b": true
+},
+{
+"t": " Potential-energy distributions follow Pulay and Fogarasi, using 21 natural internal coordinates of the planar six-membered ring: 6 ring stretches, 3 ring deformations, 3 C–H stretches, 3 C–H in-plane bends, 3 C–H wags and 3 ring torsions."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Construction.",
+"b": true
+},
+{
+"t": " A = ∂S/∂q was obtained by central differences, F = A⁻ᵀ diag(k) A⁻¹, and PED_jk = F_jj A_jk² / Σ_j F_jj A_jk²."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Accuracy.",
+"b": true
+},
+{
+"t": " The diagonal of F captures 0.87–1.75 of each mode's force constant, so assignments are approximate."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Parity.",
+"b": true
+},
+{
+"t": " Mirror parity is the mass-weighted overlap of each mode with its reflection through the best-fit molecular plane."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Heterocycle decomposition and certification"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Actuator and slope.",
+"b": true
+},
+{
+"t": " ∠N1–N2–C3 was chosen as the actuator with the largest retention (Eq. 14) on the parent 1,2,4-triazine; Δc* = 2.561° for Δf⁻ = 0.010 e. The selectivity slope s_B = −5.3034 kJ mol⁻¹ deg⁻¹ is the central difference of the clamped-cation selectivity at ±Δc*, and τ = −6.66 kJ mol⁻¹."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Candidate geometry predictions.",
+"b": true
+},
+{
+"t": " Predicted Δc for new compounds were sums of development-set increments. A_pred = s_B·Δc (Eq. 15). Predictions were frozen on 2026-10-22 at 10:34:11; the first QM began at 11:46:07."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Counterfactual A.",
+"b": true
+},
+{
+"t": " From cations with the actuator clamped at the parent value in the same composition. N = A + C + R (Eq. 16) is exact."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Certification clauses (V1–V7, frozen).",
+"b": true
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "V1: ρ = Δc/Δc* ≥ 0.5."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "V2: |A − A_pred| ≤ max(1, 0.25|A_pred|), with A resolved."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "V3: N meets τ and is resolved."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "V4: γ = A/N ≥ 0.5, with the same sign."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "V5: PBE0 agreement within max(1, 0.25|value|) for N and A."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "V6: ΔΔG(298) has the same sign as N with magnitude ≥ ½|N|; the sign holds over 250–400 K and under quasi-RRHO."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "V7: verified minima (no imaginary mode above 30i cm⁻¹), replica reproducibility ≤ 0.05 kJ mol⁻¹, and lowest declared conformers."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Thresholds.",
+"b": true
+},
+{
+"t": " These thresholds are operational conventions."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Statistics"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Proportions carry Wilson 95 % intervals where given. Cohort results are reported as counts. No population inference is drawn: cohorts were purposive or small seeded samples."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Notation"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The archived data files use K (mode curvatures, kᵢ), J or b (property gradient, g), κ (compliance, χ_P) and W (property Hessian, K_P)."
+}
+]
+},
+{
+"type": "h2",
+"runs": [
+{
+"t": "Reproducibility"
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "No new QM.",
+"b": true
+},
+{
+"t": " All results in this paper were obtained by post-processing archived calculations; no new QM was run for this manuscript."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Regeneration.",
+"b": true
+},
+{
+"t": " stage31/consolidation/isr_three_demonstrations/run_all.sh regenerates every number and figure. Re-running it reproduces all tabular outputs byte for byte."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Inputs.",
+"b": true
+},
+{
+"t": " All 217 archived inputs are hash-verified in MANIFEST_SHA256.json."
+}
+]
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Table 1 | Prospective heterocycle outcomes"
+}
+]
+},
+{
+"type": "table",
+"rows": [
+[
+[
+{
+"t": "System"
+}
+],
+[
+{
+"t": "Role"
+}
+],
+[
+{
+"t": "Δc obs (°)"
+}
+],
+[
+{
+"t": "ρ"
+}
+],
+[
+{
+"t": "A_pred"
+}
+],
+[
+{
+"t": "A"
+}
+],
+[
+{
+"t": "N"
+}
+],
+[
+{
+"t": "γ"
+}
+],
+[
+{
+"t": "Frozen outcome"
+}
+]
+],
+[
+[
+{
+"t": "L21"
+}
+],
+[
+{
+"t": "development (retrospective)"
+}
+],
+[
+{
+"t": "+1.691"
+}
+],
+[
+{
+"t": "0.660"
+}
+],
+[
+{
+"t": "−8.97"
+}
+],
+[
+{
+"t": "−9.33"
+}
+],
+[
+{
+"t": "−17.28"
+}
+],
+[
+{
+"t": "0.540"
+}
+],
+[
+{
+"t": "E1 (PASS)"
+}
+]
+],
+[
+[
+{
+"t": "T01"
+}
+],
+[
+{
+"t": "hypothesis"
+}
+],
+[
+{
+"t": "+3.140"
+}
+],
+[
+{
+"t": "1.226"
+}
+],
+[
+{
+"t": "−16.65"
+}
+],
+[
+{
+"t": "−17.18"
+}
+],
+[
+{
+"t": "−22.91"
+}
+],
+[
+{
+"t": "0.750"
+}
+],
+[
+{
+"t": "E1 (PASS)"
+}
+]
+],
+[
+[
+{
+"t": "T02"
+}
+],
+[
+{
+"t": "hypothesis"
+}
+],
+[
+{
+"t": "+1.366"
+}
+],
+[
+{
+"t": "0.533"
+}
+],
+[
+{
+"t": "−7.24"
+}
+],
+[
+{
+"t": "−7.59"
+}
+],
+[
+{
+"t": "−13.42"
+}
+],
+[
+{
+"t": "0.565"
+}
+],
+[
+{
+"t": "E1 (PASS), kept conformer pair"
+}
+]
+],
+[
+[
+{
+"t": "T03"
+}
+],
+[
+{
+"t": "hypothesis"
+}
+],
+[
+{
+"t": "+1.846"
+}
+],
+[
+{
+"t": "0.721"
+}
+],
+[
+{
+"t": "−9.79"
+}
+],
+[
+{
+"t": "−10.05"
+}
+],
+[
+{
+"t": "−23.37"
+}
+],
+[
+{
+"t": "0.430"
+}
+],
+[
+{
+"t": "NOT_E1 (V4)"
+}
+]
+],
+[
+[
+{
+"t": "T04"
+}
+],
+[
+{
+"t": "open question"
+}
+],
+[
+{
+"t": "+1.214"
+}
+],
+[
+{
+"t": "0.474"
+}
+],
+[
+{
+"t": "−6.44"
+}
+],
+[
+{
+"t": "—"
+}
+],
+[
+{
+"t": "−13.81"
+}
+],
+[
+{
+"t": "—"
+}
+],
+[
+{
+"t": "not eligible (ρ < 0.5)"
+}
+]
+],
+[
+[
+{
+"t": "T05"
+}
+],
+[
+{
+"t": "geometry control"
+}
+],
+[
+{
+"t": "+0.322"
+}
+],
+[
+{
+"t": "0.126"
+}
+],
+[
+{
+"t": "−1.71"
+}
+],
+[
+{
+"t": "—"
+}
+],
+[
+{
+"t": "−1.58"
+}
+],
+[
+{
+"t": "—"
+}
+],
+[
+{
+"t": "target not met (PARTIAL)"
+}
+]
+],
+[
+[
+{
+"t": "T06"
+}
+],
+[
+{
+"t": "chemistry control"
+}
+],
+[
+{
+"t": "+0.734"
+}
+],
+[
+{
+"t": "0.287"
+}
+],
+[
+{
+"t": "−3.89"
+}
+],
+[
+{
+"t": "−3.77"
+}
+],
+[
+{
+"t": "−15.46"
+}
+],
+[
+{
+"t": "0.244"
+}
+],
+[
+{
+"t": "decomposition INDETERMINATE"
+}
+]
+]
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "A_pred = s_B·Δc is a parent-calibrated first-order sensitivity; Δc of new molecules was predicted by empirical additivity, not by inverse solutions. A, N and γ are signed reaction-energy quantities, not deformation energies. The A_pred column uses the observed-geometry values (T01 −16.65 etc.); the frozen pre-QM values (−16.49, bracket −8.97 to −7.26, −9.76) are given in SI S9."
+}
+],
+"small": true
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Figure legends"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Fig. 1 | Inverse structural response as a constrained electronic-to-nuclear map.",
+"b": true
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "a",
+"b": true
+},
+{
+"t": ", Schematic of Eq. (3) in a two-coordinate displacement space (unitless)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Ellipses: contours of the harmonic energy ½qᵀHq, with a soft and a stiff coordinate."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Line: displacements satisfying the first-order target gᵀq = ΔP."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Blue: the Hessian-weighted solution q* = H⁻¹gΔP/χ_P, the minimum-energy point on the constraint."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Orange: the unweighted step along g, which meets the same target at higher strain."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "b",
+"b": true
+},
+{
+"t": ", Workflow."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The reference minimum supplies H, g and, where needed, the property Hessian K_P."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "First-order ISR (Eqs. 4–10) gives the displacement, the minimum energy and the mode-resolved compliance."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Second-order ISR (Eqs. 12, 13) introduces poles at λ = 1/Λᵢ."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Pre-QM diagnostics (pole margin, conditioning, displacement inflation, locality and electronic-event screens) decide whether the local solution is sent to an independent QM evaluation or to nonlinear constrained QM."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "c",
+"b": true
+},
+{
+"t": ", The three claims that must be distinguished:"
+}
+]
+},
+{
+"type": "number",
+"level": 0,
+"start": 1,
+"runs": [
+{
+"t": "algebraic attainment, true by construction;"
+}
+]
+},
+{
+"type": "number",
+"level": 0,
+"start": 2,
+"runs": [
+{
+"t": "independent QM closure;"
+}
+]
+},
+{
+"type": "number",
+"level": 0,
+"start": 3,
+"runs": [
+{
+"t": "physical realizability, which requires nonlinear QM and conformer searches."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Schematic only; no data."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Fig. 2 | A full 21-mode inverse prediction reaches independently computed electronic targets.",
+"b": true
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "1,2,4-Triazine, Hirshfeld condensed Fukui function f⁻ at N2 (R₀ value 0.19322 e). Targets ΔP = ±0.010 e, certification band ±8 % of target, frozen before the displaced-geometry calculations."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "a",
+"b": true
+},
+{
+"t": ", Predicted displacement q* for ΔP = +0.010 e (arrows ×60)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "All 21 vibrational modes are used."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Largest atomic displacement 0.0187 Å (N2); out-of-plane component < 10⁻¹¹ Å."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "The ring angle at N2 opens by +2.04° (linear sum of modal contributions)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "b",
+"b": true
+},
+{
+"t": ", QM-realised minus prescribed Δf⁻ (10⁻³ e) at the predicted geometries. Shaded: the frozen band."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Circles: 1,2,4-triazine, +0.055 and +0.157 (0.55 % and 1.57 % of target). Filled: +0.010 e; open: −0.010 e."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Squares and diamonds: prospective replicates from a later seeded cohort that excluded the 1,2,4-triazine (1,2,3-triazine; 1,2,5-thiadiazole, reactive atom S)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "c",
+"b": true
+},
+{
+"t": ", Deformation energy above R₀."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Hatched: harmonic prediction ΔE_min = ΔP²/2χ_P = 0.302 kcal mol⁻¹."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Solid: QM single-point energy at the unrelaxed predicted geometry."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Ratios QM/harmonic 0.99982 (+) and 0.99947 (−)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Charges were taken from raw Multiwfn output (eight decimals) and energies from converged SCF outputs. The QM geometries equal R₀ + q* to 5 × 10⁻¹³ Å."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Source data: source_data/Fig2/ (fig1_geometry.csv, fig1_targets.csv, fig1_replicates.csv; byte-identical copies of the Phase-2 files)."
+}
+],
+"small": true
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Fig. 3 | Symmetry and stiffness channel the triazine response into a counter-rotation of adjacent ring angles.",
+"b": true
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Same solution as Fig. 2 (ΔP = +0.010 e)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "a",
+"b": true
+},
+{
+"t": ", Share of the compliance χ_P = Σ(eᵢᵀg)²/kᵢ carried by each normal mode, against harmonic frequency."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Colours give the dominant potential-energy-distribution (PED) class: blue, in-plane ring deformation; orange, ring-bond stretching; aqua, in-plane C–H bend."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "×, the six mirror-antisymmetric (out-of-plane) modes, whose couplings vanish by symmetry (≤ 2 × 10⁻¹¹ against ≥ 2.5 × 10⁻³ for in-plane modes)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Six in-plane modes carry 90.0 %."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "b",
+"b": true
+},
+{
+"t": ", Compliance by internal-coordinate class (PED-weighted): ring deformation 45.2 %, ring stretch 42.3 %, in-plane C–H bend 12.1 %, C–H stretch 0.4 %, out-of-plane 0. PED assignments use the diagonal internal force constants (capture 0.87–1.75 of each mode's force constant) and are approximate."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "c",
+"b": true
+},
+{
+"t": ", Contribution of each mode to the opening of ∠N1–N2–C3 (degrees). The 21 contributions sum to +2.038°."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "d",
+"b": true
+},
+{
+"t": ", Displacement fields (×60) for the same first-order change."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Top: Hessian-weighted ISR, 0.302 kcal mol⁻¹."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Bottom: minimum-norm step along ∇f⁻, 0.428 kcal mol⁻¹ (1.417×); harmonic model, not evaluated by QM."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "e",
+"b": true
+},
+{
+"t": ", Energetic price of the same change along different nuclear routes."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Blue curve: full response, ΔP²/2χ_P."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Orange curve: only ∠N1–N2–C3 clamped, all other coordinates relaxed, ΔP²/(2rχ_P) with r = 0.796."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Dashed: unweighted step (model only)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Filled circles: QM single points at the ISR geometries."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Filled squares: QM constrained optima with the angle clamped at ±2.561° (0.375 and 0.385 kcal mol⁻¹, against a predicted 0.380 kcal mol⁻¹, i.e. 0.987 and 1.013 of the prediction)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Open square: QM constrained optimum with the angle clamped at its value in the full solution (+2.04°). It realises 78.9 % of the target at 0.238 kcal mol⁻¹, against r = 79.6 % and 0.2405 kcal mol⁻¹ predicted."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Triangle: the angle opened by 2.56° with nothing relaxed (harmonic model only; never computed by QM)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "f",
+"b": true
+},
+{
+"t": ", Vertical-IP cross-talk at the two endpoints (meV). The odd part of the QM response, −12.06, equals the first-order prediction, −12.09. The even part, −6.80, is second-order curvature not modelled by first-order ISR."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "The clamped calculations hold one internal coordinate fixed and optimise all others on the QM surface. They are distinct from an angle-only displacement."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Source data: source_data/Fig3/ (fig2_modes.csv, fig2_compliance_by_category.csv, fig2_displacement.csv, fig2_price_curves.csv, fig2_energy_ladder.csv, fig2_crosstalk.csv)."
+}
+],
+"small": true
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Fig. 4 | A torsional response pole and a conformational branch bound local inverse prediction.",
+"b": true
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Methylaminyl radical CH₃NH•, global electrophilicity ω = μ²/2η (energy-ordered α frontier orbitals), targets ±0.05 eV, band 2 meV."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "a",
+"b": true
+},
+{
+"t": ", Absolute QM closure error (log scale)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "First order: 0.35 and 1.84 meV."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Second order: 11.4 and 44.2 meV."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Values recomputed from the stored final-SCF orbital energies."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "b",
+"b": true
+},
+{
+"t": ", Model Δω along the second-order solution branch q(λ) (Eq. 13; orange) and the first-order model (dashed blue), against the Lagrange multiplier λ."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Dotted lines: the two poles nearest λ = 0 (+2.20, −3.92). Both belong to mirror-antisymmetric tuning modes (parity −1) carrying 0.02 % and 0.06 % of χ_P."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Filled circles: selected second-order roots (pole margins 0.0204 and 0.0070). Open circles: other real roots in the window. All six real roots per sign were enumerated independently."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Squares: first-order solutions (λ = ±6.83, beyond both poles)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "c",
+"b": true
+},
+{
+"t": ", Amplitude of the 257 cm⁻¹ C–N torsion along the same branch. The torsion carries 0.07 % of χ_P, but its curvature-to-stiffness ratio is 4.7 times that of any other mode."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "d",
+"b": true
+},
+{
+"t": ", Energies above R₀: first and second order (harmonic and QM), and the lowest-energy solution found by four-start constrained QM minimisation in all 12 internal coordinates. Second-order QM/harmonic ratios are 1.5 and 5.3."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "e",
+"b": true
+},
+{
+"t": ", Methyl-group rotation (mean H–C–N–H dihedral change) of each structure. At −0.05 eV the constrained-QM solution is a 60.4° rotation, a conformational change outside the local envelope, at 42.5 % of the first-order energy. At +0.05 eV it is local (0.5°). The sign of a ±60° rotation is immaterial."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "f",
+"b": true
+},
+{
+"t": ", The pole/locality rule frozen after the methylaminyl diagnosis, applied unchanged to 15 classifiable second-order paths from an independent radical cohort."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Axes: pole margin against the condition number of H − λK_P. Dashed lines: frozen thresholds (margin 0.10, condition number 1000). The third criterion, displacement ratio > 1.5, alone flags one path (cyanomethyl −0.05 eV)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Colour: label (orange, unsafe; blue, safe)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Shape: outcome (open circle, pass; square, partial; ×, fail)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Stars: methylaminyl."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Counts: 6 true positives, 3 false negatives, 1 false positive, 5 true negatives (one further path had no quadratic root)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "False negatives: FN1, 1-hydroxyethyl +0.05 (partial); FN2, methyloxidanyl −0.05 (electronic event); FN3, cyano(methyl)aminyl −0.05 (partial)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 1,
+"runs": [
+{
+"t": "False positive: FP1, methoxycarbonyl −0.05."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Source data: source_data/Fig4/ (fig3_*.csv); decision criteria locked in POLE_RULE_PREDECLARATION.md before application."
+}
+],
+"small": true
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Fig. 5 | Prospective heterocycles: transferable geometric energetics and chemical limits.",
+"b": true
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "ISR selected the clamped coordinate (∠N1–N2–C3) and its scale. The candidate geometries were predicted by empirical additivity, not by inverse solutions, and the geometric energy term is the parent-calibrated sensitivity A_pred = s_B·Δc (Eq. 15)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "a",
+"b": true
+},
+{
+"t": ", Predicted against counterfactual geometric term A, from same-composition clamped cations (kJ mol⁻¹). Shaded: frozen agreement band max(1, 0.25|A_pred|)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Filled circles: prospective, determinate (T01, T02, T03; errors 3.2, 4.8, 2.7 %)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Open squares: development molecules (P5, L21)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Open circles: T06 (decomposition indeterminate) and Q06 (|A| < 1 kJ mol⁻¹, unresolved)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "b",
+"b": true
+},
+{
+"t": ", Exact decomposition N = A + C + R of the N2-over-N1 protonation selectivity (signed reaction-energy terms; black tick, N) at B3LYP and PBE0. Dashed line: frozen target τ = −6.66 kJ mol⁻¹. The geometric share γ = A/N and the frozen verdicts are shown. Hatched: T06, indeterminate."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "c",
+"b": true
+},
+{
+"t": ", Tier-2 outcomes for all 13 prospective candidates, net selectivity in units of the family target |τ| against the fraction ρ of the actuator setting reached."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Circles: 1,2,4-triazines (τ = −6.66 kJ mol⁻¹). Squares: pyrimidines (τ = −3.22 kJ mol⁻¹; Q07 is a matched reference, not counted). Filled markers: E1 candidates."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Shaded: target region (N/|τ| ≤ −1)."
+}
+]
+},
+{
+"type": "bullet",
+"level": 0,
+"runs": [
+{
+"t": "Q06 (+13.5) is plotted at the axis limit; its value is dominated by a rotamer artefact confined to the chemistry term."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "d",
+"b": true
+},
+{
+"t": ", T02 net selectivity for every N2H⁺/N1H⁺ rotamer pairing and the electronic Boltzmann average. The N2H⁺ rotamers lie 0.58 kJ mol⁻¹ apart (electronic populations 56:44). The geometric share was determined for the kept pair (blue) only."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "e",
+"b": true
+},
+{
+"t": ", Free-energy selectivity ΔΔG(T) for the two certified molecules (250–400 K) and their electronic values (dotted)."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Source data: source_data/Fig5/ (fig5_*.csv), extracted read-only from the Stage-28, -30 and -31 records; input hashes in fig5_inputs_sha256.json."
+}
+],
+"small": true
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Extended Data Fig. 1 | Candidate-selection replay with certified outcomes (T01–T06; descriptive, n = 6).",
+"b": true
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Cumulative certified E1 molecules against cumulative allocated core-hours, including the cost of family-level guidance, for four orderings: library order (EXH), chemistry-only prior (CHEM, a post hoc prior), angle heuristic (GEOM) and ISR guidance. Second certified E1 molecule: EXH 38.2, CHEM 48.1, ISR 52.6, GEOM 68.8 core-h; the scalar-sensitivity ordering (not shown) took 72.2. ISR-guided selection showed no efficiency advantage."
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Source data: source_data/ExtendedData1/fig5_selection_replay.csv."
+}
+],
+"small": true
+},
+{
+"type": "figure",
+"file": "ExtendedData_selection_replay.png",
+"caption": "Extended Data Fig. 1 | Candidate-selection replay with certified outcomes (legend above).",
+"width_in": 3.6
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "References"
+}
+]
+},
+{
+"type": "ref",
+"n": 1,
+"runs": [
+{
+"t": "Hohenberg, P. & Kohn, W. Inhomogeneous electron gas. "
+},
+{
+"t": "Phys. Rev.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "136",
+"b": true
+},
+{
+"t": ", B864–B871 (1964). [from current manuscript]"
+}
+]
+},
+{
+"type": "ref",
+"n": 2,
+"runs": [
+{
+"t": "Kohn, W. & Sham, L. J. Self-consistent equations including exchange and correlation effects. "
+},
+{
+"t": "Phys. Rev.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "140",
+"b": true
+},
+{
+"t": ", A1133–A1138 (1965). [from current manuscript]"
+}
+]
+},
+{
+"type": "ref",
+"n": 3,
+"runs": [
+{
+"t": "Parr, R. G. & Yang, W. "
+},
+{
+"t": "Density-Functional Theory of Atoms and Molecules",
+"i": true
+},
+{
+"t": " (Oxford Univ. Press, 1989). [from current manuscript]"
+}
+]
+},
+{
+"type": "ref",
+"n": 4,
+"runs": [
+{
+"t": "Nocedal, J. & Wright, S. J. "
+},
+{
+"t": "Numerical Optimization",
+"i": true
+},
+{
+"t": ", 2nd edn (Springer, 2006). [from current manuscript]"
+}
+]
+},
+{
+"type": "ref",
+"n": 5,
+"runs": [
+{
+"t": "Fallani, A., Medrano Sandonas, L. & Tkatchenko, A. Inverse mapping of quantum properties to structures for chemical space of small organic molecules. "
+},
+{
+"t": "Nat. Commun.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "15",
+"b": true
+},
+{
+"t": ", 6061 (2024). doi:10.1038/s41467-024-50401-1"
+}
+]
+},
+{
+"type": "ref",
+"n": 6,
+"runs": [
+{
+"t": "Brandhorst, K. & Grunenberg, J. How strong is it? The interpretation of force and compliance constants as bond strength descriptors. "
+},
+{
+"t": "Chem. Soc. Rev.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "37",
+"b": true
+},
+{
+"t": ", 1558 (2008). doi:10.1039/B717781J [title to verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 7,
+"runs": [
+{
+"t": "Kuhn, C. & Beratan, D. N. Inverse strategies for molecular design. "
+},
+{
+"t": "J. Phys. Chem.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "100",
+"b": true
+},
+{
+"t": ", 10595 (1996). doi:10.1021/jp960518i [title to verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 8,
+"runs": [
+{
+"t": "Wang, M., Hu, X., Beratan, D. N. & Yang, W. Designing molecules by optimizing potentials. "
+},
+{
+"t": "J. Am. Chem. Soc.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "128",
+"b": true
+},
+{
+"t": ", 3228 (2006). doi:10.1021/ja0572046 [title to verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 9,
+"runs": [
+{
+"t": "von Lilienfeld, O. A., Lins, R. D. & Rothlisberger, U. Variational particle number approach for rational compound design. "
+},
+{
+"t": "Phys. Rev. Lett.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "95",
+"b": true
+},
+{
+"t": ", 153002 (2005). doi:10.1103/PhysRevLett.95.153002 [title to verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 10,
+"runs": [
+{
+"t": "von Rudorff, G. F. & von Lilienfeld, O. A. "
+},
+{
+"t": "Phys. Rev. Res.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "2",
+"b": true
+},
+{
+"t": ", 023220 (2020). doi:10.1103/PhysRevResearch.2.023220 [title to add]"
+}
+]
+},
+{
+"type": "ref",
+"n": 11,
+"runs": [
+{
+"t": "Shiraogawa, T. & Hasegawa, J. "
+},
+{
+"t": "J. Phys. Chem. A",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "127",
+"b": true
+},
+{
+"t": ", 4345 (2023). doi:10.1021/acs.jpca.3c00205 [title to add]"
+}
+]
+},
+{
+"type": "ref",
+"n": 12,
+"runs": [
+{
+"t": "Bettens, T., Alonso, M., Geerlings, P. & De Proft, F. "
+},
+{
+"t": "Chem. Sci.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "11",
+"b": true
+},
+{
+"t": ", 1431 (2020). doi:10.1039/C9SC04507D [title to add]"
+}
+]
+},
+{
+"type": "ref",
+"n": 13,
+"runs": [
+{
+"t": "Beyer, M. K. "
+},
+{
+"t": "J. Chem. Phys.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "112",
+"b": true
+},
+{
+"t": ", 7307 (2000). doi:10.1063/1.481330 [title to add]"
+}
+]
+},
+{
+"type": "ref",
+"n": 14,
+"runs": [
+{
+"t": "Ribas-Arino, J., Shiga, M. & Marx, D. "
+},
+{
+"t": "Angew. Chem. Int. Ed.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "48",
+"b": true
+},
+{
+"t": ", 4190 (2009). doi:10.1002/anie.200900673 [title to add]"
+}
+]
+},
+{
+"type": "ref",
+"n": 15,
+"runs": [
+{
+"t": "Ong, M. T., Leiding, J., Tao, H., Virshup, A. M. & Martínez, T. J. "
+},
+{
+"t": "J. Am. Chem. Soc.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "131",
+"b": true
+},
+{
+"t": ", 6377 (2009). doi:10.1021/ja8095834 [author list and title to verify; the matrix gives \"Ong et al.\"]"
+}
+]
+},
+{
+"type": "ref",
+"n": 16,
+"runs": [
+{
+"t": "Ribas-Arino, J. & Marx, D. "
+},
+{
+"t": "Chem. Rev.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "112",
+"b": true
+},
+{
+"t": ", 5412 (2012). doi:10.1021/cr200399q [title to add]"
+}
+]
+},
+{
+"type": "ref",
+"n": 17,
+"runs": [
+{
+"t": "Cohen, M. H., Ganduglia-Pirovano, M. V. & Kudrnovský, J. "
+},
+{
+"t": "J. Chem. Phys.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "101",
+"b": true
+},
+{
+"t": ", 8988 (1994). doi:10.1063/1.468026 [title to add]"
+}
+]
+},
+{
+"type": "ref",
+"n": 18,
+"runs": [
+{
+"t": "Bickelhaupt, F. M. & Houk, K. N. "
+},
+{
+"t": "Angew. Chem. Int. Ed.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "56",
+"b": true
+},
+{
+"t": ", 10070 (2017). doi:10.1002/anie.201701486 [title to add]"
+}
+]
+},
+{
+"type": "ref",
+"n": 19,
+"runs": [
+{
+"t": "† Fogarasi, G., Zhou, X., Taylor, P. W. & Pulay, P. The calculation of ab initio molecular geometries: efficient optimization by natural internal coordinates and empirical correction by offset forces. "
+},
+{
+"t": "J. Am. Chem. Soc.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "114",
+"b": true
+},
+{
+"t": ", 8191 (1992). [DOI and author list to verify; cited in the Phase-2 analysis as \"Fogarasi & Pulay, JACS 1992, 114, 8191\"]"
+}
+]
+},
+{
+"type": "ref",
+"n": 20,
+"runs": [
+{
+"t": "Wang, L.-P. & Song, C. Geometry optimization made simple with translation and rotation coordinates. "
+},
+{
+"t": "J. Chem. Phys.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "144",
+"b": true
+},
+{
+"t": ", 214108 (2016). doi:10.1063/1.4952956 [title to verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 21,
+"runs": [
+{
+"t": "† Sun, Q. et al. PySCF program package (2018 and 2020 papers). [to verify and choose]"
+}
+]
+},
+{
+"type": "ref",
+"n": 22,
+"runs": [
+{
+"t": "† Lu, T. Multiwfn. "
+},
+{
+"t": "J. Chem. Phys.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "161",
+"b": true
+},
+{
+"t": ", 082503 (2024). [cited in the project's Stage-18C report; verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 23,
+"runs": [
+{
+"t": "† Hirshfeld, F. L. "
+},
+{
+"t": "Theor. Chim. Acta",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "44",
+"b": true
+},
+{
+"t": ", 129 (1977). [verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 24,
+"runs": [
+{
+"t": "† Parr, R. G. & Yang, W. Density functional approach to the frontier-electron theory of chemical reactivity. "
+},
+{
+"t": "J. Am. Chem. Soc.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "106",
+"b": true
+},
+{
+"t": ", 4049 (1984). [verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 25,
+"runs": [
+{
+"t": "† Parr, R. G., von Szentpály, L. & Liu, S. Electrophilicity index. "
+},
+{
+"t": "J. Am. Chem. Soc.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "121",
+"b": true
+},
+{
+"t": ", 1922 (1999). [verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 26,
+"runs": [
+{
+"t": "† Becke, A. D. (1993); Lee, Yang & Parr (1988); Stephens et al. (1994): B3LYP. [verify and choose]"
+}
+]
+},
+{
+"type": "ref",
+"n": 27,
+"runs": [
+{
+"t": "† Grimme, S., Ehrlich, S. & Goerigk, L. D3(BJ). "
+},
+{
+"t": "J. Comput. Chem.",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "32",
+"b": true
+},
+{
+"t": ", 1456 (2011). [verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 28,
+"runs": [
+{
+"t": "† Kendall, R. A., Dunning, T. H. & Harrison, R. J. aug-cc-pVDZ (1992). [verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 29,
+"runs": [
+{
+"t": "† Weigend, F. & Ahlrichs, R. def2 basis sets (2005). [verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 30,
+"runs": [
+{
+"t": "† Adamo, C. & Barone, V. PBE0 (1999). [verify]"
+}
+]
+},
+{
+"type": "ref",
+"n": 31,
+"runs": [
+{
+"t": "Hunter, E. P. L. & Lias, S. G. "
+},
+{
+"t": "J. Phys. Chem. Ref. Data",
+"i": true
+},
+{
+"t": " "
+},
+{
+"t": "27",
+"b": true
+},
+{
+"t": ", 413 (1998). doi:10.1063/1.556018 [only if the Stage-27 PA calibration is cited]"
+}
+]
+},
+{
+"type": "ref",
+"n": 32,
+"runs": [
+{
+"t": "Šlachtová, V. et al. "
+},
+{
+"t": "Angew. Chem. Int. Ed.",
+"i": true
+},
+{
+"t": " (2023). doi:10.1002/anie.202306828 [only if the alkylation-regiochemistry caveat is cited]"
+}
+]
+},
+{
+"type": "p",
+"small": true,
+"runs": [
+{
+"t": "All references require bibliographic verification before submission; † marks standard method citations not in the archived literature matrix."
+}
+]
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Data availability"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "All numerical results derive from archived calculations; the source data for every figure panel are provided as CSV files with SHA-256 hashes of their archived inputs. Repository and permanent identifier: [to be supplied by the author]."
+}
+]
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Code availability"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "Analysis and figure scripts (Python 3.11, PySCF 2.14.0, geomeTRIC 1.1.1, NumPy, SciPy, Matplotlib) and the regeneration driver run_all.sh, which reproduces every reported number and tabular output byte-for-byte from the archive, will be deposited with a permanent identifier: [to be supplied]."
+}
+]
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Acknowledgements"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "[To be completed by the author.]"
+}
+]
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Author contributions"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "[To be completed by the author.]"
+}
+]
+},
+{
+"type": "h1",
+"runs": [
+{
+"t": "Competing interests"
+}
+]
+},
+{
+"type": "p",
+"runs": [
+{
+"t": "[To be completed by the author.]"
+}
+]
+}
+],
+"fig_dir": "/Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage31/consolidation/isr_three_demonstrations/manuscript_integration/figures",
+"eq_dir": "/Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage31/consolidation/isr_three_demonstrations/manuscript_integration/figures/equations"
+}

@@ -1,0 +1,58 @@
+{
+ "written": "2026-10-23T02:19:40",
+ "checks": {
+  "freeze_chain_latest_hashes_match": {
+   "pass": true,
+   "detail": {
+    "n_files": 89,
+    "manifests": [
+     "FREEZE_SHA256.json",
+     "FREEZE_SHA256_R1.json",
+     "FREEZE_SHA256_R1B2.json",
+     "FREEZE_SHA256_R2.json"
+    ],
+    "mismatch": [],
+    "by_manifest": {
+     "FREEZE_SHA256.json": 62,
+     "FREEZE_SHA256_R1.json": 4,
+     "FREEZE_SHA256_R1B2.json": 8,
+     "FREEZE_SHA256_R2.json": 15
+    }
+   }
+  },
+  "integrity31_verify": {
+   "pass": true,
+   "detail": "{\n \"verdict\": \"PASS\",\n \"stages_0_29\": {\n  \"n_baseline\": 288114,\n  \"changed\": 0,\n  \"missing\": 0,\n  \"added\": 0\n },\n \"stage30_changed\": 0,\n \"stage30_added\": 0,\n \"freezes\": [\n  [\n   \"g0/freeze/FREEZE_SHA256.json\",\n   146,\n   0\n  ],\n  [\n   \"p2/freeze/FREEZE_SHA256.json\",\n   11,\n   0\n  ],\n  [\n   \"p4/freeze/FREEZE_SHA256.json\",\n   21,\n   0\n  ],\n  [\n   \"p4/freeze/FREEZE_SHA256_A2.json\",\n   16,\n   0\n  ],\n  [\n   \"p4/freeze/FREEZE_SHA256_A3.json\",\n   9,\n   0\n  ],\n  [\n   \"p4/freeze/FREEZE_SHA256_A4.json\",\n   12,\n   0\n  ]\n ]\n}\n"
+  },
+  "R1_pilot_unchanged": {
+   "pass": true,
+   "detail": {
+    "changed": [],
+    "missing": [],
+    "added": []
+   }
+  }
+ },
+ "freeze_chain": {
+  "n_files": 89,
+  "manifests": [
+   "FREEZE_SHA256.json",
+   "FREEZE_SHA256_R1.json",
+   "FREEZE_SHA256_R1B2.json",
+   "FREEZE_SHA256_R2.json"
+  ],
+  "mismatch": [],
+  "by_manifest": {
+   "FREEZE_SHA256.json": 62,
+   "FREEZE_SHA256_R1.json": 4,
+   "FREEZE_SHA256_R1B2.json": 8,
+   "FREEZE_SHA256_R2.json": 15
+  }
+ },
+ "pilot_diff": {
+  "changed": [],
+  "missing": [],
+  "added": []
+ },
+ "verdict": "PASS"
+}

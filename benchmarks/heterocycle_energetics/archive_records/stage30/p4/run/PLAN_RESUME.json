@@ -1,0 +1,105 @@
+{
+ "started": "2026-10-21T20:29:23",
+ "amendment": "P4_AMENDMENT_2",
+ "ceiling": 25.0,
+ "stop": 24.5,
+ "decisions": [
+  {
+   "phase": "STEP1-T2",
+   "uid": "T2_L21_N1_s1",
+   "time": "20:29:23",
+   "spent": 6.8961599257257244,
+   "reserved": 0,
+   "projection": 1.6475745972654419,
+   "launch": true
+  },
+  {
+   "phase": "STEP1-T2",
+   "uid": "T2_L21_N2_s1",
+   "time": "20:29:23",
+   "spent": 6.8961599257257244,
+   "reserved": 1.6475745972654419,
+   "projection": 1.6475745972654419,
+   "launch": true
+  },
+  {
+   "phase": "STEP1-T2",
+   "uid": "T2_L21_N2_s2",
+   "time": "20:53:45",
+   "spent": 8.517141822444067,
+   "reserved": 1.6209818967183431,
+   "projection": 1.6209818967183431,
+   "launch": true
+  },
+  {
+   "phase": "STEP1-T2",
+   "uid": "T2_L23_N1_s1",
+   "time": "20:57:50",
+   "spent": 10.409403589301638,
+   "reserved": 1.7566218317879572,
+   "projection": 1.5121400904679287,
+   "launch": true
+  },
+  {
+   "phase": "STEP1-T2",
+   "uid": "T2_L23_N2_s1",
+   "time": "21:19:32",
+   "spent": 11.851452404922908,
+   "reserved": 1.6751982491519128,
+   "projection": 1.44204881562127,
+   "launch": true
+  },
+  {
+   "phase": "STEP1-T2",
+   "uid": "T2_L23_N2_s2",
+   "time": "21:40:39",
+   "spent": 14.97747894366582,
+   "reserved": 1.5354754261076702,
+   "projection": 1.5354754261076702,
+   "launch": true
+  },
+  {
+   "phase": "STEP2-HS",
+   "uid": "HS_L21_neutral",
+   "time": "21:57:01",
+   "spent": 17.474908414946658,
+   "reserved": 0,
+   "projection": 1.6634724429786385,
+   "launch": true
+  },
+  {
+   "phase": "STEP2-HS",
+   "uid": "HS_L21_N2",
+   "time": "21:57:01",
+   "spent": 17.474908414946658,
+   "reserved": 1.6634724429786385,
+   "projection": 1.7918799001742718,
+   "launch": true
+  },
+  {
+   "phase": "STEP2-HS",
+   "uid": "HS_L21_N1",
+   "time": "22:25:24",
+   "spent": 19.362987624539265,
+   "reserved": 2.0338246058034426,
+   "projection": 2.0338246058034426,
+   "launch": true
+  }
+ ],
+ "ac_waits": [],
+ "gate": {
+  "rho_par": 0.6600865182880113,
+  "A_pred": -8.966805278249673,
+  "window": [
+   -17.933610556499346,
+   -6.66
+  ],
+  "L21_tier2_valid": true,
+  "delta_N2_N1": -28.35074883040362,
+  "N_par": -17.27865796248449,
+  "A_pred_over_N": 0.5189526465376215,
+  "flag": true,
+  "pass": true
+ },
+ "finished": "2026-10-21T22:50:17"
+}

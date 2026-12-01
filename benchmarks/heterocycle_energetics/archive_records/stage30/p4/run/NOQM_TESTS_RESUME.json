@@ -1,0 +1,70 @@
+{
+ "n": 13,
+ "n_pass": 13,
+ "results": {
+  "constants": {
+   "pass": true,
+   "detail": ""
+  },
+  "spent_is_tier1": {
+   "pass": true,
+   "detail": "6.8961599257257244"
+  },
+  "no_T2_yet": {
+   "pass": true,
+   "detail": ""
+  },
+  "kept_neutrals_synN2": {
+   "pass": true,
+   "detail": ""
+  },
+  "second_N2_start_triggered": {
+   "pass": true,
+   "detail": ""
+  },
+  "second_seed_is_synN4": {
+   "pass": true,
+   "detail": ""
+  },
+  "option2_central_fits_stop": {
+   "pass": true,
+   "detail": "(21.340925201195212, {'T2_L21_N1_s1': 1.6475745972654419, 'T2_L21_N2_s1': 1.6475745972654419, 'T2_L21_N2_s2': 1.6475745972654419, 'T2_L23_N1_s1': 1.418269746781993, 'T2_L23_N2_s1': 1.418269746781993, 'T2_L23_N2_s2': 1.418269746781993, 'HS_L21_neutral': 1.6634724429786385, 'HS_L21_N2': 1.791879900174"
+  },
+  "window_lower_bound": {
+   "pass": true,
+   "detail": "-17.933610556499346"
+  },
+  "gate_N-12.0": {
+   "pass": true,
+   "detail": "{'rho_par': 0.6600865182880113, 'A_pred': -8.966805278249673, 'window': [-17.933610556499346, -6.66], 'L21_tier2_valid': True, 'delta_N2_N1': -23.072090867992742, 'N_par': -12.000000000073612, 'A_pred_over_N': 0.747233773182889, 'flag': True, 'pass': True}"
+  },
+  "gate_N-5.0": {
+   "pass": true,
+   "detail": "{'rho_par': 0.6600865182880113, 'A_pred': -8.966805278249673, 'window': [-17.933610556499346, -6.66], 'L21_tier2_valid': True, 'delta_N2_N1': -16.072090868061732, 'N_par': -5.000000000142602, 'A_pred_over_N': 1.7933610555987871, 'flag': False, 'pass': False}"
+  },
+  "gate_N-19.0": {
+   "pass": true,
+   "detail": "{'rho_par': 0.6600865182880113, 'A_pred': -8.966805278249673, 'window': [-17.933610556499346, -6.66], 'L21_tier2_valid': True, 'delta_N2_N1': -30.07209086792375, 'N_par': -19.000000000004622, 'A_pred_over_N': 0.4719371199077627, 'flag': False, 'pass': False}"
+  },
+  "gate_N2.0": {
+   "pass": true,
+   "detail": "{'rho_par': 0.6600865182880113, 'A_pred': -8.966805278249673, 'window': [-17.933610556499346, -6.66], 'L21_tier2_valid': True, 'delta_N2_N1': -9.07209086783224, 'N_par': 2.0000000000868905, 'A_pred_over_N': -4.483402638930054, 'flag': False, 'pass': False}"
+  },
+  "run_dir_untouched": {
+   "pass": true,
+   "detail": ""
+  }
+ },
+ "projections": {
+  "T2_L21_N1_s1": 1.6475745972654419,
+  "T2_L21_N2_s1": 1.6475745972654419,
+  "T2_L21_N2_s2": 1.6475745972654419,
+  "T2_L23_N1_s1": 1.418269746781993,
+  "T2_L23_N2_s1": 1.418269746781993,
+  "T2_L23_N2_s2": 1.418269746781993,
+  "HS_L21_neutral": 1.6634724429786385,
+  "HS_L21_N2": 1.7918799001742718,
+  "HS_L21_N1": 1.7918799001742718
+ },
+ "projected_total": 21.340925201195212
+}

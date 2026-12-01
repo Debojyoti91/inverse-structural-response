@@ -1,0 +1,43 @@
+{
+  "version": "KSI-ISR-final001-v1",
+  "method": "DF-B3LYP/6-31G(d,p)",
+  "grid_level": 4,
+  "cpks_gates": {
+    "vir_rel": 1e-06,
+    "occ_abs": 1e-10,
+    "idempotency_rel": 1e-08,
+    "electron_count_abs": 1e-08
+  },
+  "scalar_curvature_relative": 0.05,
+  "gradient_noise_max": 1.5207355374968756e-09,
+  "gradient_noise_vector": 4.598872774069185e-09,
+  "scalar_noise_floor": 1e-08,
+  "hvp_relative": 0.05,
+  "hvp_formula": "norm(FD-Hd) <= max(0.05*norm(Hd),3*max(norm(measured repeat gradient noise),1e-9)/h)",
+  "fd_steps_bohr": [
+    0.005,
+    0.01
+  ],
+  "fd_half_step_on_disagreement": 0.0025,
+  "fd_step_vector_relative": 0.02,
+  "field_fd_relative": 0.02,
+  "field_fd_steps_bohr": [
+    0.0005,
+    0.001,
+    0.002
+  ],
+  "field_noise_MVcm": 1.5502153289048692e-05,
+  "field_invariance_bound": "normalized rigid direction derivative <= max(1e-6*norm(full g),3*field_noise/0.001)",
+  "target_field_tolerance": "max(1 MV/cm,0.10*abs(target))",
+  "target_harmonic_energy_relative": 0.2,
+  "target_energy_noise_Eh": 1e-10,
+  "descriptive_hypothesis_weak_direct_fraction_of_largest_residue": 0.25,
+  "descriptive_hypothesis_substantial_frozen_loss": 0.1,
+  "target_gap_min_eV": 0.5,
+  "target_occupied_overlap_min": 0.8,
+  "network_gates": "all original OO<3.5A, angle>120deg, OH<1.2A, no H-A<O-H transfer",
+  "matched_field_tolerance_MVcm": 0.02,
+  "controls_reduced_KKT_Eh_bohr": 1e-05,
+  "correction_policy": "preserve analytic failures; test symmetric secant correction in measured space on independent hold-outs; if unsuccessful build canonical finite-difference mobile Hessian at h=0.002, with tightened SCF orbital gradient 1e-10; no clipping; stop on nonpositive corrected Hessian or unresolved validation",
+  "authorization": "user explicitly authorizes autonomous corrective investigation and complete downstream workflow; original protocol approval requirements superseded within this scope"
+}

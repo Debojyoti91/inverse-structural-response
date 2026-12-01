@@ -1,0 +1,222 @@
+{
+ "verdict": "PASS WITH QUALIFICATIONS",
+ "verdict_literal_prespecified_numerical_gate": "NOT BENCHMARKABLE",
+ "verdict_with_amendment3_equivalence_gate": "PASS WITH QUALIFICATIONS",
+ "integration_grid_equivalence": true,
+ "scope": "second-order extension of the Wu-Boxer Table S5 WT benchmark; first-order verdict (FAIL) unchanged",
+ "classification": "external published computational validation of electronic-structural response (not experimental validation)",
+ "numerical_acceptance": {
+  "k2_precision": true,
+  "density_convergence": true,
+  "integration_grid": false,
+  "k2_steps_consistent": true
+ },
+ "numerically_validated_literal": false,
+ "numerically_validated_amendment3": true,
+ "derivatives": {
+  "Ftot": {
+   "k": [
+    78.36314120894605,
+    1.1026463961482762
+   ],
+   "k2": [
+    -210.74633084369825,
+    24.11550847197504
+   ],
+   "k2_choice": "k2_05",
+   "k_first_order": 78.49920160767724
+  },
+  "F16": {
+   "k": [
+    86.91558047134754,
+    0.8408497094371957
+   ],
+   "k2": [
+    -233.2631237070889,
+    18.983645673842766
+   ],
+   "k2_choice": "k2_05",
+   "k_first_order": 87.28249810250837
+  },
+  "F103": {
+   "k": [
+    -8.552439262401458,
+    0.33054642752744084
+   ],
+   "k2": [
+    22.516792863390254,
+    6.523004956984548
+   ],
+   "k2_choice": "k2_05",
+   "k_first_order": -8.783296494831099
+  }
+ },
+ "endpoints": {
+  "0.10": {
+   "Total": [
+    6.738055800173216,
+    0.04270988221158566
+   ],
+   "Tyr16": [
+    7.560370922287754,
+    0.033168032619073674
+   ],
+   "Asp103": [
+    -0.8223151221145383,
+    0.012623923655034636
+   ]
+  },
+  "0.20": {
+   "Total": [
+    11.842756013993261,
+    0.047157317900283845
+   ],
+   "Tyr16": [
+    13.401793137582674,
+    0.03433060614255024
+   ],
+   "Asp103": [
+    -1.5590371235894092,
+    0.016416904630946617
+   ]
+  }
+ },
+ "gates": {
+  "second_order_vs_own_DFT": true,
+  "linear_new_k_vs_own_DFT": false,
+  "second_order_vs_published_20pct": false,
+  "reference_reconstruction": false
+ },
+ "aggregate": {
+  "first-order frozen linear | Total": {
+   "MAE_vs_DFT": 2.484474334068346,
+   "RMSE_vs_DFT": 2.8384275322657437,
+   "MAE_vs_published": 0.9249600803838618,
+   "RMSE_vs_published": 0.9279860994749004,
+   "max_rel_err_vs_DFT": 0.325691444034201
+  },
+  "first-order frozen linear | Tyr16": {
+   "MAE_vs_DFT": 2.6112926854410428,
+   "RMSE_vs_DFT": 2.9836710408132525,
+   "MAE_vs_published": 1.0141249051254189,
+   "RMSE_vs_published": 1.106410733859656,
+   "max_rel_err_vs_DFT": 0.30254954999628975
+  },
+  "first-order frozen linear | Asp103": {
+   "MAE_vs_DFT": 0.12681835137269099,
+   "RMSE_vs_DFT": 0.14524488197004953,
+   "MAE_vs_published": 0.3674944742246648,
+   "RMSE_vs_published": 0.378156785681356,
+   "max_rel_err_vs_DFT": 0.12675912098989664
+  },
+  "linear (second-order protocol k) | Total": {
+   "MAE_vs_DFT": 2.46406527425867,
+   "RMSE_vs_DFT": 2.817276399315168,
+   "MAE_vs_published": 0.9181570604473022,
+   "RMSE_vs_published": 0.9197714375028253,
+   "max_rel_err_vs_DFT": 0.32339366134627934
+  },
+  "linear (second-order protocol k) | Tyr16": {
+   "MAE_vs_DFT": 2.55625504076692,
+   "RMSE_vs_DFT": 2.926646271490736,
+   "MAE_vs_published": 0.9957790235673771,
+   "RMSE_vs_published": 1.06845957813897,
+   "max_rel_err_vs_DFT": 0.297073900172508
+  },
+  "linear (second-order protocol k) | Asp103": {
+   "MAE_vs_DFT": 0.09218976650824495,
+   "RMSE_vs_DFT": 0.10959386256246781,
+   "MAE_vs_published": 0.33286588936021866,
+   "RMSE_vs_published": 0.34179653225008483,
+   "max_rel_err_vs_DFT": 0.09714376046555813
+  },
+  "second order (first-order k + k2) | Total": {
+   "MAE_vs_DFT": 0.20798750785389927,
+   "RMSE_vs_DFT": 0.2563498877496371,
+   "MAE_vs_published": 2.5594488943946394,
+   "RMSE_vs_published": 2.642089900918282,
+   "max_rel_err_vs_DFT": 0.030216134564366604
+  },
+  "second order (first-order k + k2) | Tyr16": {
+   "MAE_vs_DFT": 0.306059630325208,
+   "RMSE_vs_DFT": 0.43172969681811985,
+   "MAE_vs_published": 2.4734143309623557,
+   "RMSE_vs_published": 2.580410026025768,
+   "max_rel_err_vs_DFT": 0.045557783570811416
+  },
+  "second order (first-order k + k2) | Asp103": {
+   "MAE_vs_DFT": 0.15464155941968732,
+   "RMSE_vs_DFT": 0.1831178667027875,
+   "MAE_vs_published": 0.08603456343228649,
+   "RMSE_vs_published": 0.11728516118016084,
+   "max_rel_err_vs_DFT": 0.162096000196048
+  },
+  "second order (k_R + k2) | Total": {
+   "MAE_vs_DFT": 0.21479052779045799,
+   "RMSE_vs_DFT": 0.27408895141733225,
+   "MAE_vs_published": 2.5798579542043187,
+   "RMSE_vs_published": 2.6635492064325637,
+   "max_rel_err_vs_DFT": 0.03251391725228836
+  },
+  "second order (k_R + k2) | Tyr16": {
+   "MAE_vs_DFT": 0.3595340055716922,
+   "RMSE_vs_DFT": 0.4842557560862425,
+   "MAE_vs_published": 2.5284519756364805,
+   "RMSE_vs_published": 2.6383943314213596,
+   "max_rel_err_vs_DFT": 0.05103343339459317
+  },
+  "second order (k_R + k2) | Asp103": {
+   "MAE_vs_DFT": 0.18927014428413333,
+   "RMSE_vs_DFT": 0.21872044315746794,
+   "MAE_vs_published": 0.09125398335535417,
+   "RMSE_vs_published": 0.10473711906834424,
+   "max_rel_err_vs_DFT": 0.19171136072038644
+  }
+ },
+ "inverse": [
+  {
+   "target_dF_MVcm": "8.7",
+   "published_s_A": "0.1",
+   "k": "78.36314120894605",
+   "k2": "-210.74633084369825",
+   "discriminant": "2473.795743452869",
+   "turning_point_s_A": "0.37183632519355564",
+   "max_reachable_dF_MVcm": "14.569131228879092",
+   "s_linear_A": "0.11102158318031788",
+   "applied": "False",
+   "local_branch_s_A": "0.13583094873029045",
+   "local_branch_se_A": "0.003932666132219653",
+   "other_root_s_A": "0.6078417016568208",
+   "abs_err_local_vs_published_A": "0.03583094873029044",
+   "rel_err_local_vs_published": "0.3583094873029044",
+   "local_branch_inside_turning_point": "True",
+   "note_independence": "reciprocal of the forward model; not an independent validation; no minimum-energy claim",
+   "note": ""
+  },
+  {
+   "target_dF_MVcm": "14.7",
+   "published_s_A": "0.2",
+   "k": "78.36314120894605",
+   "k2": "-210.74633084369825",
+   "discriminant": "-55.16022667150992",
+   "turning_point_s_A": "0.37183632519355564",
+   "max_reachable_dF_MVcm": "14.569131228879092",
+   "s_linear_A": "0.18758819227019227",
+   "applied": "False",
+   "local_branch_s_A": "",
+   "local_branch_se_A": "",
+   "other_root_s_A": "",
+   "abs_err_local_vs_published_A": "",
+   "rel_err_local_vs_published": "",
+   "local_branch_inside_turning_point": "",
+   "note_independence": "reciprocal of the forward model; not an independent validation; no minimum-energy claim",
+   "note": "no real root: target beyond the quadratic maximum"
+  }
+ ],
+ "own_DFT_required_s_A": {
+  "8.7": 0.1348038782596385,
+  "14.7": 0.27831391171095266
+ },
+ "frozen_predictions_sha256": "5e06576aabefbb768b920800da6910122d57af65b59fb7f9055b55baeb4d8415",
+ "frozen_utc": "2026-11-29T21:09:30Z"
+}

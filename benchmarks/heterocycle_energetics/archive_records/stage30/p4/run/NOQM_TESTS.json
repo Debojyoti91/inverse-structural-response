@@ -1,0 +1,154 @@
+{
+ "n": 37,
+ "n_pass": 37,
+ "results": {
+  "identity:hessian_thermo": {
+   "pass": true,
+   "detail": ""
+  },
+  "identity:qrrho_dG": {
+   "pass": true,
+   "detail": ""
+  },
+  "identity:attach_is_frozen_p2": {
+   "pass": true,
+   "detail": ""
+  },
+  "delta_tz": {
+   "pass": true,
+   "detail": "-11.07209086791913"
+  },
+  "theta0": {
+   "pass": true,
+   "detail": "118.41495533453173"
+  },
+  "constants": {
+   "pass": true,
+   "detail": ""
+  },
+  "L21_s1_is_P0_start1": {
+   "pass": true,
+   "detail": ""
+  },
+  "L21_rotation_rigid": {
+   "pass": true,
+   "detail": ""
+  },
+  "L21_graph_s2": {
+   "pass": true,
+   "detail": ""
+  },
+  "L21_rotamers": {
+   "pass": true,
+   "detail": "(('syn-N4', [69.53524060019643, -50.39647641059635, -170.4064898218513]), ('syn-N2', [129.53524059870716, 9.603523588360805, -110.40648982020188]))"
+  },
+  "L21_core_map": {
+   "pass": true,
+   "detail": ""
+  },
+  "L21_attach_N1": {
+   "pass": true,
+   "detail": "(np.float64(1.02), np.float64(2.0508821623326683))"
+  },
+  "L21_attach_N2": {
+   "pass": true,
+   "detail": "(np.float64(1.02), np.float64(2.064493863813136))"
+  },
+  "L23_s1_is_P0_start1": {
+   "pass": true,
+   "detail": ""
+  },
+  "L23_rotation_rigid": {
+   "pass": true,
+   "detail": ""
+  },
+  "L23_graph_s2": {
+   "pass": true,
+   "detail": ""
+  },
+  "L23_rotamers": {
+   "pass": true,
+   "detail": "(('syn-N4', [-77.26070163975527, 162.7070936110204, 42.7126830839102]), ('syn-N2', [-17.260701638470458, -137.29290638913403, 102.71268308616932]))"
+  },
+  "L23_core_map": {
+   "pass": true,
+   "detail": ""
+  },
+  "L23_attach_N1": {
+   "pass": true,
+   "detail": "(np.float64(1.0200000000000002), np.float64(2.055873671033689))"
+  },
+  "L23_attach_N2": {
+   "pass": true,
+   "detail": "(np.float64(1.02), np.float64(2.059149215854024))"
+  },
+  "L23_methyl_phase_matches_M": {
+   "pass": true,
+   "detail": "(0.12781737452224345, 0.19111767345111205, 0.022168165418978817, 0.017290071744979145)"
+  },
+  "prediction_L21": {
+   "pass": true,
+   "detail": "{'dtheta_par': 1.8558954316154939, 'theta': 120.27085076614722, 'rho_par': 0.7245544214034714, 'N_par': -13.682211851521979, 'A_pred': -9.84255583202961, 'rest': -3.8396560194923683, 'gamma_pred': 0.7193687642641454}"
+  },
+  "matched_P5_minus_M": {
+   "pass": true,
+   "detail": "{'dtheta': 0.9798693815539252, 'N': -2.9696}"
+  },
+  "gate_essential_central_fits": {
+   "pass": true,
+   "detail": "{'essential_central': 14.418266426013734, 'essential_high': 16.77999224858728, 'essential_fits_stop_central': True, 'full_E1_set_central (E+C+P+R)': 23.05764560946899, 'full_E1_set_high': 26.696602153355045, 'full_fits_stop_central': False}"
+  },
+  "estimates_cover_all_units": {
+   "pass": true,
+   "detail": ""
+  },
+  "syn_N_par": {
+   "pass": true,
+   "detail": "-12.99999999998768"
+  },
+  "syn_kept_lowest_start": {
+   "pass": true,
+   "detail": ""
+  },
+  "syn_flag_E1cand": {
+   "pass": true,
+   "detail": "E1_CANDIDATE_UNCERTIFIED"
+  },
+  "syn_not_certified_without_C": {
+   "pass": true,
+   "detail": "E1_NOT_DETERMINABLE_CERTIFICATION_INCOMPLETE"
+  },
+  "syn_additivity_geom": {
+   "pass": true,
+   "detail": ""
+  },
+  "syn_rho_fail_is_NOT_E1": {
+   "pass": true,
+   "detail": "('NOT_E1', ['V1'])"
+  },
+  "syn_subadditive": {
+   "pass": true,
+   "detail": ""
+  },
+  "syn_decomposition_exact": {
+   "pass": true,
+   "detail": "{'delta_s_X_thetaX': -13.93999999994412, 'delta_s_CF_theta0': -4.439999999944121, 'A_par': -9.5, 'C_par': -0.9999999999441207, 'R_par': -2.500000000043558, 'sum': -12.99999999998768, 'N_par': -12.99999999998768, 'A_par_PBE0': -9.5, 'states_ok': True, 'V2_AGREE': True, 'gamma': 0.7307692307699234, 'V"
+  },
+  "syn_V2_agree": {
+   "pass": true,
+   "detail": ""
+  },
+  "syn_still_not_E1_without_V6": {
+   "pass": true,
+   "detail": "['V6']"
+  },
+  "syn_V2_disagree_is_NOT_E1": {
+   "pass": true,
+   "detail": "('NOT_E1', ['V2', 'V4'])"
+  },
+  "run_dir_untouched_by_tests": {
+   "pass": true,
+   "detail": ""
+  }
+ }
+}

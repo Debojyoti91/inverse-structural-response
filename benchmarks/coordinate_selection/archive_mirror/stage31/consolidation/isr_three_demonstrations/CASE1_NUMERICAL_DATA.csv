@@ -1,0 +1,49 @@
+quantity,target,value,unit,source_file,record_or_dataset,method,status,limitation
+prescribed change Delta f-(N2),+0.010 e,0.01,e,stage23/run/challenges/triazine124_scalar_p/challenge.json,targets,frozen target,VERIFIED,
+ISR-1 algebraic first-order change J.Q,+0.010 e,0.01,e,stage23/setup/triazine124/system.npz,"J_fminus, K",rebuilt Q = Delta K^-1 J / kappa; J.Q,VERIFIED,first-order model value; equals target by construction
+Q rebuilt vs stored,+0.010 e,2.7755575615628914e-17,bohr amu^1/2,stage23/run/challenges/triazine124_scalar_p/challenge.json,attempts[0].Q,max abs difference,VERIFIED,
+QM endpoint geometry vs r0 + N Q,+0.010 e,4.877760098312328e-13,A,stage23/run/challenges/triazine124_scalar_p/isr1/qm/s1.00_N.out,[INPUT] coordinates,max abs coordinate difference,VERIFIED,12-decimal printout
+f-(N2) at R0 (raw Multiwfn),+0.010 e,0.19322407,e,stage23/setup/triazine124/r0_qm/mwfn_r0/*.log,Hirshfeld charge of atom 2,q(N-1) - q(N),VERIFIED,
+f-(N2) at endpoint (raw Multiwfn),+0.010 e,0.20327892,e,stage23/run/challenges/triazine124_scalar_p/isr1/qm/s1.00_mwfn/*.log,Hirshfeld charge of atom 2,q(N-1) - q(N),VERIFIED,"same functional, basis and Hirshfeld route as J"
+independent QM change,+0.010 e,0.010054850000000004,e,raw Multiwfn logs,,endpoint minus R0,VERIFIED,
+absolute error (QM - target),+0.010 e,5.4850000000003854e-05,e,raw Multiwfn logs,,difference,VERIFIED,band 0.0008 e (8 %)
+relative error |QM - target| / |target|,+0.010 e,0.5485000000000385,%,raw Multiwfn logs,,ratio,VERIFIED,
+predicted harmonic deformation energy Delta^2/(2 kappa),+0.010 e,0.30234497378529696,kcal/mol,stage23/setup/triazine124/system.npz,,closed form,VERIFIED,positive by construction; not a reaction energy
+QM deformation energy E(endpoint) - E(R0),+0.010 e,0.3022891512074082,kcal/mol,stage23/run/challenges/triazine124_scalar_p/isr1/qm/s1.00_N.out; stage23/setup/triazine124/r0_qm/n0.out,converged SCF energy,raw SCF energy difference,VERIFIED,single point at the predicted (non-stationary) structure
+energy ratio QM / harmonic,+0.010 e,0.9998153679315721,-,raw outputs; stage23/scripts/s23_engine.py,validate_cs,"(E_RKS(endpoint, continued SCF at s=1.00) - E_RKS(R0)) / (Delta^2 / (2 kappa)); s23_engine.validate_cs line 'ratio = dE / cand[""predicted_dE_Eh""]'",VERIFIED,
+IP change (QM),+0.010 e,-18.853661716752512,meV,"stage23/run/challenges/triazine124_scalar_p/isr1/qm/s1.00_N.out, s1.00_Nm1.out; system.json value0.ip",,vertical IP from raw energies minus R0 record,VERIFIED (endpoint raw) / record (R0),unconstrained cross-talk
+IP change first-order prediction J_IP.Q,+0.010 e,-12.086682769247702,meV,stage23/setup/triazine124/system.npz,J_ip,linear,VERIFIED,
+root check fresh - continued neutral,+0.010 e,-7.389644451905042e-13,Eh,stage23/run/challenges/triazine124_scalar_p/isr1/s23_result.json,root_check,record,VERIFIED,same SCF root
+rms displacement,+0.010 e,0.00927593444092636,A,stage23/setup/triazine124/system.npz,,rebuilt,VERIFIED,
+max atom displacement,+0.010 e,0.018704060773379633,A,stage23/setup/triazine124/system.npz,,rebuilt,VERIFIED,
+out-of-plane displacement max,+0.010 e,3.934010655727793e-12,A,stage23/setup/triazine124/system.npz,,projection on best-fit plane normal,VERIFIED,
+angle N1-N2-C3 change,+0.010 e,2.046427745829533,deg,stage23/setup/triazine124/system.npz,,finite angle at rebuilt geometry,VERIFIED,
+prescribed change Delta f-(N2),-0.010 e,-0.01,e,stage23/run/challenges/triazine124_scalar_m/challenge.json,targets,frozen target,VERIFIED,
+ISR-1 algebraic first-order change J.Q,-0.010 e,-0.01,e,stage23/setup/triazine124/system.npz,"J_fminus, K",rebuilt Q = Delta K^-1 J / kappa; J.Q,VERIFIED,first-order model value; equals target by construction
+Q rebuilt vs stored,-0.010 e,2.7755575615628914e-17,bohr amu^1/2,stage23/run/challenges/triazine124_scalar_m/challenge.json,attempts[0].Q,max abs difference,VERIFIED,
+QM endpoint geometry vs r0 + N Q,-0.010 e,4.877760098312328e-13,A,stage23/run/challenges/triazine124_scalar_m/isr1/qm/s1.00_N.out,[INPUT] coordinates,max abs coordinate difference,VERIFIED,12-decimal printout
+f-(N2) at R0 (raw Multiwfn),-0.010 e,0.19322407,e,stage23/setup/triazine124/r0_qm/mwfn_r0/*.log,Hirshfeld charge of atom 2,q(N-1) - q(N),VERIFIED,
+f-(N2) at endpoint (raw Multiwfn),-0.010 e,0.18338083,e,stage23/run/challenges/triazine124_scalar_m/isr1/qm/s1.00_mwfn/*.log,Hirshfeld charge of atom 2,q(N-1) - q(N),VERIFIED,"same functional, basis and Hirshfeld route as J"
+independent QM change,-0.010 e,-0.009843240000000003,e,raw Multiwfn logs,,endpoint minus R0,VERIFIED,
+absolute error (QM - target),-0.010 e,0.0001567599999999971,e,raw Multiwfn logs,,difference,VERIFIED,band 0.0008 e (8 %)
+relative error |QM - target| / |target|,-0.010 e,1.567599999999971,%,raw Multiwfn logs,,ratio,VERIFIED,
+predicted harmonic deformation energy Delta^2/(2 kappa),-0.010 e,0.30234497378529696,kcal/mol,stage23/setup/triazine124/system.npz,,closed form,VERIFIED,positive by construction; not a reaction energy
+QM deformation energy E(endpoint) - E(R0),-0.010 e,0.3021846853254077,kcal/mol,stage23/run/challenges/triazine124_scalar_m/isr1/qm/s1.00_N.out; stage23/setup/triazine124/r0_qm/n0.out,converged SCF energy,raw SCF energy difference,VERIFIED,single point at the predicted (non-stationary) structure
+energy ratio QM / harmonic,-0.010 e,0.9994698491002431,-,raw outputs; stage23/scripts/s23_engine.py,validate_cs,"(E_RKS(endpoint, continued SCF at s=1.00) - E_RKS(R0)) / (Delta^2 / (2 kappa)); s23_engine.validate_cs line 'ratio = dE / cand[""predicted_dE_Eh""]'",VERIFIED,
+IP change (QM),-0.010 e,5.261860271296825,meV,"stage23/run/challenges/triazine124_scalar_m/isr1/qm/s1.00_N.out, s1.00_Nm1.out; system.json value0.ip",,vertical IP from raw energies minus R0 record,VERIFIED (endpoint raw) / record (R0),unconstrained cross-talk
+IP change first-order prediction J_IP.Q,-0.010 e,12.086682769247702,meV,stage23/setup/triazine124/system.npz,J_ip,linear,VERIFIED,
+root check fresh - continued neutral,-0.010 e,5.684341886080801e-13,Eh,stage23/run/challenges/triazine124_scalar_m/isr1/s23_result.json,root_check,record,VERIFIED,same SCF root
+rms displacement,-0.010 e,0.00927593444092636,A,stage23/setup/triazine124/system.npz,,rebuilt,VERIFIED,
+max atom displacement,-0.010 e,0.018704060773379633,A,stage23/setup/triazine124/system.npz,,rebuilt,VERIFIED,
+out-of-plane displacement max,-0.010 e,3.934010655727793e-12,A,stage23/setup/triazine124/system.npz,,projection on best-fit plane normal,VERIFIED,
+angle N1-N2-C3 change,-0.010 e,-2.028836345826022,deg,stage23/setup/triazine124/system.npz,,finite angle at rebuilt geometry,VERIFIED,
+"Stage-28 replicate 1,2,3-triazine relative error",+0.010 e,5.665699999999798,%,"stage28/phaseB/run/challenges/1,2,3-triazine_scalar_*/challenge.json",attempts[0],record,VERIFIED (record),"prospective seeded draw; separate replication, not Stage 23"
+"Stage-28 replicate 1,2,3-triazine energy ratio",+0.010 e,1.0015134904322929,-,same,attempts[0],record,VERIFIED (record),
+"Stage-28 replicate 1,2,3-triazine relative error",-0.010 e,4.068699999999845,%,"stage28/phaseB/run/challenges/1,2,3-triazine_scalar_*/challenge.json",attempts[0],record,VERIFIED (record),"prospective seeded draw; separate replication, not Stage 23"
+"Stage-28 replicate 1,2,3-triazine energy ratio",-0.010 e,0.9981297004450056,-,same,attempts[0],record,VERIFIED (record),
+"Stage-28 replicate 1,2,5-thiadiazole relative error",+0.010 e,0.3708000000001398,%,"stage28/phaseB/run/challenges/1,2,5-thiadiazole_scalar_*/challenge.json",attempts[0],record,VERIFIED (record),"prospective seeded draw; separate replication, not Stage 23"
+"Stage-28 replicate 1,2,5-thiadiazole energy ratio",+0.010 e,0.9989860323696665,-,same,attempts[0],record,VERIFIED (record),
+"Stage-28 replicate 1,2,5-thiadiazole relative error",-0.010 e,0.18930000000036765,%,"stage28/phaseB/run/challenges/1,2,5-thiadiazole_scalar_*/challenge.json",attempts[0],record,VERIFIED (record),"prospective seeded draw; separate replication, not Stage 23"
+"Stage-28 replicate 1,2,5-thiadiazole energy ratio",-0.010 e,1.001860303334379,-,same,attempts[0],record,VERIFIED (record),
+Stage-23 full / partial / rejected,all 24 challenges,14 / 4 / 6,count,stage23/run/CHALLENGES.csv,outcome,counted,VERIFIED,report headline '16 full' is FAIL
+Stage-23 freeze files matching,,20 / 20,count,stage23/freeze/FREEZE_SHA256.json,files,SHA-256 now vs frozen,VERIFIED,

@@ -1,0 +1,11 @@
+{
+ "written_utc": "2026-11-29T21:10:01Z",
+ "written_after": "freezing (SECOND_ORDER_FROZEN_PREDICTIONS.json sha256 5e06576aabefbb768b920800da6910122d57af65b59fb7f9055b55baeb4d8415)",
+ "written_before": "any endpoint evaluation (no endpoint SCF or field exists)",
+ "post_hoc": true,
+ "issue": "The prespecified integration-grid gate '|k2(level5)-k2(level4)| within 2 combined SE (paired)' is a significance test. Because level-4 and level-5 fields share identical MK point sets, the paired SE is 0.0024 MV/cm/A^2, and the test rejects a difference of -0.008 MV/cm/A^2 (0.004% of k2 = -210.7; 1/3000 of SE(k2) = 24.1). The frozen record therefore reports numerically_validated = false.",
+ "equivalence_criterion": "integration grid acceptable if |k2(level5)-k2(level4)| + 2 SE(paired) <= SE(primary k2) (grid effect bounded by the curvature's own numerical uncertainty). Same form applied to D(0.05) against SE(k).",
+ "evaluation": "k2: 0.008 + 0.005 = 0.013 <= 24.1 (pass); D: 0.0025 + 0.00006 <= 1.10 (pass)",
+ "reporting": "both the literal prespecified outcome (numerical gate failed -> NOT BENCHMARKABLE) and the outcome under this endpoint-blind equivalence criterion are reported; the frozen predictions are not altered",
+ "unchanged": "frozen predictions, all validation/verdict criteria"
+}

@@ -1,0 +1,448 @@
+{
+ "model": {
+  "step": {
+   "a": 4.873034538758189e-06,
+   "b": 2.900049848137458,
+   "n": 85,
+   "nbf_range": [
+    99,
+    262
+   ],
+   "median_ratio_measured_over_fit": 1.0077880713157685
+  },
+  "stab": {
+   "a": 3.4995352692154653e-06,
+   "b": 3.344229038768077,
+   "n": 85,
+   "nbf_range": [
+    99,
+    262
+   ],
+   "median_ratio_measured_over_fit": 1.0095993796984992
+  },
+  "sp_incore": {
+   "a": 8.851516622777077e-07,
+   "b": 3.074121546210277,
+   "n": 68,
+   "nbf_range": [
+    165,
+    361
+   ],
+   "median_ratio_measured_over_fit": 1.0033226556287311
+  },
+  "hess": {
+   "a": 8.397530773672711e-07,
+   "b": 3.8496022567289523,
+   "n": 26,
+   "nbf_range": [
+    99,
+    262
+   ],
+   "median_ratio_measured_over_fit": 0.956249771125789
+  },
+  "sp_direct": {
+   "a": 2.7297996548102496e-06,
+   "b": 3.074121546210277,
+   "n": 23,
+   "nbf_range": [
+    411,
+    443
+   ],
+   "note": "exponent taken from the in-core fit, prefactor from direct-SCF points only (L21/L23/P4 units)"
+  },
+  "steps": {
+   "relaxed": {
+    "central": 11.0,
+    "high": 17.0,
+    "n": 93
+   },
+   "clamped": {
+    "central": 11.0,
+    "high": 15.0,
+    "n": 23
+   },
+   "replica": {
+    "central": 17.0,
+    "high": 25.5,
+    "n": 3
+   }
+  }
+ },
+ "groups": {
+  "G1": {
+   "candidates": {
+    "T01": {
+     "heavy_atoms": 12,
+     "nbf_svp": 233,
+     "nbf_aug_cation": 402,
+     "aug_incore": false,
+     "n_starts": 2,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 1.4915992115152163,
+      "tier2": 5.249771887710069,
+      "c_block": 7.083483602858059,
+      "certification": 5.892121426922392
+     },
+     "high": {
+      "tier1": 2.160616176596539,
+      "tier2": 7.0154683528220465,
+      "c_block": 10.354946524287481,
+      "certification": 6.869633378294847
+     }
+    },
+    "T02": {
+     "heavy_atoms": 12,
+     "nbf_svp": 233,
+     "nbf_aug_cation": 402,
+     "aug_incore": false,
+     "n_starts": 2,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 1.4915992115152163,
+      "tier2": 5.249771887710069,
+      "c_block": 7.083483602858059,
+      "certification": 5.892121426922392
+     },
+     "high": {
+      "tier1": 2.160616176596539,
+      "tier2": 7.0154683528220465,
+      "c_block": 10.354946524287481,
+      "certification": 6.869633378294847
+     }
+    },
+    "T03": {
+     "heavy_atoms": 13,
+     "nbf_svp": 247,
+     "nbf_aug_cation": 425,
+     "aug_incore": false,
+     "n_starts": 2,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 1.7622527614060017,
+      "tier2": 6.250653763330857,
+      "c_block": 8.427025079683888,
+      "certification": 7.218390352325532
+     },
+     "high": {
+      "tier1": 2.5550046340250128,
+      "tier2": 8.341667850440782,
+      "c_block": 12.316562062218457,
+      "certification": 8.3997386709691
+     }
+    },
+    "T04": {
+     "heavy_atoms": 12,
+     "nbf_svp": 223,
+     "nbf_aug_cation": 384,
+     "aug_incore": false,
+     "n_starts": 4,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 1.7665178436366133,
+      "tier2": 4.422058486350515,
+      "c_block": 5.850149927142825,
+      "certification": 5.052165767491689
+     },
+     "high": {
+      "tier1": 3.0591107369068857,
+      "tier2": 8.620410492101273,
+      "c_block": 8.310279518948148,
+      "certification": 5.8994520020334855
+     }
+    },
+    "T05": {
+     "heavy_atoms": 12,
+     "nbf_svp": 233,
+     "nbf_aug_cation": 402,
+     "aug_incore": false,
+     "n_starts": 4,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 2.387657247694514,
+      "tier2": 5.249771887710069,
+      "c_block": 7.083483602858059,
+      "certification": 5.892121426922392
+     },
+     "high": {
+      "tier1": 4.321232353193078,
+      "tier2": 10.052259975793454,
+      "c_block": 10.354946524287481,
+      "certification": 6.869633378294847
+     }
+    },
+    "T06": {
+     "heavy_atoms": 11,
+     "nbf_svp": 199,
+     "nbf_aug_cation": 343,
+     "aug_incore": true,
+     "n_starts": 2,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 0.7102471845099122,
+      "tier2": 2.6338981479506582,
+      "c_block": 3.1360849146300187,
+      "certification": 3.0278512666642787
+     },
+     "high": {
+      "tier1": 1.1086603462492954,
+      "tier2": 3.6878778016228737,
+      "c_block": 4.7886058040818344,
+      "certification": 3.576556850257611
+     }
+    }
+   },
+   "central": {
+    "reference": 0.0,
+    "tier1_tier2_exhaustive": 38.66579952103971,
+    "tier3_c_blocks": 25.730077200030024,
+    "tier3_certification": 13.110511779247924,
+    "total": 77.50638850031766,
+    "c_block_candidates": [
+     "T01",
+     "T02",
+     "T03",
+     "T06"
+    ],
+    "certified_candidates": [
+     "T01",
+     "T03"
+    ]
+   },
+   "high": {
+    "reference": 0.0,
+    "tier1_tier2_exhaustive": 60.09839324916983,
+    "tier3_c_blocks": 46.1253404338234,
+    "tier3_certification": 22.139005427558793,
+    "total": 128.36273911055204,
+    "c_block_candidates": [
+     "T01",
+     "T02",
+     "T03",
+     "T04",
+     "T06"
+    ],
+    "certified_candidates": [
+     "T01",
+     "T02",
+     "T03"
+    ]
+   }
+  },
+  "G2": {
+   "candidates": {
+    "Q00": {
+     "heavy_atoms": 6,
+     "nbf_svp": 104,
+     "nbf_aug_cation": 183,
+     "aug_incore": true,
+     "n_starts": 1,
+     "rotor_families": 1,
+     "central": {
+      "tier1": 0.05322708954186518,
+      "tier2": 0.2389379579262563,
+      "c_block": 0.4997437451907789,
+      "certification": 0.3775387341789959
+     },
+     "high": {
+      "tier1": 0.08270827444339304,
+      "tier2": 0.33004531441136153,
+      "c_block": 0.7530182190579063,
+      "certification": 0.4496470121153112
+     }
+    },
+    "Q01": {
+     "heavy_atoms": 7,
+     "nbf_svp": 128,
+     "nbf_aug_cation": 224,
+     "aug_incore": true,
+     "n_starts": 2,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 0.22736511933494402,
+      "tier2": 0.7412347135612031,
+      "c_block": 0.8777569012135915,
+      "certification": 0.6988529218342175
+     },
+     "high": {
+      "tier1": 0.33794510807646927,
+      "tier2": 1.0391448315991458,
+      "c_block": 1.3344023116420172,
+      "certification": 0.8351255842824813
+     }
+    },
+    "Q02": {
+     "heavy_atoms": 10,
+     "nbf_svp": 200,
+     "nbf_aug_cation": 347,
+     "aug_incore": true,
+     "n_starts": 2,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 0.7225481340104936,
+      "tier2": 2.6797437305381466,
+      "c_block": 3.1958557206918847,
+      "certification": 3.0849254017920025
+     },
+     "high": {
+      "tier1": 1.1270503505413136,
+      "tier2": 3.749708586625864,
+      "c_block": 4.876984720005134,
+      "certification": 3.6429459066343357
+     }
+    },
+    "Q03": {
+     "heavy_atoms": 9,
+     "nbf_svp": 166,
+     "nbf_aug_cation": 288,
+     "aug_incore": true,
+     "n_starts": 1,
+     "rotor_families": 1,
+     "central": {
+      "tier1": 0.17455692001969092,
+      "tier2": 0.8697199245768812,
+      "c_block": 1.8422608554112374,
+      "certification": 1.6281264342010835
+     },
+     "high": {
+      "tier1": 0.28896898625569684,
+      "tier2": 1.2161545419573667,
+      "c_block": 2.8126244146527783,
+      "certification": 1.9356873136595447
+     }
+    },
+    "Q04": {
+     "heavy_atoms": 10,
+     "nbf_svp": 190,
+     "nbf_aug_cation": 329,
+     "aug_incore": true,
+     "n_starts": 4,
+     "rotor_families": 1,
+     "central": {
+      "tier1": 1.132691560574354,
+      "tier2": 1.294270707173427,
+      "c_block": 2.74027020925135,
+      "certification": 2.581311379722041
+     },
+     "high": {
+      "tier1": 1.9505521147503,
+      "tier2": 4.639015044359575,
+      "c_block": 4.183713686354569,
+      "certification": 3.0543826690509617
+     }
+    },
+    "Q05": {
+     "heavy_atoms": 10,
+     "nbf_svp": 155,
+     "nbf_aug_cation": 266,
+     "aug_incore": true,
+     "n_starts": 2,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 0.36276962335830565,
+      "tier2": 1.264556358801351,
+      "c_block": 1.4991800567683862,
+      "certification": 1.2913713540424367
+     },
+     "high": {
+      "tier1": 0.5553710337319419,
+      "tier2": 1.7781970459629957,
+      "c_block": 2.290043643973647,
+      "certification": 1.5387027086796086
+     }
+    },
+    "Q06": {
+     "heavy_atoms": 8,
+     "nbf_svp": 142,
+     "nbf_aug_cation": 247,
+     "aug_incore": true,
+     "n_starts": 2,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 0.29206403681239956,
+      "tier2": 0.9891502189132415,
+      "c_block": 1.1738004276442213,
+      "certification": 0.9713607928063259
+     },
+     "high": {
+      "tier1": 0.4415282770836374,
+      "tier2": 1.3894185529419099,
+      "c_block": 1.7892023685864031,
+      "certification": 1.1594857482616026
+     }
+    },
+    "Q07": {
+     "heavy_atoms": 8,
+     "nbf_svp": 152,
+     "nbf_aug_cation": 265,
+     "aug_incore": true,
+     "n_starts": 2,
+     "rotor_families": 2,
+     "central": {
+      "tier1": 0.34740447579245365,
+      "tier2": 1.2019497939760821,
+      "c_block": 1.4296150040501994,
+      "certification": 1.2143309238787352
+     },
+     "high": {
+      "tier1": 0.5296103787008397,
+      "tier2": 1.6882844840014735,
+      "c_block": 2.180562203212692,
+      "certification": 1.447289067330755
+     }
+    }
+   },
+   "central": {
+    "reference": 4.623432171149562,
+    "tier1_tier2_exhaustive": 12.300025317442973,
+    "tier3_c_blocks": 5.247413049549698,
+    "tier3_certification": 3.0849254017920025,
+    "total": 25.255795939934234,
+    "c_block_candidates": [
+     "Q01",
+     "Q02",
+     "Q06"
+    ],
+    "certified_candidates": [
+     "Q02"
+    ]
+   },
+   "high": {
+    "reference": 5.9848974529375285,
+    "tier1_tier2_exhaustive": 20.730949336588527,
+    "tier3_c_blocks": 13.10325745885998,
+    "tier3_certification": 6.4137588045763625,
+    "total": 46.232863052962394,
+    "c_block_candidates": [
+     "Q01",
+     "Q02",
+     "Q03",
+     "Q05",
+     "Q06"
+    ],
+    "certified_candidates": [
+     "Q01",
+     "Q02",
+     "Q03"
+    ]
+   }
+  }
+ },
+ "isr_guidance_cost": {
+  "G1_historical_triazine": {
+   "isr_setup_stage23": 2.723255476951599,
+   "parent_ladder_stage27": 0.706711994542016,
+   "total": 3.4299674714936152,
+   "setup_units": [
+    "setup_triazine124_R0opt",
+    "setup_triazine124_R0state",
+    "setup_triazine124_stencil"
+   ]
+  },
+  "G2": "the Group-2 reference row (paid prospectively)"
+ },
+ "totals": {
+  "central": 102.76218444025189,
+  "high": 174.59560216351443
+ }
+}

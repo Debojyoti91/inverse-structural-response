@@ -1,0 +1,11 @@
+{
+ "ceiling": 65.0,
+ "stop": 64.5,
+ "groups": [
+  "G2",
+  "G1"
+ ],
+ "scope": "Release 1: Group-2 reference, Tier 1 and Tier 2 for both groups; no Tier 3",
+ "approved": "user release 2026-10-22",
+ "written": "2026-10-22T11:03:47"
+}

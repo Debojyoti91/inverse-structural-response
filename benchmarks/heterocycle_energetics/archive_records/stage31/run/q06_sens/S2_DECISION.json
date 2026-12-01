@@ -1,0 +1,16 @@
+{
+ "time": "2026-10-23T04:08:00",
+ "kept": {
+  "N3": "T2S_Q06_N3_s2",
+  "N1": "T2_Q06_N1_s1"
+ },
+ "changed_sites": [
+  "N3"
+ ],
+ "s2_units": [
+  "SENS_CFN_Q06_s2",
+  "SENS_CS_Q06_N3",
+  "SENS_CF_Q06_N3"
+ ],
+ "rule": "only if a site's lowest distinct L_E cation minimum over {frozen T2_Q06_<site>_s1, T2S_Q06_<site>_s2} is the anti-seeded unit: the frozen Campaign.t3c_specs logic applied to the sensitivity kept cations, uids prefixed SENS_, run in run/q06_sens/; the frozen Release-2 Q06 C-block units are reused for a site whose kept cation is unchanged"
+}

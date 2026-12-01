@@ -1,0 +1,147 @@
+{
+ "tag": "acrylonitrile_m_full",
+ "molecule": "acrylonitrile",
+ "app": "B",
+ "actuator": "Distance(C1-C2)",
+ "variant": "full",
+ "sign": -1,
+ "prediction": {
+  "clamp_change": 0.025490336732188146,
+  "clamp_target_value": 1.3541140669050764,
+  "clamp_R0_value": 1.3406251616077254,
+  "harmonic_retention": 0.7120571005458735,
+  "predicted_property_change": -0.1,
+  "predicted_dE_kcal": 0.12173728896912753,
+  "predicted_constraint_force_Eh_per_unit": 0.015221510232309901
+ },
+ "optimisation": {
+  "wall_s": 39.00549077987671,
+  "cpu_s": 132.69468899999998,
+  "steps": 7
+ },
+ "constrained_point": {
+  "props": {
+   "gap": 6.070607942949522,
+   "ip": 10.674030486520707
+  },
+  "delta": {
+   "gap": -0.09953321697489503,
+   "ip": -0.0455551666355376
+  },
+  "E_Eh": -170.8605811544143,
+  "dE_kcal": 0.1186683667257944,
+  "hole_from_homo": 0,
+  "S2_cation": 0.7653175493207982,
+  "grad_max_atom_nN": 1.2076375311292307,
+  "grad_rms_Eh_bohr": 0.004522787535911751,
+  "clamp_value": 1.3541140716659417,
+  "constraint_force_lambda_Eh_per_unit": 0.014655500141371134,
+  "constraint_force_per_atom_nN": {
+   "C1": 1.2074261341896768,
+   "C2": 1.2074261341896768
+  },
+  "residual_force_max_atom_nN": 0.0013524045639727378
+ },
+ "eckart_residual_max_atom_A": 3.6280341660267484e-16,
+ "structure_vs_R0": {
+  "rms_displacement_A": 0.004891187978631299,
+  "max_atom_displacement_A": 0.006848959093830602,
+  "max_abs_pair_distance_change_A": 0.013488910058216064,
+  "max_abs_covalent_bond_change_A": 0.013488910058216064,
+  "shortest_pair_distance_A": 1.0889172402675453,
+  "max_abs_angle_change_deg": 0.29264596526949993,
+  "max_abs_dihedral_change_deg": 6.361109362927034e-13,
+  "max_abs_out_of_plane_change_deg": 3.7887209089254625e-13,
+  "n_dihedral_primitives": 4,
+  "connectivity_preserved": true,
+  "geometry_valid": true,
+  "geometry_flags": {
+   "short_contact": false,
+   "excessive_motion": false,
+   "bond_breaking": false
+  }
+ },
+ "admissibility": {
+  "gate2": "PASS",
+  "gate2_reasons": [],
+  "rule": "TR23",
+  "fractions": {
+   "bond": 0.2697782011643213,
+   "angle": 0.05852919305389999,
+   "torsion": 4.2407395752846894e-14
+  },
+  "stage14_envelope_diagnostic": {
+   "gate2": "PASS",
+   "gate2_reasons": [],
+   "domain_fractions": {
+    "rms_displacement_A": 0.054551842996004754,
+    "max_atom_displacement_A": 0.05794369434064637,
+    "max_abs_dihedral_change_deg": 2.0852395999546738e-14
+   }
+  }
+ },
+ "strain_harmonic_of_Q": {
+  "dE_harm_Eh": 0.0001939995454653468,
+  "dE_harm_kcal_mol": 0.12173655273119885,
+  "dE_over_kT298": 0.2055079930776979,
+  "strain_class": "THERMAL(<=kT)",
+  "max_atom_holding_force_Eh_bohr": 0.015225825534966821,
+  "max_atom_holding_force_nN": 1.2544136664183123,
+  "energy_share_below_200_cm1": 0.0,
+  "energy_share_below_500_cm1": 0.00015131000439381389,
+  "top_modes": [
+   {
+    "mode": 11,
+    "freq_cm1": 1676.2601976485362,
+    "energy_share": 0.7642882251455149
+   },
+   {
+    "mode": 9,
+    "freq_cm1": 1314.2242923999315,
+    "energy_share": 0.11615299619093766
+   },
+   {
+    "mode": 10,
+    "freq_cm1": 1439.0752128961042,
+    "energy_share": 0.05658392798973983
+   }
+  ]
+ },
+ "certification": {
+  "accepted": true,
+  "failures": [],
+  "category": "CERTIFIED",
+  "achieved_delta": {
+   "gap": -0.09953328588479415,
+   "ip": -0.045555165738401016
+  },
+  "closure_error": {
+   "gap": 0.0004667141152058518
+  },
+  "dE_QM_Eh": 0.00018911008552890962,
+  "energy_ratio": 0.9747965392150335,
+  "root_check": {
+   "dE_neutral_fresh_minus_cont_Eh": -5.684341886080801e-13,
+   "dE_cation_fresh_minus_cont_Eh": 3.979039320256561e-13,
+   "prop_diff": {
+    "gap": 6.842395361417175e-08,
+    "ip": 2.6295410293641908e-11
+   }
+  },
+  "stability": {
+   "neutral": {
+    "internal_stable": true,
+    "external_stable": true
+   },
+   "cation": {
+    "internal_stable": true
+   }
+  },
+  "n_scf": 6,
+  "cost": {
+   "wall_s": 95.38304615020752,
+   "cpu_s": 346.48670200000004
+  }
+ },
+ "written": "2026-10-20T15:52:38"
+}

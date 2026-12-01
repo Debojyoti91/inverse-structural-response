@@ -1,0 +1,43 @@
+{
+ "uid": "L09_imino_N4H",
+ "candidate": "L09",
+ "start": "L09/L09_imino_N4H_start1.xyz",
+ "threads": 4,
+ "status": "DONE",
+ "E_Lgeo_Eh": -335.4217198186872,
+ "opt_steps": 9,
+ "theta_N1N2C3_deg": 121.63373578955665,
+ "L_geo_stability": {
+  "level": "L_geo",
+  "converged": true,
+  "internal_stable": true,
+  "external_stable": true,
+  "wall_s": 29.035259008407593
+ },
+ "L_E": {
+  "E_Eh": -335.72142463727147,
+  "converged": true,
+  "nbf": 197,
+  "incore": true,
+  "homo_lumo_gap_eV": 3.9954431081066626,
+  "wall_s": 10.218379020690918
+ },
+ "graph_preserved": true,
+ "ring_planarity_A": 3.1176688251256833e-06,
+ "ring_angles_deg": {
+  "C6N1N2": 121.99235215835512,
+  "N1N2C3": 121.63373578955665,
+  "N2C3N4": 115.6556645101718,
+  "C3N4C5": 121.78479130973682,
+  "N4C5C6": 118.42007090026327,
+  "C5C6N1": 120.51338532338818
+ },
+ "timing_s": {
+  "opt": 44.92558574676514,
+  "stab": 29.035259008407593,
+  "sp_b3lyp": 10.218379020690918
+ },
+ "wall_s": 84.73338603973389,
+ "cpu_s": 302.05741,
+ "alloc_core_h": 0.09414820671081543
+}

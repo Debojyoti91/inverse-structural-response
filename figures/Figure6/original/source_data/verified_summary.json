@@ -1,0 +1,44 @@
+{
+  "k1": 78.49920160767724,
+  "k": 78.36314120894605,
+  "k2": -210.74633084369825,
+  "d0": 2.551523666716348,
+  "n": 30,
+  "metrics": {
+    "ISR-1": {
+      "MAE": 2.484474334068347,
+      "RMSE": 2.838427532265745
+    },
+    "ISR-2": {
+      "MAE": 0.21479052779045738,
+      "RMSE": 0.2740889514173316
+    }
+  },
+  "MAE_correct_2dp": "0.21",
+  "intervals": [
+    {
+      "series": "Wu & Boxer (2016)",
+      "start": 2.48,
+      "end": 2.58,
+      "dF": 8.7,
+      "kind": "published"
+    },
+    {
+      "series": "Wu & Boxer (2016), interpolated",
+      "start": 2.551523666716348,
+      "end": 2.651523666716348,
+      "dF": 6.768860998658603,
+      "kind": "quadratic interpolation within published range"
+    },
+    {
+      "series": "DFT (this work)",
+      "start": 2.551523666716348,
+      "end": 2.651523666716348,
+      "dF": 6.738055800173216,
+      "kind": "30 matched orientations"
+    }
+  ],
+  "validation_first_order": "FAIL",
+  "validation_literal": "NOT BENCHMARKABLE",
+  "validation_amended": "PASS WITH QUALIFICATIONS"
+}

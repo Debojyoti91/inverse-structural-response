@@ -1,0 +1,22 @@
+Mode,Frequency (),Compliance share (%),Parity,Dominant class,N1N2C3 ()
+1,319.6,0.00,1,out-of-plane (ring torsion),0.000
+2,385.4,0.00,1,out-of-plane (ring torsion),0.000
+3,634.9,28.68,+1,in-plane ring deformation (angle bending),+0.651
+4,727.4,7.21,+1,in-plane ring deformation (angle bending),+0.301
+5,793.6,0.00,1,out-of-plane (ring torsion),+0.000
+6,860.2,0.00,1,out-of-plane (C-H wag),+0.000
+7,991.2,0.00,1,out-of-plane (C-H wag),+0.000
+8,1015.1,0.00,1,out-of-plane (C-H wag),+0.000
+9,1024.0,11.19,+1,ring bond stretching,+0.168
+10,1068.9,13.96,+1,in-plane ring deformation (angle bending),+0.382
+11,1102.6,8.64,+1,ring bond stretching,+0.181
+12,1152.3,2.09,+1,ring bond stretching,+0.026
+13,1181.8,2.26,+1,ring bond stretching,+0.084
+14,1311.7,0.21,+1,in-plane C-H bend,0.008
+15,1398.4,0.08,+1,in-plane C-H bend,+0.001
+16,1468.2,0.88,+1,in-plane C-H bend,+0.039
+17,1568.3,4.11,+1,ring bond stretching,+0.085
+18,1600.7,20.36,+1,ring bond stretching,+0.125
+19,3175.6,0.02,+1,C-H stretch,0.000
+20,3203.6,0.04,+1,C-H stretch,+0.001
+21,3205.9,0.30,+1,C-H stretch,+0.003

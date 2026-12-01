@@ -1,0 +1,17 @@
+Molecule,Coordinate,Retention,Gradient score,Harmonic E for 25 meV (kcal ),Clamp change,Unit,QM-validated
+acrolein,"angle(1,2,3)",0.1532,0.3364,0.513,+4.8076,deg,No
+acrolein,"angle(2,3,4)",0.0198,0.0006,3.966,11.8535,deg,No
+acrolein,"distance(1,2)",0.0632,0.2610,1.242,0.0432,,No
+acrolein,"distance(2,4)",0.0044,0.0077,18.022,+0.3453,,No
+acrolein,"distance(1,4)",0.0554,0.0266,1.418,+0.0993,,Yes
+acrolein,"distance(3,4)",0.0406,0.2605,1.936,0.0471,,Yes
+acrolein,"distance(2,3)",0.1667,0.3562,0.471,+0.0377,,Yes
+acrolein,"distance(1,3)",0.2104,0.2945,0.373,+0.0575,,Yes
+vinylacetylene,"angle(1,2,3)",0.0631,0.1937,0.452,+4.6478,deg,No
+vinylacetylene,"angle(2,3,4)",0.0009,0.2883,32.554,74.5189,deg,No
+vinylacetylene,"distance(1,2)",0.4731,4.5680,0.060,0.0096,,Yes
+vinylacetylene,"distance(2,4)",0.0735,0.1436,0.388,+0.0349,,No
+vinylacetylene,"distance(1,4)",0.0195,1.4869,1.467,+0.1726,,No
+vinylacetylene,"distance(3,4)",0.1860,4.1259,0.154,0.0113,,Yes
+vinylacetylene,"distance(2,3)",0.3249,5.7359,0.088,+0.0145,,Yes
+vinylacetylene,"distance(1,3)",0.0544,0.3487,0.525,+0.0647,,Yes

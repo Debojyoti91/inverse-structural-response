@@ -1,0 +1,317 @@
+{
+ "status": "DRAFT - not frozen, not approved, not executed",
+ "written": "2026-10-23",
+ "candidate": "T02",
+ "family": "124triazine",
+ "label": "T02-ENS robustness experiment (separate from the frozen Stage-31 certification)",
+ "frozen_reference_unchanged": "T02 E1 (PASS) for the kept conformer pair (Release 3)",
+ "conformer_labels": {
+  "syn-N4": "6@2:syn-3",
+  "syn-N2": "6@2:syn-1"
+ },
+ "units": [
+  {
+   "uid": "T2N_T02_s2",
+   "kind": "opt_full",
+   "charge": 0,
+   "start": {
+    "from_unit": "T1_T02_s2"
+   },
+   "clamp": null,
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "family": "syn-N2",
+   "purpose": "neutral re-convergence, state checks, c_X(syn-N2)",
+   "est_alloc_core_h": 0.65
+  },
+  {
+   "uid": "CS_T02_N2_synN4",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "from_unit": "T1_T02_s1",
+    "attach_site": 1
+   },
+   "clamp": {
+    "atoms": [
+     0,
+     1,
+     2
+    ],
+    "kind": "angle",
+    "value": 119.78055928735563
+   },
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "family": "syn-N4",
+   "purpose": "convention F",
+   "est_alloc_core_h": 1.13
+  },
+  {
+   "uid": "CF_T02_N2_synN4",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "from_unit": "CFN_T02_s1",
+    "attach_site": 1
+   },
+   "clamp": {
+    "atoms": [
+     0,
+     1,
+     2
+    ],
+    "kind": "angle",
+    "value": 118.41495533453173
+   },
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "family": "syn-N4",
+   "purpose": "convention F",
+   "est_alloc_core_h": 1.13
+  },
+  {
+   "uid": "CS_T02_N2_synN2",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "from_unit": "T2N_T02_s2",
+    "attach_site": 1
+   },
+   "clamp": {
+    "atoms": [
+     0,
+     1,
+     2
+    ],
+    "kind": "angle",
+    "value": "actuator(T2N_T02_s2)"
+   },
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "family": "syn-N2",
+   "purpose": "convention F",
+   "est_alloc_core_h": 1.78
+  },
+  {
+   "uid": "CS_T02_N1_synN2",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "from_unit": "T2N_T02_s2",
+    "attach_site": 0
+   },
+   "clamp": {
+    "atoms": [
+     0,
+     1,
+     2
+    ],
+    "kind": "angle",
+    "value": "actuator(T2N_T02_s2)"
+   },
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "family": "syn-N2",
+   "purpose": "convention F",
+   "est_alloc_core_h": 1.86
+  },
+  {
+   "uid": "CF_T02_N1_synN2",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "from_unit": "CFN_T02_s2",
+    "attach_site": 0
+   },
+   "clamp": {
+    "atoms": [
+     0,
+     1,
+     2
+    ],
+    "kind": "angle",
+    "value": 118.41495533453173
+   },
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "family": "syn-N2",
+   "purpose": "convention F",
+   "est_alloc_core_h": 1.75
+  },
+  {
+   "uid": "CS_T02_N1_synN2_K",
+   "kind": "opt_clamped",
+   "charge": 1,
+   "start": {
+    "from_unit": "T1_T02_s2",
+    "attach_site": 0
+   },
+   "clamp": {
+    "atoms": [
+     0,
+     1,
+     2
+    ],
+    "kind": "angle",
+    "value": 119.78055928735563
+   },
+   "stability": true,
+   "sp": [
+    "b3lyp",
+    "pbe0"
+   ],
+   "family": "syn-N2",
+   "purpose": "convention K",
+   "est_alloc_core_h": 1.86
+  },
+  {
+   "uid": "PB_T02_N2_synN4",
+   "kind": "sp",
+   "charge": 1,
+   "start": {
+    "from_unit": "T2_T02_N2_s1"
+   },
+   "clamp": null,
+   "stability": false,
+   "sp": [
+    "pbe0"
+   ],
+   "family": "syn-N4",
+   "purpose": "PBE0 N_r",
+   "est_alloc_core_h": 0.11
+  },
+  {
+   "uid": "PB_T02_N1_synN2",
+   "kind": "sp",
+   "charge": 1,
+   "start": {
+    "from_unit": "T2_T02_N1_s2"
+   },
+   "clamp": null,
+   "stability": false,
+   "sp": [
+    "pbe0"
+   ],
+   "family": "syn-N2",
+   "purpose": "PBE0 N_r",
+   "est_alloc_core_h": 0.1
+  },
+  {
+   "uid": "HS_T02_neutral_synN2",
+   "kind": "hess",
+   "charge": 0,
+   "start": {
+    "from_unit": "T2N_T02_s2"
+   },
+   "clamp": null,
+   "stability": false,
+   "sp": [],
+   "family": "syn-N2",
+   "purpose": "neutral-family weights",
+   "est_alloc_core_h": 1.3
+  },
+  {
+   "uid": "HS_T02_N2_synN4",
+   "kind": "hess",
+   "charge": 1,
+   "start": {
+    "from_unit": "T2_T02_N2_s1"
+   },
+   "clamp": null,
+   "stability": false,
+   "sp": [],
+   "family": "syn-N4",
+   "purpose": "G_ens(N2H+)",
+   "est_alloc_core_h": 1.43
+  },
+  {
+   "uid": "HS_T02_N1_synN2",
+   "kind": "hess",
+   "charge": 1,
+   "start": {
+    "from_unit": "T2_T02_N1_s2"
+   },
+   "clamp": null,
+   "stability": false,
+   "sp": [],
+   "family": "syn-N2",
+   "purpose": "G_ens(N1H+)",
+   "est_alloc_core_h": 1.43
+  },
+  {
+   "uid": "RP_T02_N2_synN4",
+   "kind": "opt_replica",
+   "charge": 1,
+   "start": {
+    "from_unit": "T2_T02_N2_s1",
+    "perturb_seed": 2026103101,
+    "amp": 0.05
+   },
+   "clamp": null,
+   "stability": true,
+   "sp": [
+    "b3lyp"
+   ],
+   "family": "syn-N4",
+   "purpose": "optional u_num",
+   "est_alloc_core_h": 1.27
+  }
+ ],
+ "reused_units": [
+  "T1_T02_s1",
+  "T1_T02_s2",
+  "T1SP_T02_s1",
+  "T1SP_T02_s2",
+  "T2N_T02",
+  "T2_T02_N1_s1",
+  "T2_T02_N1_s2",
+  "T2_T02_N2_s1",
+  "T2_T02_N2_s2",
+  "CFN_T02_s1",
+  "CFN_T02_s2",
+  "CF_T02_N1",
+  "CF_T02_N2",
+  "CS_T02_N1",
+  "CS_T02_N2",
+  "PB_T02_N1",
+  "PB_T02_N2",
+  "HS_T02_neutral",
+  "HS_T02_N1",
+  "HS_T02_N2",
+  "RP_T02_N2",
+  "HP_tzH1",
+  "HP_tzH2"
+ ],
+ "budget_suggestion": {
+  "ceiling": 20.0,
+  "stop": 19.5,
+  "central_without_replica": 14.53,
+  "high_without_replica": 17.9
+ },
+ "classes": [
+  "ENSEMBLE_GEOMETRY_MEDIATED",
+  "ENSEMBLE_WEIGHTED_ONLY",
+  "NOT_ENSEMBLE_ROBUST",
+  "INDETERMINATE"
+ ],
+ "protocol": "T02_ENSEMBLE_PROTOCOL.md"
+}

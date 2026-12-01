@@ -1,0 +1,145 @@
+{
+  "endpoint_q": [
+    0.05814132576937978,
+    -0.010787242310838966,
+    -0.06142805757272419,
+    0.40860368699985156,
+    0.17283601875115498,
+    -0.08398483382102558,
+    -0.0009106119122559419,
+    0.028090753937418788,
+    0.053095631860624326,
+    0.0018192203105384301,
+    -0.03215677726315115,
+    -0.05916594856375199
+  ],
+  "events": [],
+  "points": [
+    {
+      "S2": 0.7538874710548926,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00000",
+      "omega_pub_eV": 1.0799972498904655,
+      "s": 0.0,
+      "signed_tracked_gap_eV": 0.5555658851028626,
+      "signed_tracked_virtual_gap_eV": 0.6027991030008748
+    },
+    {
+      "S2": 0.7538869671151787,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00001",
+      "omega_pub_eV": 1.0750064569054807,
+      "s": 0.1,
+      "signed_tracked_gap_eV": 0.5369468329563087,
+      "signed_tracked_virtual_gap_eV": 0.6033676101821072
+    },
+    {
+      "S2": 0.7538884276707307,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00002",
+      "omega_pub_eV": 1.0700311640617755,
+      "s": 0.2,
+      "signed_tracked_gap_eV": 0.5181485044159704,
+      "signed_tracked_virtual_gap_eV": 0.6038634350822023
+    },
+    {
+      "S2": 0.7538917784008037,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00003",
+      "omega_pub_eV": 1.0650672126273795,
+      "s": 0.30000000000000004,
+      "signed_tracked_gap_eV": 0.4992121832351444,
+      "signed_tracked_virtual_gap_eV": 0.6042849345007175
+    },
+    {
+      "S2": 0.7538969461806468,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00004",
+      "omega_pub_eV": 1.0601109214605433,
+      "s": 0.4,
+      "signed_tracked_gap_eV": 0.4801797522830302,
+      "signed_tracked_virtual_gap_eV": 0.6046305842070614
+    },
+    {
+      "S2": 0.7539038647142604,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00005",
+      "omega_pub_eV": 1.0551588786591648,
+      "s": 0.5,
+      "signed_tracked_gap_eV": 0.46109321792295965,
+      "signed_tracked_virtual_gap_eV": 0.6048989771235969
+    },
+    {
+      "S2": 0.7539124700009978,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00006",
+      "omega_pub_eV": 1.0502079020720232,
+      "s": 0.6000000000000001,
+      "signed_tracked_gap_eV": 0.44199498216930433,
+      "signed_tracked_virtual_gap_eV": 0.6050883385187444
+    },
+    {
+      "S2": 0.7539227009024945,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00007",
+      "omega_pub_eV": 1.045254797410392,
+      "s": 0.7000000000000001,
+      "signed_tracked_gap_eV": 0.4229277261480018,
+      "signed_tracked_virtual_gap_eV": 0.6051963057788394
+    },
+    {
+      "S2": 0.7539344987441599,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00008",
+      "omega_pub_eV": 1.0402964270026824,
+      "s": 0.8,
+      "signed_tracked_gap_eV": 0.40393436139124184,
+      "signed_tracked_virtual_gap_eV": 0.6052201369855877
+    },
+    {
+      "S2": 0.7539478069563081,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00009",
+      "omega_pub_eV": 1.0353298045633081,
+      "s": 0.9,
+      "signed_tracked_gap_eV": 0.38505797634598604,
+      "signed_tracked_virtual_gap_eV": 0.605156809260475
+    },
+    {
+      "S2": 0.7539625697750889,
+      "SCF_converged": true,
+      "branch_signature": "H0_L0",
+      "evaluation_id": "qm_00010",
+      "omega_pub_eV": 1.030352174273271,
+      "s": 1.0,
+      "signed_tracked_gap_eV": 0.36634186181992057,
+      "signed_tracked_virtual_gap_eV": 0.6050029499063339
+    }
+  ],
+  "start_q": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "target_crossings_s": [],
+  "target_omega_eV": 1.0299972498904655
+}

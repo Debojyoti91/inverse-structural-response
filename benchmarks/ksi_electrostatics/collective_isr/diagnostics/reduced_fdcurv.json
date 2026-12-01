@@ -1,0 +1,17 @@
+{
+  "status": "FAIL",
+  "directions": [
+    "isr",
+    "eig0",
+    "eig1",
+    "eig2"
+  ],
+  "failed": [
+    "eig0",
+    "eig1",
+    "eig2"
+  ],
+  "full_validation": "UNVERIFIED",
+  "automatic_reconstruction": false,
+  "criteria": "Unchanged original scalar, vector, step-size and noise gates"
+}

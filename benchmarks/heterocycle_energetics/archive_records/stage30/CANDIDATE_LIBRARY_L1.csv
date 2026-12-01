@@ -1,0 +1,29 @@
+id,name,family,modification,formula,heavy_atoms,H,second_row,n_conformer_starts,lever_hypothesis,frozen_sign_prediction_dtheta,realizability_evidence_verified_2026_10_21,role
+D0,"1,2,4-triazine (parent)",DEV,none,C3H3N3,6,3,0,1,reference,0,peer-reviewed synthesis (Paudler & Barton JOC 1966 doi:10.1021/jo01344a013),development reference
+D1,"5,6-dimethyl-1,2,4-triazine (M)",DEV,"5,6-Me2",C5H7N3,8,7,0,2,matched reference (alkyl),0,CAS 21134-90-7 (synthesis paper not opened),development reference
+D2,"6,7-dihydro-5H-cyclopenta[e]-1,2,4-triazine (P5)",DEV,C5-C6 5-ring annulation,C6H7N3,9,7,0,2,annulation angle redistribution,+ (measured +0.98 vs M),ring system only (ChemistryOpen 2025 doi:10.1002/open.202400306),development evidence (Stages 26/28)
+D3,"5,6,7,8-tetrahydro-1,2,4-benzotriazine (T6)",DEV,C5-C6 6-ring annulation,C7H9N3,10,9,0,2,annulation (6-ring),0 (measured +0.003 vs M),ring system only (same paper),development evidence (Stage 28)
+L01,"3-methyl-1,2,4-triazine",C3,3-Me,C4H5N3,7,5,0,1,ipso-angle (weak sigma donor),+ small,to classify in P0,lever
+L02,"3-tert-butyl-1,2,4-triazine",C3,3-tBu,C7H11N3,10,11,0,1,ipso-angle + bulk,+,to classify in P0,G0 probe
+L03,"3-(trimethylsilyl)-1,2,4-triazine",C3,3-SiMe3,C6H11N3Si,10,11,1,1,ipso-angle (sigma donor; Bent rule),+ (largest expected),to classify in P0,G0 probe
+L04,"3-phenyl-1,2,4-triazine",C3,3-Ph,C9H7N3,12,7,0,2,ipso-angle + conjugation,+ small,to classify in P0 (3-aryl triazines are a common class),G0 probe
+L05,"3-fluoro-1,2,4-triazine",C3,3-F,C3H2FN3,7,2,0,1,ipso-angle (sigma acceptor),- (closes),to classify in P0,G0 probe (opposite-direction control)
+L06,"3-methoxy-1,2,4-triazine",C3,3-OMe,C4H5N3O,8,5,0,2,ipso-angle (sigma acceptor / pi donor),-,to classify in P0,lever
+L07,"3-chloro-1,2,4-triazine",C3,3-Cl,C3H2ClN3,7,2,1,1,ipso-angle (sigma acceptor),-,to classify in P0,lever
+L08,"3-(methylthio)-1,2,4-triazine",C3,3-SMe,C4H5N3S,8,5,1,2,ipso-angle,none frozen,known compound (CAS 28735-21-9; synthesis paper not opened),lever
+L09,"3-amino-1,2,4-triazine",C3,3-NH2,C3H4N4,7,4,0,1,ipso-angle (pi donor); tautomer check,none frozen,commercial (CAS 1120-99-6),G0 probe
+L10,"3-cyano-1,2,4-triazine",C3,3-CN,C4H2N4,8,2,0,1,ipso-angle (acceptor),none frozen,to classify in P0,lever
+L11,"3-(trifluoromethyl)-1,2,4-triazine",C3,3-CF3,C4H2F3N3,10,2,0,1,ipso-angle (sigma acceptor),-,to classify in P0,lever
+L12,"5,6-dihydrocyclobuta[e]-1,2,4-triazine",ANN,C5-C6 4-ring annulation,C5H5N3,8,5,0,1,annulation (larger exo-angle compression),+ (larger than P5),none found in Stage 26 (class iv expected),G0 probe (physics extreme)
+L13,"6,7,8,9-tetrahydro-5H-cyclohepta[e]-1,2,4-triazine",ANN,C5-C6 7-ring annulation,C8H11N3,11,11,0,2,annulation (7-ring),- or 0,to classify in P0,G0 probe (opposite control)
+L14,"1,2,4-benzotriazine",ANN,C5-C6 benzo annulation,C7H5N3,10,5,0,1,aromatic annulation (electronic + geometric),none frozen,to classify in P0 (well-known class),G0 probe
+L15,"5,5,7,7-tetramethyl-P5",ANN,"P5 + 5,7-gem-dimethyl",C10H15N3,13,15,0,2,annulation + buttressing,+ (>= P5),ring system made as 3-ester (ChemistryOpen 2025),lever
+L16,"5,7-dihydrofuro[3,4-e]-1,2,4-triazine",ANN,C5-C6 oxa-5-ring annulation,C5H5N3O,9,5,0,2,annulation (heteroatom remote),+,to classify in P0,lever
+L17,"6-methyl-1,2,4-triazine",ELEC,6-Me,C4H5N3,7,5,0,1,ordinary substitution next to N1,none (control),to classify in P0,electronic control
+L18,"5-methyl-1,2,4-triazine",ELEC,5-Me,C4H5N3,7,5,0,1,ordinary substitution next to N4,none (control),to classify in P0,electronic control
+L19,"6-(trifluoromethyl)-1,2,4-triazine",ELEC,6-CF3,C4H2F3N3,10,2,0,1,ordinary EWG next to N1 (chemistry-only route to N2 preference),none (control),to classify in P0,electronic control
+L20,"5-(trifluoromethyl)-1,2,4-triazine",ELEC,5-CF3,C4H2F3N3,10,2,0,1,ordinary EWG next to N4,none (control),to classify in P0,electronic control
+L21,3-tert-butyl-P5,COMB,3-tBu + 5-ring annulation,C10H15N3,13,15,0,2,additive levers,+ (> L02 and > P5),to classify in P0,cooperative-design test
+L22,3-(trimethylsilyl)-P5,COMB,3-SiMe3 + 5-ring annulation,C9H15N3Si,13,15,1,2,additive levers,+ (> L03 and > P5),to classify in P0,cooperative-design test
+L23,"3-tert-butyl-5,6-dimethyl-1,2,4-triazine",COMB-REF,"3-tBu + 5,6-Me2",C9H15N3,12,15,0,2,matched reference for L21,n/a,to classify in P0,matched reference
+L24,"3-(trimethylsilyl)-5,6-dimethyl-1,2,4-triazine",COMB-REF,"3-SiMe3 + 5,6-Me2",C8H15N3Si,12,15,1,2,matched reference for L22,n/a,to classify in P0,matched reference

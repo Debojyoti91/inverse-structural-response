@@ -1,0 +1,62 @@
+{
+ "L21_s1": {
+  "tBu_rotamer": "syn-N4",
+  "N2-C3-Cq-Cme_deg": [
+   69.53524060019643,
+   -50.39647641059635,
+   -170.4064898218513
+  ],
+  "theta_start_deg": 120.49433305846185,
+  "graph_equals_s1": true
+ },
+ "L21_s2": {
+  "tBu_rotamer": "syn-N2",
+  "N2-C3-Cq-Cme_deg": [
+   129.53524060019643,
+   9.603523589403641,
+   -110.4064898218513
+  ],
+  "theta_start_deg": 120.49433305846185,
+  "graph_equals_s1": true
+ },
+ "L21_P0_start2_not_used": {
+  "tBu": [
+   170.44178248504372,
+   -69.49993307992084,
+   50.431712869273255
+  ],
+  "note": "P0 start 2 = tBu reflected through the ring plane with the same envelope = reflection of start 1 with the envelope flipped; it does not sample the second tBu rotamer"
+ },
+ "L23_s1": {
+  "tBu_rotamer": "syn-N4",
+  "N2-C3-Cq-Cme_deg": [
+   -77.26070163975527,
+   162.7070936110204,
+   42.7126830839102
+  ],
+  "theta_start_deg": 119.7669600349963,
+  "graph_equals_s1": true
+ },
+ "L23_s2": {
+  "tBu_rotamer": "syn-N2",
+  "N2-C3-Cq-Cme_deg": [
+   -17.260701639755272,
+   -137.2929063889796,
+   102.71268308391019
+  ],
+  "theta_start_deg": 119.7669600349963,
+  "graph_equals_s1": true
+ },
+ "L23_ring_methyl_dihedrals_s1": {
+  "N4-C5-C-H": [
+   119.51879892006006,
+   0.12781737452224345,
+   -119.26756909863818
+  ],
+  "N1-C6-C-H": [
+   -119.61406413973953,
+   119.238464636709,
+   -0.19111767345111205
+  ]
+ }
+}

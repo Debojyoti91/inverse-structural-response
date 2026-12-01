@@ -1,0 +1,55 @@
+{
+  "unrestricted": {
+    "chi_MVcm2_per_Eh": 13240.277820158546,
+    "unit_response_sha256": "da46e2ea8cf2feed471330349e127a9f2263141efb9e36d9e97f50f7a175f791",
+    "description": "Unrestricted ISR: minimum analytical-harmonic energy at fixed linear field change, original frozen boundary",
+    "targets": {
+      "-5": {
+        "label": "tv_unrestricted_-5",
+        "coordinate_hash": "e67fbf3d639a046e714c5480bc11729b298a0a20ca530791c0acd39d4a059453"
+      },
+      "5": {
+        "label": "tv_unrestricted_+5",
+        "coordinate_hash": "edeb6c17cfa2ae45fe04362bb63a6faa3a05a498bcd09395e6a394e8270ba327"
+      },
+      "-10": {
+        "label": "tv_unrestricted_-10",
+        "coordinate_hash": "18d233ffe899f99343e7f990b775d640da1dc8fca0e379f3d0c65b62b8717eef"
+      },
+      "10": {
+        "label": "tv_unrestricted_+10",
+        "coordinate_hash": "b3be770c092b210d200a08e2624ea489a7f5bf6501dc67d221f56d1eb3136a8c"
+      }
+    }
+  },
+  "probe_frozen": {
+    "chi_MVcm2_per_Eh": 6973.987095896919,
+    "unit_response_sha256": "e7fc574da9044890301963bac312a795cc2a3316fcbaba39fccb6133977c6b48",
+    "description": "ISR with every mobile probe atom additionally frozen",
+    "targets": {
+      "-5": {
+        "label": "tv_probe_frozen_-5",
+        "coordinate_hash": "cf8e3c7b13f56ff2e9e37896eccb20a93224561f2da4fb411528e048e87410df"
+      },
+      "5": {
+        "label": "tv_probe_frozen_+5",
+        "coordinate_hash": "7bab709f62bfc53aceca60bad8854de36ad71a5a54025d374a15b8340f27a08c"
+      }
+    }
+  },
+  "bond_preserving": {
+    "chi_MVcm2_per_Eh": 4930.371268839446,
+    "unit_response_sha256": "5a1b844e7f0e7dfe30684c77da6a97eaa08efda1dc022f1a896082b8110e3033",
+    "description": "ISR with C=O and the four O-H bond lengths constrained to zero first-order change",
+    "targets": {
+      "-5": {
+        "label": "tv_bond_preserving_-5",
+        "coordinate_hash": "0df369d22c7bde68b8505a7632cab7a78dbb5814d5467f9463aaa5aa5f95385c"
+      },
+      "5": {
+        "label": "tv_bond_preserving_+5",
+        "coordinate_hash": "01c0f11f953861b1a1dd72054418fc8be8dfe8259b7f335dd1b97893116324c2"
+      }
+    }
+  }
+}

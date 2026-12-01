@@ -1,0 +1,27 @@
+{"event": "admit", "time": "2026-10-23T02:40:05", "t": 1792741205.161015, "block": "T01", "commitments": 0.0, "block_ub": 7.765294475819469, "stop": 31.5}
+{"event": "admit", "time": "2026-10-23T02:40:05", "t": 1792741205.162672, "block": "T02", "commitments": 7.765294475819469, "block_ub": 7.648480621184994, "stop": 31.5}
+{"event": "launch", "time": "2026-10-23T02:40:05", "t": 1792741205.1966321, "uid": "PB_T01_N2", "attempt": 1, "pid": 11258, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": false}, "commitments": 15.21088161506112, "ub": 0.20289348194334242}
+{"event": "launch", "time": "2026-10-23T02:40:05", "t": 1792741205.2335172, "uid": "PB_T01_N1", "attempt": 1, "pid": 11262, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": false}, "commitments": 15.21088161506112, "ub": 0.20289348194334242}
+{"event": "end", "time": "2026-10-23T02:41:35", "t": 1792741295.3042638, "uid": "PB_T01_N2", "attempt": 1, "status": "DONE"}
+{"event": "end", "time": "2026-10-23T02:41:35", "t": 1792741295.306038, "uid": "PB_T01_N1", "attempt": 1, "status": "DONE"}
+{"event": "launch", "time": "2026-10-23T02:41:35", "t": 1792741295.3781881, "uid": "HS_T01_neutral", "attempt": 1, "pid": 11434, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": false}, "commitments": 13.745553334224216, "ub": 1.4576484743925247}
+{"event": "launch", "time": "2026-10-23T02:41:35", "t": 1792741295.425461, "uid": "HS_T01_N2", "attempt": 1, "pid": 11438, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": false}, "commitments": 13.621407081366517, "ub": 1.5817947272502226}
+{"event": "end", "time": "2026-10-23T03:01:16", "t": 1792742476.071502, "uid": "HS_T01_neutral", "attempt": 1, "status": "DONE"}
+{"event": "launch", "time": "2026-10-23T03:01:16", "t": 1792742476.116364, "uid": "HS_T01_N1", "attempt": 1, "pid": 13790, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": false}, "commitments": 13.466974475976865, "ub": 1.5817947272502226}
+{"event": "end", "time": "2026-10-23T03:03:06", "t": 1792742586.198179, "uid": "HS_T01_N2", "attempt": 1, "status": "DONE"}
+{"event": "launch", "time": "2026-10-23T03:03:06", "t": 1792742586.2421231, "uid": "RP_T01_N2", "attempt": 1, "pid": 13989, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": false}, "commitments": 12.156383712964297, "ub": 2.7382695830398136}
+{"event": "end", "time": "2026-10-23T03:20:26", "t": 1792743626.825664, "uid": "RP_T01_N2", "attempt": 1, "status": "DONE"}
+{"event": "launch", "time": "2026-10-23T03:20:26", "t": 1792743626.8736799, "uid": "PB_T02_N2", "attempt": 1, "pid": 16137, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 13.107111312081788, "ub": 0.19778174540731644}
+{"event": "end", "time": "2026-10-23T03:22:06", "t": 1792743726.975127, "uid": "PB_T02_N2", "attempt": 1, "status": "DONE"}
+{"event": "launch", "time": "2026-10-23T03:22:07", "t": 1792743727.021666, "uid": "PB_T02_N1", "attempt": 1, "pid": 16405, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 13.018412853330746, "ub": 0.19778174540731644}
+{"event": "end", "time": "2026-10-23T03:22:47", "t": 1792743767.067283, "uid": "HS_T01_N1", "attempt": 1, "status": "DONE"}
+{"event": "launch", "time": "2026-10-23T03:22:47", "t": 1792743767.111495, "uid": "HS_T02_neutral", "attempt": 1, "pid": 16474, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 11.605744677294153, "ub": 1.4576484743925247}
+{"event": "end", "time": "2026-10-23T03:23:47", "t": 1792743827.176437, "uid": "PB_T02_N1", "attempt": 1, "status": "DONE"}
+{"event": "launch", "time": "2026-10-23T03:23:47", "t": 1792743827.220753, "uid": "HS_T02_N2", "attempt": 1, "pid": 16604, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 11.384576769115334, "ub": 1.5817947272502226}
+{"event": "end", "time": "2026-10-23T03:42:28", "t": 1792744948.420969, "uid": "HS_T02_neutral", "attempt": 1, "status": "DONE"}
+{"event": "launch", "time": "2026-10-23T03:42:28", "t": 1792744948.469557, "uid": "HS_T02_N1", "attempt": 1, "pid": 18874, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 11.230541801410821, "ub": 1.5817947272502226}
+{"event": "end", "time": "2026-10-23T03:45:18", "t": 1792745118.654188, "uid": "HS_T02_N2", "attempt": 1, "status": "DONE"}
+{"event": "launch", "time": "2026-10-23T03:45:18", "t": 1792745118.698658, "uid": "RP_T02_N2", "attempt": 1, "pid": 19190, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 10.025629038947441, "ub": 2.6316792014773913}
+{"event": "end", "time": "2026-10-23T04:03:59", "t": 1792746239.9129841, "uid": "HS_T02_N1", "attempt": 1, "status": "DONE"}
+{"event": "end", "time": "2026-10-23T04:04:29", "t": 1792746269.945933, "uid": "RP_T02_N2", "attempt": 1, "status": "DONE"}
+{"event": "terminal", "time": "2026-10-23T04:04:29", "t": 1792746269.952051, "status": "DONE", "spent": 11.144524455070496}

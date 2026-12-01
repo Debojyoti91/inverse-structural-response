@@ -1,0 +1,14 @@
+PROPOSED DATA LICENSE — DRAFT PENDING CONFIRMATION
+===================================================
+Proposed: Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Scope (once confirmed): source data, archived records, structures, derivative arrays and figures
+created by the authors in source_data/, benchmarks/, figures/ and provenance/.
+
+Excluded third-party material, which remains under its own terms:
+- PDB entries 5KP4 and 1OH0 (wwPDB, CC0 1.0): cite the entries.
+- Numerical values cited from Wu & Boxer, J. Am. Chem. Soc. 138, 11890 (2016) and from the NIST
+  Chemistry WebBook / Hunter & Lias (1998): cite the original sources.
+
+Copyright holder(s): [TO BE CONFIRMED BY THE AUTHORS]

@@ -1,0 +1,4 @@
+challenge,molecule,app,cco_outcome,cco_iterations,cco_converged,cco_dE_QM_kcal,cco_alloc_core_h,isr_final_label,isr_alloc_core_h_per_challenge,matched_certified
+"1,2,3-triazine_coupled_p","1,2,3-triazine",C,CCO_CERTIFIED,4,True,0.693544400470909,0.3847899855507745,ISR2R_ONLY_CERTIFIED,1.1143085610866548,True
+ethyloxidanyl_coupled_p,ethyloxidanyl,A,CCO_CERTIFIED,5,True,1.0957443773454854,0.2279925567573971,ISR2R_ONLY_CERTIFIED,0.38471253991127013,True
+vinylacetylene_coupled_p,vinylacetylene,B,CCO_CERTIFIED,12,True,1.1550518358835853,0.28972422891192967,ISR1_CERTIFIED,0.17620079967710706,False

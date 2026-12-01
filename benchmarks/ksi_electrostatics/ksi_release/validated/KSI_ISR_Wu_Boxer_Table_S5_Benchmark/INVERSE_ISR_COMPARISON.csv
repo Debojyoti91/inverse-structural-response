@@ -1,0 +1,3 @@
+target_dF_MVcm,published_s_A,k_MVcm_per_A,s_ISR_linear_A,abs_err_linear_A,rel_err_linear,s_ISR_second_order_A,abs_err_second_order_A,s_required_by_own_DFT_endpoints_A,note
+8.7,0.1,78.4992,0.11083,0.01083,0.1083,0.10572,0.00572,0.13421,reciprocal of the forward prediction; not statistically independent; no minimum-energy claim
+14.7,0.2,78.4992,0.18726,-0.01274,-0.0637,0.1735,-0.0265,0.28076,reciprocal of the forward prediction; not statistically independent; no minimum-energy claim

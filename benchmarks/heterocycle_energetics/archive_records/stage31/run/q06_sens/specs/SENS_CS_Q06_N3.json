@@ -1,0 +1,33 @@
+{
+ "uid": "SENS_CS_Q06_N3",
+ "kind": "opt_clamped",
+ "charge": 1,
+ "start": {
+  "from_unit": "T1_Q06_s2",
+  "attach_site": 2,
+  "from_dir": "stage31/run/pilot/units/T1_Q06_s2"
+ },
+ "candidate": "Q06",
+ "family": "pyrimidine",
+ "actuator": [
+  0,
+  3
+ ],
+ "actuator_kind": "distance",
+ "site": 2,
+ "clamp": {
+  "atoms": [
+   0,
+   3
+  ],
+  "kind": "distance",
+  "value": 2.7351027325577055
+ },
+ "stability": true,
+ "sp": [
+  "b3lyp",
+  "pbe0"
+ ],
+ "expected_conformer": "6@3:syn-4",
+ "release": "Q06-SENS"
+}

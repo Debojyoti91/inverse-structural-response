@@ -1,0 +1,180 @@
+{
+  "unit": {
+    "unit_id": "vinylacetylene_d1_3_m",
+    "molecule": "vinylacetylene",
+    "kind": "candidate",
+    "candidate_id": "vinylacetylene_d1_3_m",
+    "central_core_h": 0.22431518342759874,
+    "reservation_core_h": 0.5607879585689969,
+    "order": 17,
+    "execution_authorized": false
+  },
+  "prediction": {
+    "candidate_id": "vinylacetylene_d1_3_m",
+    "molecule": "vinylacetylene",
+    "role": "CONTROL",
+    "atoms_1based": "1;3",
+    "coordinate_type": "distance_clamped_other_coordinates_relaxed",
+    "target_IP_eV": "-0.025",
+    "reference_distance_A": "2.449205335754182",
+    "clamp_change_A": "-0.06473292458007192",
+    "clamp_value_A": "2.38447241117411",
+    "predicted_IP_change_eV": "-0.024999999999999998",
+    "harmonic_deformation_kcal": "0.5247000738608674",
+    "linear_reference_force_correction_kcal": "-0.00013665810631571478",
+    "retention": "0.05440869999657004",
+    "relaxed_force_constant_Eh_per_bohr2": "0.11175646159627223",
+    "relaxed_IP_slope_eV_per_A": "0.38620223266872555",
+    "direct_IP_slope_eV_per_A": "0.7891035842786007",
+    "gradient_score": "0.3487388199796869",
+    "predicted_max_atom_displacement_A": "0.11381471458257918",
+    "predicted_max_bond_change_A": "0.0130157168220284",
+    "finite_geometry_vs_linear_clamp_difference_A": "0.0003971476391106954",
+    "conventional_KKT_max_abs_q_difference": "2.220446049250313e-16",
+    "linear_target_residual_eV": "3.469446951953614e-18",
+    "prediction_status": "HARMONIC_PREDICTION_NO_NEW_QM",
+    "source": "stage28/phaseB/setup/vinylacetylene/system.npz",
+    "ISR_rank": "4",
+    "compliance_rank": "4",
+    "gradient_rank": "4",
+    "chemistry_rank": "UNRANKED",
+    "chemistry_alternative_rank": "UNRANKED",
+    "selected_by": "NONE"
+  },
+  "model": {
+    "symbols": [
+      "C",
+      "C",
+      "C",
+      "C",
+      "H",
+      "H",
+      "H",
+      "H"
+    ],
+    "geometry_A": [
+      [
+        -0.0096090567,
+        0.0052243438,
+        -0.0
+      ],
+      [
+        1.3339046431,
+        -0.0150087899,
+        -0.0
+      ],
+      [
+        2.1193503514,
+        -1.2056177662,
+        -0.0
+      ],
+      [
+        2.8213131729,
+        -2.1978870808,
+        -0.0
+      ],
+      [
+        3.4278112842,
+        -3.0784167482,
+        -0.0
+      ],
+      [
+        -0.5936464215,
+        -0.9146922312,
+        -0.0
+      ],
+      [
+        -0.5511860687,
+        0.9502933757,
+        -0.0
+      ],
+      [
+        1.8890462984,
+        0.9268054371,
+        -0.0
+      ]
+    ],
+    "reference_IP_eV": 9.329047972358063,
+    "reference_neutral_Eh": -154.7620278503557,
+    "reference_cation_Eh": -154.41919166082738,
+    "reference_bonds_atoms0": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "reference_cation_state_gap_eV": 1.08860847706255,
+    "torsion_atoms0": null,
+    "electrons_neutral": 28,
+    "electrons_cation": 27,
+    "source": "stage28/phaseB/setup/vinylacetylene/system.npz"
+  },
+  "configuration": {
+    "functional": "b3lyp",
+    "dispersion": "d3bj",
+    "basis": "aug-cc-pvdz",
+    "grid_level": 5,
+    "scf_conv_tol_Eh": 1e-10,
+    "scf_conv_tol_grad": 1e-07,
+    "scf_max_cycle": 200,
+    "neutral_charge": 0,
+    "neutral_spin_2S": 0,
+    "neutral_method": "RKS",
+    "cation_charge": 1,
+    "cation_spin_2S": 1,
+    "cation_method": "UKS"
+  },
+  "criteria": {
+    "target_tolerance_eV": 0.002,
+    "root_energy_tolerance_Eh": 1e-06,
+    "reference_IP_tolerance_eV": 0.0002,
+    "SCF_S2_cation_max": 0.8,
+    "occupied_overlap_min": 0.95,
+    "hole_overlap_min": 0.9,
+    "reference_cation_state_gap_min_eV": 0.25,
+    "clamp_tolerance_A": 0.0001,
+    "max_atom_displacement_A": 0.15,
+    "max_bond_change_A": 0.05,
+    "max_bond_angle_change_deg": 5.0,
+    "max_defined_torsion_change_deg": 15.0,
+    "minimum_pair_distance_A": 0.65,
+    "plane_RMS_A": 0.1,
+    "negative_deformation_floor_kcal": -0.005,
+    "replica_IP_difference_eV": 0.0002,
+    "replica_energy_difference_kcal": 0.005,
+    "replica_geometry_RMSD_A": 0.002,
+    "energy_resolution_floor_kcal": 0.005,
+    "geometry_maxsteps": 80,
+    "convergence_energy_Eh": 1e-07,
+    "convergence_grms_Eh_bohr": 0.00015,
+    "convergence_gmax_Eh_bohr": 0.00025,
+    "convergence_drms_A": 0.0006,
+    "convergence_dmax_A": 0.0009
+  },
+  "scientific_study_sha256": "ecc160c50b1cf11ff87beefe5ae1b652dd9eb0fad00ad16262129724bb33a935",
+  "execution_authorized": false
+}

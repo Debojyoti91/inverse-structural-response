@@ -1,0 +1,39 @@
+{
+ "started": "2026-10-22T01:44:45",
+ "amendment": "P4_AMENDMENT_4",
+ "ceiling": 45.1,
+ "stop": 44.6,
+ "decisions": [
+  {
+   "phase": "CV",
+   "uids": [
+    "CV_L21_N1_synN4"
+   ],
+   "time": "01:44:45",
+   "spent": 35.30751363356908,
+   "projection": {
+    "CV_L21_N1_synN4": 2.323811830414666
+   },
+   "launch": true
+  }
+ ],
+ "ac_waits": [],
+ "classification": {
+  "class": "CONVERGED_TO_ORIGINAL",
+  "dE_LE_kJ": 7.580527573204563e-05,
+  "dE_Lgeo_kJ": 0.002220138203971192,
+  "final_rotamer": "syn-N2",
+  "dihedrals": [
+   0.4341355658725033,
+   -120.55302399659136,
+   121.44700028612696
+  ],
+  "theta": 116.66028111097478,
+  "theta_original": 116.66059478175647,
+  "competitive": false,
+  "competitive_threshold_kJ": 5.708009502430057,
+  "dE_PBE0_kJ": -0.0015776300861392429
+ },
+ "branch": "stop (CONVERGED_TO_ORIGINAL, competitive=False)",
+ "finished": "2026-10-22T02:36:33"
+}

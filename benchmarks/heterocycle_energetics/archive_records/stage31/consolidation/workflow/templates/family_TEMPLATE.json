@@ -1,0 +1,20 @@
+{
+ "_comment": "Template for a new six-membered azine family. Fill name, core_labels, sites, target/other site. Leave the actuator and every number unset: status PENDING_REFERENCE means they come only from the family's own reference run (isr31/reference.py R1-R4) and its gate. Never copy constants from another family.",
+ "family": {
+  "name": "NEWFAMILY",
+  "core_labels": ["N1", "C2", "C3", "N4", "C5", "C6"],
+  "sites": {"N1": 0, "N4": 3},
+  "target_site": "N4",
+  "other_site": "N1",
+  "actuator": [],
+  "actuator_kind": "",
+  "status": "PENDING_REFERENCE",
+  "c0": null, "dc_star": null, "s_B": null, "s_B_pbe0": null,
+  "delta_rel_parent": null, "delta_rel_parent_pbe0": null, "delta_s_parent": null, "delta_s_parent_pbe0": null,
+  "ddelta_plus": null, "tau": null,
+  "parent_records": {},
+  "provenance": "to be completed by the family reference run; state the ISR target (+0.010 e in f- at the target site) and the gate result"
+ },
+ "chem": {"labels": ["N1", "C2", "C3", "N4", "C5", "C6"], "sites": [1, 4]},
+ "group": {"id": "G3", "lib": "stage31/library/group3", "parent": "X00"}
+}

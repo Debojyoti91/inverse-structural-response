@@ -1,0 +1,21 @@
+{
+ "uid": "PB_L21_N2",
+ "threads": 4,
+ "charge": 1,
+ "clamp_deg": null,
+ "kind": "sp_pbe0",
+ "status": "DONE",
+ "species_uid": "T2_L21_N2_s1",
+ "L_M": {
+  "E_Eh": -554.157460776736,
+  "converged": true,
+  "nbf": 443,
+  "incore": false,
+  "homo_lumo_gap_eV": 5.2701501910267785,
+  "wall_s": 388.1628887653351
+ },
+ "wall_s": 388.5958378314972,
+ "cpu_s": 1522.0540330000001,
+ "alloc_core_h": 0.431773153146108,
+ "cpu_over_wall": 3.9168047745791674
+}

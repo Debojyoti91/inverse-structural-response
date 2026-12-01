@@ -1,0 +1,29 @@
+{
+ "uid": "T1_T01_s2",
+ "kind": "opt_lgeo",
+ "backend": "frozen-stage30",
+ "maxmem_mb": 20000,
+ "threads": 4,
+ "charge": 0,
+ "site": null,
+ "candidate": "T01",
+ "family": "124triazine",
+ "start_time": "2026-10-22T12:21:32",
+ "status": "DONE",
+ "E_Lgeo_Eh": -514.6334128703546,
+ "opt_steps": 12,
+ "actuator": 121.5550500634856,
+ "clamp": null,
+ "graph_preserved": true,
+ "ring_planarity_A": 8.788447984758808e-05,
+ "conformer": "6@2:syn-1|10@4:syn-5|11@5:syn-4",
+ "timing_s": {
+  "opt": 430.2644500732422
+ },
+ "wall_s": 430.7519052028656,
+ "cpu_s": 1643.198857,
+ "alloc_core_h": 0.478613228003184,
+ "cpu_core_h": 0.4564441269444445,
+ "cpu_over_wall": 3.814722203552702,
+ "end_time": "2026-10-22T12:28:43"
+}

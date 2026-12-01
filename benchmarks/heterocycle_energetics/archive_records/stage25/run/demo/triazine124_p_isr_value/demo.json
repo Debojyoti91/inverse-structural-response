@@ -1,0 +1,115 @@
+{
+ "tag": "triazine124_p_isr_value",
+ "molecule": "triazine124",
+ "app": "C",
+ "actuator": "Angle(N1-N2-C3)",
+ "variant": "isr_value",
+ "sign": 1,
+ "prediction": {
+  "clamp_change": 0.03556676859663992,
+  "clamp_target_value": 120.23166403174639,
+  "clamp_R0_value": 118.19383830024049,
+  "harmonic_retention": 0.7955813062255238,
+  "predicted_property_change": 0.007955813062255238,
+  "predicted_dE_kcal": null,
+  "predicted_constraint_force_Eh_per_unit": null
+ },
+ "optimisation": {
+  "wall_s": 113.15853714942932,
+  "cpu_s": 416.91321899999997,
+  "steps": 11
+ },
+ "constrained_point": {
+  "props": {
+   "gap": 4.393127277702447,
+   "ip": 9.36218444340009,
+   "fminus": 0.20110931999999998
+  },
+  "delta": {
+   "gap": -0.04710427132110251,
+   "ip": -0.04722406807677437,
+   "fminus": 0.007885249999999983
+  },
+  "E_Eh": -280.3733451089009,
+  "dE_kcal": 0.23800009500795524,
+  "hole_from_homo": 0,
+  "S2_cation": 0.7562111746873157,
+  "grad_max_atom_nN": 1.2039528962286363,
+  "grad_rms_Eh_bohr": 0.0036300929316263066,
+  "clamp_value": 120.23155789729165,
+  "constraint_force_lambda_Eh_per_unit": 0.02120694596735455,
+  "constraint_force_per_atom_nN": {
+   "N1": 0.6954608891289153,
+   "N2": 1.2043023345494734,
+   "C3": 0.6935295707796924
+  },
+  "residual_force_max_atom_nN": 0.0024473798108137863
+ },
+ "eckart_residual_max_atom_A": 1.1102574722664656e-16,
+ "structure_vs_R0": {
+  "rms_displacement_A": 0.009134642693203514,
+  "max_atom_displacement_A": 0.019962183391758457,
+  "max_abs_pair_distance_change_A": 0.025263492443457825,
+  "max_abs_covalent_bond_change_A": 0.004422293929016385,
+  "shortest_pair_distance_A": 1.0896189053440546,
+  "max_abs_angle_change_deg": 2.0377195970511943,
+  "max_abs_dihedral_change_deg": 4.842767507988505e-12,
+  "max_abs_out_of_plane_change_deg": 9.261360644685304e-13,
+  "n_dihedral_primitives": 13,
+  "connectivity_preserved": true,
+  "geometry_valid": true,
+  "geometry_flags": {
+   "short_contact": false,
+   "excessive_motion": false,
+   "bond_breaking": false
+  }
+ },
+ "admissibility": {
+  "gate2": "PASS",
+  "gate2_reasons": [],
+  "rule": "TR23",
+  "fractions": {
+   "bond": 0.08844587858032771,
+   "angle": 0.4075439194102389,
+   "torsion": 3.2285116719923366e-13
+  },
+  "stage14_envelope_diagnostic": {
+   "gate2": "PASS",
+   "gate2_reasons": [],
+   "domain_fractions": {
+    "rms_displacement_A": 0.10187946081836802,
+    "max_atom_displacement_A": 0.16888444462544605,
+    "max_abs_dihedral_change_deg": 1.5875109206399094e-13
+   }
+  }
+ },
+ "strain_harmonic_of_Q": {
+  "dE_harm_Eh": 0.0003809086805218737,
+  "dE_harm_kcal_mol": 0.23902380575631502,
+  "dE_over_kT298": 0.40350495817995097,
+  "strain_class": "THERMAL(<=kT)",
+  "max_atom_holding_force_Eh_bohr": 0.014696456705953596,
+  "max_atom_holding_force_nN": 1.2108004323007249,
+  "energy_share_below_200_cm1": 0.0,
+  "energy_share_below_500_cm1": 2.0932426555783466e-22,
+  "top_modes": [
+   {
+    "mode": 3,
+    "freq_cm1": 634.8551562251429,
+    "energy_share": 0.2802556949996645
+   },
+   {
+    "mode": 4,
+    "freq_cm1": 727.4088756970107,
+    "energy_share": 0.24044793869671183
+   },
+   {
+    "mode": 10,
+    "freq_cm1": 1068.8966375792795,
+    "energy_share": 0.19678174297555082
+   }
+  ]
+ },
+ "certification": null,
+ "written": "2026-10-20T16:06:49"
+}

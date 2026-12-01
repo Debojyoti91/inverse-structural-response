@@ -1,0 +1,21 @@
+source,challenge,application,method,full_certified,iterations,dE_QM_kcal,total_alloc_first_target_incl_setup,alloc_excl_setup
+Stage 25 (purposive),ethyl_coupled_p,A,ISR (Stage 23),False,,4.190784829932981,0.07371366779009501,
+Stage 25 (purposive),ethyl_coupled_p,A,CCO (Stage 23),True,8,2.9053672746999215,0.08712087684207492,
+Stage 25 (purposive),cyano_methyl_aminyl_coupled_m,A,ISR (Stage 23),True,,0.35779965649504614,0.33916833334498936,
+Stage 25 (purposive),cyano_methyl_aminyl_coupled_m,A,CCO (Stage 25),True,6,0.348291282075608,0.24048768043518065,
+Stage 25 (purposive),acrylonitrile_coupled_p,B,ISR (Stage 23),False,,1.7939396898210653,0.5213321985138787,
+Stage 25 (purposive),acrylonitrile_coupled_p,B,reduced ISR-2 (Stage 24),False,,,0.7233662438392638,
+Stage 25 (purposive),acrylonitrile_coupled_p,B,CCO (Stage 23),False,12,1.659520840859477,0.385995222460361,
+Stage 25 (purposive),butadiene_coupled_p,B,ISR (Stage 23),True,,0.6059085027349232,1.1308902944458854,
+Stage 25 (purposive),butadiene_coupled_p,B,CCO (Stage 25),True,4,0.5873506851531619,0.8258059423678346,
+Stage 25 (purposive),imidazole_coupled_p,C,ISR (Stage 23),False,,0.5913888648161532,2.1589179605907862,
+Stage 25 (purposive),imidazole_coupled_p,C,"reduced ISR-2 (Stage 24, after ISR-1 rejection)",True,,0.6582683390027305,2.974838947190179,
+Stage 25 (purposive),imidazole_coupled_p,C,CCO (Stage 23 optimisation + Stage 25 certification),True,6,0.675395063465813,1.8423204065193126,
+Stage 25 (purposive),triazine124_coupled_p,C,ISR (Stage 23),True,,0.3041549587822223,3.0238241312238907,
+Stage 25 (purposive),triazine124_coupled_p,C,CCO (Stage 25),True,6,0.29715670448612774,2.61332163911925,
+Stage 28 (seeded subset),"1,2,3-triazine_coupled_p",C,CCO (Stage 28),True,4,0.693544400470909,,0.3847899855507745
+Stage 28 (seeded subset),"1,2,3-triazine_coupled_p",C,ISR (ISR2R_ONLY_CERTIFIED),True,,,,1.1143085610866548
+Stage 28 (seeded subset),ethyloxidanyl_coupled_p,A,CCO (Stage 28),True,5,1.0957443773454854,,0.2279925567573971
+Stage 28 (seeded subset),ethyloxidanyl_coupled_p,A,ISR (ISR2R_ONLY_CERTIFIED),True,,,,0.38471253991127013
+Stage 28 (seeded subset),vinylacetylene_coupled_p,B,CCO (Stage 28),True,12,1.1550518358835853,,0.28972422891192967
+Stage 28 (seeded subset),vinylacetylene_coupled_p,B,ISR (ISR1_CERTIFIED),True,,,,0.17620079967710706

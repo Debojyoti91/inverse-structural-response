@@ -1,0 +1,60 @@
+{
+ "uid": "REF_N3_minus",
+ "kind": "opt_clamped",
+ "backend": "frozen-stage30",
+ "maxmem_mb": 20000,
+ "threads": 4,
+ "charge": 1,
+ "site": 2,
+ "candidate": "parent",
+ "family": "pyrimidine",
+ "start_time": "2026-10-22T11:47:02",
+ "status": "DONE",
+ "E_Lgeo_Eh": -264.49849617592906,
+ "opt_steps": 9,
+ "actuator": 2.6856161603508264,
+ "clamp": 2.685615811021304,
+ "graph_preserved": true,
+ "ring_planarity_A": 2.6980229524505983e-06,
+ "conformer": "rigid",
+ "timing_s": {
+  "opt": 37.11612915992737,
+  "stab": 28.661226987838745,
+  "sp_b3lyp": 8.699152946472168,
+  "sp_pbe0": 8.5939199924469
+ },
+ "L_geo_stability": {
+  "level": "L_geo",
+  "converged": true,
+  "internal_stable": true,
+  "external_stable": true,
+  "wall_s": 28.661226987838745
+ },
+ "L_E": {
+  "E_Eh": -264.7215927499044,
+  "converged": true,
+  "nbf": 183,
+  "incore": true,
+  "homo_lumo_gap_eV": 5.289595946775649,
+  "wall_s": 8.699152946472168
+ },
+ "L_M": {
+  "E_Eh": -264.4076060640712,
+  "converged": true,
+  "nbf": 183,
+  "incore": true,
+  "homo_lumo_gap_eV": 5.7681820176485985,
+  "wall_s": 8.5939199924469
+ },
+ "mapping": {
+  "proton_on_site": true,
+  "d_site_A": 1.023338952296509,
+  "d_nearest_other_heavy_A": 2.055465893693665
+ },
+ "wall_s": 83.60038614273071,
+ "cpu_s": 297.113806,
+ "alloc_core_h": 0.09288931793636745,
+ "cpu_core_h": 0.08253161277777778,
+ "cpu_over_wall": 3.5539764791604957,
+ "end_time": "2026-10-22T11:48:25"
+}

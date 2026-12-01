@@ -1,0 +1,29 @@
+{
+  "QM_DeltaE_Eh": 0.01770300707269712,
+  "Q_modes": [
+    -1.1915977181811224,
+    -0.19725130505887742,
+    0.011056054013879683,
+    -0.1302696790943965,
+    -0.05977143373603236,
+    0.02962046975712999,
+    -0.06580028131717282,
+    -0.002850960222134187,
+    -0.01772473044427139,
+    0.018795512727866674,
+    0.011376627644946933,
+    0.02161940493405782
+  ],
+  "S2": 0.7547122684786647,
+  "SCF_converged": true,
+  "closure_error_eV": 0.044262732600523644,
+  "diagnostic_only": true,
+  "evaluation_id": "qm_00001",
+  "geometry_valid": false,
+  "note": "Independent QM at the endpoint predicted with the 0.006 A W tensor; not a primary Stage-11 result.",
+  "omega_R0_reference_eV": 1.0799972498904655,
+  "omega_pub_eV": 1.1742599824909892,
+  "radical": "methylaminyl",
+  "realized_delta_omega_eV": 0.09426273260052365,
+  "target_eV": 0.05
+}

@@ -1,0 +1,16 @@
+{
+ "written": "2026-10-23T02:36:19",
+ "note": "Release-3 (Tier 3b T01/T02) and Q06-SENS execution freeze, before any Release-3 QM. The Q06-SENS protocol and spec are frozen in R2. No earlier frozen file is changed.",
+ "files": {
+  "stage31/RELEASE3_EXECUTION.md": "fc13778451282e7ebe7e65425123446074ba4453ea40dd0b6463cf72d5fd2a33",
+  "stage31/T06_TIER3A_EXPLORATORY_NOTE.md": "84070c55d6d639443f6e79f2fffe6d8d7adf20a354170b02e03da9949615fea7",
+  "stage31/isr31/release3.py": "7a4a26f7fd62b720f34eb0413923705dd8d2d580ee218a59e4f2e00532715906",
+  "stage31/tests/test_release3.py": "e69acc939defe09cd5413963314ce5cbace6acd362f3e3bc6282c3cc83ad9e81",
+  "stage31/tools/preflight_r3.py": "7163612af005d175bd2a9c409de04251c3a6e6494ce9582c10c49f39216674e5",
+  "stage31/tools/memmon_r3.sh": "c9a2025ed666ef8fa5c6cbbe9e98413d52b291457d5b7b0f58f8ccd87fc7ae44",
+  "stage31/tools/report_r2.py": "912fe15205e2f4b736726f4d21f78b708697c1afd20e9117302b3f90edd62f82",
+  "stage31/run/release3/APPROVAL_R3.json": "15e440e99cfb4a4aabf42ab9130f006375e1449906cd413b49a3c633ebcb26f9",
+  "stage31/run/release3/GUARD_R3.json": "876c0d3ddd049bdf055a12a84e071edaee136c6a769deffa4b33559945c167eb",
+  "stage31/run/q06_sens/APPROVAL_Q06SENS.json": "3bac02dfe9c7c7696da66d5bc232c3d7a5caf6d1b7276d1ae147b78248f92bd6"
+ }
+}

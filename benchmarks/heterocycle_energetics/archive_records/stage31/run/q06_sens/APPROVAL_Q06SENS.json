@@ -1,0 +1,25 @@
+{
+ "campaign": "Q06-SENS",
+ "tier": "Q06-SENS",
+ "approved": "2026-10-23",
+ "recorded": "2026-10-23T02:34:30",
+ "approved_by": "user (Stage 31 Release 3 brief)",
+ "title": "Q06 anti-methoxy conformer-sensitivity diagnostic (separately accounted)",
+ "scope": {
+  "order": [
+   [
+    "G2",
+    "Q06"
+   ]
+  ],
+  "protocol": "RELEASE2_Q06_ROTAMER_SENSITIVITY_PROTOCOL.md + run/release2/Q06_SENSITIVITY_SPEC.json (frozen R2)"
+ },
+ "ceiling": 4.0,
+ "stop": 3.5,
+ "conditions": [
+  "protocol and comparison rules frozen before execution",
+  "results kept outside the original prospective Group-2 classifications",
+  "the original Q06 result is not overwritten",
+  "separate accounting; not part of the T01/T02 certification budget"
+ ]
+}

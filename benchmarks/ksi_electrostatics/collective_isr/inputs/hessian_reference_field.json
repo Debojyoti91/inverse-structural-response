@@ -1,0 +1,18 @@
+{
+  "carbon_MVcm": -62.42369801133866,
+  "oxygen_MVcm": -36.157817443717036,
+  "midpoint_MVcm": 64.26839462885249,
+  "endpoint_average_MVcm": -49.29075772752785,
+  "bond_average_MVcm": -30.582586121429735,
+  "energy_Eh": -1460.2265590341713,
+  "probe_energy_Eh": -308.670344352248,
+  "seconds": 34.35096001625061,
+  "gap_Eh": 0.09116271696990363,
+  "probe_gap_Eh": 0.1822252495507537,
+  "electrons": 234,
+  "basis_functions": 598,
+  "probe_basis_functions": 138,
+  "scf_cycles": 4,
+  "probe_scf_cycles": 19,
+  "CO_length_A": 1.2416782811842615
+}

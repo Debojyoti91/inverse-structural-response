@@ -1,0 +1,205 @@
+{
+ "blocks": [
+  [
+   "T01",
+   [
+    "PB_T01_N2",
+    "PB_T01_N1",
+    "HS_T01_neutral",
+    "HS_T01_N2",
+    "HS_T01_N1",
+    "RP_T01_N2"
+   ]
+  ],
+  [
+   "T02",
+   [
+    "PB_T02_N2",
+    "PB_T02_N1",
+    "HS_T02_neutral",
+    "HS_T02_N2",
+    "HS_T02_N1",
+    "RP_T02_N2"
+   ]
+  ]
+ ],
+ "units": {
+  "PB_T01_N2": {
+   "ub_core_h": 0.20289348194334242,
+   "nbf_svp": 238,
+   "nbf_aug": 402,
+   "basis": {
+    "source": "max measured single point of the candidate (Release 1-2) + overhead",
+    "t_sp_s": 106.0037579536438
+   },
+   "central_core_h": 0.31843455130825304,
+   "high_core_h": 0.34916689532796724
+  },
+  "PB_T01_N1": {
+   "ub_core_h": 0.20289348194334242,
+   "nbf_svp": 238,
+   "nbf_aug": 402,
+   "basis": {
+    "source": "max measured single point of the candidate (Release 1-2) + overhead",
+    "t_sp_s": 106.0037579536438
+   },
+   "central_core_h": 0.31843455130825304,
+   "high_core_h": 0.34916689532796724
+  },
+  "HS_T01_neutral": {
+   "ub_core_h": 1.4576484743925247,
+   "nbf_svp": 233,
+   "nbf_aug": 393,
+   "basis": {
+    "source": "frozen Hessian model x max measured/model ratio over clean Stage-30 Hessian units",
+    "ratio": 1.0938866612051281,
+    "t_hess_s": 1192.6214790484291
+   },
+   "central_core_h": 1.2225117284845637,
+   "high_core_h": 1.343651790221909
+  },
+  "HS_T01_N2": {
+   "ub_core_h": 1.5817947272502226,
+   "nbf_svp": 238,
+   "nbf_aug": 402,
+   "basis": {
+    "source": "frozen Hessian model x max measured/model ratio over clean Stage-30 Hessian units",
+    "ratio": 1.0938866612051281,
+    "t_hess_s": 1294.195685932
+   },
+   "central_core_h": 1.3256853330939269,
+   "high_core_h": 1.4571427552922083
+  },
+  "HS_T01_N1": {
+   "ub_core_h": 1.5817947272502226,
+   "nbf_svp": 238,
+   "nbf_aug": 402,
+   "basis": {
+    "source": "frozen Hessian model x max measured/model ratio over clean Stage-30 Hessian units",
+    "ratio": 1.0938866612051281,
+    "t_hess_s": 1294.195685932
+   },
+   "central_core_h": 1.3256853330939269,
+   "high_core_h": 1.4571427552922083
+  },
+  "RP_T01_N2": {
+   "ub_core_h": 2.7382695830398136,
+   "nbf_svp": 238,
+   "nbf_aug": 402,
+   "basis": {
+    "source": "own clean Tier-2 cation units",
+    "steps_bound": 40,
+    "t_step_s": 44.83078117804094,
+    "t_stab_s": 341.1673810482025,
+    "t_sp_s": 106.0037579536438
+   },
+   "central_core_h": 1.3813699296334683,
+   "high_core_h": 1.913362286832587
+  },
+  "PB_T02_N2": {
+   "ub_core_h": 0.19778174540731644,
+   "nbf_svp": 238,
+   "nbf_aug": 402,
+   "basis": {
+    "source": "max measured single point of the candidate (Release 1-2) + overhead",
+    "t_sp_s": 101.82142806053162
+   },
+   "central_core_h": 0.31843455130825304,
+   "high_core_h": 0.34916689532796724
+  },
+  "PB_T02_N1": {
+   "ub_core_h": 0.19778174540731644,
+   "nbf_svp": 238,
+   "nbf_aug": 402,
+   "basis": {
+    "source": "max measured single point of the candidate (Release 1-2) + overhead",
+    "t_sp_s": 101.82142806053162
+   },
+   "central_core_h": 0.31843455130825304,
+   "high_core_h": 0.34916689532796724
+  },
+  "HS_T02_neutral": {
+   "ub_core_h": 1.4576484743925247,
+   "nbf_svp": 233,
+   "nbf_aug": 393,
+   "basis": {
+    "source": "frozen Hessian model x max measured/model ratio over clean Stage-30 Hessian units",
+    "ratio": 1.0938866612051281,
+    "t_hess_s": 1192.6214790484291
+   },
+   "central_core_h": 1.2225117284845637,
+   "high_core_h": 1.343651790221909
+  },
+  "HS_T02_N2": {
+   "ub_core_h": 1.5817947272502226,
+   "nbf_svp": 238,
+   "nbf_aug": 402,
+   "basis": {
+    "source": "frozen Hessian model x max measured/model ratio over clean Stage-30 Hessian units",
+    "ratio": 1.0938866612051281,
+    "t_hess_s": 1294.195685932
+   },
+   "central_core_h": 1.3256853330939269,
+   "high_core_h": 1.4571427552922083
+  },
+  "HS_T02_N1": {
+   "ub_core_h": 1.5817947272502226,
+   "nbf_svp": 238,
+   "nbf_aug": 402,
+   "basis": {
+    "source": "frozen Hessian model x max measured/model ratio over clean Stage-30 Hessian units",
+    "ratio": 1.0938866612051281,
+    "t_hess_s": 1294.195685932
+   },
+   "central_core_h": 1.3256853330939269,
+   "high_core_h": 1.4571427552922083
+  },
+  "RP_T02_N2": {
+   "ub_core_h": 2.6316792014773913,
+   "nbf_svp": 238,
+   "nbf_aug": 402,
+   "basis": {
+    "source": "own clean Tier-2 cation units",
+    "steps_bound": 40,
+    "t_step_s": 42.45229794668115,
+    "t_stab_s": 353.27872800827026,
+    "t_sp_s": 101.82142806053162
+   },
+   "central_core_h": 1.3813699296334683,
+   "high_core_h": 1.913362286832587
+  }
+ },
+ "hess_calibration": [
+  {
+   "uid": "HS_L21_N1",
+   "nbf_svp": 262,
+   "wall_s": 1487.343922138214,
+   "ratio": 0.8684837373478447
+  },
+  {
+   "uid": "HS_L21_N2",
+   "nbf_svp": 262,
+   "wall_s": 1873.3634345531464,
+   "ratio": 1.0938866612051281
+  },
+  {
+   "uid": "HS_L21_neutral",
+   "nbf_svp": 257,
+   "wall_s": 1699.2712886333466,
+   "ratio": 1.068629417385336
+  }
+ ],
+ "block_ub": {
+  "T01": 7.765294475819469,
+  "T02": 7.648480621184994
+ },
+ "constants": {
+  "RATE_FACTOR": 1.1,
+  "SP_OVERHEAD_S": 60.0,
+  "REPLICA_STEPS": 40,
+  "threads": 4,
+  "lanes": 2,
+  "WATCHDOG_MARGIN": 0.1
+ },
+ "written": "2026-10-23T02:36:19"
+}

@@ -1,0 +1,42 @@
+{
+ "acrolein": {
+  "N_mass_gram_max_error": 9.992007221626409e-16,
+  "K_vs_NtHN_max_error": 3.3306690738754696e-16,
+  "offdiag_NtHN_max": 1.3120957708342565e-16,
+  "J_vs_Nt_g_analytic_max_error": 3.122502256758253e-17,
+  "g_analytic_vs_fd_cosine": NaN,
+  "g_analytic_vs_fd_relative_norm_difference": 1.0,
+  "lowest_K_Eh_bohr2_amu": 0.001092044916567327,
+  "frequencies_cm1_min_max": [
+   169.87306708324454,
+   3251.160403109525
+  ],
+  "full_response_compliance_chi_eV2_per_Eh": 2.4973802499333737,
+  "full_response_energy_for_25meV_kcal": 0.07852096637275467,
+  "max_rel_diff_retention_vs_frozen": 2.220446049250313e-16,
+  "max_rel_diff_gradient_score_vs_frozen": 8.881784197001252e-16,
+  "max_rel_diff_clamp_vs_frozen": 0.0,
+  "max_rel_diff_energy_vs_frozen": 2.220446049250313e-16,
+  "max_abs_target_error_diff_vs_finalization": 0.0
+ },
+ "vinylacetylene": {
+  "N_mass_gram_max_error": 1.5543122344752192e-15,
+  "K_vs_NtHN_max_error": 4.996003610813204e-16,
+  "offdiag_NtHN_max": 1.9783164180589298e-16,
+  "J_vs_Nt_g_analytic_max_error": 1.1102230246251565e-16,
+  "g_analytic_vs_fd_cosine": NaN,
+  "g_analytic_vs_fd_relative_norm_difference": 1.0,
+  "lowest_K_Eh_bohr2_amu": 0.001712261621956482,
+  "frequencies_cm1_min_max": [
+   212.71070090985876,
+   3496.1408760255845
+  ],
+  "full_response_compliance_chi_eV2_per_Eh": 6.868957576511189,
+  "full_response_energy_for_25meV_kcal": 0.02854824890687408,
+  "max_rel_diff_retention_vs_frozen": 2.220446049250313e-16,
+  "max_rel_diff_gradient_score_vs_frozen": 8.881784197001252e-16,
+  "max_rel_diff_clamp_vs_frozen": 0.0,
+  "max_rel_diff_energy_vs_frozen": 4.440892098500626e-16,
+  "max_abs_target_error_diff_vs_finalization": 0.0
+ }
+}

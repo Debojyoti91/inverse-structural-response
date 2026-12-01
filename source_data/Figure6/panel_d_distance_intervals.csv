@@ -1,0 +1,4 @@
+series,start,end,dF,kind
+Wu & Boxer (2016),2.48,2.58,8.7,published
+"Wu & Boxer (2016), interpolated",2.551523666716348,2.651523666716348,6.768860998658603,quadratic interpolation within published range
+DFT (this work),2.551523666716348,2.651523666716348,6.738055800173216,30 matched orientations

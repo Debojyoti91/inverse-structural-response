@@ -1,0 +1,464 @@
+{
+ "queried": "2026-10-21T14:12:05",
+ "source": "PubChem PUG REST by InChIKey",
+ "records": {
+  "D0": {
+   "inchikey": "FYADHXFMURLYQI-UHFFFAOYSA-N",
+   "cids": [
+    67520
+   ],
+   "n_pubmed": 70,
+   "n_patent": 99973,
+   "pubmed_ids_first10": [
+    11210661,
+    11265582,
+    11400552,
+    11417392,
+    11963991,
+    12094068,
+    12166743,
+    12530862,
+    12577513,
+    12662065
+   ],
+   "n_synonyms": 29,
+   "synonyms_first6": [
+    "1,2,4-Triazine",
+    "290-38-0",
+    "CHEBI:38057",
+    "DTXSID50183190",
+    "RefChem:71531",
+    "DTXCID60105681"
+   ],
+   "cas_like": [
+    "290-38-0"
+   ]
+  },
+  "D1": {
+   "inchikey": "MDBXMHMXXXURAL-UHFFFAOYSA-N",
+   "cids": [
+    140807
+   ],
+   "n_pubmed": 1,
+   "n_patent": 124,
+   "pubmed_ids_first10": [
+    21837021
+   ],
+   "n_synonyms": 8,
+   "synonyms_first6": [
+    "1,2,4-Triazine, 5,6-dimethyl-",
+    "21134-90-7",
+    "DTXSID90175372",
+    "RefChem:215033",
+    "DTXCID6097863",
+    "5,6-dimethyl-1,2,4-triazine"
+   ],
+   "cas_like": [
+    "21134-90-7"
+   ]
+  },
+  "D2": {
+   "inchikey": "MVAITNYCRJFGKK-UHFFFAOYSA-N",
+   "cids": [
+    58125075
+   ],
+   "n_pubmed": 0,
+   "n_patent": 58,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 1,
+   "synonyms_first6": [
+    "SCHEMBL3988280"
+   ],
+   "cas_like": []
+  },
+  "D3": {
+   "inchikey": "OZVFKYKYLIUQKB-UHFFFAOYSA-N",
+   "cids": [
+    68868728
+   ],
+   "n_pubmed": 0,
+   "n_patent": 10,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 1,
+   "synonyms_first6": [
+    "SCHEMBL3993844"
+   ],
+   "cas_like": []
+  },
+  "L01": {
+   "inchikey": "RQAQLPFCVVKMSH-UHFFFAOYSA-N",
+   "cids": [
+    141070
+   ],
+   "n_pubmed": 0,
+   "n_patent": 1730,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 19,
+   "synonyms_first6": [
+    "3-methyl-1,2,4-triazine",
+    "24108-33-6",
+    "1,2,4-Triazine, 3-methyl-",
+    "MFCD10000820",
+    "methyl-1,2,4-triazine",
+    "SCHEMBL676558"
+   ],
+   "cas_like": [
+    "24108-33-6"
+   ]
+  },
+  "L02": {
+   "inchikey": "XVZGFPFGZIMWNE-UHFFFAOYSA-N",
+   "cids": [
+    20555312
+   ],
+   "n_pubmed": 0,
+   "n_patent": 207,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 3,
+   "synonyms_first6": [
+    "SCHEMBL2602167",
+    "SCHEMBL4926037",
+    "SCHEMBL4928720"
+   ],
+   "cas_like": []
+  },
+  "L03": {
+   "inchikey": "IVWJFRZKJAXATG-UHFFFAOYSA-N",
+   "cids": []
+  },
+  "L04": {
+   "inchikey": "ADUHCGZLROUKFY-UHFFFAOYSA-N",
+   "cids": [
+    6401371
+   ],
+   "n_pubmed": 0,
+   "n_patent": 72,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 9,
+   "synonyms_first6": [
+    "3-phenyl-1,2,4-triazine",
+    "SCHEMBL969567",
+    "SCHEMBL969568",
+    "SCHEMBL6484311",
+    "SCHEMBL30186716",
+    "HMS1632P20"
+   ],
+   "cas_like": []
+  },
+  "L05": {
+   "inchikey": "YWSGKBSPTDDBND-UHFFFAOYSA-N",
+   "cids": [
+    129861997
+   ],
+   "n_pubmed": 0,
+   "n_patent": 6,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 4,
+   "synonyms_first6": [
+    "fluoro-1,2,4-triazine",
+    "SCHEMBL18938591",
+    "SCHEMBL18938694",
+    "SCHEMBL21991617"
+   ],
+   "cas_like": []
+  },
+  "L06": {
+   "inchikey": "STMNOIJVSYNGTL-UHFFFAOYSA-N",
+   "cids": [
+    286862
+   ],
+   "n_pubmed": 0,
+   "n_patent": 83,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 18,
+   "synonyms_first6": [
+    "3-methoxy-1,2,4-triazine",
+    "28735-22-0",
+    "DTXSID90301715",
+    "RefChem:267503",
+    "DTXCID40252849",
+    "InChI=1/C4H5N3O/c1-8-4-5-2-3-6-7-4/h2-3H,1H"
+   ],
+   "cas_like": [
+    "28735-22-0"
+   ]
+  },
+  "L07": {
+   "inchikey": "NQMBBCLKBYLHSI-UHFFFAOYSA-N",
+   "cids": [
+    20555313
+   ],
+   "n_pubmed": 0,
+   "n_patent": 90,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 12,
+   "synonyms_first6": [
+    "3-CHLORO-1,2,4-TRIAZINE",
+    "412923-54-7",
+    "SCHEMBL3249165",
+    "SCHEMBL4279526",
+    "SCHEMBL18938592",
+    "SCHEMBL30639777"
+   ],
+   "cas_like": [
+    "412923-54-7"
+   ]
+  },
+  "L08": {
+   "inchikey": "NFHGWQLAJYTULJ-UHFFFAOYSA-N",
+   "cids": [
+    321839
+   ],
+   "n_pubmed": 0,
+   "n_patent": 364,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 40,
+   "synonyms_first6": [
+    "28735-21-9",
+    "3-(Methylthio)-as-Triazine",
+    "3-METHYLTHIO-1,2,4-TRIAZINE",
+    "3-(Methylthio)-1,2,4-triazine",
+    "1,2,4-Triazine, 3-(methylthio)-",
+    "3-(methylsulfanyl)-1,2,4-triazine"
+   ],
+   "cas_like": [
+    "28735-21-9"
+   ]
+  },
+  "L09": {
+   "inchikey": "MJIWQHRXSLOUJN-UHFFFAOYSA-N",
+   "cids": [
+    70715
+   ],
+   "n_pubmed": 5,
+   "n_patent": 1945,
+   "pubmed_ids_first10": [
+    12083566,
+    12094068,
+    14568006,
+    17252130,
+    21386904
+   ],
+   "n_synonyms": 50,
+   "synonyms_first6": [
+    "1,2,4-Triazin-3-amine",
+    "3-Amino-1,2,4-triazine",
+    "1120-99-6",
+    "DTXSID90149816",
+    "RefChem:496661",
+    "3-ATINE"
+   ],
+   "cas_like": [
+    "1120-99-6"
+   ]
+  },
+  "L10": {
+   "inchikey": "IXUNMSZOBXVEQE-UHFFFAOYSA-N",
+   "cids": [
+    67242154
+   ],
+   "n_pubmed": 0,
+   "n_patent": 110,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 7,
+   "synonyms_first6": [
+    "1,2,4-triazine-3-carbonitrile",
+    "350505-40-7",
+    "RefChem:215065",
+    "1,2,4-triazinecarbonitrile",
+    "SCHEMBL1817940",
+    "SCHEMBL1997812"
+   ],
+   "cas_like": [
+    "350505-40-7"
+   ]
+  },
+  "L11": {
+   "inchikey": "SIMLOXKDHWRITC-UHFFFAOYSA-N",
+   "cids": [
+    154358375
+   ],
+   "n_pubmed": 0,
+   "n_patent": 11,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 5,
+   "synonyms_first6": [
+    "trifluoromethyl 1,2,4-triazine",
+    "SCHEMBL17103529",
+    "SCHEMBL17103597",
+    "SCHEMBL28177201",
+    "SIMLOXKDHWRITC-UHFFFAOYSA-N"
+   ],
+   "cas_like": []
+  },
+  "L12": {
+   "inchikey": "AAQQYXCGFSAUAV-UHFFFAOYSA-N",
+   "cids": []
+  },
+  "L13": {
+   "inchikey": "PHSUSFYECUVJDN-UHFFFAOYSA-N",
+   "cids": [
+    13117516
+   ],
+   "n_pubmed": 0,
+   "n_patent": 8,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 1,
+   "synonyms_first6": [
+    "SCHEMBL3990539"
+   ],
+   "cas_like": []
+  },
+  "L14": {
+   "inchikey": "GDAXJBDYNVDMDF-UHFFFAOYSA-N",
+   "cids": [
+    67491
+   ],
+   "n_pubmed": 10,
+   "n_patent": 2899,
+   "pubmed_ids_first10": [
+    12086498,
+    12502371,
+    14615975,
+    14711317,
+    16901140,
+    18001018,
+    18052317,
+    19117394,
+    20141134,
+    21078189
+   ],
+   "n_synonyms": 31,
+   "synonyms_first6": [
+    "1,2,4-Benzotriazine",
+    "1,2,4-Benzotriazene",
+    "254-87-5",
+    "1,2,4-triazanaphthalene",
+    "LVD8Y2BT9E",
+    "EINECS 205-967-4"
+   ],
+   "cas_like": [
+    "254-87-5"
+   ]
+  },
+  "L15": {
+   "inchikey": "MBDRJWBRDYBKRY-UHFFFAOYSA-N",
+   "cids": [
+    130244728
+   ],
+   "n_pubmed": 0,
+   "n_patent": 2,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 1,
+   "synonyms_first6": [
+    "SCHEMBL19145917"
+   ],
+   "cas_like": []
+  },
+  "L16": {
+   "inchikey": "WEZWJQKEUZIIDE-UHFFFAOYSA-N",
+   "cids": []
+  },
+  "L17": {
+   "inchikey": "NOKGKKJGXQXNTO-UHFFFAOYSA-N",
+   "cids": [
+    140809
+   ],
+   "n_pubmed": 0,
+   "n_patent": 1111,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 10,
+   "synonyms_first6": [
+    "1,2,4-Triazine, 6-methyl-",
+    "21134-96-3",
+    "DTXSID70175375",
+    "RefChem:215041",
+    "DTXCID1097866",
+    "6-methyl-1,2,4-triazine"
+   ],
+   "cas_like": [
+    "21134-96-3"
+   ]
+  },
+  "L18": {
+   "inchikey": "INPPAWCHJHNCAE-UHFFFAOYSA-N",
+   "cids": [
+    140808
+   ],
+   "n_pubmed": 0,
+   "n_patent": 1207,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 10,
+   "synonyms_first6": [
+    "1,2,4-Triazine, 5-methyl-",
+    "21134-95-2",
+    "DTXSID10175374",
+    "RefChem:215038",
+    "DTXCID6097865",
+    "5-methyl-1,2,4-triazine"
+   ],
+   "cas_like": [
+    "21134-95-2"
+   ]
+  },
+  "L19": {
+   "inchikey": "LGZCRQKXSJKWOE-UHFFFAOYSA-N",
+   "cids": [
+    90993457
+   ],
+   "n_pubmed": 0,
+   "n_patent": 32,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 3,
+   "synonyms_first6": [
+    "SCHEMBL1149733",
+    "SCHEMBL17103533",
+    "6-trifluoromethyl-1,2,4-triazine"
+   ],
+   "cas_like": []
+  },
+  "L20": {
+   "inchikey": "HDTHCAHSYLCQOC-UHFFFAOYSA-N",
+   "cids": [
+    91559397
+   ],
+   "n_pubmed": 0,
+   "n_patent": 38,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 4,
+   "synonyms_first6": [
+    "5-trifluoromethyl-1,2,4-triazine",
+    "SCHEMBL1149731",
+    "SCHEMBL17103675",
+    "HDTHCAHSYLCQOC-UHFFFAOYSA-N"
+   ],
+   "cas_like": []
+  },
+  "L21": {
+   "inchikey": "DXXAUPFZHWYVGH-UHFFFAOYSA-N",
+   "cids": []
+  },
+  "L22": {
+   "inchikey": "DXLRLAMWTKRWDV-UHFFFAOYSA-N",
+   "cids": []
+  },
+  "L23": {
+   "inchikey": "AIQJBTDEPQEHAA-UHFFFAOYSA-N",
+   "cids": [
+    58088159
+   ],
+   "n_pubmed": 0,
+   "n_patent": 31,
+   "pubmed_ids_first10": [],
+   "n_synonyms": 1,
+   "synonyms_first6": [
+    "SCHEMBL10220313"
+   ],
+   "cas_like": []
+  },
+  "L24": {
+   "inchikey": "BWAXGHXZKXEPFA-UHFFFAOYSA-N",
+   "cids": []
+  }
+ }
+}

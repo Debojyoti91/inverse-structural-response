@@ -1,0 +1,175 @@
+{
+ "records": [
+  {
+   "record": "heterocycle G1 triazine forecasts (T01-T06)",
+   "release_path": "benchmarks/heterocycle_energetics/archive_records/stage31/library/group1/PREDICTIONS.json",
+   "release_sha256": "b28201bc6dc5186fe6b81c8e121203544764db76ec89b2080056dfdeaf65cb06",
+   "archive_source": "Pyscf_calc_run/stage31/library/group1/PREDICTIONS.json",
+   "archive_source_sha256": "b28201bc6dc5186fe6b81c8e121203544764db76ec89b2080056dfdeaf65cb06",
+   "identical_to_archive": true,
+   "freeze_manifest": "benchmarks/heterocycle_energetics/archive_records/stage31/freeze/FREEZE_SHA256.json",
+   "freeze_manifest_digest": "b28201bc6dc5186fe6b81c8e121203544764db76ec89b2080056dfdeaf65cb06",
+   "matches_freeze_manifest": true,
+   "freeze_written": "2026-10-22T10:46:02"
+  },
+  {
+   "record": "heterocycle G2 pyrimidine sign predictions (Q01-Q07)",
+   "release_path": "benchmarks/heterocycle_energetics/archive_records/stage31/library/group2/PREDICTIONS.json",
+   "release_sha256": "4fec49ac45dc6e9df5e35e4715dbedbcd58f9d0e3f639f3188e5e30e2185ac7c",
+   "archive_source": "Pyscf_calc_run/stage31/library/group2/PREDICTIONS.json",
+   "archive_source_sha256": "4fec49ac45dc6e9df5e35e4715dbedbcd58f9d0e3f639f3188e5e30e2185ac7c",
+   "identical_to_archive": true,
+   "freeze_manifest": "benchmarks/heterocycle_energetics/archive_records/stage31/freeze/FREEZE_SHA256.json",
+   "freeze_manifest_digest": "4fec49ac45dc6e9df5e35e4715dbedbcd58f9d0e3f639f3188e5e30e2185ac7c",
+   "matches_freeze_manifest": true,
+   "freeze_written": "2026-10-22T10:46:02"
+  },
+  {
+   "record": "Stage-31 protocol",
+   "release_path": "benchmarks/heterocycle_energetics/archive_records/stage31/STAGE31_PROTOCOL.md",
+   "release_sha256": "8dc5ebabd2036924dfb6ae2c359352f6d073045f2b840b7480a05509c64829e7",
+   "archive_source": "Pyscf_calc_run/stage31/STAGE31_PROTOCOL.md",
+   "archive_source_sha256": "8dc5ebabd2036924dfb6ae2c359352f6d073045f2b840b7480a05509c64829e7",
+   "identical_to_archive": true,
+   "freeze_manifest": "benchmarks/heterocycle_energetics/archive_records/stage31/freeze/FREEZE_SHA256.json",
+   "freeze_manifest_digest": "8dc5ebabd2036924dfb6ae2c359352f6d073045f2b840b7480a05509c64829e7",
+   "matches_freeze_manifest": true,
+   "freeze_written": "2026-10-22T10:46:02"
+  },
+  {
+   "record": "Stage-30 P2 development results",
+   "release_path": "benchmarks/heterocycle_energetics/archive_records/stage30/p2/run/P2_RESULTS.json",
+   "release_sha256": "db8dffb39243f625ee903c5230b0db50cf46daf03d43e0865edab7be1d18016d",
+   "archive_source": "Pyscf_calc_run/stage30/p2/run/P2_RESULTS.json",
+   "archive_source_sha256": "db8dffb39243f625ee903c5230b0db50cf46daf03d43e0865edab7be1d18016d",
+   "identical_to_archive": true,
+   "freeze_manifest": "benchmarks/heterocycle_energetics/archive_records/stage30/p4/freeze/FREEZE_SHA256.json",
+   "freeze_manifest_digest": "db8dffb39243f625ee903c5230b0db50cf46daf03d43e0865edab7be1d18016d",
+   "matches_freeze_manifest": true,
+   "freeze_written": "2026-10-21T19:27:00"
+  },
+  {
+   "record": "Stage-30 P4 development results (L21)",
+   "release_path": "benchmarks/heterocycle_energetics/archive_records/stage30/p4/run/P4_RESULTS.json",
+   "release_sha256": "905c1d59de1a0c20ee1685d23343805bd25c5e31286348cfa8cc0e2a58e17dc4",
+   "archive_source": "Pyscf_calc_run/stage30/p4/run/P4_RESULTS.json",
+   "archive_source_sha256": "905c1d59de1a0c20ee1685d23343805bd25c5e31286348cfa8cc0e2a58e17dc4",
+   "identical_to_archive": true,
+   "freeze_manifest": "benchmarks/heterocycle_energetics/archive_records/stage30/p4/freeze/FREEZE_SHA256_A4.json",
+   "freeze_manifest_digest": "905c1d59de1a0c20ee1685d23343805bd25c5e31286348cfa8cc0e2a58e17dc4",
+   "matches_freeze_manifest": true,
+   "freeze_written": "2026-10-22T01:44:41"
+  },
+  {
+   "record": "Stage-31 scientific audit (post hoc; not frozen)",
+   "release_path": "benchmarks/heterocycle_energetics/archive_records/stage31/consolidation/SCIENTIFIC_AUDIT.md",
+   "release_sha256": "c42f66377757f1378426bab44629d103694091507a8b48c24f32b0fb76b6fd2f",
+   "archive_source": "Pyscf_calc_run/stage31/consolidation/SCIENTIFIC_AUDIT.md",
+   "archive_source_sha256": "c42f66377757f1378426bab44629d103694091507a8b48c24f32b0fb76b6fd2f",
+   "identical_to_archive": true,
+   "freeze_manifest": null,
+   "freeze_manifest_digest": null,
+   "matches_freeze_manifest": null,
+   "freeze_written": null
+  },
+  {
+   "record": "Wu-Boxer first-order frozen predictions",
+   "release_path": "benchmarks/ksi_electrostatics/ksi_release/validated/KSI_ISR_Wu_Boxer_Table_S5_Benchmark/FROZEN_PREDICTIONS.json",
+   "release_sha256": "ba0bac2d63b3b4407c855e4f9a12f64de7d7eda0f28706a241941f3a5cd63361",
+   "archive_source": "ISR_KSI_Release/validated/KSI_ISR_Wu_Boxer_Table_S5_Benchmark/FROZEN_PREDICTIONS.json",
+   "archive_source_sha256": "ba0bac2d63b3b4407c855e4f9a12f64de7d7eda0f28706a241941f3a5cd63361",
+   "identical_to_archive": true,
+   "freeze_manifest": "benchmarks/ksi_electrostatics/ksi_release/validated/KSI_ISR_Wu_Boxer_Table_S5_Benchmark/FROZEN_PREDICTIONS.sha256",
+   "freeze_manifest_digest": "ba0bac2d63b3b4407c855e4f9a12f64de7d7eda0f28706a241941f3a5cd63361",
+   "matches_freeze_manifest": true,
+   "freeze_written": null
+  },
+  {
+   "record": "Wu-Boxer second-order frozen predictions",
+   "release_path": "benchmarks/ksi_electrostatics/ksi_release/validated/KSI_ISR_Wu_Boxer_Table_S5_Benchmark/second_order/SECOND_ORDER_FROZEN_PREDICTIONS.json",
+   "release_sha256": "5e06576aabefbb768b920800da6910122d57af65b59fb7f9055b55baeb4d8415",
+   "archive_source": "ISR_KSI_Release/validated/KSI_ISR_Wu_Boxer_Table_S5_Benchmark/second_order/SECOND_ORDER_FROZEN_PREDICTIONS.json",
+   "archive_source_sha256": "5e06576aabefbb768b920800da6910122d57af65b59fb7f9055b55baeb4d8415",
+   "identical_to_archive": true,
+   "freeze_manifest": "benchmarks/ksi_electrostatics/ksi_release/validated/KSI_ISR_Wu_Boxer_Table_S5_Benchmark/second_order/SECOND_ORDER_FROZEN_PREDICTIONS.sha256",
+   "freeze_manifest_digest": "5e06576aabefbb768b920800da6910122d57af65b59fb7f9055b55baeb4d8415",
+   "matches_freeze_manifest": true,
+   "freeze_written": null
+  },
+  {
+   "record": "Stage-32 frozen clamp predictions",
+   "release_path": "benchmarks/coordinate_selection/archive_mirror/stage32_isr_comparative_benchmark/phase2/FROZEN_PREDICTIONS.csv",
+   "release_sha256": "776b9c0d005fb7becdbed8c1c92e2b852ed4d15a7a0b4fdf7f288cec80573b91",
+   "archive_source": "Pyscf_calc_run/publication_finalization/REPRODUCIBILITY_PACKAGE/archive_mirror/stage32_isr_comparative_benchmark/phase2/FROZEN_PREDICTIONS.csv",
+   "archive_source_sha256": "776b9c0d005fb7becdbed8c1c92e2b852ed4d15a7a0b4fdf7f288cec80573b91",
+   "identical_to_archive": true,
+   "freeze_manifest": "benchmarks/coordinate_selection/manifests/ARCHIVE_MIRROR_SHA256.json",
+   "freeze_manifest_digest": "776b9c0d005fb7becdbed8c1c92e2b852ed4d15a7a0b4fdf7f288cec80573b91",
+   "matches_freeze_manifest": true,
+   "freeze_written": null
+  },
+  {
+   "record": "Stage-32 frozen study definition",
+   "release_path": "benchmarks/coordinate_selection/archive_mirror/stage32_isr_comparative_benchmark/phase2/FROZEN_STUDY.json",
+   "release_sha256": "ecc160c50b1cf11ff87beefe5ae1b652dd9eb0fad00ad16262129724bb33a935",
+   "archive_source": "Pyscf_calc_run/publication_finalization/REPRODUCIBILITY_PACKAGE/archive_mirror/stage32_isr_comparative_benchmark/phase2/FROZEN_STUDY.json",
+   "archive_source_sha256": "ecc160c50b1cf11ff87beefe5ae1b652dd9eb0fad00ad16262129724bb33a935",
+   "identical_to_archive": true,
+   "freeze_manifest": "benchmarks/coordinate_selection/manifests/ARCHIVE_MIRROR_SHA256.json",
+   "freeze_manifest_digest": "ecc160c50b1cf11ff87beefe5ae1b652dd9eb0fad00ad16262129724bb33a935",
+   "matches_freeze_manifest": true,
+   "freeze_written": null
+  },
+  {
+   "record": "KSI collective ISR predictions (not separately frozen)",
+   "release_path": "benchmarks/ksi_electrostatics/collective_isr/endpoints/predictions.json",
+   "release_sha256": "bd9f05b468fb46c7d7ed762d350e9dffb8c742ac2e0b293bdf16e8ce41068d56",
+   "archive_source": "Pyscf_calc_run/KSI_ISR_pilot/run_001/restart_hydrogen_01/post_audit_v2/ksi_isr_final_001/target_verification_001/results/predictions.json",
+   "archive_source_sha256": "bd9f05b468fb46c7d7ed762d350e9dffb8c742ac2e0b293bdf16e8ce41068d56",
+   "identical_to_archive": true,
+   "freeze_manifest": null,
+   "freeze_manifest_digest": null,
+   "matches_freeze_manifest": null,
+   "freeze_written": null
+  },
+  {
+   "record": "Methylaminyl ISR-2 targets",
+   "release_path": "benchmarks/nonlinear_response/data/methylaminyl/targets/quadratic_p005.json",
+   "release_sha256": "e76b21a5d9a3f87a547b4833bec77ada5a446a64b66b62d817044e7a091f1188",
+   "archive_source": "Pyscf_calc_run/stage11/methylaminyl/targets/quadratic_p005.json",
+   "archive_source_sha256": "e76b21a5d9a3f87a547b4833bec77ada5a446a64b66b62d817044e7a091f1188",
+   "identical_to_archive": true,
+   "freeze_manifest": null,
+   "freeze_manifest_digest": null,
+   "matches_freeze_manifest": null,
+   "freeze_written": null
+  },
+  {
+   "record": "Stage-17 pole-rule predeclaration",
+   "release_path": "benchmarks/nonlinear_response/data/pole_rule/POLE_RULE_PREDECLARATION.md",
+   "release_sha256": "aebc5f5df0040eae46befa0b74f3a569a1237c4840443c30e813f94ebb3d003a",
+   "archive_source": "Pyscf_calc_run/nature_presubmission_archive_verification/independent_replay/POLE_RULE_PREDECLARATION.md",
+   "archive_source_sha256": "aebc5f5df0040eae46befa0b74f3a569a1237c4840443c30e813f94ebb3d003a",
+   "identical_to_archive": true,
+   "freeze_manifest": "benchmarks/nonlinear_response/data/pole_rule/pole_rule_stage17_replay.json",
+   "freeze_manifest_digest": "aebc5f5df0040eae46befa0b74f3a569a1237c4840443c30e813f94ebb3d003a",
+   "matches_freeze_manifest": true,
+   "freeze_written": null
+  }
+ ],
+ "all_release_copies_identical_to_archive": true,
+ "all_listed_digests_match": true,
+ "chronology": {
+  "heterocycle": {
+   "predictions_frozen": "2026-10-22T10:34:11",
+   "freeze_manifest_written": "2026-10-22T10:46:02",
+   "first_stage31_QM_unit_start": "2026-10-22T11:46:07"
+  },
+  "wu_boxer": {
+   "first_order_frozen_utc": "2026-11-29T07:51:11Z",
+   "second_order_frozen_utc": "2026-11-29T21:09:30Z",
+   "note": "endpoint scripts refuse to run without the frozen file (ksi_release/README.md); endpoint records post-date both freezes"
+  }
+ },
+ "policy": "Frozen files are never edited. Known label discrepancy in T02 is documented in provenance/T02_SOURCE_LABEL_ERRATUM.md."
+}

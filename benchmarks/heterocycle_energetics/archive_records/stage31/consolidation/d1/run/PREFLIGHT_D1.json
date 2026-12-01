@@ -1,0 +1,36 @@
+{
+ "written": "2026-10-23T16:56:29",
+ "pass": true,
+ "checks": {
+  "tests_all_pass": {
+   "pass": true,
+   "detail": "62/62",
+   "stderr": ""
+  },
+  "d1_freeze_match": {
+   "pass": true,
+   "detail": []
+  },
+  "stage31_freeze_chain_unchanged": {
+   "pass": true,
+   "detail": []
+  },
+  "no_live_qm_process": {
+   "pass": true,
+   "detail": []
+  },
+  "power_state_readable": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "ac": true,
+    "pct": 100,
+    "lid_closed": false
+   }
+  },
+  "no_existing_D1_units": {
+   "pass": true,
+   "detail": "fresh run"
+  }
+ }
+}

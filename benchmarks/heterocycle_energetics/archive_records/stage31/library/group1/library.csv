@@ -1,0 +1,7 @@
+id,group,family,name,smiles_mapped,role,lever_hypothesis,max_starts,tier3_negative_control
+T01,G1,124triazine,"3-tert-butyl-5,6-dihydrocyclobuta[e]-1,2,4-triazine",[n:1]1[n:2][c:3](C(C)(C)C)[n:4][c:5]2CC[c:6]12,hypothesis,C3 sigma-donor ipso lever + 4-ring annulation (strongest combined opening),4,no
+T02,G1,124triazine,"3-isopropyl-6,7-dihydro-5H-cyclopenta[e]-1,2,4-triazine",[n:1]1[n:2][c:3](C(C)C)[n:4][c:5]2CCC[c:6]12,hypothesis,new C3 sigma-donor (iPr) + 5-ring annulation (lever generalisation beyond tBu),4,no
+T03,G1,124triazine,"3-tert-butyl-5,7-dihydrofuro[3,4-e]-1,2,4-triazine",[n:1]1[n:2][c:3](C(C)(C)C)[n:4][c:5]2COC[c:6]12,hypothesis,C3 sigma-donor + oxa-5-ring annulation (heteroatom remote from the sites),4,no
+T04,G1,124triazine,"3-cyclopropyl-6,7-dihydro-5H-cyclopenta[e]-1,2,4-triazine",[n:1]1[n:2][c:3](C3CC3)[n:4][c:5]2CCC[c:6]12,open_question,C3 cyclopropyl (Walsh sigma/pi donor; ipso sign not predicted) + 5-ring annulation,4,no
+T05,G1,124triazine,"3-methyl-6,7,8,9-tetrahydro-5H-cyclohepta[e]-1,2,4-triazine",[n:1]1[n:2][c:3](C)[n:4][c:5]2CCCCC[c:6]12,negative_control_geometry,weak C3 opening (Me) cancelled by 7-ring annulation closing (predicted rho about 0.13; cheaper than the tBu analogue),4,no
+T06,G1,124triazine,"3-methoxy-6,7-dihydro-5H-cyclopenta[e]-1,2,4-triazine",[n:1]1[n:2][c:3](OC)[n:4][c:5]2CCC[c:6]12,negative_control_chemistry,through-space / pi-donor OMe chemistry with a small geometric lever (predicted E2 if the target is met),4,yes

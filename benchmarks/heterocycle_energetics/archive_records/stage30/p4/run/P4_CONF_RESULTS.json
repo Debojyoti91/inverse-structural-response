@@ -1,0 +1,123 @@
+{
+ "amendment": "P4_AMENDMENT_4",
+ "historical_verdict": "E1 (PASS)",
+ "classification": {
+  "class": "CONVERGED_TO_ORIGINAL",
+  "dE_LE_kJ": 7.580527573204563e-05,
+  "dE_Lgeo_kJ": 0.002220138203971192,
+  "final_rotamer": "syn-N2",
+  "dihedrals": [
+   0.4341355658725033,
+   -120.55302399659136,
+   121.44700028612696
+  ],
+  "theta": 116.66028111097478,
+  "theta_original": 116.66059478175647,
+  "competitive": false,
+  "competitive_threshold_kJ": 5.708009502430057,
+  "dE_PBE0_kJ": -0.0015776300861392429
+ },
+ "N1H+_selected": {
+  "rel": "T2_L21_N1_s1",
+  "X": "CS_L21_N1",
+  "CF": "CF_L21_N1"
+ },
+ "N1H+_energies_LE_kJ_rel_original": {
+  "rel": {
+   "T2_L21_N1_s1": 0.0,
+   "CV_L21_N1_synN4": 7.580523379147053e-05
+  },
+  "X": {
+   "CS_L21_N1": 0.0,
+   "CVS_L21_N1_synN4": "NOT_RUN"
+  },
+  "CF": {
+   "CF_L21_N1": 0.0,
+   "CVF_L21_N1_synN4": "NOT_RUN"
+  }
+ },
+ "conformer_consistent": {
+  "delta_rel": -28.350748830474913,
+  "N_par": -17.278657962555783,
+  "delta_s_X": -20.34543748246506,
+  "delta_s_CF": -11.016704335575923,
+  "A_par": -9.328733146889135,
+  "C_par": -7.576704335575924,
+  "R_par": -0.3732204800907244,
+  "sum": -17.278657962555783,
+  "gamma": 0.5398991731363186,
+  "A_pred": -8.966805278249673,
+  "V2_AGREE": true,
+  "V4": true,
+  "V3_tau": true,
+  "PBE0": {
+   "N_par": -17.799111156676723,
+   "A_par": -9.409362978767604,
+   "gamma": 0.5286422954461973
+  }
+ },
+ "determinate": true,
+ "unchanged_vs_historical": true,
+ "population_sensitivity": {
+  "relaxed_Eel": {
+   "weights_[synN2,synN4]": [
+    0.5000076448717024,
+    0.49999235512829776
+   ],
+   "N_pop": -15.560413789224597
+  }
+ },
+ "revised_conclusion": "E1_CONCLUSION_CONFORMATIONALLY_VALIDATED (lowest N1H+ unchanged)",
+ "cost": {
+  "new_alloc_core_h": 3.4522390166918435,
+  "new_cpu_core_h": 3.323760832777778,
+  "P4_total_alloc_core_h": 38.75975265026092,
+  "P4_total_cpu_core_h": 37.130579138611104,
+  "units": {
+   "CV_L21_N1_synN4": {
+    "alloc_core_h": 3.4522390166918435,
+    "cpu_over_wall": 3.8511363978069144,
+    "time": "2026-10-22T02:36:33"
+   }
+  },
+  "not_launched": {}
+ },
+ "units": {
+  "CV_L21_N1_synN4": {
+   "status": "DONE",
+   "opt_steps": 54,
+   "theta_N1N2C3_deg": 116.66028111097478,
+   "tBu_rotamer": "syn-N2",
+   "N2-C3-Cq-Cme_deg": [
+    0.4341355658725033,
+    -120.55302399659136,
+    121.44700028612696
+   ],
+   "ring_planarity_A": 0.0018843140427489157,
+   "pucker_A": [
+    0.0013531732744474028,
+    0.3977839005391815,
+    -0.012132234720854262
+   ],
+   "graph_preserved": true,
+   "mapping": {
+    "proton_on_site": true,
+    "d_site_A": 1.0252776994889066,
+    "d_nearest_other_heavy_A": 1.9805114330971738
+   },
+   "L_geo_stability": {
+    "level": "L_geo",
+    "converged": true,
+    "internal_stable": true,
+    "external_stable": true,
+    "wall_s": 345.169114112854
+   },
+   "minimum": null,
+   "imag_gt_30i": null,
+   "gap_eV": 4.445478810343512
+  },
+  "CVS_L21_N1_synN4": null,
+  "CVF_L21_N1_synN4": null,
+  "CVH_L21_N1_synN4": null
+ }
+}

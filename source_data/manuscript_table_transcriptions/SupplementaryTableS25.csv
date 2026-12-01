@@ -1,0 +1,9 @@
+Item,Allocated core-h,Status
+"Clamp-selection comparison, reference checks (2)",0.187,Recomputed from source records
+"Clamp-selection comparison, candidate validations (16)",2.207,Recomputed from source records
+"Clamp-selection comparison, replicas (4)",0.559,Recomputed from source records
+"Clamp-selection comparison, total",2.9534,Recomputed from source records
+Reused inputs:  optimisations and states with analytic  gradients (2 molecules),0.296,Reported in original calculation records (ledger)
+Reused inputs: finite-difference neutral Hessians (2 molecules),0.786,Reported in original calculation records (ledger)
+Seeded three-domain closure cohort (all phases),20.25,Reported in original calculation records
+"Heterocycle replay: second certified molecule, ISR / chemistry / library order",52.6 / 48.1 / 38.2,Recomputed from source records (replay table)

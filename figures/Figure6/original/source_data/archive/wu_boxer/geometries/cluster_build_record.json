@@ -1,0 +1,194 @@
+{
+ "A": {
+  "TYR16": {
+   "fragment": "phenol",
+   "heavy_atom_rmsd_A": 0.019490972409276767,
+   "mapping": [
+    "CG",
+    "CD1",
+    "CD2",
+    "CE1",
+    "CE2",
+    "CZ",
+    "OH"
+   ],
+   "n_atoms": 13
+  },
+  "TYR32": {
+   "fragment": "phenol",
+   "heavy_atom_rmsd_A": 0.014411028821825092,
+   "mapping": [
+    "CG",
+    "CD1",
+    "CD2",
+    "CE1",
+    "CE2",
+    "CZ",
+    "OH"
+   ],
+   "n_atoms": 13
+  },
+  "TYR57": {
+   "fragment": "phenol",
+   "heavy_atom_rmsd_A": 0.01802603774053523,
+   "mapping": [
+    "CG",
+    "CD2",
+    "CD1",
+    "CE2",
+    "CE1",
+    "CZ",
+    "OH"
+   ],
+   "n_atoms": 13
+  },
+  "ASP103": {
+   "fragment": "acetic_acid",
+   "heavy_atom_rmsd_A": 0.04176742772570551,
+   "mapping": [
+    "CB",
+    "CG",
+    "OD1",
+    "OD2"
+   ],
+   "n_atoms": 8
+  },
+  "PMINI": {
+   "fragment": "pmini",
+   "heavy_atom_rmsd_A": 0.058431575257071926,
+   "mapping": [
+    "C1",
+    "O1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "n_atoms": 15
+  },
+  "start_H_to_acceptor_A": {
+   "TYR16->PMINI_O": 1.6227971859389247,
+   "ASP103->PMINI_O": 1.7168650598497759,
+   "TYR57->TYR16_O": 1.8640360602590929,
+   "TYR32->TYR57_O": 1.597834702236222
+  },
+  "aligned_OO_A": {
+   "O16-OL": 2.551525429990791,
+   "O103-OL": 2.6126465514648394,
+   "O57-O16": 2.753877937302749,
+   "O57-O32": 2.441052579425906
+  },
+  "crystal_OO_A": {
+   "O16-OL": 2.569769834051289,
+   "O103-OL": 2.653487328027029,
+   "O57-O16": 2.7604870946990494,
+   "O57-O32": 2.4057765897938235
+  },
+  "composition": {
+   "C": 26,
+   "H": 30,
+   "O": 6
+  },
+  "n_atoms": 62,
+  "n_electrons": 234,
+  "charge": 0,
+  "multiplicity": 1
+ },
+ "B": {
+  "TYR16": {
+   "fragment": "phenol",
+   "heavy_atom_rmsd_A": 0.019490972409276767,
+   "mapping": [
+    "CG",
+    "CD1",
+    "CD2",
+    "CE1",
+    "CE2",
+    "CZ",
+    "OH"
+   ],
+   "n_atoms": 13
+  },
+  "TYR32": {
+   "fragment": "phenol",
+   "heavy_atom_rmsd_A": 0.014411028821825092,
+   "mapping": [
+    "CG",
+    "CD1",
+    "CD2",
+    "CE1",
+    "CE2",
+    "CZ",
+    "OH"
+   ],
+   "n_atoms": 13
+  },
+  "TYR57": {
+   "fragment": "phenol",
+   "heavy_atom_rmsd_A": 0.01802603774053523,
+   "mapping": [
+    "CG",
+    "CD2",
+    "CD1",
+    "CE2",
+    "CE1",
+    "CZ",
+    "OH"
+   ],
+   "n_atoms": 13
+  },
+  "ASP103": {
+   "fragment": "acetic_acid",
+   "heavy_atom_rmsd_A": 0.04176742772570551,
+   "mapping": [
+    "CB",
+    "CG",
+    "OD1",
+    "OD2"
+   ],
+   "n_atoms": 8
+  },
+  "PMINI": {
+   "fragment": "pmini",
+   "heavy_atom_rmsd_A": 0.058431575257071926,
+   "mapping": [
+    "C1",
+    "O1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "n_atoms": 15
+  },
+  "start_H_to_acceptor_A": {
+   "TYR16->PMINI_O": 1.6227971859389247,
+   "ASP103->PMINI_O": 1.7168650598497759,
+   "TYR57->TYR32_O": 1.6242080043171765,
+   "TYR32 free (away from Tyr57)": 2.0365808843032673
+  },
+  "aligned_OO_A": {
+   "O16-OL": 2.551525429990791,
+   "O103-OL": 2.6126465514648394,
+   "O57-O16": 2.753877937302749,
+   "O57-O32": 2.441052579425906
+  },
+  "crystal_OO_A": {
+   "O16-OL": 2.569769834051289,
+   "O103-OL": 2.653487328027029,
+   "O57-O16": 2.7604870946990494,
+   "O57-O32": 2.4057765897938235
+  },
+  "composition": {
+   "C": 26,
+   "H": 30,
+   "O": 6
+  },
+  "n_atoms": 62,
+  "n_electrons": 234,
+  "charge": 0,
+  "multiplicity": 1
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "name": "pyrimidine",
+ "app": "C",
+ "symbols": [
+  "N",
+  "C",
+  "N",
+  "C",
+  "C",
+  "C",
+  "H",
+  "H",
+  "H",
+  "H"
+ ],
+ "value0": {
+  "gap": 5.626107380933512,
+  "ip": 9.59126099459449,
+  "fminus": 0.20849721
+ },
+ "react_atom": 2,
+ "react_atom_label": "N3",
+ "E_R0_neutral_Eh": -264.37193296668954,
+ "n_modes": 24,
+ "lowest_freq_cm1": 350.9710097673637,
+ "freqs_cm1": [
+  350.9710097673637,
+  409.58346447407433,
+  634.3392393083492,
+  692.6859946057302,
+  737.4533764708827,
+  817.9529168326752,
+  980.6095691063861,
+  1001.7757079974382,
+  1009.5117891890575,
+  1027.1418171786563,
+  1084.0342511300998,
+  1092.8017900358213,
+  1161.8190742571196,
+  1225.1591818375666,
+  1260.8119559213847,
+  1387.1306376155112,
+  1432.7443748865935,
+  1488.045355062831,
+  1612.6611909156395,
+  1613.1520821373201,
+  3172.0115351100553,
+  3175.3663381415377,
+  3187.892836983515,
+  3219.209351341142
+ ],
+ "n_modes_below_200_cm1": 0,
+ "rigid_body_freqs_cm1": [
+  0.017694880643188898,
+  1.3805381759588637,
+  -1.7214065528160014,
+  2.5578322440498384,
+  3.0819633118326877,
+  -3.21475987824348
+ ],
+ "hessian_asymmetry": 2.8001406010612654e-05,
+ "translation_invariance": {
+  "gap": 2.396020064328819e-05,
+  "ip_analytic": 1.1094462773895936e-06,
+  "fminus": 0.0002368410951823419,
+  "ip_fd": 3.1961410091856817e-06
+ },
+ "kappa": {
+  "fminus": 0.1726543242011007,
+  "ip": 20.571045739008248
+ },
+ "conditioning": {
+  "singular_values_whitened": [
+   0.1666788435411463,
+   0.015257558420143359
+  ],
+  "singular_values_normalised": [
+   1.0198699299129936,
+   0.9797271691952131
+  ],
+  "kappa_n": 1.0409734076791557,
+  "cond_G": 119.34133014956726,
+  "K_metric_cosine": 0.040134673940734764,
+  "label": "WELL_CONDITIONED",
+  "rank": 2
+ },
+ "F_num": {
+  "gap": 1.1446655800995131e-07,
+  "ip": 4.640364678491778e-11,
+  "fminus": 1.0000000022492017e-08
+ },
+ "F_num_ok": {
+  "fminus": true,
+  "ip": true
+ },
+ "stencil_points": 60,
+ "stencil_continuity_failures": [],
+ "max_density_change_vs_R0": 0.005093683862053543,
+ "min_occ_overlap_vs_R0": 0.9997535571714424,
+ "mean_point_wall_s": 37.90332316160202,
+ "cost_per_scf_alloc_core_h": 0.009631671609701934,
+ "checks": {
+  "H1_no_imaginary": true,
+  "H2_hessian_asymmetry": true,
+  "D2_translation_invariance": true,
+  "D4_stencil_continuity": true,
+  "F_num_resolvable": true,
+  "D3_ip_fd_vs_analytic": true
+ },
+ "state_checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": true,
+  "S3_cation_reference": true,
+  "S4_cation_state_gap": true
+ },
+ "all_pass": true,
+ "written": "2026-10-22T11:46:05",
+ "ip_fd_vs_analytic_rel": 9.27650548547395e-06
+}

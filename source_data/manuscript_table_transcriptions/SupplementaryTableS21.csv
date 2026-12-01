@@ -1,0 +1,9 @@
+Unit,Quantity,Value,Predefined limit
+reference acrolein,fresh  archived  (eV),6.2e12, 2  
+reference vinylacetylene,fresh  archived  (eV),9.3e12, 2  
+reference acrolein,HOMO/ cation gap (eV),0.924, 0.25
+reference vinylacetylene,HOMO/ cation gap (eV),1.089, 0.25
+acrolein_d1_3_p replica,|| replica  primary (eV),2.2e10, 2  
+acrolein_d2_3_p replica,|| replica  primary (eV),4.9e09, 2  
+vinylacetylene_d1_2_p replica,|| replica  primary (eV),1.4e10, 2  
+vinylacetylene_d2_3_p replica,|| replica  primary (eV),3.0e10, 2  

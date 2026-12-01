@@ -1,0 +1,9 @@
+Molecule,Clamp,Role,Endpoint even residual,4  midpoint even residual,Chord b (/+),Line-fit b,Line-fit gradient error,Raw even ,Mean 
+acrolein,,ISR,0.534,0.530,0.490 / 0.562,0.533,0.011,+0.312,0.032
+acrolein,,control,7.095,7.086,7.134 / 7.021,7.109,+0.027,6.348,0.115
+acrolein,C2–C3,gradient,4.445,4.450,4.512 / 4.400,4.452,+0.019,4.230,0.218
+acrolein,C3=O4,chemistry,19.023,19.104,19.045 / 19.326,19.146,0.042,18.221,0.229
+vinylacetylene,C1=C2,ISR,+0.011,+0.011,+0.011 / +0.011,+0.011,+0.000,+0.004,+0.004
+vinylacetylene,,control,7.890,7.887,7.781 / 7.986,7.963,0.008,1.402,0.343
+vinylacetylene,C2–C3,gradient,0.212,0.212,0.212 / 0.212,0.212,0.000,0.242,0.056
+vinylacetylene,C3C4,chemistry,0.035,0.035,0.034 / 0.035,0.035,0.000,0.073,0.005

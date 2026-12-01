@@ -1,0 +1,89 @@
+{
+ "id": "tzH4",
+ "spec": {
+  "id": "tzH4",
+  "stage": "B",
+  "start": "tz",
+  "charge": 1,
+  "site": 3,
+  "add": "H",
+  "clamp": null,
+  "hess": true,
+  "conf": false,
+  "pbe0": true,
+  "tag": null
+ },
+ "symbols": [
+  "N",
+  "N",
+  "C",
+  "N",
+  "C",
+  "C",
+  "H",
+  "H",
+  "H",
+  "H"
+ ],
+ "clamp_deg": null,
+ "theta_N1N2C3_deg": 119.85429304851348,
+ "E_Lgeo_Eh": -280.4550700600792,
+ "opt_steps": 8,
+ "conformers": null,
+ "protocol": "A1",
+ "L_geo_stability": {
+  "level": "L_geo",
+  "converged": true,
+  "internal_stable": true,
+  "external_stable": true,
+  "wall_s": 18.61009693145752
+ },
+ "mapping": {
+  "ok": true,
+  "d_site_A": 1.026208706095654,
+  "d_nearest_other_heavy_A": 2.057287002512706,
+  "attached_atom": 9
+ },
+ "thermo": {
+  "wall_s": 41.42312407493591,
+  "imag_cm1": [],
+  "lowest_real_cm1": [
+   295.424741850498,
+   368.922118317373,
+   631.3409893285981
+  ],
+  "n_freq": 24,
+  "sym_number": 1,
+  "ZPE_Eh": 0.07729034154962736,
+  "Hcorr_Eh": 0.08255297823052388,
+  "Gcorr_Eh": 0.04977512837734821,
+  "E0_Lgeo_Eh": -280.4550700600792
+ },
+ "L_E": {
+  "E_Eh": -280.70028968369843,
+  "converged": true,
+  "nbf": 174,
+  "incore": true,
+  "homo_lumo_gap_eV": 3.839730612605526,
+  "wall_s": 6.354183197021484
+ },
+ "L_M": {
+  "E_Eh": -280.37543576957637,
+  "converged": true,
+  "nbf": 174,
+  "incore": true,
+  "homo_lumo_gap_eV": 4.324303289761153,
+  "wall_s": 6.349510908126831
+ },
+ "pucker": [],
+ "nbf": {
+  "svp": 104,
+  "aug": 174
+ },
+ "timing_s": {
+  "opt": 45.4054160118103,
+  "hess": 41.42312407493591,
+  "sp_b3lyp": 6.354183197021484,
+  "sp_pbe0": 6.349510908126831
+ }
+}

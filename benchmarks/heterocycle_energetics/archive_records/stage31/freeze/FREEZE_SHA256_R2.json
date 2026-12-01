@@ -1,0 +1,21 @@
+{
+ "written": "2026-10-22T22:50:08",
+ "note": "Release-2 (Tier 3a) freeze, before any Release-2 QM: operational code, protocols, approval, guard constants, Q06 sensitivity spec (not run), R1 sleep correction. No earlier frozen file is changed.",
+ "files": {
+  "stage31/RELEASE2_EXECUTION.md": "d27482045466ab9a96ef4bfab930a2d73fab07bf1fc155b8173d84ffe4fdb669",
+  "stage31/RELEASE2_Q06_ROTAMER_SENSITIVITY_PROTOCOL.md": "d1b8e1f4d50ccdd52225a681529087bd84f78ee08fad57ccde05cf4a44fabd5e",
+  "stage31/RELEASE1_SLEEP_ACCOUNTING_CORRECTION.md": "a8c9fe44ecc8349504012d47543a629cfbf137aca5db245b21d82b6b10cf593b",
+  "stage31/isr31/ops2.py": "989b9b81bffecd13ebefbae67dce5683d48293828421d86f32a2ca8e01b9ee02",
+  "stage31/isr31/release2.py": "ef0e4f072a39e4ee805a17890c8b5cf82bb849a1e4dfd0165e90f2db2de4706c",
+  "stage31/tests/test_release2.py": "ce14846df02ac32bb6bad0ed66a61ef212d870f6d939f051e9214fc2555a77de",
+  "stage31/tools/preflight_r2.py": "190fce117d36180908e0deb34f567a556b833683ac459928c451ecee90db9cc8",
+  "stage31/tools/r1_sleep_correction.py": "562f4fe5be3a90d6c203ef4a65e44e3ba16c71d080dd3841d21f3ae403763b9d",
+  "stage31/tools/q06_sens_spec.py": "9cd68b5cd4a5ba87efaafe9ca7f5f585449bf08e4090ea5a6f7718ffa702ad68",
+  "stage31/tools/memmon_r2.sh": "a64d57ebd487810fbdb231e0f6d7ff28b297e8a332d609e1e8667a32a110da31",
+  "stage31/run/release2/APPROVAL_R2.json": "944ac6f90e5aea180c8c09244f6983c5fed8c7a35b7f07e69feb76e048b71f1c",
+  "stage31/run/release2/GUARD_R2.json": "2a4fd5ebe3f5d6bec27bde700f9286dca3370f7ffcf65dda0ac88b2bd4d5d9cf",
+  "stage31/run/release2/Q06_SENSITIVITY_SPEC.json": "561c5fb57d510d8a75c36bf976bfb00aa00a55f859d8d31e0ebcbf6c06f11893",
+  "stage31/run/release2/R1_SLEEP_CORRECTION.json": "f11ef55307cc943a073725269ad7fc426b98036d0444c37c814101c7e0f7fd7c",
+  "stage31/run/release2/pmset_2026-10-22.log": "a8c0adf5388979e3f51fe29b619ac267bd5fc16dd10f7ec1517665f36d3bf9f1"
+ }
+}

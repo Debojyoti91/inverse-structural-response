@@ -1,0 +1,174 @@
+{
+ "n": 42,
+ "n_pass": 42,
+ "results": {
+  "P1_frozen_parser_defect_reproduced": {
+   "pass": true,
+   "detail": "[('15:46:34', '15:46:36'), ('15:48:51', '15:48:52'), ('15:53:05', '15:53:07')]"
+  },
+  "P1_corrected_intervals": {
+   "pass": true,
+   "detail": "([92.0, 209.0, 3.0], [(datetime.datetime(2026, 10, 22, 15, 46, 34), datetime.datetime(2026, 10, 22, 15, 48, 6), 'Clamshell Sleep'), (datetime.datetime(2026, 10, 22, 15, 48, 51), datetime.datetime(2026, 10, 22, 15, 52, 20), 'Maintenance Sleep'), (datetime.datetime(2026, 10, 22, 15, 53, 5), datetime.datetime(2026, 10, 22, 15, 53, 8), 'Maintenance Sleep')])"
+  },
+  "P1_durations_match_pmset_own_secs_field": {
+   "pass": true,
+   "detail": "([92.0, 209.0, 3.0], [92, 209, 3])"
+  },
+  "P1_darkwake_entry_on_AC_not_a_sleep": {
+   "pass": true,
+   "detail": ""
+  },
+  "P1_wake_requests_never_a_wake": {
+   "pass": true,
+   "detail": ""
+  },
+  "P1_overlap": {
+   "pass": true,
+   "detail": "161.0"
+  },
+  "P2_policy_table": {
+   "pass": true,
+   "detail": "[]"
+  },
+  "P2_live_power_and_lid_readable": {
+   "pass": true,
+   "detail": "{'ok': True, 'ac': True, 'pct': 100, 'lid_closed': False}"
+  },
+  "P3_sleep_detected_only_on_gap": {
+   "pass": true,
+   "detail": "(None, (1010.0, 1620.0, 600.0))"
+  },
+  "P3_uptime_clock_available": {
+   "pass": true,
+   "detail": ""
+  },
+  "G1_all_done": {
+   "pass": true,
+   "detail": "DONE"
+  },
+  "G1_outstanding_commitments_delay_admission": {
+   "pass": true,
+   "detail": "[('admit', 'A'), ('admit', 'B'), ('launch', 'A1'), ('launch', 'A2'), ('end', 'A1'), ('end', 'A2'), ('admit', 'C'), ('launch', 'B1'), ('launch', 'B2'), ('end', 'B1'), ('end', 'B2'), ('launch', 'C1'), ('launch', 'C2'), ('end', 'C1'), ('end', 'C2'), ('terminal', None)]"
+  },
+  "G1_admission_commitments_recorded": {
+   "pass": true,
+   "detail": ""
+  },
+  "G1m_mutation_detected": {
+   "pass": true,
+   "detail": "mutant admitted C only after A ended"
+  },
+  "G2_stop_and_no_skip_ahead": {
+   "pass": true,
+   "detail": "('STOP_BUDGET_GUARD', [('launch', 'A1'), ('done', 'A1')])"
+  },
+  "G2_reason_recorded": {
+   "pass": true,
+   "detail": ""
+  },
+  "G3_overrun_stops_unit_guard": {
+   "pass": true,
+   "detail": "('STOP_BUDGET_GUARD', [('launch', 'A1'), ('done', 'A1')])"
+  },
+  "G4_committed_grows_with_elapsed": {
+   "pass": true,
+   "detail": "[('launch', 'A1'), ('launch', 'B0'), ('done', 'B0'), ('done', 'A1'), ('launch', 'B1'), ('done', 'B1')]"
+  },
+  "G5_watchdog_terminates": {
+   "pass": true,
+   "detail": "('STOP_CEILING_WATCHDOG', [('launch', 'A1')])"
+  },
+  "G5_terminated_unit_charged_and_ceiling_held": {
+   "pass": true,
+   "detail": "3.9"
+  },
+  "G5_rest_not_run": {
+   "pass": true,
+   "detail": ""
+  },
+  "R4_exit_without_result_failed_and_charged": {
+   "pass": true,
+   "detail": ""
+  },
+  "R4_dependant_not_applicable_and_no_retry": {
+   "pass": true,
+   "detail": "('DONE', [('launch', 'CFN'), ('launch', 'CS'), ('done', 'CFN'), ('done', 'CS')])"
+  },
+  "R5_waits_recorded_battery_and_lid": {
+   "pass": true,
+   "detail": "[{'event': 'power_wait', 'time': '2026-10-22T22:51:46', 't': 1792727506.3075259, 'uid': 'A1', 'state': {'ok': True, 'ac': False, 'pct': 40, 'lid_closed': False}, 'reason': 'battery 40% in [25,50): expensive launch (1.000 core-h) paused', 'running': []}, {'event': 'power_wait', 'time': '2026-10-22T22:51:46', 't': 1792727506.30787, 'uid': 'A1', 'state': {'ok': True, 'ac': False, 'pct': 80, 'lid_closed': True}, 'reason': 'battery and lid closed: launch paused (clamshell sleep would suspend the unit)', 'running': []}]"
+  },
+  "R5_first_launch_only_on_AC": {
+   "pass": true,
+   "detail": ""
+  },
+  "R5_running_units_never_signalled": {
+   "pass": true,
+   "detail": ""
+  },
+  "R5_power_path_has_no_kill": {
+   "pass": true,
+   "detail": ""
+  },
+  "R2_live_unit_adopted_not_relaunched": {
+   "pass": true,
+   "detail": "[('launch', 'A2'), ('done', 'A2')]"
+  },
+  "R1_interrupted_attempt_charged_once": {
+   "pass": true,
+   "detail": "[{'uid': 'A2#attempt1', 'unit': 'A2', 'kind': 'charge', 'status': 'INTERRUPTED_ATTEMPT', 'wall_s': 360.000629901886, 'cpu_s': 0.0, 'threads': 4, 'alloc_core_h': 0.4000006998909844, 'cpu_core_h': 0.0, 'cpu_over_wall': None, 'cpu_unknown': True, 'start_time': '2026-10-22T22:45:46', 'end_time': '2026-10-22T22:51:46', 'power_start': None, 'power_end': None, 'backend': 'charge', 'note': 'driver restart found the attempt neither live nor complete; run_unit preserves its directory under _incomplete/ and restarts the unit from its start geometry'}]"
+  },
+  "R1_restart_charges_nothing_twice_and_relaunches_nothing": {
+   "pass": true,
+   "detail": "('DONE', 'DONE', [('launch', 'A2'), ('done', 'A2')])"
+  },
+  "E1_specs_equal_frozen_t3c_specs": {
+   "pass": true,
+   "detail": "25"
+  },
+  "E1_seed_geometry_identical_to_frozen_source": {
+   "pass": true,
+   "detail": ""
+  },
+  "E1_all_units_done": {
+   "pass": true,
+   "detail": "('DONE', {'CFN_T01_s1': 'DONE', 'CS_T01_N2': 'DONE', 'CF_T01_N2': 'DONE', 'CS_T01_N1': 'DONE', 'CF_T01_N1': 'DONE', 'CFN_T02_s1': 'DONE', 'CS_T02_N2': 'DONE', 'CF_T02_N2': 'DONE', 'CS_T02_N1': 'DONE', 'CF_T02_N1': 'DONE', 'CFN_T03_s1': 'DONE', 'CS_T03_N2': 'DONE', 'CF_T03_N2': 'DONE', 'CS_T03_N1': 'DONE', 'CF_T03_N1': 'DONE', 'CFN_T06_s1': 'DONE', 'CS_T06_N2': 'DONE', 'CF_T06_N2': 'DONE', 'CS_T06_N1': 'DONE', 'CF_T06_N1': 'DONE', 'CFN_Q06_s1': 'DONE', 'CS_Q06_N3': 'DONE', 'CF_Q06_N3': 'DONE', 'CS_Q06_N1': 'DONE', 'CF_Q06_N1': 'DONE'})"
+  },
+  "E1_partial_attempt_preserved_and_charged": {
+   "pass": true,
+   "detail": ""
+  },
+  "E1_evaluate_identity": {
+   "pass": true,
+   "detail": "['T01', 'T02', 'T03', 'T06', 'Q06']"
+  },
+  "E1_controls_never_eligible_for_3b": {
+   "pass": true,
+   "detail": ""
+  },
+  "E1_release1_directory_untouched": {
+   "pass": true,
+   "detail": ""
+  },
+  "E1_rerun_repeats_nothing": {
+   "pass": true,
+   "detail": ""
+  },
+  "S1_real_plan_27_units_frozen_specs": {
+   "pass": true,
+   "detail": ""
+  },
+  "S2_no_Q06_sensitivity_unit_in_plan": {
+   "pass": true,
+   "detail": ""
+  },
+  "S3_refuses_without_approval": {
+   "pass": true,
+   "detail": ""
+  },
+  "S3_refuses_scope_mismatch": {
+   "pass": true,
+   "detail": ""
+  }
+ }
+}

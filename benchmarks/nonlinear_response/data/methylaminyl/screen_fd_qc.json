@@ -1,0 +1,7 @@
+{
+  "all_SCF_converged": true,
+  "h_angstrom": 0.003,
+  "hessian_asymmetry_relative": 3.732733973489559e-05,
+  "local_frontier_switch": false,
+  "screening_only": true
+}

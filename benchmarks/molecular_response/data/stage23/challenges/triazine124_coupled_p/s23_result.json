@@ -1,0 +1,237 @@
+{
+ "app": "C",
+ "route": "isr1",
+ "rows": [
+  "fminus",
+  "ip"
+ ],
+ "targets": [
+  0.01,
+  0.0
+ ],
+ "achieved_delta": {
+  "fminus": 0.010119830000000024,
+  "ip": -0.00675169067377368
+ },
+ "closure_error": {
+  "fminus": 0.00011983000000002388,
+  "ip": -0.00675169067377368
+ },
+ "dE_QM_Eh": 0.0004847017595466241,
+ "dE_harm_Eh": 0.00048454861689656227,
+ "energy_ratio": 1.0003160521869667,
+ "structure": {
+  "rms_displacement_A": 0.009111814931621484,
+  "max_atom_displacement_A": 0.020007579807596848,
+  "max_abs_pair_distance_change_A": 0.02586882404223667,
+  "max_abs_covalent_bond_change_A": 0.006379944647748381,
+  "shortest_pair_distance_A": 1.0889207314883775,
+  "max_abs_angle_change_deg": 2.0062337255491443,
+  "max_abs_dihedral_change_deg": 3.1352635827994763e-10,
+  "max_abs_out_of_plane_change_deg": 1.600686929891016e-10,
+  "n_dihedral_primitives": 13,
+  "connectivity_preserved": true,
+  "geometry_valid": true,
+  "geometry_flags": {
+   "short_contact": false,
+   "excessive_motion": false,
+   "bond_breaking": false
+  }
+ },
+ "gate2_realised": {
+  "gate2": "PASS",
+  "gate2_reasons": [],
+  "rule": "TR23",
+  "fractions": {
+   "bond": 0.12759889295496762,
+   "angle": 0.40124674510982883,
+   "torsion": 2.0901757218663175e-11
+  },
+  "stage14_envelope_diagnostic": {
+   "gate2": "PASS",
+   "gate2_reasons": [],
+   "domain_fractions": {
+    "rms_displacement_A": 0.10162486081705677,
+    "max_atom_displacement_A": 0.16926850824846723,
+    "max_abs_dihedral_change_deg": 1.0277728940256596e-11
+   }
+  }
+ },
+ "stability": {
+  "neutral": {
+   "internal_stable": true,
+   "external_stable": true
+  },
+  "cation": {
+   "internal_stable": true
+  }
+ },
+ "path": [
+  {
+   "s": 0.5,
+   "props": {
+    "gap": 4.424420095968729,
+    "ip": 9.407720805667742,
+    "fminus": 0.19826312000000001
+   },
+   "frontier": {
+    "homo": 20,
+    "lumo": 21,
+    "e_homo_eV": -6.9736674664643035,
+    "e_lumo_eV": -2.549247370495574,
+    "gap_eV": 4.424420095968729,
+    "homo_minus_homo1_eV": 1.8462082214023878,
+    "lumo1_minus_lumo_eV": 0.8413755973370339
+   },
+   "S2_cation": 0.756136103103092,
+   "continuity": {
+    "homo_track": {
+     "index": 20,
+     "overlap": 0.9993672235230722,
+     "margin": 0.9773518443800123
+    },
+    "lumo_track": {
+     "index": 21,
+     "overlap": 0.999568373536098,
+     "margin": 0.9729336897867881
+    },
+    "neutral_occupied_overlap": 0.9977817856554381,
+    "cation_occupied_overlap": [
+     0.9977807193887084,
+     0.997772584670767
+    ],
+    "hole_overlap": 0.9993672235230721,
+    "hole_from_homo": 0,
+    "neutral_density_change": 0.021290719878158563,
+    "cation_density_change": 0.021948465298477673,
+    "failures": []
+   },
+   "converged": true,
+   "E_neutral": -280.3736032546053,
+   "E_cation": -280.0278758917792
+  },
+  {
+   "s": 1.0,
+   "props": {
+    "gap": 4.403610982084065,
+    "ip": 9.40265682080309,
+    "fminus": 0.20334390000000002
+   },
+   "frontier": {
+    "homo": 20,
+    "lumo": 21,
+    "e_homo_eV": -6.9672396503569,
+    "e_lumo_eV": -2.563628668272835,
+    "gap_eV": 4.403610982084065,
+    "homo_minus_homo1_eV": 1.8535471514536255,
+    "lumo1_minus_lumo_eV": 0.8684531997940799
+   },
+   "S2_cation": 0.7562411629743089,
+   "continuity": {
+    "homo_track": {
+     "index": 20,
+     "overlap": 0.9993640199936149,
+     "margin": 0.9778236488489597
+    },
+    "lumo_track": {
+     "index": 21,
+     "overlap": 0.9996179992830723,
+     "margin": 0.9748784224928954
+    },
+    "neutral_occupied_overlap": 0.9977828502083939,
+    "cation_occupied_overlap": [
+     0.9977821773735099,
+     0.9977712865814288
+    ],
+    "hole_overlap": 0.9993640199936146,
+    "hole_from_homo": 0,
+    "neutral_density_change": 0.021289532370415063,
+    "cation_density_change": 0.02194822704829443,
+    "failures": []
+   },
+   "converged": true,
+   "E_neutral": -280.3732396844192,
+   "E_cation": -280.0276984196044
+  }
+ ],
+ "root_check": {
+  "dE_neutral_fresh_minus_cont_Eh": -9.663381206337363e-13,
+  "dE_cation_fresh_minus_cont_Eh": 0.0,
+  "prop_diff": {
+   "gap": 1.1102990971068039e-07,
+   "ip": 2.6295410293641908e-11,
+   "fminus": -1.0000000022492017e-08
+  }
+ },
+ "endpoint_props": {
+  "gap": 4.403610982084065,
+  "ip": 9.40265682080309,
+  "fminus": 0.20334390000000002
+ },
+ "fresh_props": {
+  "gap": 4.403611093113975,
+  "ip": 9.402656820829385,
+  "fminus": 0.20334389
+ },
+ "hole_endpoint": {
+  "hole_mo": 20,
+  "hole_from_homo": 0,
+  "hole_beta_population": 0.0006027014507143774,
+  "next_lowest_population": 0.994958366426222
+ },
+ "mwfn_endpoint": {
+  "qN": [
+   -0.08015079,
+   -0.10797096,
+   0.08219616,
+   -0.13798456,
+   0.04646875,
+   0.02090286,
+   0.05937005,
+   0.05952263,
+   0.0583598
+  ],
+  "qNm1": [
+   0.09902924,
+   0.09537294,
+   0.17799102,
+   0.01059716,
+   0.13822958,
+   0.11625482,
+   0.11753529,
+   0.12834846,
+   0.11695475
+  ],
+  "fminus": [
+   0.17918003,
+   0.20334390000000002,
+   0.09579486,
+   0.14858172,
+   0.09176082999999999,
+   0.09535196,
+   0.05816524,
+   0.06882583,
+   0.05859494999999999
+  ],
+  "wall_s": 0.6571571826934814,
+  "elements": [
+   "N",
+   "N",
+   "C",
+   "N",
+   "C",
+   "C",
+   "H",
+   "H",
+   "H"
+  ]
+ },
+ "n_scf": 6,
+ "cost": {
+  "wall_s": 270.51178884506226,
+  "cpu_s": 1016.545063
+ },
+ "failures": [],
+ "accepted": true,
+ "category": "CERTIFIED"
+}

@@ -1,0 +1,71 @@
+{
+ "spent_alloc_core_h": 6.8961599257257244,
+ "measured_ratios": {
+  "stab_vs_model": 1.154342207117272,
+  "per_step_vs_model": 1.0726576551111866,
+  "aug_sp_s_neutral": {
+   "L21": 334.39876782894135,
+   "L23": 297.60114538669586
+  },
+  "note": "aug-cc-pVDZ SPs at 411-443 bf run as direct SCF (incore False): 293-335 s vs 89-105 s fitted on in-core Stage-30 SPs"
+ },
+ "blocks_central_high": {
+  "E_remaining": {
+   "T2_L21 (N1, N2 s1, N2 s2 conditional: triggered)": [
+    4.942723791796325,
+    5.628401633071431
+   ],
+   "T2_L23 (N1, N2 s1, N2 s2 conditional: triggered)": [
+    4.2548092403459785,
+    4.843164853132016
+   ],
+   "HS_L21 x3": [
+    5.247232243327182,
+    6.034317079826259
+   ]
+  },
+  "C": [
+   10.41022816979504,
+   11.551700199929044
+  ],
+  "P": [
+   0.7903039359588523,
+   0.7903039359588523
+  ],
+  "R": [
+   1.6475745972654416,
+   1.876133877690477
+  ],
+  "H23": [
+   4.239455980925814,
+   4.875374378064685
+  ],
+  "matched_clamp_set (CF neutral at theta_L23 + 2 cations; L23 self-clamps x2)": [
+   9.850833766627366,
+   10.927424311101994
+  ]
+ },
+ "E_remaining": [
+  14.444765275469486,
+  16.505883566029706
+ ],
+ "totals_central_high": {
+  "essential (E)": [
+   21.340925201195212,
+   23.40204349175543
+  ],
+  "E+C+P+R (all E1 items except V6 parent T-range)": [
+   34.189031904214545,
+   37.620181505333804
+  ],
+  "E+C+P+R+H23+matched clamps": [
+   48.279321651767724,
+   53.42298019450048
+  ],
+  "functional only (E without Hessians)": [
+   16.09369295786803,
+   17.367726411929173
+  ]
+ },
+ "remaining_to_stop_14.5": 7.6038400742742756
+}

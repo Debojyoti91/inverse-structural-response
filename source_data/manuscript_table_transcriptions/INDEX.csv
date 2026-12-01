@@ -1,0 +1,31 @@
+table,caption,rows,source_document
+Table1,Table 1 | Prospective forecasts and conditional geometric energetics in heterocycles,6,ISR_Nature_Manuscript_Final_Response.docx
+SupplementaryTableS1,Supplementary Table S1 | Electronic-structure settings by study,4,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS2,"Supplementary Table S2 | 1,2,4-Triazine full-response closure",2,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS3,Supplementary Table S3 | Replicate closures in a later seeded cohort,6,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS4,"Supplementary Table S4 | Normal-mode decomposition of the 1,2,4-triazine response ( = +0.010 e; Recomputed from source records)",21,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS5,Supplementary Table S5 | Energetic price of the same Fukui change along different nuclear routes,10,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS6,Supplementary Table S6 | Methylaminyl endpoints,6,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS7,Supplementary Table S7 | Methylaminyl tuning modes of the pencil,12,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS8,Supplementary Table S8 | All real stationary roots of the second-order surrogate,12,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS9,Supplementary Table S9 | Predefined pole/locality rule applied to an independent radical cohort,16,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS10,Supplementary Table S10 | Nine matched constrained-optimization benchmarks,9,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS11,Supplementary Table S11 | Screening outcomes for all candidates,13,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS12,Supplementary Table S12 | Exact decomposition  (kJ ),9,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS13,Supplementary Table S13 | Transfer of the parent geometric sensitivity,7,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS14,Supplementary Table S14 | Rotamer pairings of triazine derivative (compound 2),5,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS15,Supplementary Table S15 | 12 rotamer sensitivity (separately labeled calculation),4,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS16,Supplementary Table S16 | Free-energy selectivity of the certified molecules,8,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS17,"Supplementary Table S17 | Candidate-ordering comparison (descriptive, n = 6)",33,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS18,Supplementary Table S18 | Primary paired outcome,4,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS19,Supplementary Table S19 | All 16 candidate validations,16,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS20,Supplementary Table S20 | Secondary energy endpoint where both selections succeeded,4,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS21,Supplementary Table S21 | Fresh reference checks and replicas,8,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS22,"Supplementary Table S22 | Harmonic screen of acrolein and vinylacetylene candidates, including angles (model only)",16,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS23,Supplementary Table S23 | Exploratory tolerance sweep (the predefined tolerance is 2 meV),10,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS24,"Supplementary Table S24 | Second-order  response of each clamp family (meV; Arithmetic recomputed from source records, retrospective)",8,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS25,"Supplementary Table S25 | Allocated core-hours (wall time  threads, including failed and diagnostic work)",8,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS26,Supplementary Table S26 | Chemical identity and connectivity of the 23 compound records,23,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS27,Supplementary Table S27 | Calculated and evaluated experimental gas-phase thermochemistry. All values are in kJ mol⁻¹; differences are first species minus second species.,5,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS28,Supplementary Table S28 | Independent single-point evaluation of the eight KSI–ISR predictions.,8,ISR_Supplementary_Information_Final_Response.docx
+SupplementaryTableS29,Supplementary Table S29 | Directional electric-field changes (MV/cm) at the two independent endpoint geometries.,2,ISR_Supplementary_Information_Final_Response.docx

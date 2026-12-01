@@ -1,0 +1,11 @@
+route,target_or_clamp,property_change_e,energy_kcal,energy_definition,status
+ISR-1 full 21-mode (harmonic prediction),+0.010 e,0.01,0.3023449737852969,min 1/2 Q^T K Q s.t. J.Q = Delta,VERIFIED
+ISR-1 full 21-mode (QM single point at predicted geometry),+0.010 e,0.010054850000000004,0.3022891512074082,"E(endpoint) - E(R0), no relaxation",VERIFIED
+ISR-1 full 21-mode (QM single point at predicted geometry),-0.010 e,-0.009843240000000003,0.3021846853254077,"E(endpoint) - E(R0), no relaxation",VERIFIED
+"angle clamp, others relaxed (harmonic prediction)",+-0.010 e,0.01,0.38003026390278016,min 1/2 Q^T K Q on the angle-clamped relaxed manifold = dE_ISR / r,VERIFIED
+"angle clamp, others relaxed (QM constrained optimum)",+2.561 deg,0.009871810000000009,0.3750292907632705,E(QM constrained minimum) - E(R0),VERIFIED
+"angle clamp, others relaxed (QM constrained optimum)",-2.561 deg,-0.010004440000000003,0.38483211323659555,E(QM constrained minimum) - E(R0),VERIFIED
+angle clamp at ISR-1 value (harmonic prediction),+2.0378 deg,0.007955813062894466,0.24054000919415489,r * dE_ISR,VERIFIED
+angle clamp at ISR-1 value (QM constrained optimum),+2.0378 deg,0.007885249999999983,0.23800008521808558,E(QM constrained minimum) - E(R0),VERIFIED
+"angle-only, nothing relaxed (harmonic model only)",+2.561 deg,0.011041554096013958,0.5565702373132176,1/2 q^T K q of the minimum-norm Cartesian angle displacement,VERIFIED (model only; no QM exists)
+unweighted Cartesian gradient step (harmonic model only),+0.010 e (first order),0.01,0.42845000802992433,1/2 q^T K q of Delta g/|g|^2,VERIFIED (model only; no QM exists)

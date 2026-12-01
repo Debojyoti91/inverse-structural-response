@@ -1,0 +1,328 @@
+{
+ "hbonds_reference": [
+  {
+   "name": "Tyr16_probe",
+   "donor": 6,
+   "hydrogen": 12,
+   "acceptor": 53,
+   "OO_A": 2.6169539410122993,
+   "OH_A": 0.9892586709378655,
+   "HO_A": 1.63574182958242,
+   "angle_deg": 170.73949073686683
+  },
+  {
+   "name": "Tyr32_Tyr57",
+   "donor": 19,
+   "hydrogen": 25,
+   "acceptor": 32,
+   "OO_A": 2.630792230865922,
+   "OH_A": 0.9768923056508865,
+   "HO_A": 1.6562103681299418,
+   "angle_deg": 175.0308868983425
+  },
+  {
+   "name": "Tyr57_Tyr16",
+   "donor": 32,
+   "hydrogen": 38,
+   "acceptor": 6,
+   "OO_A": 2.6753565550544125,
+   "OH_A": 0.988020266836911,
+   "HO_A": 1.6922580617174792,
+   "angle_deg": 172.80122836097192
+  },
+  {
+   "name": "Asp103_probe",
+   "donor": 42,
+   "hydrogen": 46,
+   "acceptor": 53,
+   "OO_A": 2.7175531669653523,
+   "OH_A": 0.9818011464323041,
+   "HO_A": 1.776464621231196,
+   "angle_deg": 159.40498516895775
+  }
+ ],
+ "reference": {
+  "file": "/Users/ddas/Desktop/SI_GEOMETRIES/Pyscf_calc_run/KSI_ISR_pilot/run_001/restart_hydrogen_01/post_audit_v2/results/reference.npy",
+  "sha256": "247cf803a584dae353c57dee701395bf0dcbd4456f343e8b25fa2afdc1bc7166",
+  "units": "Bohr (converted x 0.529177210903)",
+  "origin": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "heavy_rmsd_to_5KP4_A": 0.1433990853956745,
+  "heavy_max_dev_to_5KP4_A": 0.5452218545017452
+ },
+ "tv_probe_frozen_-5": {
+  "file": "/Users/ddas/Desktop/SI_GEOMETRIES/Pyscf_calc_run/KSI_ISR_pilot/run_001/restart_hydrogen_01/post_audit_v2/ksi_isr_final_001/target_verification_001/structures/tv_probe_frozen_-5.xyz",
+  "sha256": "c1e9736e2e130677a15dd07f8dd5afa1e9cfa4aea38995e489c9923102be5a5d",
+  "coordinate_hash": "cf8e3c7b13f56ff2e9e37896eccb20a93224561f2da4fb411528e048e87410df",
+  "delta_field_MVcm": -4.7840508168968015,
+  "energy_kcal_mol": 1.161052448303575,
+  "max_disp_A": 0.14307047776713547,
+  "rms_disp_A": 0.04620015432300276,
+  "displacement_share_by_fragment": {
+   "Tyr16": 0.433551543962161,
+   "Tyr32": 0.02029041766164058,
+   "Tyr57": 0.14767353366097907,
+   "Asp103": 0.3984845047152193,
+   "probe": 2.830636457177093e-23
+  },
+  "hbonds": [
+   {
+    "name": "Tyr16_probe",
+    "donor": 6,
+    "hydrogen": 12,
+    "acceptor": 53,
+    "OO_A": 2.6520210043473926,
+    "OH_A": 1.0192616819020284,
+    "HA_A": 1.6365962215966345,
+    "angle_deg": 173.6659588460705,
+    "proton_transfer": false
+   },
+   {
+    "name": "Tyr32_Tyr57",
+    "donor": 19,
+    "hydrogen": 25,
+    "acceptor": 32,
+    "OO_A": 2.63351456588254,
+    "OH_A": 0.9778177410215397,
+    "HA_A": 1.6574059081555879,
+    "angle_deg": 175.72816219456826,
+    "proton_transfer": false
+   },
+   {
+    "name": "Tyr57_Tyr16",
+    "donor": 32,
+    "hydrogen": 38,
+    "acceptor": 6,
+    "OO_A": 2.6741037968485113,
+    "OH_A": 0.9933389881095107,
+    "HA_A": 1.6848732674636073,
+    "angle_deg": 173.4288912823424,
+    "proton_transfer": false
+   },
+   {
+    "name": "Asp103_probe",
+    "donor": 42,
+    "hydrogen": 46,
+    "acceptor": 53,
+    "OO_A": 2.686315559524756,
+    "OH_A": 0.9974598321820057,
+    "HA_A": 1.7437880521414657,
+    "angle_deg": 156.10559257574675,
+    "proton_transfer": false
+   }
+  ]
+ },
+ "tv_probe_frozen_+5": {
+  "file": "/Users/ddas/Desktop/SI_GEOMETRIES/Pyscf_calc_run/KSI_ISR_pilot/run_001/restart_hydrogen_01/post_audit_v2/ksi_isr_final_001/target_verification_001/structures/tv_probe_frozen_+5.xyz",
+  "sha256": "9584f7fcd883451d4e717467dbc41826afe4cbe9d8a8e685db72fbce9e489df7",
+  "coordinate_hash": "7bab709f62bfc53aceca60bad8854de36ad71a5a54025d374a15b8340f27a08c",
+  "delta_field_MVcm": 5.068729930907846,
+  "energy_kcal_mol": 1.1139005595794174,
+  "max_disp_A": 0.1430704777672308,
+  "rms_disp_A": 0.046200154323058164,
+  "displacement_share_by_fragment": {
+   "Tyr16": 0.4335515439619346,
+   "Tyr32": 0.020290417661899512,
+   "Tyr57": 0.14767353366060607,
+   "Asp103": 0.3984845047155599,
+   "probe": 2.830636457170304e-23
+  },
+  "hbonds": [
+   {
+    "name": "Tyr16_probe",
+    "donor": 6,
+    "hydrogen": 12,
+    "acceptor": 53,
+    "OO_A": 2.5893278615264,
+    "OH_A": 0.9597231398433704,
+    "HA_A": 1.6464659463962963,
+    "angle_deg": 166.47801149142157,
+    "proton_transfer": false
+   },
+   {
+    "name": "Tyr32_Tyr57",
+    "donor": 19,
+    "hydrogen": 25,
+    "acceptor": 32,
+    "OO_A": 2.6331389696686878,
+    "OH_A": 0.9776758726976613,
+    "HA_A": 1.6585866147413135,
+    "angle_deg": 174.2251250588669,
+    "proton_transfer": false
+   },
+   {
+    "name": "Tyr57_Tyr16",
+    "donor": 32,
+    "hydrogen": 38,
+    "acceptor": 6,
+    "OO_A": 2.682395090659188,
+    "OH_A": 0.9829480964340234,
+    "HA_A": 1.7065952262517619,
+    "angle_deg": 171.3229517738884,
+    "proton_transfer": false
+   },
+   {
+    "name": "Asp103_probe",
+    "donor": 42,
+    "hydrogen": 46,
+    "acceptor": 53,
+    "OO_A": 2.752835910027106,
+    "OH_A": 0.9676632025552275,
+    "HA_A": 1.8175337772102067,
+    "angle_deg": 161.63166146388488,
+    "proton_transfer": false
+   }
+  ]
+ },
+ "checks": [
+  {
+   "check": "model has 62 atoms",
+   "pass": true,
+   "detail": "n=62"
+  },
+  {
+   "check": "every heavy atom maps to the identical 5KP4 atom (serial, name, residue, chain, xyz)",
+   "pass": true,
+   "detail": "32 heavy atoms; mismatches=[]"
+  },
+  {
+   "check": "all H atoms are model-added caps/protons (no PDB source, parent recorded)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "fragments are chain B Tyr16/Tyr32/Tyr57/Asp103 and 6VW B201 (19-nortestosterone)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "5KP4 HETSYN 6VW = 19-NORTESTOSTERONE",
+   "pass": true,
+   "detail": "HETSYN     6VW 19-NORTESTOSTERONE"
+  },
+  {
+   "check": "reference.npy shape (62,3)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "reference is in the 5KP4 crystal frame (frozen-boundary heavy atoms within 0.1 A of crystal)",
+   "pass": true,
+   "detail": "fixed max 0.092 A; all-heavy RMSD 0.143 A"
+  },
+  {
+   "check": "fixed + mobile partition the 62 atoms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "reference H-bond O...O / H...O reproduce reference_geometry.json",
+   "pass": true,
+   "detail": "Tyr16_probe O..O 2.617 H..O 1.636; Tyr32_Tyr57 O..O 2.631 H..O 1.656; Tyr57_Tyr16 O..O 2.675 H..O 1.692; Asp103_probe O..O 2.718 H..O 1.776"
+  },
+  {
+   "check": "tv_probe_frozen_-5: element order identical to model",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "tv_probe_frozen_-5: checkpoint points to this file and target",
+   "pass": true,
+   "detail": "ISR_probe_frozen, nominal target -5 MV/cm; independently evaluated structure"
+  },
+  {
+   "check": "tv_probe_frozen_-5: all 15 probe atoms unchanged from reference",
+   "pass": true,
+   "detail": "max 7.0e-13 A"
+  },
+  {
+   "check": "tv_probe_frozen_-5: frozen-boundary atoms unchanged",
+   "pass": true,
+   "detail": "max 7.8e-13 A"
+  },
+  {
+   "check": "tv_probe_frozen_-5: max displacement equals checkpoint",
+   "pass": true,
+   "detail": "0.1431 A at atom 6 (Tyr16)"
+  },
+  {
+   "check": "tv_probe_frozen_-5: identical to geometry stored with SCF point cf8e3c7b13f5",
+   "pass": true,
+   "detail": "b3lyp/6-31g(d,p) converged=True"
+  },
+  {
+   "check": "tv_probe_frozen_-5: SCF energy - reference energy reproduces checkpoint kcal/mol",
+   "pass": true,
+   "detail": "1.1611 kcal/mol"
+  },
+  {
+   "check": "tv_probe_frozen_+5: element order identical to model",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "tv_probe_frozen_+5: checkpoint points to this file and target",
+   "pass": true,
+   "detail": "ISR_probe_frozen, nominal target 5 MV/cm; independently evaluated structure"
+  },
+  {
+   "check": "tv_probe_frozen_+5: all 15 probe atoms unchanged from reference",
+   "pass": true,
+   "detail": "max 7.0e-13 A"
+  },
+  {
+   "check": "tv_probe_frozen_+5: frozen-boundary atoms unchanged",
+   "pass": true,
+   "detail": "max 7.8e-13 A"
+  },
+  {
+   "check": "tv_probe_frozen_+5: max displacement equals checkpoint",
+   "pass": true,
+   "detail": "0.1431 A at atom 6 (Tyr16)"
+  },
+  {
+   "check": "tv_probe_frozen_+5: identical to geometry stored with SCF point 7bab709f62bf",
+   "pass": true,
+   "detail": "b3lyp/6-31g(d,p) converged=True"
+  },
+  {
+   "check": "tv_probe_frozen_+5: SCF energy - reference energy reproduces checkpoint kcal/mol",
+   "pass": true,
+   "detail": "1.1139 kcal/mol"
+  },
+  {
+   "check": "+5 and -5 displacements are exact mirror images (dq = target x unit response)",
+   "pass": true,
+   "detail": "max |d(+5)+d(-5)| 1.0e-12 A"
+  },
+  {
+   "check": "tv_probe_frozen_-5 delta_field_MVcm rounds to requested -4.7841",
+   "pass": true,
+   "detail": "-4.784051"
+  },
+  {
+   "check": "tv_probe_frozen_+5 delta_field_MVcm rounds to requested 5.0687",
+   "pass": true,
+   "detail": "5.068730"
+  },
+  {
+   "check": "tv_probe_frozen_-5 energy_kcal_mol rounds to requested 1.1611",
+   "pass": true,
+   "detail": "1.161052"
+  },
+  {
+   "check": "tv_probe_frozen_+5 energy_kcal_mol rounds to requested 1.1139",
+   "pass": true,
+   "detail": "1.113901"
+  },
+  {
+   "check": "generated atom names unique within each residue",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "all_pass": true,
+ "sources_sha256": {
+  "/Users/ddas/Desktop/SI_GEOMETRIES/Pyscf_calc_run/KSI_ISR_pilot/sources/5KP4.pdb": "ba6ab1ecb97c051a6b51c6603f6d7892f10ef26485a9ffefdc1c10663ef24f1e",
+  "/Users/ddas/Desktop/SI_GEOMETRIES/Pyscf_calc_run/KSI_ISR_pilot/run_001/inputs/model.json": "67854b93badca3a26bee0c29fa5a47c64f7388b969809cfb9e1e388a80076086"
+ }
+}

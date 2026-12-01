@@ -1,0 +1,194 @@
+{
+  "Q_modes": [
+    0.003955342670297637,
+    -0.24058914707018556,
+    0.0022056673378585186,
+    -0.13492609820702542,
+    0.13494433040503537,
+    -0.003307904686975932,
+    0.02724163941813498,
+    -0.013572995811128426,
+    0.01175281103548166,
+    -0.0003874958956510465,
+    0.028752387025492425,
+    -0.011266573862457076,
+    -0.011101549371564358,
+    -0.0006931963232280596,
+    0.004370329302231424
+  ],
+  "alpha_HOMO_eV": -8.123655647599984,
+  "alpha_LUMO_eV": -0.5842640703088975,
+  "charge": 0,
+  "coords_angstrom": [
+    [
+      1.5420155870953902,
+      -0.2911252976758848,
+      0.0007841886494141476
+    ],
+    [
+      0.4178949999782787,
+      0.6084775782899036,
+      -0.0007911582348724432
+    ],
+    [
+      -0.7701490765934672,
+      0.1405013249786894,
+      8.691803415200213e-05
+    ],
+    [
+      -1.8856147868160036,
+      -0.27536233397738086,
+      0.0005818355749163541
+    ],
+    [
+      2.142926432325141,
+      -0.04914528097118934,
+      -0.8869812787291711
+    ],
+    [
+      1.2804230849814024,
+      -1.3516350179522203,
+      0.022068860365926864
+    ],
+    [
+      2.1696489101985295,
+      -0.01707535268556331,
+      0.8594611163998361
+    ]
+  ],
+  "energy_electronic_hartree": -285.2170649021955,
+  "energy_total_hartree": -187.47423163886293,
+  "evaluation_id": "qm_00012",
+  "frontier_energies": {
+    "alpha": {
+      "occupied_top4_eV": [
+        -8.123655647599984,
+        -8.42352979916142,
+        -10.594963895463916,
+        -11.125856679714625
+      ],
+      "virtual_bottom4_eV": [
+        -0.5842640703088975,
+        0.25385554518515363,
+        0.4097803586643259,
+        0.4742628753390912
+      ]
+    },
+    "beta": {
+      "occupied_top4_eV": [
+        -8.04211791758841,
+        -10.319043842163525,
+        -10.361786091915484,
+        -10.78586863018045
+      ],
+      "virtual_bottom4_eV": [
+        -4.56753895827381,
+        -0.5630570116854621,
+        0.31251591878643453,
+        0.4490481376207828
+      ]
+    }
+  },
+  "multiplicity": 2,
+  "neighbor_comparisons": [
+    {
+      "density": {
+        "density_cosine": 0.9999999999999979,
+        "density_inner_product": 29.000000000000014,
+        "density_norm_a": 29.000000000000078,
+        "density_norm_b": 29.00000000000007,
+        "density_relative_norm_difference": 4.563578924469802e-08,
+        "spin_resolved": {
+          "alpha": {
+            "inner": 15.000000000000032,
+            "norm_a": 15.000000000000039,
+            "norm_b": 15.000000000000039,
+            "relative_norm_difference": 2.1764538983709232e-08
+          },
+          "beta": {
+            "inner": 13.999999999999984,
+            "norm_a": 14.00000000000004,
+            "norm_b": 14.000000000000034,
+            "relative_norm_difference": 6.169666880449831e-08
+          }
+        }
+      },
+      "energy_electronic_difference_hartree": 1.0800249583553523e-12,
+      "energy_total_difference_hartree": 1.1368683772161603e-12,
+      "from_evaluation": "qm_00010",
+      "geometry_step_Q_norm": 0.0,
+      "matrix_file": "<HOME>/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage25/run/cco/cyano_methyl_aminyl_coupled_m/certify/qm/overlap_qm_00010_qm_00012.npz",
+      "occupied_subspace_overlap": {
+        "alpha": {
+          "mean_singular_value": 1.000000000000001,
+          "minimum_singular_value": 0.99999999999995,
+          "occupied_count_a": 15,
+          "occupied_count_b": 15,
+          "singular_values": [
+            1.0000000000000522,
+            1.0000000000000253,
+            1.0000000000000164,
+            1.0000000000000124,
+            1.0000000000000044,
+            1.0000000000000027,
+            1.0000000000000007,
+            0.9999999999999997,
+            0.9999999999999994,
+            0.9999999999999947,
+            0.9999999999999925,
+            0.9999999999999891,
+            0.9999999999999885,
+            0.999999999999987,
+            0.99999999999995
+          ]
+        },
+        "beta": {
+          "mean_singular_value": 0.9999999999999994,
+          "minimum_singular_value": 0.9999999999998865,
+          "occupied_count_a": 14,
+          "occupied_count_b": 14,
+          "singular_values": [
+            1.00000000000011,
+            1.0000000000000493,
+            1.0000000000000342,
+            1.0000000000000047,
+            1.000000000000001,
+            0.999999999999999,
+            0.9999999999999989,
+            0.9999999999999973,
+            0.9999999999999969,
+            0.9999999999999932,
+            0.9999999999999857,
+            0.9999999999999738,
+            0.999999999999962,
+            0.9999999999998865
+          ]
+        }
+      },
+      "orbital_overlap": {
+        "alpha": {
+          "full_matrix_file": "<HOME>/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage25/run/cco/cyano_methyl_aminyl_coupled_m/certify/qm/overlap_qm_00010_qm_00012.npz",
+          "shape": [
+            119,
+            119
+          ]
+        },
+        "beta": {
+          "full_matrix_file": "<HOME>/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage25/run/cco/cyano_methyl_aminyl_coupled_m/certify/qm/overlap_qm_00010_qm_00012.npz",
+          "shape": [
+            119,
+            119
+          ]
+        }
+      },
+      "s2_difference": 9.9008090614916e-09,
+      "to_evaluation": "qm_00012"
+    }
+  ],
+  "omega_pub_eV": 1.2571947125339415,
+  "orbital_density_file": "<HOME>/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage25/run/cco/cyano_methyl_aminyl_coupled_m/certify/qm/qm_00012.orbitals.npz",
+  "root_id": "default",
+  "s2": 0.7714182756434251,
+  "scf_converged": true,
+  "scf_cycles": 12
+}

@@ -1,0 +1,25 @@
+# Metadata marked TO BE CONFIRMED must be completed by the authors before release.
+# The authoritative manuscript lists authors as "[Author name(s)]"; no names, affiliations,
+# ORCIDs, funding or DOIs have been invented here.
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and this software release."
+title: "Inverse structural response (ISR): software and reproduction data"
+version: 1.0.0
+date-released: "2026-12-01"
+license: MIT  # PROPOSED; see LICENSE (draft pending confirmation)
+repository-code: "https://github.com/TO-BE-CONFIRMED/inverse-structural-response"
+authors:
+  - name: "TO BE CONFIRMED: author list from the final manuscript"
+keywords:
+  - inverse structural response
+  - compliance
+  - normal modes
+  - conceptual DFT
+  - electronic structure
+preferred-citation:
+  type: article
+  title: "Inverse structural response maps electronic targets onto molecular motion"
+  authors:
+    - name: "TO BE CONFIRMED"
+  journal: "TO BE CONFIRMED (submitted)"
+  year: 2026

@@ -1,0 +1,52 @@
+claim,path,carries,exists,bytes,mtime,sha256
+THEORY,stage15/ISR_CDFT_THEORY_FREEZE.md,"frozen radical-omega ISR-CDFT definitions, decision tree, frozen numbers, limitations",True,20939,2026-10-11T14:57:16,c5ce0185476cac0ccc49f7b0784c30a07d645ca2ac6679e90dd18ffbd9a51f3f
+THEORY,stage23/STAGE23_CRITERIA.md,"property-general ISR-1/ISR-2 criteria, bands, state definitions (closed shell, f-)",True,16939,2026-10-20T13:23:06,4f42eb1680f8bdab360d29a4df717715568f01d3bc94c753bbc51d1033b9c9b4
+THEORY,stage30/MATHEMATICAL_FORMULATION.md,"decomposition N = A + C + R, A_pred = s_B dtheta, design condition",True,9106,2026-10-21T13:58:16,ac8c630565b6f2f8e6713281389c04ba98ef38f021feb28a046cd8c4454c54a6
+THEORY,stage30/BENCHMARK_AND_BASELINES.md,"frozen V1-V8, E1/E2 classes, arms",True,7942,2026-10-21T13:59:20,42ad5ad24e2e4b243213084ee59b00773ecdae52f196f2e9bd2c7f72eeaf4f47
+F1,results/d3bj_validation/d3bj_validation.json,D3(BJ) route validation,True,7520,2026-10-08T10:48:16,997317e318143b10d2fda8950c4644a3f794ab4cab39451f73eacd5725eeae0d
+F1,stage1/stage1_summary.json,"hydroxymethyl Hessian, kappa_omega",True,6957,2026-10-08T10:50:05,ea99e969ddb5c95e7baba7719aed55dc50ed7a2cce33f3a74abeb74d652c329c
+F1,stage3/stage3_closure.json,first ISR-1 closure,True,2258,2026-10-08T10:50:06,c1c16ff461001ef63429391b4cb19951ca88ac6ce8ce61d805937ff265d0a5bd
+F2,stage6/TARGET_SWEEP_SUMMARY.md,"linear vs quadratic sweep, hydroxymethyl",True,2823,2026-10-08T11:57:11,a10f819bed6fc3b81d240b7171f11175c61e77cfd92ae8e2aa7381a1e594d227
+F2,stage7/multi_radical_results.csv,five-radical pilot,True,9048,2026-10-08T15:46:42,d55827cd1676e5b0ad675b0cd52e0914f3a77606318ccfd4ef8e81d2049cc384
+F2,stage11/ten_radical_master_results.csv,prospective ISR-2 cohort,True,17370,2026-10-09T00:12:15,f73824ab3771725c3dc184fb7e50543c2b1c3f5f0d24bdb7c0b952aa47cf998f
+F2,stage13/STAGE13_PROSPECTIVE_POLE_GUARD.md,pole guard prospective,True,26778,2026-10-09T10:51:42,d9386e1588f19abfa894198981d3114a58b05b2fa742cbd30b699eeac569f422
+F2,stage14/STAGE14_VALIDATION_GATE_ARCHITECTURE.md,three-gate architecture,True,31609,2026-10-10T08:25:15,19136029af9acd292784c96877c8144d338ebfe5a399d9273982187358100dc1
+F2,stage15/STAGE15_FINAL_VALIDATION.md,"spectator rule, energy audit",True,43035,2026-10-11T15:00:27,dcac1fe1f35d4aa229cd2348dc93071d595170fec2f07b577730287b90c0f401
+F2,stage17/STAGE17_COMPLETION_REPORT.md,"prospective case-level radical validation (5 accepted, 10 nonlinear, 1 unresolved)",True,15806,2026-10-19T10:49:24,4c9458b0fbe277564f5d87fdd2a1c768aacc8fd724daff3590c768b7ce32f78c
+F2,stage16/prospective/STAGE16_WAVE2_ANALYSIS_REPORT.md,"103-radical Tier-1 compliance atlas, stability verdict NOT SUFFICIENT",True,31391,2026-10-17T17:04:38,37c52f2b52a5a2561c00745f030a89bae4d57930c6621b126b304e730976eff0
+F2,stage16/prospective/stability_a3_verdicts.json,frozen stability statistics,True,27903,2026-10-17T16:57:54,074eb3a776e4ed65dc0af907b86a121d3ef0da79d0adafcd043b5b30e8a14eaf
+F2,stage16/prospective/response_atlas_a3.csv,kappa / tuning-mode atlas,True,118336,2026-10-17T16:57:17,a5f7cc8ff5352abb05c20938fe7c0f718fe7985c80a0ac658934d2aabcc92649
+F3,stage20/run/STAGE20_RESULTS.json,hardness control 6/6,True,28773,2026-10-20T01:53:20,00f72f5331728b62d8377b22f0a7364dafc4dd3e4dab2a980bb171189a26a65c
+F3,stage21/run/STAGE21_RESULTS.json,joint omega/eta control 6/6,True,33051,2026-10-20T02:08:38,79b0ccd43546a49875fc52bf17b99f197a34445441672310ee931e6e5d57d3dc
+F3,stage22/STAGE22_REPORT.md,finite-amplitude joint ISR 12/12,True,11712,2026-10-20T10:39:31,bdfe0c53d1398fb37340d17fc8384d4e01d54d080b9576b1ad6305afea9293e7
+F3,stage23/run/CHALLENGES.csv,24 cross-application challenges (authoritative 14/4/6),True,9384,2026-10-20T14:21:48,f26c7381ad4963d65bb84caa82ce0011dc8aa4ddc93a0ba63ab80edae06538fe
+F3,stage24/run/STAGE24_RESULTS.json,reduced ISR-2 recovery,True,41745,2026-10-20T15:26:28,743447035670cb2371304dd62bc9de1f9128f04231b2b9ce3ea3cd4622347978
+F3,stage25/BENCHMARK_LEDGER.csv,reconciled ledger + Stage-23 erratum,True,8367,2026-10-20T15:42:38,7f5a5d882a812157b6dc20ef9baf82e0f5687dbebcdb3a07155bb4bb96f4d496
+F3,stage28/report/STAGE28_RESULTS.json,independent three-domain cohort 31/48; CCO 8/9 vs ISR 7/9,True,146472,2026-10-21T11:23:17,39c701f65bd09b4e3eb1079185159b62940731588661c0ae51c0792b78cfc99b
+F4,stage25/PHYSICAL_CONTROL_RESULTS.json,"actuator demonstrations (triazine angle, acrylonitrile C=C)",True,20726,2026-10-20T16:10:20,3158a750f93519be9dc9f023bbdc67352c6b5d86a4434a6584a403ffcb862773
+F4,stage25/BASELINE_COMPARISON.csv,"ISR vs CCO, break-even",True,4641,2026-10-20T16:09:35,c1c7f6dd7aed70e6e455451eb0b4d38e2fbc38ba807ce0bb67d18e25e64ec30c
+F4,stage25/run/ACTUATOR_SCREEN.json,actuator retention screen; source of dtheta* = 2.561 deg,True,24765,2026-10-20T15:44:40,8f4a1c72a0832fc539c5d6db243bfae8d35d28c0311fe101ef4c0b15732987bf
+F4,stage27/run/STAGE27_RESULTS.json,Gate A experimental calibration; clamp ladder; s_B source,True,28630,2026-10-20T22:03:48,5b677058530bd516bb6e54ff79c7b521232a6d4d5b7f4d70ef24840b344e0e17
+F5,stage28/phaseA/run/PHASE_A_RESULTS.json,P5 GEOMETRIC_CONTRIBUTION_ONLY; T6 NOT_DEMONSTRATED,True,30118,2026-10-21T01:45:52,7c5bed801e460d30dfae7d75ea14944e2bc1817269f21e259751269f3eace355
+F5,stage30/g0/run/G0_RESULTS.json,G0 reach probes,True,12720,2026-10-21T14:52:08,198a1a7eef528f39a15ab5e8505331ef8fa3c51a23f3ee193244c6567f4cc553
+F5,stage30/p2/run/P2_RESULTS.json,19-candidate development screen (0/19 E1),True,36691,2026-10-21T18:33:45,db8dffb39243f625ee903c5230b0db50cf46daf03d43e0865edab7be1d18016d
+F5,stage30/p2/run/REPLAY_RESULTS.json,development arms replay (chemistry-only best),True,7305,2026-10-21T18:33:51,bf47efc7187cad98c79ff1b10741e083ddcb23b8e223f7310e72b220a04ce970
+F5,stage30/p4/run/P4_OPTION3_RESULTS.json,"L21 development E1 (PASS), thin margins",True,10514,2026-10-22T01:27:57,1182fb9e21491cee5eaf25070f96810cc353c6a90ba67f01b720eb74a25fbfe7
+F5,stage30/p4/P4_CONF_REPORT.md,L21 conformational validation,True,9474,2026-10-22T10:02:07,8268277085bf67aafe7b61512d246ea62ef740c8270f814984ac533f9f199ff4
+F6,stage31/library/group1/PREDICTIONS.json,"frozen pre-QM G1 predictions (10:34:11, 2026-10-22)",True,3396,2026-10-22T10:42:14,b28201bc6dc5186fe6b81c8e121203544764db76ec89b2080056dfdeaf65cb06
+F6,stage31/library/group2/PREDICTIONS.json,frozen pre-QM G2 predictions,True,1716,2026-10-22T10:34:11,4fec49ac45dc6e9df5e35e4715dbedbcd58f9d0e3f639f3188e5e30e2185ac7c
+F6,stage31/freeze/FREEZE_SHA256.json,scientific freeze before any Stage-31 QM,True,7990,2026-10-22T10:46:02,17a097cbeb74a6cf73a060bfde51a619907db7d52f7da31b96aa0966f2033ff9
+F6,stage31/reference/pyrimidine/REFERENCE.json,pyrimidine reference gate PASS; N1...C4 actuator,True,4172,2026-10-22T18:45:54,69eb6830f426c1790db2b8292d1d63161a4354df606e45e10e7d03f5c277c548
+F6,stage31/run/pilot/RELEASE1_REPORT.json,"Tier 1/2 outcomes, geometry predictions vs observed",True,145381,2026-10-22T21:05:22,c4fef5a10799793f5f764e9de42fb8d46748274cccc90ad36afef612ea3a7a2f
+F6,stage31/run/release2/RELEASE2_RESULTS.json,"Tier-3a counterfactuals, H_A",True,22779,2026-10-23T02:18:13,ce66138eb151bc99fe9f125aaaa8720b419b3dd6a11a935a21c915e994d14d45
+F6,stage31/run/release3/RELEASE3_RESULTS.json,Tier-3b certification T01/T02 E1 (PASS),True,12654,2026-10-23T04:04:30,45d02d962e7529ed71ecad5c63218d82dbbc05bbe04cc471212952c2814a56cf
+F6,stage31/run/q06_sens/Q06_SENS_RESULTS.json,Q06 rotamer sensitivity (not counted),True,3753,2026-10-23T04:14:01,f83e7aa1acde8349ab9342274efcac413e5e8de6d672c830c45dc56be59799ea
+COST,stage31/run/pilot/ledger.jsonl,Release-1 ledger,True,44221,2026-10-22T20:34:50,e3a0d282febf3ed6750a30139703a0bc83a5b86f4ac034e143bcce35d0663c0b
+COST,stage31/run/release2/ledger.jsonl,Release-2 ledger,True,11902,2026-10-23T02:17:49,287b7d6e127125efad37d41998b62e73ae1f899a3660c8349ebd2f1aa8febde0
+COST,stage31/run/release3/ledger.jsonl,Release-3 ledger,True,5227,2026-10-23T04:04:22,e8aa83ab71f98f58b474b83f1bd906f142de275197c6907f06524dac4f0c350d
+COST,stage31/RELEASE1_SLEEP_ACCOUNTING_CORRECTION.md,sleep accounting correction,True,3274,2026-10-22T22:49:51,a8c9fe44ecc8349504012d47543a629cfbf137aca5db245b21d82b6b10cf593b
+NOVELTY,stage25/NOVELTY_ASSESSMENT.md,13 DOI-verified references,True,8685,2026-10-20T15:48:12,c69f14d67aec4668b390fb0f5dcdc43a9e673db0eb3fed19b873e5eb704bfa01
+NOVELTY,stage30/NOVELTY_ASSESSMENT.md,composition-space and decomposition precedents,True,6851,2026-10-21T13:59:20,1e1b37f450825dcae2603dd6ed97dc7bd71655187b46a002b3654fee92d6188d
+ERRATA,stage25/STAGE25_REPORT.md,Stage-23 headline erratum (16 -> 14 full),True,12774,2026-10-20T16:12:05,fb253aa68e067a9599edfd1ba94b346fbb1285502469ca9f91c3ff6d5d207d29
+ERRATA,stage30/INTEGRITY_NOTE.md,Stage-29 INTEGRITY_POST.json overwrite incident,True,1399,2026-10-21T14:01:42,43d6683dd6047ddf579382cf79210df9df8124d76578c93df681d084ecac5168
+ERRATA,stage31/EXCLUSIONS.json,invalid A4 population value excluded,True,933,2026-10-22T10:37:47,73c1fff06053f8fb83ea257f95d8fc83081fcd706d2791b1443396827065a512

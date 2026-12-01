@@ -1,0 +1,10 @@
+Challenge,ISR certified,Constrained optimizer validated,ISR alloc. core-h,Constrained optimizer core-hours,ISR route
+ethyl_coupled_p,No,Yes,0.074,0.087,First-order ISR
+cyano_methyl_aminyl_coupled_m,Yes,Yes,0.339,0.240,First-order ISR
+acrylonitrile_coupled_p,No,No,0.521,0.386,First-order ISR
+butadiene_coupled_p,Yes,Yes,1.131,0.826,First-order ISR
+imidazole_coupled_p,Yes,Yes,2.975,1.842,Reduced second-order ISR after first-order failure
+triazine124_coupled_p,Yes,Yes,3.024,2.613,First-order ISR
+"1,2,3-triazine_coupled_p",Yes,Yes,1.114,0.385,Reduced second-order ISR
+ethyloxidanyl_coupled_p,Yes,Yes,0.385,0.228,Reduced second-order ISR
+vinylacetylene_coupled_p,Yes,Yes,0.176,0.290,First-order ISR

@@ -1,0 +1,55 @@
+quantity,target,value,unit,source_file,record_or_dataset,method,status,limitation
+kappa_omega,,0.00026903799831981263,Eh,"stage10/screening/methylaminyl/stage1/{K_modes,b_omega_modes}.npy",,sum b^2/K,VERIFIED,
+torsion (257 cm-1) share of kappa,,0.0006730093831619303,-,stage10/screening/methylaminyl/stage1,,b_1^2/K_1/kappa,VERIFIED,
+W11/K1 (torsion curvature/stiffness),,0.2110008507120602,-,stage11/methylaminyl/W_omega_modes.npy,,ratio,VERIFIED,max over other modes 0.0451
+nearest positive pole 1/Lambda_max,,2.2031349371842626,-,,,W v = Lambda K v,VERIFIED,W(0.006): 2.20388
+nearest negative pole 1/Lambda_min,,-3.919282414465623,-,,,,VERIFIED,W(0.006): -3.92103
+mirror parity of the two nearest-pole tuning modes,,-1.0000 / -0.9999,-,stage10/screening/methylaminyl/stage0/R0.xyz; normal_modes.npy,,reflection overlap (approximate Cs),VERIFIED,mirror match error 0.014 A (R0 is only approximately Cs)
+W two-scale Frobenius relative difference,,0.001718193364373065,-,stage11/methylaminyl/W_omega_modes_0.00[36].npy,,,VERIFIED,
+omega(R0) recomputed from stored alpha HOMO/LUMO,,1.0799972498904655,eV,stage11/methylaminyl/target_qm/qm_00000.fingerprint.json,,mu^2/(2 eta),VERIFIED,
+ISR-1 model Delta omega,-0.05 eV,-0.049999999999999996,eV,stage10/screening/methylaminyl/stage1,,b.Q1,VERIFIED,first order by construction
+ISR-1 QM closure error,-0.05 eV,0.3549243827711407,meV,stage11/methylaminyl/target_qm/*.fingerprint.json,"alpha_HOMO_eV, alpha_LUMO_eV",omega recomputed from final-SCF frontier energies,VERIFIED,record 0.3549 meV
+ISR-2 model Delta omega,-0.05 eV,-0.0499999999999563,eV,stage11/methylaminyl/targets/quadratic_m005.json; W,Q_modes,b.Q + 1/2 Q.W.Q,VERIFIED,
+ISR-2 QM closure error,-0.05 eV,11.41106528965659,meV,stage11/methylaminyl/target_qm/*.fingerprint.json,,recomputed,VERIFIED,record 11.4111 meV
+ISR-2 first-order / second-order model terms,-0.05 eV,-28.84 / -21.16,meV,,,,VERIFIED,
+ISR-2 lambda / linear multiplier,-0.05 eV,4.2e-18 KKT; lambda -3.8395 vs -6.8298,-,,,,VERIFIED,
+ISR-2 pole margin,-0.05 eV,0.020357051099806678,-,,,min|1-lambda Lambda_i|,VERIFIED,
+ISR-2 condition number of K - lambda W,-0.05 eV,3890.1728372420403,-,,,,VERIFIED,
+ISR-2 displacement inflation ||q2||/||q1||,-0.05 eV,2.148548025858905,-,,,,VERIFIED,
+ISR-2 torsion share of harmonic energy,-0.05 eV,0.20775202021193107,-,,,,VERIFIED,
+ISR-2 mean methyl torsion change,-0.05 eV,-30.213596421688028,deg,,,rebuilt geometry,VERIFIED,
+ISR-2 QM / harmonic energy,-0.05 eV,1.5417451626752279,-,,,,VERIFIED,
+ISR-1 QM / harmonic energy,-0.05 eV,1.0140364140679825,-,,,,VERIFIED,
+real stationary roots (recomputed / Stage 12),-0.05 eV,6 / 6,count,stage12/model/stationary_roots.json,,spectral bracketing + Brent,VERIFIED,max lambda mismatch 6.3e-13
+selected ISR-2 root is the lowest-energy root,-0.05 eV,True,bool,,,harmonic energies of all real roots,VERIFIED,surrogate global minimum among stationary roots
+global surrogate search (Stage 12),-0.05 eV,328/329 converged; unmatched 0,count,stage12/model/global_optimization.json,,record,SOURCE-REPORTED,SLSQP runs not repeated
+W(0.006) endpoint QM closure,-0.05 eV,11.401616670535034,meV,stage11/methylaminyl/w_scale_sensitivity/endpoint_W006_m005.json,,record,VERIFIED (record),diagnostic single point
+benchmark QM energy,-0.05 eV,1.6971419755534716,kcal/mol,stage12/benchmark_path_qm/qm_00049.fingerprint.json,,fingerprint energy - R0,VERIFIED,"local search (4 starts), not global"
+benchmark mean methyl torsion change,-0.05 eV,60.35965387910795,deg,same,coords_angstrom,H-C-N-H dihedrals,VERIFIED,record 60.360
+benchmark closure,-0.05 eV,7.545029841182771e-05,meV,same,,recomputed,VERIFIED,
+benchmark / ISR-1 QM energy,-0.05 eV,0.425059063528729,-,,,,VERIFIED,
+benchmark / ISR-2 QM energy,-0.05 eV,0.34942004254962056,-,,,,VERIFIED,
+ISR-1 model Delta omega,+0.05 eV,0.049999999999999996,eV,stage10/screening/methylaminyl/stage1,,b.Q1,VERIFIED,first order by construction
+ISR-1 QM closure error,+0.05 eV,1.8383582615866674,meV,stage11/methylaminyl/target_qm/*.fingerprint.json,"alpha_HOMO_eV, alpha_LUMO_eV",omega recomputed from final-SCF frontier energies,VERIFIED,record 1.8384 meV
+ISR-2 model Delta omega,+0.05 eV,0.04999999999995738,eV,stage11/methylaminyl/targets/quadratic_p005.json; W,Q_modes,b.Q + 1/2 Q.W.Q,VERIFIED,
+ISR-2 QM closure error,+0.05 eV,44.230644841223786,meV,stage11/methylaminyl/target_qm/*.fingerprint.json,,recomputed,VERIFIED,record 44.2306 meV
+ISR-2 first-order / second-order model terms,+0.05 eV,16.80 / 33.20,meV,,,,VERIFIED,
+ISR-2 lambda / linear multiplier,+0.05 eV,3.7e-18 KKT; lambda 2.1878 vs 6.8298,-,,,,VERIFIED,
+ISR-2 pole margin,+0.05 eV,0.006965387871862294,-,,,min|1-lambda Lambda_i|,VERIFIED,
+ISR-2 condition number of K - lambda W,+0.05 eV,15297.011448635118,-,,,,VERIFIED,
+ISR-2 displacement inflation ||q2||/||q1||,+0.05 eV,2.6028677175290307,-,,,,VERIFIED,
+ISR-2 torsion share of harmonic energy,+0.05 eV,0.5302389861225678,-,,,,VERIFIED,
+ISR-2 mean methyl torsion change,+0.05 eV,39.740590881454956,deg,,,rebuilt geometry,VERIFIED,
+ISR-2 QM / harmonic energy,+0.05 eV,5.2907669336604,-,,,,VERIFIED,
+ISR-1 QM / harmonic energy,+0.05 eV,0.989248141107629,-,,,,VERIFIED,
+real stationary roots (recomputed / Stage 12),+0.05 eV,6 / 6,count,stage12/model/stationary_roots.json,,spectral bracketing + Brent,VERIFIED,max lambda mismatch 2.3e-12
+selected ISR-2 root is the lowest-energy root,+0.05 eV,True,bool,,,harmonic energies of all real roots,VERIFIED,surrogate global minimum among stationary roots
+global surrogate search (Stage 12),+0.05 eV,293/329 converged; unmatched 0,count,stage12/model/global_optimization.json,,record,SOURCE-REPORTED,SLSQP runs not repeated
+W(0.006) endpoint QM closure,+0.05 eV,44.26273260052364,meV,stage11/methylaminyl/w_scale_sensitivity/endpoint_W006_p005.json,,record,VERIFIED (record),diagnostic single point
+benchmark QM energy,+0.05 eV,3.4967896116562325,kcal/mol,stage12/benchmark_path_qm/qm_00074.fingerprint.json,,fingerprint energy - R0,VERIFIED,"local search (4 starts), not global"
+benchmark mean methyl torsion change,+0.05 eV,0.46801106355092276,deg,same,coords_angstrom,H-C-N-H dihedrals,VERIFIED,record 0.471
+benchmark closure,+0.05 eV,4.1351822674395855e-05,meV,same,,recomputed,VERIFIED,
+benchmark / ISR-1 QM energy,+0.05 eV,0.8977225536001295,-,,,,VERIFIED,
+benchmark / ISR-2 QM energy,+0.05 eV,0.3148882946712699,-,,,,VERIFIED,
+Stage-13 own cohort: guard labels,,"{'NO_QUADRATIC_ROOT': 2, 'SAFE': 14}",count,stage13/guard_outcomes.csv,,counted,VERIFIED,
+Stage-13 own cohort: quadratic endpoint status,,"{'NO_QUADRATIC_ROOT': 2, 'PASS': 14}",count,stage13/qm_endpoint_validation.csv,,counted,VERIFIED,"no UNSAFE path, so sensitivity untestable there"

@@ -1,0 +1,22 @@
+{
+  "UTC": "2026-10-27T01:01:08.539149+00:00",
+  "project_sources": {
+    "stage23/scripts/s23_core.py": "099865c89cb7a6994cf4295f8420392ff77e2a0f86c78c3d0d47c45a7e010e11",
+    "stage23/scripts/s23_engine.py": "739e8c12d26b5287eea8b93dd20d0e3c0b125f43cab7218f140859bd56e6216d",
+    "stage23/scripts/s23_setup.py": "9b3d01e51a38a85d38059cefe790b67c6b105f7229e2a0399268e16959e94458",
+    "stage25/s25_qm.py": "957c7b2628e0312cf29fab99a10a0fe28eebefe56f171513408e6378ae9989fb",
+    "stage31/tools/integrity31.py": "f96ef1639ded885bdddecf1c3a63f9ab6ab0ea4979afcb469d543ce17f2c7c08"
+  },
+  "installed_API_sources": {
+    "/opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/pyscf/geomopt/geometric_solver.py": "b622fe771962991d3fcf1d6f02f0e8653ce7cb98c0c85a43c212f7f6e630a94a",
+    "/opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/pyscf/scf/hf.py": "34ea1a9057da3a2d5aa37fe51d4e7305580bcb8e0118a5f17ba95ba5bb36c22f",
+    "/opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/pyscf/scf/uhf.py": "b3ee3e679ab64d51ad610f04d02f4ac332c3f9238aeede7ba6bd80ad962a8fee",
+    "/opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/pyscf/scf/addons.py": "e659b11d439dcdf8ce5dd8905a24c5c393bda09edced57b0d1dbd285c09885a1",
+    "/opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/pyscf/scf/stability.py": "58ceea68eb56702ec41fa0a844b60c225ef53800ed4fb5b1fea307cd5bc50674",
+    "/opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/pyscf/gto/mole.py": "005bd63c5fa100a20cc264a995c38f44f2e05c7c82d37bd36eba2355dc651392",
+    "/opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/pyscf/dft/rks.py": "fcc8d3dbd03df368f3b70f3ce5999be6a19c608a6ff0bdc1890074616f0befa8",
+    "/opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/geometric/optimize.py": "30965f19d9a0c9b5891975f24028d0dd3b1134352803bd6ea9b594c1bfe55948",
+    "/opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/geometric/step.py": "600c2548caa002264aa5f7c4504ace2be27d7931589449fff7d62c14407bdb20"
+  },
+  "scope": "Relevant inspected Python APIs, not a full binary/package distribution seal."
+}

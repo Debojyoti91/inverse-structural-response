@@ -1,0 +1,34 @@
+{
+ "written_utc": "2026-11-29T10:38:36Z",
+ "written_before": "any second-order (|s| = 0.03, 0.05 A) geometry, field or SCF was computed",
+ "first_order_benchmark": "unchanged; files in the parent directory are read-only inputs",
+ "reused": "geometries/cluster_reference.xyz, B3LYPG/6-31G(d,p) 6D, no density fitting, grid level 4, rigid Tyr16 translation along reference O_L->O16, MK (Singh-Kollman radii, 1.4/1.6/1.8/2.0 layers, total-charge constraint), field = mean over probe C and O nuclei projected on C->O, Tyr16 + Asp103 hydroxyl O,H",
+ "pre_study_diagnostics": {
+   "charge_fit_solver": "normal equations vs SVD null-space solve: max |dq| 3.4e-11 e, field identical to 3e-9 MV/cm; cond(A)=1.4e3 -> fit solver is not a noise source",
+   "esp_integrals": "packed int3c2e (s2ij) route equals int1e_grids to 1.3e-12 au; used for speed only"
+ },
+ "noise_model": "MK point-set (surface quadrature) noise; reduced by averaging over a fixed set of grid orientations applied identically at every geometry (common random numbers); orientation-wise derivatives then averaged",
+ "scf": "conv_tol 1e-11 Eh (tightened from 1e-10); every geometry SCF warm-started from the reference density",
+ "points_s_A": [-0.05, -0.03, 0.0, 0.03, 0.05],
+ "grid_study": {"densities_pts_per_A2": [20, 40, 80], "orientations": {"20": 30, "40": 30, "80": 10}, "orientation_seeds": "None,1,2,...  (None,1..4 identical to first-order protocol)"},
+ "integration_grid_check": "DFT grid level 5 at s = -0.05, 0, +0.05, density 40, 10 orientations; paired with level 4",
+ "scf_tightness_check": "reference re-converged to 1e-12 Eh; paired field difference",
+ "primary_observable_protocol": "density 40 pts/A^2, 30 orientations (mean of orientation-wise quantities)",
+ "numerical_acceptance": {
+   "k2_precision": "standard error of primary k2 <= max(0.15*|k2|, 25 MV/cm/A^2)",
+   "density_convergence": "k2(h=0.05) at densities 20, 40, 80 pairwise within 2 combined SE",
+   "integration_grid": "|k2(level5) - k2(level4)| within 2 combined SE (paired)",
+   "if_not_met": "report curvature as unresolved and diagnose; no selection by endpoint agreement"
+ },
+ "derivatives": {
+   "D(h)": "[F(+h)-F(-h)]/(2h), h = 0.03, 0.05",
+   "k2(h)": "[F(+h)-2F(0)+F(-h)]/h^2, h = 0.03, 0.05",
+   "k_primary": "Richardson O(h^4): [h2^2 D(h1) - h1^2 D(h2)]/(h2^2-h1^2), h1=0.03, h2=0.05; compared with first-order k(0.01)=78.50+/-1.99",
+   "k2_primary": "k2(0.05) if |k2(0.03)-k2(0.05)| <= 2 combined SE; otherwise the Richardson value [h2^2 k2(h1) - h1^2 k2(h2)]/(h2^2-h1^2) with the inconsistency reported",
+   "uncertainty": "orientation-wise derivatives -> SE over orientations; predictions propagated orientation-wise"
+ },
+ "predictions": "dF1 = k s; dF2 = k s + 0.5 k2 s^2 at s = 0.10, 0.20 for total, Tyr16, Asp103; also dF2 with the original first-order k; frozen and hashed before any endpoint is re-evaluated",
+ "endpoints": "re-evaluated at s = +0.10, +0.20 with the primary protocol (new SCF at 1e-11, 30 orientations) after freezing; original first-order endpoint values reported alongside",
+ "acceptance_criteria": "identical to ../PRESPECIFIED_PROTOCOL.json verdict_rule, applied to the second-order prediction: within max(10%, 1 MV/cm) of own DFT endpoint at both s; PASS additionally requires reference reconstruction within 10%/0.03 A and published agreement within 20%",
+ "inverse": "1/2 k2 s^2 + k s - dF = 0, branch continuous with s = dF/k as k2 -> 0: s = (-k + sqrt(k^2 + 2 k2 dF))/k2; discriminant, both roots and turning point s* = -k/k2 reported; applied only if numerical acceptance is met"
+}

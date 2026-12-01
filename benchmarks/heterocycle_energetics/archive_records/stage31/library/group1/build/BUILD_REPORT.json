@@ -1,0 +1,1111 @@
+{
+ "rdkit": "2024.09.6",
+ "seed": 2026103001,
+ "library": "stage31/library/group1/library.csv",
+ "records": {
+  "T01": {
+   "id": "T01",
+   "group": "G1",
+   "family": "124triazine",
+   "smiles_mapped": "[n:1]1[n:2][c:3](C(C)(C)C)[n:4][c:5]2CC[c:6]12",
+   "smiles_canonical": "CC(C)(C)c1nnc2c(n1)CC2",
+   "inchikey": "NGWGIMVTEIZGQG-UHFFFAOYSA-N",
+   "formula": "C9H13N3",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 12,
+   "sa_score": 3.0411849180511945,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": true,
+   "development_overlap": null,
+   "other_tautomers": [],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group1/build/T01/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@2:syn-3",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group1/build/T01/neutral_start2.xyz",
+     "ff_rel_kcal": null,
+     "rotor_label": "6@2:syn-1",
+     "how": "rotor variant of start 1 (no FF re-optimisation)"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     12
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     8,
+     17
+    ],
+    [
+     9,
+     18
+    ],
+    [
+     9,
+     19
+    ],
+    [
+     9,
+     20
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     10,
+     21
+    ],
+    [
+     10,
+     22
+    ],
+    [
+     11,
+     23
+    ],
+    [
+     11,
+     24
+    ]
+   ],
+   "elements": [
+    "N",
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[n:2][c:3](C(C)(C)C)[n:4][c:5]2CC[c:6]12",
+     "valid": true
+    },
+    "N2": {
+     "smiles_mapped": "[n:1]1[nH+:2][c:3](C(C)(C)C)[n:4][c:5]2CC[c:6]12",
+     "valid": true
+    },
+    "N4": {
+     "smiles_mapped": "[n:1]1[n:2][c:3](C(C)(C)C)[nH+:4][c:5]2CC[c:6]12",
+     "valid": true
+    }
+   }
+  },
+  "T02": {
+   "id": "T02",
+   "group": "G1",
+   "family": "124triazine",
+   "smiles_mapped": "[n:1]1[n:2][c:3](C(C)C)[n:4][c:5]2CCC[c:6]12",
+   "smiles_canonical": "CC(C)c1nnc2c(n1)CCC2",
+   "inchikey": "MHRVMPRPXGHOLK-UHFFFAOYSA-N",
+   "formula": "C9H13N3",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 12,
+   "sa_score": 2.8425804754349873,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [
+    "C=C(C)C1=NC2=C(CCC2)NN1",
+    "C=C(C)C1=NNC2=C(CCC2)N1",
+    "CC(C)=C1N=C2CCCC2=NN1",
+    "CC(C)=C1N=NC2=C(CCC2)N1"
+   ],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group1/build/T02/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@2:syn-3",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group1/build/T02/neutral_start2.xyz",
+     "ff_rel_kcal": 0.04373621509772363,
+     "rotor_label": "6@2:syn-1",
+     "how": "ETKDG/MMFF94"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     8,
+     17
+    ],
+    [
+     8,
+     18
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     19
+    ],
+    [
+     9,
+     20
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     10,
+     21
+    ],
+    [
+     10,
+     22
+    ],
+    [
+     11,
+     23
+    ],
+    [
+     11,
+     24
+    ]
+   ],
+   "elements": [
+    "N",
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[n:2][c:3](C(C)C)[n:4][c:5]2CCC[c:6]12",
+     "valid": true
+    },
+    "N2": {
+     "smiles_mapped": "[n:1]1[nH+:2][c:3](C(C)C)[n:4][c:5]2CCC[c:6]12",
+     "valid": true
+    },
+    "N4": {
+     "smiles_mapped": "[n:1]1[n:2][c:3](C(C)C)[nH+:4][c:5]2CCC[c:6]12",
+     "valid": true
+    }
+   }
+  },
+  "T03": {
+   "id": "T03",
+   "group": "G1",
+   "family": "124triazine",
+   "smiles_mapped": "[n:1]1[n:2][c:3](C(C)(C)C)[n:4][c:5]2COC[c:6]12",
+   "smiles_canonical": "CC(C)(C)c1nnc2c(n1)COC2",
+   "inchikey": "RWYZBCUPIOKKAC-UHFFFAOYSA-N",
+   "formula": "C9H13N3O",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 13,
+   "sa_score": 3.3410051346242113,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group1/build/T03/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@2:syn-3",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group1/build/T03/neutral_start2.xyz",
+     "ff_rel_kcal": 0.037207457516529985,
+     "rotor_label": "6@2:syn-1",
+     "how": "ETKDG/MMFF94"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     12
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     8,
+     17
+    ],
+    [
+     8,
+     18
+    ],
+    [
+     9,
+     19
+    ],
+    [
+     9,
+     20
+    ],
+    [
+     9,
+     21
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     10,
+     22
+    ],
+    [
+     10,
+     23
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     12,
+     24
+    ],
+    [
+     12,
+     25
+    ]
+   ],
+   "elements": [
+    "N",
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "O",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[n:2][c:3](C(C)(C)C)[n:4][c:5]2COC[c:6]12",
+     "valid": true
+    },
+    "N2": {
+     "smiles_mapped": "[n:1]1[nH+:2][c:3](C(C)(C)C)[n:4][c:5]2COC[c:6]12",
+     "valid": true
+    },
+    "N4": {
+     "smiles_mapped": "[n:1]1[n:2][c:3](C(C)(C)C)[nH+:4][c:5]2COC[c:6]12",
+     "valid": true
+    }
+   }
+  },
+  "T04": {
+   "id": "T04",
+   "group": "G1",
+   "family": "124triazine",
+   "smiles_mapped": "[n:1]1[n:2][c:3](C3CC3)[n:4][c:5]2CCC[c:6]12",
+   "smiles_canonical": "C1Cc2nnc(C3CC3)nc2C1",
+   "inchikey": "CMAHSWHDSDKKRZ-UHFFFAOYSA-N",
+   "formula": "C9H11N3",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 12,
+   "sa_score": 2.850397385583662,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": true,
+   "development_overlap": null,
+   "other_tautomers": [],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group1/build/T04/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@2:syn-3",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group1/build/T04/neutral_start2.xyz",
+     "ff_rel_kcal": 1.1375007602509868e-09,
+     "rotor_label": "6@2:syn-3",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group1/build/T04/neutral_start3.xyz",
+     "ff_rel_kcal": 0.6330887774738727,
+     "rotor_label": "6@2:syn-3",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group1/build/T04/neutral_start4.xyz",
+     "ff_rel_kcal": null,
+     "rotor_label": "6@2:syn-1",
+     "how": "rotor variant of start 1 (no FF re-optimisation)"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     17
+    ],
+    [
+     9,
+     18
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     10,
+     19
+    ],
+    [
+     10,
+     20
+    ],
+    [
+     11,
+     21
+    ],
+    [
+     11,
+     22
+    ]
+   ],
+   "elements": [
+    "N",
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[n:2][c:3](C3CC3)[n:4][c:5]2CCC[c:6]12",
+     "valid": true
+    },
+    "N2": {
+     "smiles_mapped": "[n:1]1[nH+:2][c:3](C3CC3)[n:4][c:5]2CCC[c:6]12",
+     "valid": true
+    },
+    "N4": {
+     "smiles_mapped": "[n:1]1[n:2][c:3](C3CC3)[nH+:4][c:5]2CCC[c:6]12",
+     "valid": true
+    }
+   }
+  },
+  "T05": {
+   "id": "T05",
+   "group": "G1",
+   "family": "124triazine",
+   "smiles_mapped": "[n:1]1[n:2][c:3](C)[n:4][c:5]2CCCCC[c:6]12",
+   "smiles_canonical": "Cc1nnc2c(n1)CCCCC2",
+   "inchikey": "DUVPAPQEGSUYSF-UHFFFAOYSA-N",
+   "formula": "C9H13N3",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 12,
+   "sa_score": 2.6366127701990454,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [
+    "C=C1N=C2CCCCCC2=NN1",
+    "C=C1N=NC2=C(CCCCC2)N1"
+   ],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group1/build/T05/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@2:syn-3",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group1/build/T05/neutral_start2.xyz",
+     "ff_rel_kcal": 1.6458940876873385e-09,
+     "rotor_label": "6@2:syn-3",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group1/build/T05/neutral_start3.xyz",
+     "ff_rel_kcal": 3.6206549054343498,
+     "rotor_label": "6@2:syn-3",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group1/build/T05/neutral_start4.xyz",
+     "ff_rel_kcal": null,
+     "rotor_label": "6@2:syn-1",
+     "how": "rotor variant of start 1 (no FF re-optimisation)"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     6,
+     14
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     7,
+     16
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     8,
+     17
+    ],
+    [
+     8,
+     18
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     19
+    ],
+    [
+     9,
+     20
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     10,
+     21
+    ],
+    [
+     10,
+     22
+    ],
+    [
+     11,
+     23
+    ],
+    [
+     11,
+     24
+    ]
+   ],
+   "elements": [
+    "N",
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[n:2][c:3](C)[n:4][c:5]2CCCCC[c:6]12",
+     "valid": true
+    },
+    "N2": {
+     "smiles_mapped": "[n:1]1[nH+:2][c:3](C)[n:4][c:5]2CCCCC[c:6]12",
+     "valid": true
+    },
+    "N4": {
+     "smiles_mapped": "[n:1]1[n:2][c:3](C)[nH+:4][c:5]2CCCCC[c:6]12",
+     "valid": true
+    }
+   }
+  },
+  "T06": {
+   "id": "T06",
+   "group": "G1",
+   "family": "124triazine",
+   "smiles_mapped": "[n:1]1[n:2][c:3](OC)[n:4][c:5]2CCC[c:6]12",
+   "smiles_canonical": "COc1nnc2c(n1)CCC2",
+   "inchikey": "BSVODATZXTXGHN-UHFFFAOYSA-N",
+   "formula": "C7H9N3O",
+   "formal_charge": 0,
+   "radical_electrons": 0,
+   "stereo_elements": 0,
+   "heavy_atoms": 11,
+   "sa_score": 2.948703701681845,
+   "core_mapped": true,
+   "core_is_aromatic_6_ring": true,
+   "core_labels_match": true,
+   "sites_two_coordinate_no_H": true,
+   "small_fused_ring": false,
+   "development_overlap": null,
+   "other_tautomers": [],
+   "valid": true,
+   "neutral_starts": [
+    {
+     "file": "stage31/library/group1/build/T06/neutral_start1.xyz",
+     "ff_rel_kcal": 0.0,
+     "rotor_label": "6@2:syn-1",
+     "how": "ETKDG/MMFF94"
+    },
+    {
+     "file": "stage31/library/group1/build/T06/neutral_start2.xyz",
+     "ff_rel_kcal": 0.07297586219536711,
+     "rotor_label": "6@2:syn-3",
+     "how": "ETKDG/MMFF94"
+    }
+   ],
+   "bonds": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     12
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     16
+    ],
+    [
+     9,
+     17
+    ],
+    [
+     10,
+     18
+    ],
+    [
+     10,
+     19
+    ]
+   ],
+   "elements": [
+    "N",
+    "N",
+    "C",
+    "N",
+    "C",
+    "C",
+    "O",
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H",
+    "H"
+   ],
+   "cations": {
+    "N1": {
+     "smiles_mapped": "[nH+:1]1[n:2][c:3](OC)[n:4][c:5]2CCC[c:6]12",
+     "valid": true
+    },
+    "N2": {
+     "smiles_mapped": "[n:1]1[nH+:2][c:3](OC)[n:4][c:5]2CCC[c:6]12",
+     "valid": true
+    },
+    "N4": {
+     "smiles_mapped": "[n:1]1[n:2][c:3](OC)[nH+:4][c:5]2CCC[c:6]12",
+     "valid": true
+    }
+   }
+  }
+ }
+}

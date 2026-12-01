@@ -1,0 +1,15 @@
+{
+ "uid": "REF_HS_N3",
+ "kind": "hess",
+ "charge": 1,
+ "start": {
+  "from_unit": "REF_N3"
+ },
+ "candidate": "parent",
+ "family": "pyrimidine",
+ "actuator": [
+  0,
+  3
+ ],
+ "actuator_kind": "distance"
+}

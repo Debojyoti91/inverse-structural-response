@@ -1,0 +1,11 @@
+tolerance_eV,frozen_primary_tolerance,ISR_successes_target_only,gradient_successes_target_only,D_S_target_only,all_candidate_target_attainments_of_16
+0.001,False,4,2,0.5,8
+0.0015,False,4,2,0.5,10
+0.002,True,4,2,0.5,10
+0.003,False,4,2,0.5,10
+0.004,False,4,2,0.5,10
+0.0043,False,4,4,0.0,12
+0.005,False,4,4,0.0,12
+0.0075,False,4,4,0.0,14
+0.01,False,4,4,0.0,14
+0.02,False,4,4,0.0,16

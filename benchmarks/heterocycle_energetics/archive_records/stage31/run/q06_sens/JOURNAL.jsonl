@@ -1,0 +1,14 @@
+{"event": "admit", "time": "2026-10-23T04:04:30", "t": 1792746270.20265, "block": "S1", "commitments": 0.0, "block_ub": 0.8397888270933228, "stop": 3.5}
+{"event": "launch", "time": "2026-10-23T04:04:30", "t": 1792746270.236703, "uid": "T2S_Q06_N3_s2", "attempt": 1, "pid": 21543, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 0.4198944135466614, "ub": 0.4198944135466614}
+{"event": "launch", "time": "2026-10-23T04:04:30", "t": 1792746270.273008, "uid": "T2S_Q06_N1_s2", "attempt": 1, "pid": 21547, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 0.4198944135466614, "ub": 0.4198944135466614}
+{"event": "end", "time": "2026-10-23T04:08:00", "t": 1792746480.485023, "uid": "T2S_Q06_N3_s2", "attempt": 1, "status": "DONE"}
+{"event": "end", "time": "2026-10-23T04:08:00", "t": 1792746480.487011, "uid": "T2S_Q06_N1_s2", "attempt": 1, "status": "DONE"}
+{"event": "terminal", "time": "2026-10-23T04:08:00", "t": 1792746480.48947, "status": "DONE", "spent": 0.45916935894224375}
+{"event": "admit", "time": "2026-10-23T04:08:00", "t": 1792746480.601804, "block": "S2", "commitments": 0.45916935894224375, "block_ub": 1.4152609276955788, "stop": 3.5}
+{"event": "launch", "time": "2026-10-23T04:08:00", "t": 1792746480.641428, "uid": "SENS_CFN_Q06_s2", "attempt": 1, "pid": 21949, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 1.2989581860355666, "ub": 0.5754721006022561}
+{"event": "launch", "time": "2026-10-23T04:08:00", "t": 1792746480.68301, "uid": "SENS_CS_Q06_N3", "attempt": 1, "pid": 21953, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 1.4545358730911613, "ub": 0.4198944135466614}
+{"event": "end", "time": "2026-10-23T04:11:00", "t": 1792746660.865386, "uid": "SENS_CFN_Q06_s2", "attempt": 1, "status": "DONE"}
+{"event": "launch", "time": "2026-10-23T04:11:00", "t": 1792746660.913522, "uid": "SENS_CF_Q06_N3", "attempt": 1, "pid": 22315, "power": {"ok": true, "ac": true, "pct": 100, "lid_closed": true}, "commitments": 1.0718246236072049, "ub": 0.4198944135466614}
+{"event": "end", "time": "2026-10-23T04:11:40", "t": 1792746700.9499662, "uid": "SENS_CS_Q06_N3", "attempt": 1, "status": "DONE"}
+{"event": "end", "time": "2026-10-23T04:14:01", "t": 1792746841.098973, "uid": "SENS_CF_Q06_N3", "attempt": 1, "status": "DONE"}
+{"event": "terminal", "time": "2026-10-23T04:14:01", "t": 1792746841.102331, "status": "DONE", "spent": 1.0782821157243516}

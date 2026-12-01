@@ -1,0 +1,10 @@
+figure,component,allocated_core_h,replica,abs_IP_difference_eV,energy_difference_kcal,aligned_RMSD_A
+F5a,Stage 28: R0 + analytic IP gradient (historical),0.2955366524060567,,,,
+F5a,Stage 28: FD neutral Hessian stencils (historical),0.7855724567837186,,,,
+F5a,Stage 32: fresh reference checks (2),0.18732614138999956,,,,
+F5a,Stage 32: candidate validations (16),2.2068630758788843,,,,
+F5a,Stage 32: numerical replicas (4),0.5591714772233374,,,,
+F5b,,,acrolein_d1_3_p_REPLICA,2.1732482480274484e-10,-8.204050216953362e-10,6.066741891650709e-10
+F5b,,,acrolein_d2_3_p_REPLICA,4.897904304357326e-09,-4.280374388265784e-10,2.263449016821628e-08
+F5b,,,vinylacetylene_d1_2_p_REPLICA,1.361186718895624e-10,5.35046729144284e-11,8.843312882100321e-10
+F5b,,,vinylacetylene_d2_3_p_REPLICA,2.993036929410664e-10,-6.063863300376227e-10,2.4932864609555054e-09

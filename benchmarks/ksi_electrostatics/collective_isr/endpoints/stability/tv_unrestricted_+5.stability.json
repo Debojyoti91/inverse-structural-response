@@ -1,0 +1,147 @@
+{
+  "label": "tv_unrestricted_+5",
+  "coordinate_hash": "edeb6c17cfa2ae45fe04362bb63a6faa3a05a498bcd09395e6a394e8270ba327",
+  "orbital_stability": "PASS",
+  "stability": {
+    "probe_internal_stable": true,
+    "internal_stable": true,
+    "external_stable": true,
+    "minimum_occupied_overlap_singular": 0.7779407192744872,
+    "gap_eV": 2.432096706800268,
+    "nelectron": 234,
+    "complex_stability_evidence": {
+      "internal_stable": true,
+      "external_stable": true,
+      "davidson_records": [
+        {
+          "eigenvalues": [
+            0.31032945276797214,
+            0.39952902247244926,
+            0.4089880686778451,
+            0.4577916845058396,
+            0.5080312479255051
+          ],
+          "converged": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "true_residual_norms": [
+            0.00041696189291387894,
+            0.0005130147269579523,
+            0.0004989002338444281,
+            0.0005652492876310254,
+            0.000368255279447749
+          ],
+          "attempts": 1,
+          "tol": 1e-06,
+          "nroots": 5,
+          "residual_limit": 0.001
+        },
+        {
+          "eigenvalues": [
+            0.07758224839360381,
+            0.09964298180571912,
+            0.10219226439926392,
+            0.11444723036398152,
+            0.1269757696789488
+          ],
+          "converged": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "true_residual_norms": [
+            2.7554802654831957e-05,
+            2.0325182723281844e-05,
+            2.3062870977604838e-05,
+            5.3219969414740234e-05,
+            4.926325238605474e-05
+          ],
+          "attempts": 1,
+          "tol": 1e-06,
+          "nroots": 5,
+          "residual_limit": 0.001
+        },
+        {
+          "eigenvalues": [
+            0.07758198977526007,
+            0.07888328902481877,
+            0.09250837027765872,
+            0.09295254541790601,
+            0.09326998512770919
+          ],
+          "converged": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "true_residual_norms": [
+            6.0517097636970927e-05,
+            5.420983259747847e-05,
+            5.776865001013504e-05,
+            6.053633489230712e-05,
+            3.947461537887678e-05
+          ],
+          "attempts": 1,
+          "tol": 1e-06,
+          "nroots": 5,
+          "residual_limit": 0.001
+        }
+      ],
+      "davidson_converged": true,
+      "all_tested_channels_stable": true,
+      "nroots": 5,
+      "tol": 1e-06,
+      "negative_eigenvalue_limit": -1e-05,
+      "passes": true
+    },
+    "probe_stability_evidence": {
+      "internal_stable": true,
+      "external_stable": null,
+      "davidson_records": [
+        {
+          "eigenvalues": [
+            0.519362984706024,
+            0.9543371039129952,
+            0.9678620425261558,
+            0.9829708244140629,
+            1.0088183834743933
+          ],
+          "converged": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "true_residual_norms": [
+            5.769256647790813e-05,
+            0.0008164609407735225,
+            0.00021071627517207375,
+            0.0006320420922377032,
+            0.00022824814248643654
+          ],
+          "attempts": 1,
+          "tol": 1e-06,
+          "nroots": 5,
+          "residual_limit": 0.001
+        }
+      ],
+      "davidson_converged": true,
+      "all_tested_channels_stable": true,
+      "nroots": 5,
+      "tol": 1e-06,
+      "negative_eigenvalue_limit": -1e-05,
+      "passes": true
+    },
+    "passes": true
+  },
+  "epoch": 1795832346.350873
+}

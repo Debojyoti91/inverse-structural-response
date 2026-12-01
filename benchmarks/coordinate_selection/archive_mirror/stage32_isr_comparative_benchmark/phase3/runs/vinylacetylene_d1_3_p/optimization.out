@@ -1,0 +1,1063 @@
+#INFO: **** input file is /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/qm_worker.py ****
+"""Gated scientific adapter. NEVER invoke before explicit human authorization.
+
+No electronic-structure package is imported until both authorization and the
+controller's per-unit lease have been verified. Original helpers are vendored.
+"""
+import json
+import os
+import sys
+import time
+import traceback
+from pathlib import Path
+from pilot_common import HERE, ROOT, atomic_json, now, require_authorization, sha, study
+
+
+class ScientificFailure(Exception):
+    def __init__(self, status, detail):
+        super().__init__(detail)
+        self.status = status
+
+
+def main():
+    require_authorization()
+    frozen = study()
+    unit_id = sys.argv[1]
+    spec = next(unit for unit in frozen['units'] if unit['unit_id'] == unit_id)
+    directory = HERE / 'runs' / unit_id
+    lease = json.loads((directory / 'status.json').read_text())
+    if lease['status'] != 'RUNNING' or lease['controller_pid'] != os.getppid():
+        raise PermissionError('No valid controller lease; direct or duplicate QM execution denied')
+    # Imports below this point can only occur in an explicitly authorized unit.
+    import numpy as np
+    import qm_helpers as Q
+    from pyscf import lib
+    from pyscf.scf import hf
+    lib.num_threads(4)
+    lib.param.TMPDIR = str(directory / 'tmp')
+    config = json.loads((HERE / 'inputs' / (unit_id + '.json')).read_text())
+    if config['unit'] != spec or config['configuration'] != frozen['configuration']:
+        raise RuntimeError('Per-unit input differs from frozen study')
+    model, symbols = config['model'], config['model']['symbols']
+    r0 = np.array(model['geometry_A'])
+    original_kernel = hf.kernel
+    counter = 0
+    cpu_start = time.process_time()
+
+    def event(data):
+        with (directory / 'scf_calls.jsonl').open('a') as handle:
+            handle.write(json.dumps({'UTC': now(), **data}) + '\n')
+            handle.flush(); os.fsync(handle.fileno())
+
+    def counted_kernel(*args, **kwargs):
+        nonlocal counter
+        counter += 1
+        event({'event': 'SCF_BEGIN', 'call': counter})
+        result = original_kernel(*args, **kwargs)
+        event({'event': 'SCF_END', 'call': counter, 'converged': bool(result[0]), 'E_Eh': float(result[1])})
+        return result
+
+    hf.kernel = counted_kernel  # Count actual solves, including scanner calls.
+
+    def save_orbitals(label, point):
+        point.mol.stdout.flush()
+        np.savez_compressed(directory / (label + '.npz'), C=point.mf.mo_coeff,
+                            occ=point.mf.mo_occ, eps=point.mf.mo_energy,
+                            dm=point.dm, E=point.e, geometry_A=point.coords)
+        if not point.converged:
+            raise ScientificFailure('SCF_NONCONVERGENCE', label)
+
+    def scf(label, xyz, charge=0, dm=None, mom=None):
+        point = Q.run_scf(symbols, xyz, charge, charge, charge == 0, dm0=dm,
+                          log=directory / (label + '.out'), mom_occ=mom)
+        save_orbitals(label, point)
+        return point
+
+    def archived_reference():
+        from types import SimpleNamespace
+        with np.load(ROOT / Path(model['source']).parent / 'r0_ref.npz') as data:
+            points = []
+            for prefix, charge in (('n', 0), ('c', 1)):
+                mol = Q.build_mol(symbols, r0, charge, charge)
+                points.append(Q.QMPoint(mol=mol, restricted=charge == 0, dm=data[prefix + '_dm'],
+                    mf=SimpleNamespace(mo_coeff=data[prefix + '_C'], mo_occ=data[prefix + '_occ'],
+                                       mo_energy=data[prefix + '_eps'])))
+        return {'n': points[0], 'c': points[1], 'hole': Q.hole(*points)}
+
+    def pack(label, neutral, cation, previous, n_label=None, c_label=None):
+        current = {'n': neutral, 'c': cation, 'hole': Q.hole(neutral, cation)}
+        state = {'neutral_converged': bool(neutral.converged), 'cation_converged': bool(cation.converged),
+                 'S2_cation': Q.s2_of(cation), 'hole_from_homo': int(current['hole']['hole_from_homo']),
+                 'neutral_occupied_overlap': min(Q.occupied_overlap(previous['n'], neutral)),
+                 'cation_occupied_overlap': min(Q.occupied_overlap(previous['c'], cation)),
+                 'hole_overlap': Q.hole_overlap(previous['n'], previous['hole'], neutral, current['hole'])}
+        result = {'geometry_A': neutral.coords.tolist(), 'neutral_E_Eh': neutral.e,
+                  'cation_E_Eh': cation.e, 'state': state}
+        for kind, point_label in (('neutral', n_label or label + '_N'), ('cation', c_label or label + '_C')):
+            path = directory / (point_label + '.out')
+            result[kind + '_log'] = str(path.relative_to(ROOT))
+            result[kind + '_sha256'] = sha(path)
+        atomic_json(directory / (label + '_point.json'), result)
+        return result, current
+
+    def pair(label, xyz, previous, fresh=False):
+        n = scf(label + '_N', xyz, dm=None if fresh else previous['n'].dm)
+        c = scf(label + '_C', xyz, charge=1, dm=None if fresh else previous['c'].dm)
+        return pack(label, n, c, previous)
+
+    def stable(current):
+        n, c = Q.stability(current['n']), Q.stability(current['c'])
+        current['n'].mol.stdout.flush()
+        current['c'].mol.stdout.flush()
+        output = {'neutral_internal_stable': n['internal_stable'],
+                  'neutral_external_stable': n['external_stable'],
+                  'cation_internal_stable': c['internal_stable']}
+        atomic_json(directory / 'stability.json', output)
+        return output
+
+    def optimize():
+        from pyscf.geomopt import geometric_solver
+        from geometric.optimize import Optimizer
+        from geometric.step import calc_drms_dmax
+        from optimizer_observer import observe
+        prediction = config['prediction']
+        constraints = directory / 'constraints.txt'
+        constraints.write_text('$set\ndistance ' + prediction['atoms_1based'].replace(';', ' ') + ' '
+                               + format(float(prediction['clamp_value_A']), '.16g') + '\n')
+        mf = Q.make_mf(Q.build_mol(symbols, r0, 0, 0, log=directory / 'optimization.out'), True)
+        mf.init_guess = 'atom' if spec['kind'] == 'replica' else 'minao'
+        trajectory = []
+        native_evaluate = Optimizer.evaluateStep
+
+        def capture(optimizer):
+            # Observe native convergence metrics before the native step decision;
+            # do not replace the optimizer, projectors or convergence logic.
+            trajectory.append(observe(optimizer, calc_drms_dmax, lib.param.BOHR))
+            atomic_json(directory / 'optimization_trace.json', trajectory)
+            return native_evaluate(optimizer)
+
+        Optimizer.evaluateStep = capture
+        native_callback_calls = []
+        def callback(env):
+            native_callback_calls.append({'energy_Eh': float(env['energy']),
+                'gradient_Eh_bohr': np.asarray(env['gradients']).tolist(),
+                'geometry_A': (np.asarray(env['coords']) * lib.param.BOHR).tolist()})
+            atomic_json(directory / 'optimization_scf_points.json', native_callback_calls)
+            if not env['g_scanner'].converged:
+                raise ScientificFailure('SCF_NONCONVERGENCE', 'Neutral optimizer SCF did not converge')
+        try:
+            kw = {key.removesuffix('_Eh_bohr').removesuffix('_Eh').removesuffix('_A'): value
+                  for key, value in config['criteria'].items() if key.startswith('convergence_')}
+            converged, mol = geometric_solver.kernel(mf, maxsteps=80, assert_convergence=True,
+                constraints=str(constraints), callback=callback, prefix=str(directory / 'geometric'), **kw)
+        finally:
+            Optimizer.evaluateStep = native_evaluate
+        if not converged or not trajectory:
+            raise ScientificFailure('CLAMP_NONCONVERGENCE', 'Optimizer did not converge within 80 steps')
+        details = {key: value for key, value in trajectory[-1].items() if key != 'geometry_A'}
+        details['converged'] = bool(converged)
+        xyz = np.asarray(mol.atom_coords()) * lib.param.BOHR
+        if np.max(np.abs(xyz - np.array(trajectory[-1]['geometry_A']))) > 1e-8:
+            raise RuntimeError('Optimizer-return geometry differs from recorded convergence step')
+        atomic_json(directory / 'optimization_final.json', details)
+        return xyz, details
+
+    record = {'unit_id': unit_id, 'configuration': frozen['configuration'], 'symbols': symbols,
+              'points': {}, 'status': 'FAILED_TECHNICAL', 'input_sha256': sha(HERE / 'inputs' / (unit_id + '.json'))}
+    try:
+        ref = archived_reference()
+        if spec['kind'] == 'reference':
+            n = scf('reference_N', r0)
+            nb = scf('reference_N_atom', r0, dm=n.mf.get_init_guess(n.mol, key='atom'))
+            cats = {'minao': scf('reference_C_minao', r0, charge=1)}
+            dm, _ = Q.koopmans_cation_guess(n, 0)
+            cats['homo'] = scf('reference_C_homo', r0, charge=1, dm=dm)
+            dm, mom = Q.koopmans_cation_guess(n, 1)
+            cats['homo1'] = scf('reference_C_homo1', r0, charge=1, dm=dm, mom=mom)
+            search = {key: {'energy_Eh': point.e, 'S2': Q.s2_of(point),
+                            'hole_from_homo': int(Q.hole(n, point)['hole_from_homo']),
+                            'converged': bool(point.converged)} for key, point in cats.items()}
+            atomic_json(directory / 'reference_state_search.json', search)
+            admissible = [key for key in cats if search[key]['S2'] <= frozen['criteria']['SCF_S2_cation_max']]
+            if not admissible:
+                raise ScientificFailure('STATE_FAIL', 'No spin-admissible cation reference')
+            chosen = min(admissible, key=lambda key: cats[key].e)
+            alternate = [cats[key].e for key in admissible if search[key]['hole_from_homo'] != search[chosen]['hole_from_homo']]
+            same = [cats[key].e for key in admissible if search[key]['hole_from_homo'] == search[chosen]['hole_from_homo']]
+            if not alternate or len(same) < 2:
+                raise ScientificFailure('STATE_FAIL', 'Missing distinct-hole reference or independent same-root check')
+            endpoint, current = pack('endpoint', n, cats[chosen], ref, 'reference_N', 'reference_C_' + chosen)
+            record['points']['endpoint'] = endpoint
+            record.update({'stability': stable(current),
+                'cation_state_gap_eV': (min(alternate) - cats[chosen].e) * Q.EV,
+                'neutral_repeat_energy_difference_Eh': nb.e - n.e,
+                'cation_same_root_energy_difference_Eh': max(same) - min(same)})
+        else:
+            xyz, record['optimization'] = optimize()
+            half, previous = pair('half', (r0 + xyz) / 2, ref)
+            record['points']['half'] = half
+            endpoint, current = pair('endpoint', xyz, previous)
+            record['points']['endpoint'] = endpoint
+            fresh, _ = pair('fresh', xyz, current, fresh=True)
+            record['points']['fresh'] = fresh
+            record['stability'] = stable(current)
+        record['status'] = 'DONE'
+    except ScientificFailure as exc:
+        record.update({'status': exc.status, 'error': str(exc)})
+    except Exception as exc:
+        traceback.print_exc()
+        record.update({'status': 'FAILED_TECHNICAL', 'error': f'{type(exc).__name__}: {exc}'})
+    finally:
+        # Stability or diagnostics may append to a log after its point checkpoint.
+        # Seal the final log bytes, without editing any scientific log contents.
+        for label, point in record['points'].items():
+            for kind in ('neutral', 'cation'):
+                point[kind + '_sha256'] = sha(ROOT / point[kind + '_log'])
+            atomic_json(directory / (label + '_point.json'), point)
+        record.update({'n_scf': counter, 'actual_process_cpu_s': time.process_time() - cpu_start,
+                       'worker_completed_UTC': now()})
+        atomic_json(directory / 'worker_record.json', record)
+        hf.kernel = original_kernel
+
+
+if __name__ == '__main__':
+    main()
+#INFO: ******************** input file end ********************
+
+
+System: uname_result(system='Darwin', node='EU-L260259', release='25.6.0', version='Darwin Kernel Version 25.6.0: Fri Jul 31 19:19:08 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T6050', machine='arm64')  Threads 4
+Python 3.11.17 (main, Oct  6 2026, 23:54:59) [Clang 21.1.8 ]
+numpy 2.4.6  scipy 1.17.1  h5py 3.16.0
+Date: Mon Oct 26 20:52:41 2026
+PySCF version 2.14.0
+PySCF path  /opt/homebrew/Caskroom/miniforge/base/envs/rl_cdftrsp/lib/python3.11/site-packages/pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 8
+[INPUT] num. electrons = 28
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = Angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 C     -0.009609056700   0.005224343800   0.000000000000 AA   -0.018158485478   0.009872578963   0.000000000000 Bohr   0.0
+[INPUT]  2 C      1.333904643100  -0.015008789900   0.000000000000 AA    2.520714451745  -0.028362502372   0.000000000000 Bohr   0.0
+[INPUT]  3 C      2.119350351400  -1.205617766200   0.000000000000 AA    4.004991726147  -2.278287389028   0.000000000000 Bohr   0.0
+[INPUT]  4 C      2.821313172900  -2.197887080800   0.000000000000 AA    5.331509208409  -4.153404635432   0.000000000000 Bohr   0.0
+[INPUT]  5 H      3.427811284200  -3.078416748200   0.000000000000 AA    6.477624533832  -5.817364551372   0.000000000000 Bohr   0.0
+[INPUT]  6 H     -0.593646421500  -0.914692231200   0.000000000000 AA   -1.121829151463  -1.728517805235   0.000000000000 Bohr   0.0
+[INPUT]  7 H     -0.551186068700   0.950293375700   0.000000000000 AA   -1.041590713519   1.795794218061   0.000000000000 Bohr   0.0
+[INPUT]  8 H      1.889046298400   0.926805437100   0.000000000000 AA    3.569780140599   1.751408446877   0.000000000000 Bohr   0.0
+
+nuclear repulsion = 89.7456904551193
+number of shells = 52
+number of NR pGTOs = 184
+number of NR cGTOs = 128
+basis = aug-cc-pvdz
+ecp = {}
+CPU time:         0.48
+Create scanner for <class 'pyscf.grad.rks.Gradients'>
+Create scanner for <class 'pyscf.dft.rks.RKS'>
+
+Geometry optimization cycle 1
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   C  -0.009609   0.005224   0.000000    0.000000  0.000000  0.000000
+   C   1.333905  -0.015009   0.000000    0.000000  0.000000  0.000000
+   C   2.119350  -1.205618   0.000000    0.000000  0.000000  0.000000
+   C   2.821313  -2.197887   0.000000    0.000000  0.000000  0.000000
+   H   3.427811  -3.078417   0.000000    0.000000  0.000000  0.000000
+   H  -0.593646  -0.914692   0.000000    0.000000  0.000000  0.000000
+   H  -0.551186   0.950293   0.000000    0.000000  0.000000  0.000000
+   H   1.889046   0.926805   0.000000    0.000000  0.000000  0.000000
+
+WARN: Mole.unit (Angstrom) is changed to Bohr
+
+New geometry
+   1 C     -0.009609056700   0.005224343800   0.000000000000 AA   -0.018158485478   0.009872578963   0.000000000000 Bohr
+   2 C      1.333904643100  -0.015008789900   0.000000000000 AA    2.520714451745  -0.028362502372   0.000000000000 Bohr
+   3 C      2.119350351400  -1.205617766200   0.000000000000 AA    4.004991726147  -2.278287389028   0.000000000000 Bohr
+   4 C      2.821313172900  -2.197887080800   0.000000000000 AA    5.331509208409  -4.153404635432   0.000000000000 Bohr
+   5 H      3.427811284200  -3.078416748200   0.000000000000 AA    6.477624533832  -5.817364551372   0.000000000000 Bohr
+   6 H     -0.593646421500  -0.914692231200   0.000000000000 AA   -1.121829151463  -1.728517805235   0.000000000000 Bohr
+   7 H     -0.551186068700   0.950293375700   0.000000000000 AA   -1.041590713519   1.795794218061   0.000000000000 Bohr
+   8 H      1.889046298400   0.926805437100   0.000000000000 AA    3.569780140599   1.751408446877   0.000000000000 Bohr
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/optimization.chk
+max_memory 12000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lyp
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x1251b2020>
+grids dens level: 5
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x1251b1ee0>
+small_rho_cutoff = 0
+Initial guess from minao.
+tot grids = 266072
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+init E= -155.129343579133
+  HOMO = -0.292659598369271  LUMO = -0.112056274664106  gap/eV = 4.91447
+cycle= 1 E= -154.733045313679  delta_E= 0.396  |g|= 0.312  |ddm|= 11.4
+  HOMO = -0.20212025054645  LUMO = -0.0129769755442886  gap/eV = 5.14685
+cycle= 2 E= -154.735957807044  delta_E= -0.00291  |g|= 0.295  |ddm|= 1.94
+  HOMO = -0.257344500107887  LUMO = -0.0506964303431543  gap/eV = 5.62318
+cycle= 3 E= -154.761858708301  delta_E= -0.0259  |g|= 0.0252  |ddm|= 0.799
+  HOMO = -0.255970733321504  LUMO = -0.0488855669139872  gap/eV = 5.63507
+cycle= 4 E= -154.761859878821  delta_E= -1.17e-06  |g|= 0.0249  |ddm|= 0.0911
+  HOMO = -0.255552409140244  LUMO = -0.0489202585124864  gap/eV = 5.62275
+cycle= 5 E= -154.762015027893  delta_E= -0.000155  |g|= 0.00664  |ddm|= 0.0445
+  HOMO = -0.255479655048814  LUMO = -0.0486466363263309  gap/eV = 5.62821
+cycle= 6 E= -154.762025893095  delta_E= -1.09e-05  |g|= 0.00272  |ddm|= 0.0128
+  HOMO = -0.255570694090234  LUMO = -0.0487454169234609  gap/eV = 5.62800
+cycle= 7 E= -154.762027736181  delta_E= -1.84e-06  |g|= 0.000633  |ddm|= 0.00417
+  HOMO = -0.25557761578811  LUMO = -0.0487706784374589  gap/eV = 5.62750
+cycle= 8 E= -154.762027847497  delta_E= -1.11e-07  |g|= 0.0001  |ddm|= 0.00125
+  HOMO = -0.255578019485408  LUMO = -0.0487683368800162  gap/eV = 5.62758
+cycle= 9 E= -154.762027850239  delta_E= -2.74e-09  |g|= 1.87e-05  |ddm|= 0.000303
+  HOMO = -0.255577799043181  LUMO = -0.0487681899043499  gap/eV = 5.62758
+cycle= 10 E= -154.762027850354  delta_E= -1.15e-10  |g|= 2.56e-06  |ddm|= 5.08e-05
+  HOMO = -0.255577769511839  LUMO = -0.0487680429493658  gap/eV = 5.62758
+cycle= 11 E= -154.762027850356  delta_E= -2.56e-12  |g|= 5.52e-07  |ddm|= 7.81e-06
+  HOMO = -0.255577745283452  LUMO = -0.0487680029686923  gap/eV = 5.62758
+cycle= 12 E= -154.762027850357  delta_E= -4.55e-13  |g|= 1.63e-07  |ddm|= 1.58e-06
+  HOMO = -0.255577766151587  LUMO = -0.0487680230227046  gap/eV = 5.62758
+cycle= 13 E= -154.762027850356  delta_E= 6.82e-13  |g|= 4.58e-08  |ddm|= 5.03e-07
+  HOMO = -0.255577752011535  LUMO = -0.0487680140786706  gap/eV = 5.62758
+Extra cycle  E= -154.762027850357  delta_E= -7.11e-13  |g|= 4.89e-08  |ddm|= 2.41e-07
+converged SCF energy = -154.762027850357
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 12000 MB (current use 0 MB)
+grid_response = False
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C     0.0000043366    -0.0000003446    -0.0000000000
+1 C    -0.0000123466     0.0000046073    -0.0000000000
+2 C     0.0000038229    -0.0000027184     0.0000000000
+3 C     0.0000003507    -0.0000001951     0.0000000000
+4 H     0.0000004324    -0.0000005189     0.0000000000
+5 H     0.0000004189    -0.0000006464     0.0000000000
+6 H    -0.0000010739     0.0000008059    -0.0000000000
+7 H     0.0000042426    -0.0000013226    -0.0000000000
+----------------------------------------------
+cycle 1: E = -154.76202785  dE = -154.762  norm(grad) = 1.54064e-05
+
+Geometry optimization cycle 2
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   C  -0.034393   0.023862   0.000000   -0.024784  0.018638  0.000000
+   C   1.310878  -0.056199  -0.000000   -0.023026 -0.041190 -0.000000
+   C   2.130808  -1.229936  -0.000000    0.011458 -0.024318 -0.000000
+   C   2.858907  -2.203189  -0.000000    0.037594 -0.005302 -0.000000
+   H   3.488603  -3.067280  -0.000000    0.060791  0.011136 -0.000000
+   H  -0.658693  -0.869220  -0.000000   -0.065046  0.045472 -0.000000
+   H  -0.533489   0.992036   0.000000    0.017697  0.041742  0.000000
+   H   1.874347   0.880655   0.000000   -0.014699 -0.046150  0.000000
+New geometry
+   1 C     -0.034393205091   0.023861943716   0.000000000000 AA   -0.064993738167   0.045092538424   0.000000000000 Bohr
+   2 C      1.310878343738  -0.056198672567  -0.000000000000 AA    2.477201052289  -0.106200099717  -0.000000000000 Bohr
+   3 C      2.130808168794  -1.229936163385  -0.000000000000 AA    4.026643863007  -2.324242499496  -0.000000000000 Bohr
+   4 C      2.858907003931  -2.203188980642  -0.000000000000 AA    5.402551253031  -4.163423774073  -0.000000000000 Bohr
+   5 H      3.488602534031  -3.067280472598  -0.000000000000 AA    6.592503346782  -5.796320040437  -0.000000000000 Bohr
+   6 H     -0.658692717291  -0.869219937028  -0.000000000000 AA   -1.244748835925  -1.642587622994  -0.000000000000 Bohr
+   7 H     -0.533488911192   0.992035687973   0.000000000000 AA   -1.008147932645   1.874675756063   0.000000000000 Bohr
+   8 H      1.874347439001   0.880655313256   0.000000000000 AA    3.542003321991   1.664197352197   0.000000000000 Bohr
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/optimization.chk
+max_memory 12000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lyp
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x1251b2020>
+grids dens level: 5
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x1251b1ee0>
+small_rho_cutoff = 0
+tot grids = 266072
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+init E= -154.770803138633
+  HOMO = -0.244475792669751  LUMO = -0.0378824874082997  gap/eV = 5.62169
+cycle= 1 E= -154.760630235625  delta_E= 0.0102  |g|= 0.0499  |ddm|= 0.981
+  HOMO = -0.261983850455882  LUMO = -0.0563406883404185  gap/eV = 5.59584
+cycle= 2 E= -154.759276998569  delta_E= 0.00135  |g|= 0.0863  |ddm|= 0.277
+  HOMO = -0.258126535458058  LUMO = -0.0509294622569887  gap/eV = 5.63812
+cycle= 3 E= -154.761256350916  delta_E= -0.00198  |g|= 0.0231  |ddm|= 0.144
+  HOMO = -0.256554519427161  LUMO = -0.0497482927377439  gap/eV = 5.62748
+cycle= 4 E= -154.76139158756  delta_E= -0.000135  |g|= 0.00353  |ddm|= 0.0496
+  HOMO = -0.256633712492196  LUMO = -0.0498841741602343  gap/eV = 5.62594
+cycle= 5 E= -154.761394120785  delta_E= -2.53e-06  |g|= 0.00156  |ddm|= 0.00928
+  HOMO = -0.256693497609429  LUMO = -0.0498980774120241  gap/eV = 5.62719
+cycle= 6 E= -154.761394772444  delta_E= -6.52e-07  |g|= 0.000555  |ddm|= 0.00302
+  HOMO = -0.256677358067461  LUMO = -0.0498781704882982  gap/eV = 5.62729
+cycle= 7 E= -154.761394854922  delta_E= -8.25e-08  |g|= 0.000103  |ddm|= 0.00101
+  HOMO = -0.256663948031472  LUMO = -0.0498696699270114  gap/eV = 5.62716
+cycle= 8 E= -154.761394857568  delta_E= -2.65e-09  |g|= 2.47e-05  |ddm|= 0.000277
+  HOMO = -0.256667406284539  LUMO = -0.049871838482082  gap/eV = 5.62719
+cycle= 9 E= -154.761394857762  delta_E= -1.95e-10  |g|= 4.09e-06  |ddm|= 7e-05
+  HOMO = -0.256667388744873  LUMO = -0.049871881124167  gap/eV = 5.62719
+cycle= 10 E= -154.761394857769  delta_E= -6.2e-12  |g|= 4.19e-07  |ddm|= 1.2e-05
+  HOMO = -0.256667372724858  LUMO = -0.0498718548336083  gap/eV = 5.62719
+cycle= 11 E= -154.761394857769  delta_E= -5.12e-13  |g|= 1.02e-07  |ddm|= 1.61e-06
+  HOMO = -0.256667370058717  LUMO = -0.049871851435626  gap/eV = 5.62719
+cycle= 12 E= -154.761394857769  delta_E= 3.41e-13  |g|= 6.1e-08  |ddm|= 4.01e-07
+  HOMO = -0.256667376660117  LUMO = -0.0498718595169296  gap/eV = 5.62719
+Extra cycle  E= -154.761394857768  delta_E= 4.55e-13  |g|= 1.42e-07  |ddm|= 2.8e-07
+converged SCF energy = -154.761394857768
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 12000 MB (current use 0 MB)
+grid_response = False
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C    -0.0053289477     0.0071626265    -0.0000000000
+1 C    -0.0022340267    -0.0051749164     0.0000000000
+2 C     0.0088294399    -0.0010671851    -0.0000000000
+3 C     0.0001039752    -0.0002507386    -0.0000000000
+4 H    -0.0002269447    -0.0001237650     0.0000000000
+5 H     0.0004950362     0.0001648028     0.0000000000
+6 H    -0.0008584355     0.0001951498    -0.0000000000
+7 H    -0.0007801112    -0.0009062084     0.0000000000
+----------------------------------------------
+cycle 2: E = -154.761394858  dE = 0.000632993  norm(grad) = 0.0138992
+
+Geometry optimization cycle 3
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   C  -0.040502   0.022057   0.000000   -0.006109 -0.001805  0.000000
+   C   1.310593  -0.055303   0.000000   -0.000285  0.000896  0.000000
+   C   2.133099  -1.236862   0.000000    0.002290 -0.006926  0.000000
+   C   2.864613  -2.207391   0.000000    0.005706 -0.004202  0.000000
+   H   3.500334  -3.067120   0.000000    0.011732  0.000160  0.000000
+   H  -0.678603  -0.862032   0.000000   -0.019910  0.007188  0.000000
+   H  -0.528582   0.994831   0.000000    0.004907  0.002795  0.000000
+   H   1.876016   0.882573   0.000000    0.001668  0.001918  0.000000
+New geometry
+   1 C     -0.040502117354   0.022057437801   0.000000000000 AA   -0.076537909265   0.041682516453   0.000000000000 Bohr
+   2 C      1.310593462818  -0.055302849102   0.000000000000 AA    2.476662705372  -0.104507238711   0.000000000000 Bohr
+   3 C      2.133098600795  -1.236862453555   0.000000000000 AA    4.030972152195  -2.337331290977   0.000000000000 Bohr
+   4 C      2.864612575171  -2.207390944267   0.000000000000 AA    5.413333220058  -4.171364334511   0.000000000000 Bohr
+   5 H      3.500334495607  -3.067119994687   0.000000000000 AA    6.614673541066  -5.796016781136   0.000000000000 Bohr
+   6 H     -0.678603002251  -0.862031607519   0.000000000000 AA   -1.282373821562  -1.629003648929   0.000000000000 Bohr
+   7 H     -0.528582153188   0.994830768290   0.000000000000 AA   -0.998875503859   1.879957692359   0.000000000000 Bohr
+   8 H      1.876015830247   0.882573060983   0.000000000000 AA    3.545156124516   1.667821370177   0.000000000000 Bohr
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/optimization.chk
+max_memory 12000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lyp
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x1251b2020>
+grids dens level: 5
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x1251b1ee0>
+small_rho_cutoff = 0
+tot grids = 266072
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+init E= -154.752649498239
+  HOMO = -0.256837210503479  LUMO = -0.050321123971802  gap/eV = 5.61959
+cycle= 1 E= -154.761198243555  delta_E= -0.00855  |g|= 0.0099  |ddm|= 0.258
+  HOMO = -0.256217442406286  LUMO = -0.0500214003102952  gap/eV = 5.61088
+cycle= 2 E= -154.761125949244  delta_E= 7.23e-05  |g|= 0.0194  |ddm|= 0.0414
+  HOMO = -0.25656122853411  LUMO = -0.0502933837151507  gap/eV = 5.61283
+cycle= 3 E= -154.761225640644  delta_E= -9.97e-05  |g|= 0.0024  |ddm|= 0.0272
+  HOMO = -0.256689277695483  LUMO = -0.0502987368560843  gap/eV = 5.61617
+cycle= 4 E= -154.761226649247  delta_E= -1.01e-06  |g|= 0.00147  |ddm|= 0.00584
+  HOMO = -0.256686867032585  LUMO = -0.0503221645743288  gap/eV = 5.61547
+cycle= 5 E= -154.761227255305  delta_E= -6.06e-07  |g|= 0.000243  |ddm|= 0.00261
+  HOMO = -0.256656895408555  LUMO = -0.0502972705161437  gap/eV = 5.61533
+cycle= 6 E= -154.761227271489  delta_E= -1.62e-08  |g|= 4.9e-05  |ddm|= 0.000686
+  HOMO = -0.256664916508722  LUMO = -0.0503026489216438  gap/eV = 5.61540
+cycle= 7 E= -154.76122727217  delta_E= -6.81e-10  |g|= 1.45e-05  |ddm|= 0.000141
+  HOMO = -0.256664738769777  LUMO = -0.0503029552770773  gap/eV = 5.61539
+cycle= 8 E= -154.761227272223  delta_E= -5.34e-11  |g|= 3.68e-06  |ddm|= 3.59e-05
+  HOMO = -0.25666436176088  LUMO = -0.0503025001958255  gap/eV = 5.61539
+cycle= 9 E= -154.761227272227  delta_E= -3.64e-12  |g|= 5.99e-07  |ddm|= 9.66e-06
+  HOMO = -0.256664416562669  LUMO = -0.0503025386888152  gap/eV = 5.61539
+cycle= 10 E= -154.761227272228  delta_E= -5.68e-13  |g|= 1.12e-07  |ddm|= 1.84e-06
+  HOMO = -0.256664408967393  LUMO = -0.0503025333055813  gap/eV = 5.61539
+cycle= 11 E= -154.761227272227  delta_E= 6.82e-13  |g|= 1.39e-08  |ddm|= 4.22e-07
+  HOMO = -0.256664410130128  LUMO = -0.0503025344460393  gap/eV = 5.61539
+Extra cycle  E= -154.761227272228  delta_E= -1.42e-12  |g|= 1.47e-08  |ddm|= 7.19e-08
+converged SCF energy = -154.761227272228
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 12000 MB (current use 0 MB)
+grid_response = False
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C    -0.0113734140     0.0059747922     0.0000000000
+1 C     0.0008172216    -0.0001433969     0.0000000000
+2 C     0.0115815052    -0.0059971332    -0.0000000000
+3 C    -0.0000482545    -0.0001883684    -0.0000000000
+4 H    -0.0000750673    -0.0000570653     0.0000000000
+5 H    -0.0010772115     0.0003673716    -0.0000000000
+6 H    -0.0000744368    -0.0003823735    -0.0000000000
+7 H     0.0002496235     0.0004259666    -0.0000000000
+----------------------------------------------
+cycle 3: E = -154.761227272  dE = 0.000167586  norm(grad) = 0.0183732
+
+Geometry optimization cycle 4
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   C  -0.041776   0.026703   0.000000   -0.001274  0.004646 -0.000000
+   C   1.309279  -0.054107   0.000000   -0.001314  0.001196  0.000000
+   C   2.129780  -1.239143   0.000000   -0.003319 -0.002281  0.000000
+   C   2.862293  -2.208816   0.000000   -0.002320 -0.001425  0.000000
+   H   3.500388  -3.066796   0.000000    0.000053  0.000324  0.000000
+   H  -0.666294  -0.866673   0.000000    0.012309 -0.004642  0.000000
+   H  -0.533920   0.997670   0.000000   -0.005338  0.002839 -0.000000
+   H   1.877222   0.881935   0.000000    0.001206 -0.000638  0.000000
+New geometry
+   1 C     -0.041776474643   0.026702971257   0.000000000000 AA   -0.078946095526   0.050461302387   0.000000000000 Bohr
+   2 C      1.309279060069  -0.054106721081   0.000000000000 AA    2.474178844158  -0.102246884342   0.000000000000 Bohr
+   3 C      2.129779550013  -1.239143450363   0.000000000000 AA    4.024700055224  -2.341641750234   0.000000000000 Bohr
+   4 C      2.862292670255  -2.208816087364   0.000000000000 AA    5.408949235132  -4.174057464651   0.000000000000 Bohr
+   5 H      3.500387925797  -3.066795613385   0.000000000000 AA    6.614774509492  -5.795403789315   0.000000000000 Bohr
+   6 H     -0.666294319768  -0.866673358562   0.000000000000 AA   -1.259113782715  -1.637775287139   0.000000000000 Bohr
+   7 H     -0.533920110296   0.997669681248   0.000000000000 AA   -1.008962780856   1.885322460341   0.000000000000 Bohr
+   8 H      1.877222033613   0.881934975976   0.000000000000 AA    3.547435518527   1.666615564269   0.000000000000 Bohr
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/optimization.chk
+max_memory 12000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lyp
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x1251b2020>
+grids dens level: 5
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x1251b1ee0>
+small_rho_cutoff = 0
+tot grids = 266072
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+init E= -154.759529239081
+  HOMO = -0.25672284694447  LUMO = -0.0501909267571636  gap/eV = 5.62002
+cycle= 1 E= -154.761191416447  delta_E= -0.00166  |g|= 0.00317  |ddm|= 0.123
+  HOMO = -0.256733153256405  LUMO = -0.0501715205350544  gap/eV = 5.62083
+cycle= 2 E= -154.76119083899  delta_E= 5.77e-07  |g|= 0.00379  |ddm|= 0.0174
+  HOMO = -0.256784693134928  LUMO = -0.0502126991208716  gap/eV = 5.62111
+cycle= 3 E= -154.761193773301  delta_E= -2.93e-06  |g|= 0.00174  |ddm|= 0.00709
+  HOMO = -0.256774604017412  LUMO = -0.0501847148531538  gap/eV = 5.62160
+cycle= 4 E= -154.76119451529  delta_E= -7.42e-07  |g|= 0.000457  |ddm|= 0.00274
+  HOMO = -0.256771769078977  LUMO = -0.0502015293009803  gap/eV = 5.62106
+cycle= 5 E= -154.761194571837  delta_E= -5.65e-08  |g|= 0.000134  |ddm|= 0.001
+  HOMO = -0.256769718013668  LUMO = -0.0501963835069361  gap/eV = 5.62115
+cycle= 6 E= -154.761194576442  delta_E= -4.61e-09  |g|= 5.9e-05  |ddm|= 0.000305
+  HOMO = -0.256770276207504  LUMO = -0.0501960585864683  gap/eV = 5.62117
+cycle= 7 E= -154.761194577347  delta_E= -9.04e-10  |g|= 7.23e-06  |ddm|= 9.92e-05
+  HOMO = -0.256770666315459  LUMO = -0.050196462854025  gap/eV = 5.62117
+cycle= 8 E= -154.761194577361  delta_E= -1.4e-11  |g|= 1.33e-06  |ddm|= 1.78e-05
+  HOMO = -0.256770478757498  LUMO = -0.0501963427776246  gap/eV = 5.62117
+cycle= 9 E= -154.761194577361  delta_E= -2.84e-13  |g|= 3.47e-07  |ddm|= 3.82e-06
+  HOMO = -0.256770564731557  LUMO = -0.0501964102452437  gap/eV = 5.62117
+cycle= 10 E= -154.76119457736  delta_E= 8.81e-13  |g|= 1.04e-07  |ddm|= 1.31e-06
+  HOMO = -0.256770545918447  LUMO = -0.0501963934657446  gap/eV = 5.62117
+cycle= 11 E= -154.76119457736  delta_E= -3.69e-13  |g|= 1.79e-08  |ddm|= 4.03e-07
+  HOMO = -0.256770548262206  LUMO = -0.0501963962388707  gap/eV = 5.62117
+Extra cycle  E= -154.761194577361  delta_E= -7.96e-13  |g|= 1.67e-08  |ddm|= 8.89e-08
+converged SCF energy = -154.761194577361
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 12000 MB (current use 0 MB)
+grid_response = False
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C    -0.0125807733     0.0076408333    -0.0000000000
+1 C     0.0003266142    -0.0003734353    -0.0000000000
+2 C     0.0122574146    -0.0072115574     0.0000000000
+3 C    -0.0001392944    -0.0001141900     0.0000000000
+4 H    -0.0000044706    -0.0000123085    -0.0000000000
+5 H     0.0003669954    -0.0002916154    -0.0000000000
+6 H    -0.0001909925     0.0000407936     0.0000000000
+7 H    -0.0000355093     0.0003212711     0.0000000000
+----------------------------------------------
+cycle 4: E = -154.761194577  dE = 3.26949e-05  norm(grad) = 0.0204829
+
+Geometry optimization cycle 5
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   C  -0.042417   0.025849   0.000000   -0.000640 -0.000854  0.000000
+   C   1.307732  -0.057045   0.000000   -0.001547 -0.002938  0.000000
+   C   2.129215  -1.240424   0.000000   -0.000564 -0.001280  0.000000
+   C   2.864306  -2.208132   0.000000    0.002014  0.000684 -0.000000
+   H   3.504796  -3.064316   0.000000    0.004408  0.002480  0.000000
+   H  -0.673726  -0.862608   0.000000   -0.007432  0.004066  0.000000
+   H  -0.529343   0.999392  -0.000000    0.004577  0.001722 -0.000000
+   H   1.876409   0.878069   0.000000   -0.000813 -0.003866  0.000000
+New geometry
+   1 C     -0.042416616547   0.025849363934   0.000000000000 AA   -0.080155788405   0.048848218330   0.000000000000 Bohr
+   2 C      1.307731614997  -0.057044651857   0.000000000000 AA    2.471254596780  -0.107798768881   0.000000000000 Bohr
+   3 C      2.129215433775  -1.240423915965   0.000000000000 AA    4.023634030031  -2.344061479534   0.000000000000 Bohr
+   4 C      2.864306488812  -2.208132231011   0.000000000000 AA    5.412754800669  -4.172765163436   0.000000000000 Bohr
+   5 H      3.504795513136  -3.064315516029   0.000000000000 AA    6.623103642432  -5.790717084550   0.000000000000 Bohr
+   6 H     -0.673726464611  -0.862607727493   0.000000000000 AA   -1.273158500987  -1.630092357895   0.000000000000 Bohr
+   7 H     -0.529342909457   0.999391762295  -0.000000000000 AA   -1.000313124855   1.888576721884  -0.000000000000 Bohr
+   8 H      1.876408600005   0.878068565342   0.000000000000 AA    3.545898351787   1.659309107087   0.000000000000 Bohr
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/optimization.chk
+max_memory 12000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lyp
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x1251b2020>
+grids dens level: 5
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x1251b1ee0>
+small_rho_cutoff = 0
+tot grids = 266072
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+init E= -154.762637711859
+  HOMO = -0.25637451525765  LUMO = -0.0497549674667188  gap/eV = 5.62240
+cycle= 1 E= -154.761190814304  delta_E= 0.00145  |g|= 0.00261  |ddm|= 0.0883
+  HOMO = -0.257058594378842  LUMO = -0.0503550593357458  gap/eV = 5.62469
+cycle= 2 E= -154.761188661432  delta_E= 2.15e-06  |g|= 0.00395  |ddm|= 0.0135
+  HOMO = -0.256858657994905  LUMO = -0.050172580042791  gap/eV = 5.62421
+cycle= 3 E= -154.761192525561  delta_E= -3.86e-06  |g|= 0.00123  |ddm|= 0.00599
+  HOMO = -0.256783471900284  LUMO = -0.0501314211734734  gap/eV = 5.62329
+cycle= 4 E= -154.761192890963  delta_E= -3.65e-07  |g|= 0.000328  |ddm|= 0.00262
+  HOMO = -0.256802709338591  LUMO = -0.0501383116118981  gap/eV = 5.62362
+cycle= 5 E= -154.761192916069  delta_E= -2.51e-08  |g|= 0.000154  |ddm|= 0.000776
+  HOMO = -0.25681208828081  LUMO = -0.0501483152363891  gap/eV = 5.62361
+cycle= 6 E= -154.761192922697  delta_E= -6.63e-09  |g|= 2.33e-05  |ddm|= 0.000325
+  HOMO = -0.256808587424047  LUMO = -0.0501454766206968  gap/eV = 5.62359
+cycle= 7 E= -154.761192922852  delta_E= -1.55e-10  |g|= 3.9e-06  |ddm|= 6.7e-05
+  HOMO = -0.256808847579117  LUMO = -0.0501455815586009  gap/eV = 5.62359
+cycle= 8 E= -154.761192922857  delta_E= -4.49e-12  |g|= 8.19e-07  |ddm|= 1.03e-05
+  HOMO = -0.25680885882511  LUMO = -0.0501456275509331  gap/eV = 5.62359
+cycle= 9 E= -154.761192922857  delta_E= -1.14e-13  |g|= 3.35e-07  |ddm|= 2.24e-06
+  HOMO = -0.256808851616171  LUMO = -0.0501456107270952  gap/eV = 5.62359
+cycle= 10 E= -154.761192922857  delta_E= -5.12e-13  |g|= 6.95e-08  |ddm|= 7.26e-07
+  HOMO = -0.256808853699786  LUMO = -0.0501456160894067  gap/eV = 5.62359
+Extra cycle  E= -154.761192922857  delta_E= 2.84e-13  |g|= 8.21e-08  |ddm|= 2.83e-07
+converged SCF energy = -154.761192922857
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 12000 MB (current use 0 MB)
+grid_response = False
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C    -0.0116491450     0.0070084593     0.0000000000
+1 C    -0.0002044243    -0.0002499072     0.0000000000
+2 C     0.0120792286    -0.0066403388    -0.0000000000
+3 C    -0.0001601915    -0.0000839460    -0.0000000000
+4 H     0.0000020283    -0.0000005880     0.0000000000
+5 H     0.0000237812    -0.0000140992    -0.0000000000
+6 H    -0.0000188948    -0.0000016767    -0.0000000000
+7 H    -0.0000724061    -0.0000180961    -0.0000000000
+----------------------------------------------
+cycle 5: E = -154.761192923  dE = 1.6545e-06  norm(grad) = 0.0193641
+
+Geometry optimization cycle 6
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   C  -0.042840   0.026013   0.000000   -0.000423  0.000163 -0.000000
+   C   1.307277  -0.057697   0.000000   -0.000455 -0.000653 -0.000000
+   C   2.128161  -1.241488   0.000000   -0.001054 -0.001064  0.000000
+   C   2.864729  -2.208088   0.000000    0.000422  0.000044  0.000000
+   H   3.506567  -3.063257   0.000000    0.001771  0.001058  0.000000
+   H  -0.675192  -0.861677   0.000000   -0.001465  0.000931 -0.000000
+   H  -0.528634   1.000119  -0.000000    0.000709  0.000727 -0.000000
+   H   1.876905   0.876881   0.000000    0.000497 -0.001187  0.000000
+New geometry
+   1 C     -0.042839522814   0.026012812614   0.000000000000 AA   -0.080954965426   0.049157091570   0.000000000000 Bohr
+   2 C      1.307277001904  -0.057697381020   0.000000000000 AA    2.470395502540  -0.109032248233   0.000000000000 Bohr
+   3 C      2.128161132441  -1.241487526373   0.000000000000 AA    4.021641689258  -2.346071411908   0.000000000000 Bohr
+   4 C      2.864728751144  -2.208088368465   0.000000000000 AA    5.413552760829  -4.172682275236   0.000000000000 Bohr
+   5 H      3.506566812609  -3.063257057384   0.000000000000 AA    6.626450913320  -5.788716887596   0.000000000000 Bohr
+   6 H     -0.675191709091  -0.861677125835   0.000000000000 AA   -1.275927411758  -1.628333775631   0.000000000000 Bohr
+   7 H     -0.528633897604   1.000118847329  -0.000000000000 AA   -0.998973286634   1.889950713467  -0.000000000000 Bohr
+   8 H      1.876905444136   0.876881149711   0.000000000000 AA    3.546837251121   1.657065216747   0.000000000000 Bohr
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/optimization.chk
+max_memory 12000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lyp
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x1251b2020>
+grids dens level: 5
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x1251b1ee0>
+small_rho_cutoff = 0
+tot grids = 266072
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+init E= -154.761189080414
+  HOMO = -0.256766664446516  LUMO = -0.0501184045817218  gap/eV = 5.62319
+cycle= 1 E= -154.761191537362  delta_E= -2.46e-06  |g|= 0.000774  |ddm|= 0.0365
+  HOMO = -0.256820842285824  LUMO = -0.0501349074942503  gap/eV = 5.62421
+cycle= 2 E= -154.761191558494  delta_E= -2.11e-08  |g|= 0.000765  |ddm|= 0.00373
+  HOMO = -0.256809812014282  LUMO = -0.0501537920813324  gap/eV = 5.62340
+cycle= 3 E= -154.761191689618  delta_E= -1.31e-07  |g|= 0.000422  |ddm|= 0.00191
+  HOMO = -0.256803477261401  LUMO = -0.0501408627546449  gap/eV = 5.62358
+cycle= 4 E= -154.761191738133  delta_E= -4.85e-08  |g|= 9.33e-05  |ddm|= 0.000714
+  HOMO = -0.25680575512676  LUMO = -0.0501423505375951  gap/eV = 5.62360
+cycle= 5 E= -154.761191739872  delta_E= -1.74e-09  |g|= 4.62e-05  |ddm|= 0.000168
+  HOMO = -0.256806188817238  LUMO = -0.0501426056797736  gap/eV = 5.62360
+cycle= 6 E= -154.761191740408  delta_E= -5.36e-10  |g|= 1e-05  |ddm|= 8.6e-05
+  HOMO = -0.256806023427564  LUMO = -0.0501427735119631  gap/eV = 5.62359
+cycle= 7 E= -154.761191740431  delta_E= -2.31e-11  |g|= 2.74e-06  |ddm|= 1.93e-05
+  HOMO = -0.256805941184956  LUMO = -0.0501426146919948  gap/eV = 5.62360
+cycle= 8 E= -154.761191740433  delta_E= -1.93e-12  |g|= 2.38e-07  |ddm|= 5.7e-06
+  HOMO = -0.256805980410612  LUMO = -0.0501426489051147  gap/eV = 5.62360
+cycle= 9 E= -154.761191740434  delta_E= -5.68e-13  |g|= 6.56e-08  |ddm|= 7.43e-07
+  HOMO = -0.256805957644526  LUMO = -0.0501426311760929  gap/eV = 5.62360
+Extra cycle  E= -154.761191740434  delta_E= -5.68e-14  |g|= 6.5e-08  |ddm|= 3.74e-07
+converged SCF energy = -154.761191740434
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 12000 MB (current use 0 MB)
+grid_response = False
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C    -0.0116884502     0.0068959361     0.0000000000
+1 C    -0.0001729043    -0.0001560818    -0.0000000000
+2 C     0.0119836163    -0.0066632294    -0.0000000000
+3 C    -0.0001389188    -0.0000901115     0.0000000000
+4 H     0.0000214674     0.0000163443    -0.0000000000
+5 H    -0.0000056626     0.0000105266     0.0000000000
+6 H     0.0000171964     0.0000042215    -0.0000000000
+7 H    -0.0000163703    -0.0000177919    -0.0000000000
+----------------------------------------------
+cycle 6: E = -154.76119174  dE = 1.18242e-06  norm(grad) = 0.0192941
+
+Geometry optimization cycle 7
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   C  -0.043338   0.026502  -0.000000   -0.000499  0.000490 -0.000000
+   C   1.306691  -0.058573   0.000000   -0.000586 -0.000876  0.000000
+   C   2.126435  -1.243124   0.000000   -0.001726 -0.001636  0.000000
+   C   2.865406  -2.207908   0.000000    0.000677  0.000181  0.000000
+   H   3.508822  -3.061888   0.000000    0.002255  0.001369  0.000000
+   H  -0.676579  -0.860544  -0.000000   -0.001388  0.001133 -0.000000
+   H  -0.528081   1.001132  -0.000000    0.000553  0.001013 -0.000000
+   H   1.877625   0.875253   0.000000    0.000719 -0.001628  0.000000
+New geometry
+   1 C     -0.043338472824   0.026502314337  -0.000000000000 AA   -0.081897844295   0.050082115764  -0.000000000000 Bohr
+   2 C      1.306690676543  -0.058572911722   0.000000000000 AA    2.469287508189  -0.110686761473   0.000000000000 Bohr
+   3 C      2.126435043610  -1.243123923417   0.000000000000 AA    4.018379854100  -2.349163754152   0.000000000000 Bohr
+   4 C      2.865405801071  -2.207907799736   0.000000000000 AA    5.414832199764  -4.172341049793   0.000000000000 Bohr
+   5 H      3.508822305958  -3.061887938872   0.000000000000 AA    6.630713178026  -5.786129628578   0.000000000000 Bohr
+   6 H     -0.676579299379  -0.860544456145  -0.000000000000 AA   -1.278549577377  -1.626193340127  -0.000000000000 Bohr
+   7 H     -0.528080903628   1.001131696920  -0.000000000000 AA   -0.997928279469   1.891864721799  -0.000000000000 Bohr
+   8 H      1.877624813576   0.875253171511   0.000000000000 AA    3.548196662346   1.653988783813   0.000000000000 Bohr
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/optimization.chk
+max_memory 12000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lyp
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x1251b2020>
+grids dens level: 5
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x1251b1ee0>
+small_rho_cutoff = 0
+tot grids = 266072
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+init E= -154.761168299636
+  HOMO = -0.256773553401701  LUMO = -0.0501247157888103  gap/eV = 5.62320
+cycle= 1 E= -154.761191506787  delta_E= -2.32e-05  |g|= 0.00112  |ddm|= 0.0604
+  HOMO = -0.256815737843692  LUMO = -0.0501055966608304  gap/eV = 5.62487
+cycle= 2 E= -154.761191427835  delta_E= 7.9e-08  |g|= 0.00129  |ddm|= 0.0056
+  HOMO = -0.256811014374448  LUMO = -0.0501458677019984  gap/eV = 5.62365
+cycle= 3 E= -154.761191835667  delta_E= -4.08e-07  |g|= 0.000605  |ddm|= 0.00296
+  HOMO = -0.256801584091689  LUMO = -0.0501291644840878  gap/eV = 5.62384
+cycle= 4 E= -154.76119193239  delta_E= -9.67e-08  |g|= 0.000147  |ddm|= 0.001
+  HOMO = -0.256803670644956  LUMO = -0.0501301657591973  gap/eV = 5.62387
+cycle= 5 E= -154.761191937148  delta_E= -4.76e-09  |g|= 6.12e-05  |ddm|= 0.000257
+  HOMO = -0.256804217758287  LUMO = -0.0501304283408759  gap/eV = 5.62388
+cycle= 6 E= -154.761191938089  delta_E= -9.42e-10  |g|= 1.4e-05  |ddm|= 0.000121
+  HOMO = -0.256804201860358  LUMO = -0.050130842278993  gap/eV = 5.62387
+cycle= 7 E= -154.761191938135  delta_E= -4.59e-11  |g|= 3.92e-06  |ddm|= 2.56e-05
+  HOMO = -0.256804090868929  LUMO = -0.050130620901963  gap/eV = 5.62387
+cycle= 8 E= -154.76119193814  delta_E= -4.49e-12  |g|= 2.53e-07  |ddm|= 8.25e-06
+  HOMO = -0.256804118324541  LUMO = -0.0501306469915446  gap/eV = 5.62387
+cycle= 9 E= -154.76119193814  delta_E= 2.84e-14  |g|= 5.29e-08  |ddm|= 7.89e-07
+  HOMO = -0.256804101993136  LUMO = -0.0501306342209675  gap/eV = 5.62387
+Extra cycle  E= -154.761191938139  delta_E= 3.41e-13  |g|= 6.05e-08  |ddm|= 2.89e-07
+converged SCF energy = -154.761191938139
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 12000 MB (current use 0 MB)
+grid_response = False
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C    -0.0117021012     0.0068660716    -0.0000000000
+1 C    -0.0001141971    -0.0001033121     0.0000000000
+2 C     0.0118142993    -0.0067313273     0.0000000000
+3 C    -0.0000889174    -0.0000718819     0.0000000000
+4 H     0.0000416132     0.0000320748    -0.0000000000
+5 H    -0.0000022061     0.0000110502     0.0000000000
+6 H     0.0000287802     0.0000077250     0.0000000000
+7 H     0.0000227002    -0.0000105780    -0.0000000000
+----------------------------------------------
+cycle 7: E = -154.761191938  dE = -1.97705e-07  norm(grad) = 0.0192097
+
+Geometry optimization cycle 8
+Cartesian coordinates (Angstrom)
+ Atom        New coordinates             dX        dY        dZ
+   C  -0.043396   0.026656  -0.000000   -0.000057  0.000153  0.000000
+   C   1.306620  -0.058730   0.000000   -0.000071 -0.000157 -0.000000
+   C   2.126091  -1.243467   0.000000   -0.000344 -0.000343 -0.000000
+   C   2.865758  -2.207721   0.000000    0.000352  0.000187 -0.000000
+   H   3.509046  -3.061798   0.000000    0.000223  0.000090 -0.000000
+   H  -0.676723  -0.860346  -0.000000   -0.000144  0.000199  0.000000
+   H  -0.528141   1.001286  -0.000000   -0.000060  0.000155 -0.000000
+   H   1.877730   0.874997   0.000000    0.000105 -0.000256  0.000000
+New geometry
+   1 C     -0.043395602384   0.026655782935  -0.000000000000 AA   -0.082005803516   0.050372129383  -0.000000000000 Bohr
+   2 C      1.306619942156  -0.058730307909   0.000000000000 AA    2.469153839569  -0.110984197159   0.000000000000 Bohr
+   3 C      2.126090696900  -1.243467026320   0.000000000000 AA    4.017729133127  -2.349812124672   0.000000000000 Bohr
+   4 C      2.865757647806  -2.207720740911   0.000000000000 AA    5.415497093731  -4.171987559844   0.000000000000 Bohr
+   5 H      3.509045668789  -3.061797968119   0.000000000000 AA    6.631135272602  -5.785959608495   0.000000000000 Bohr
+   6 H     -0.676723263935  -0.860345734750  -0.000000000000 AA   -1.278821630960  -1.625817811115  -0.000000000000 Bohr
+   7 H     -0.528141045783   1.001286402661  -0.000000000000 AA   -0.998041931671   1.892157073281  -0.000000000000 Bohr
+   8 H      1.877730015528   0.874996908514   0.000000000000 AA    3.548395465223   1.653504516932   0.000000000000 Bohr
+
+
+******** <class 'pyscf.scf.hf.RKS_Scanner'> ********
+method = RKS_Scanner
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /Users/ddas/Downloads/SI_GEOMETRIES/Pyscf_calc_run/stage32_isr_comparative_benchmark/phase3/runs/vinylacetylene_d1_3_p/optimization.chk
+max_memory 12000 MB (current use 0 MB)
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lyp
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x1251b2020>
+grids dens level: 5
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x1251b1ee0>
+small_rho_cutoff = 0
+tot grids = 266072
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+init E= -154.76117504117
+  HOMO = -0.256801962405438  LUMO = -0.0501312232499327  gap/eV = 5.62380
+cycle= 1 E= -154.761191954941  delta_E= -1.69e-05  |g|= 0.000207  |ddm|= 0.0181
+  HOMO = -0.256806183518064  LUMO = -0.0501214730161723  gap/eV = 5.62418
+cycle= 2 E= -154.761191945009  delta_E= 9.93e-09  |g|= 0.00029  |ddm|= 0.00122
+  HOMO = -0.256805798099076  LUMO = -0.0501302696163886  gap/eV = 5.62393
+cycle= 3 E= -154.761191968372  delta_E= -2.34e-08  |g|= 9.33e-05  |ddm|= 0.000603
+  HOMO = -0.256803873808872  LUMO = -0.0501278817547117  gap/eV = 5.62394
+cycle= 4 E= -154.761191970478  delta_E= -2.11e-09  |g|= 3.27e-05  |ddm|= 0.00017
+  HOMO = -0.256804234401516  LUMO = -0.0501280657814762  gap/eV = 5.62395
+cycle= 5 E= -154.761191970721  delta_E= -2.43e-10  |g|= 1.22e-05  |ddm|= 5.49e-05
+  HOMO = -0.256804371332854  LUMO = -0.0501280734241067  gap/eV = 5.62395
+cycle= 6 E= -154.761191970758  delta_E= -3.69e-11  |g|= 3.32e-06  |ddm|= 2.48e-05
+  HOMO = -0.256804382727954  LUMO = -0.0501281773922089  gap/eV = 5.62395
+cycle= 7 E= -154.76119197076  delta_E= -2.27e-12  |g|= 6.83e-07  |ddm|= 5.5e-06
+  HOMO = -0.256804355258078  LUMO = -0.0501281334095962  gap/eV = 5.62395
+cycle= 8 E= -154.76119197076  delta_E= -5.68e-14  |g|= 4.52e-08  |ddm|= 1.61e-06
+  HOMO = -0.256804362209984  LUMO = -0.050128139237835  gap/eV = 5.62395
+Extra cycle  E= -154.76119197076  delta_E= -5.68e-14  |g|= 5.4e-08  |ddm|= 2.06e-07
+converged SCF energy = -154.76119197076
+
+
+******** <class 'pyscf.grad.rhf.Gradients_Scanner'> for <class 'pyscf.scf.hf.RKS_Scanner'> ********
+unit = Eh/Bohr
+max_memory 12000 MB (current use 0 MB)
+grid_response = False
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+--------------- RKS_Scanner gradients ---------------
+         x                y                z
+0 C    -0.0116906528     0.0069013296    -0.0000000000
+1 C    -0.0000823298    -0.0001190373     0.0000000000
+2 C     0.0117697726    -0.0067652584     0.0000000000
+3 C    -0.0000560417    -0.0000484930     0.0000000000
+4 H     0.0000332977     0.0000256278    -0.0000000000
+5 H    -0.0000012358     0.0000040421    -0.0000000000
+6 H     0.0000113967     0.0000030194    -0.0000000000
+7 H     0.0000157635    -0.0000014067     0.0000000000
+----------------------------------------------
+cycle 8: E = -154.761191971  dE = -3.26208e-08  norm(grad) = 0.0191996

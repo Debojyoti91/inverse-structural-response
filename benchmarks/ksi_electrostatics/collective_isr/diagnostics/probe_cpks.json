@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "all_45_directions_pass": true,
+  "corrected_atoms": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "maxima": {
+    "vir_rel": 3.951824031721559e-09,
+    "occ_abs": 1.4042755366675111e-14,
+    "idempotency_rel": 1.7929996609318333e-13,
+    "electron_count_abs": 4.722828031433757e-14
+  }
+}

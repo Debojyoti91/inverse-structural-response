@@ -1,0 +1,22 @@
+{
+ "written": "2026-10-21T20:29:17",
+ "note": "Amendment 2 freeze before Option-2 QM; Amendment-1 freeze (FREEZE_SHA256.json) unchanged and still binding.",
+ "files": {
+  "stage30/p4/P4_AMENDMENT_2.md": "04011edf2ed0cc2d7865d3ad918863d291948d716a16e0bd4c084953a389cc91",
+  "stage30/p4/code/p4_resume.py": "490f68fabc86045dd596c73b7a07da69b8bb89f77085aefbc331fe9031014916",
+  "stage30/p4/code/p4_resume_tests.py": "31eb5ed0ea87cb2d953fb7871348797716d9676945ac29d79cd0bcaf6837994d",
+  "stage30/p4/run/NOQM_TESTS_RESUME.json": "a6bea9f50db8c1c3ba6095321a50670676d6e9eb89a07b0a98d3e637a874f43c",
+  "stage30/p4/run/REPROJECTION.json": "9fea4ecee81c3ada1008fc0d7c2245f198fbd65cb018c4fc07ab3b45878c6018",
+  "stage30/p4/run/INTERIM_GEOMETRY.json": "58441e9374136350a8959bc5f0e8b6b88b2a83c9bd2746d7f3c9f68e11e4bbb3",
+  "stage30/p4/P4_STOP_REPORT.md": "da414296df86363178d74095f731b50b5915673cd6986bda7cc8cb4aec5a9fea",
+  "stage30/p4/run/ledger.jsonl": "243f35929692ae401730c55ade62b6ae51b8a8366ffd8c697634ae5c0f3de6da",
+  "stage30/p4/run/units/T1_L21_s1/result.json": "871200b1f68f02ecc645ba77426f44b3a149e5a80b25dc78a4cb3c81fb30a843",
+  "stage30/p4/run/units/T1_L21_s2/result.json": "16f1a8b0f7a03fdd356df336a6e7ab1f33f15328b3f62612d112adf3b3b930d0",
+  "stage30/p4/run/units/T1_L23_s1/result.json": "39a9e9ece36f58af2d84373815d924326bb70e47609a67d076aeef3ca6eb11e8",
+  "stage30/p4/run/units/T1_L23_s2/result.json": "0ef51d0e68831571f13f8c8cd7b275414439cbf5d153b35ddc01b9d07a9a9db2",
+  "stage30/p4/run/units/T1_L21_s1/opt.xyz": "ebf2af54b293f9c47a7eb5ebd6b8e11760593d0f0803502e986ca1f675c77cfe",
+  "stage30/p4/run/units/T1_L21_s2/opt.xyz": "f35648a93ab43019f1d65059ccd8f782ac24fe323a6ee4b9e6f1e0d29c96dc89",
+  "stage30/p4/run/units/T1_L23_s1/opt.xyz": "03dd729777f24e39cb679795b2c86bdeb47def97548d73ccda363489f177b997",
+  "stage30/p4/run/units/T1_L23_s2/opt.xyz": "0df58dc75a1e52206d89389ee2e8afd0c2fcc1ec9075baaf1a4c87a47e5a6cff"
+ }
+}

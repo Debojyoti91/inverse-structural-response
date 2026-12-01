@@ -1,0 +1,23 @@
+{
+ "written": "2026-10-22T11:03:47",
+ "note": "Release-1 amendment freeze before any Stage-31 QM; qm.py and units.py changed only by the memory switch / maxmem record (see RELEASE1_EXECUTION.md)",
+ "files": {
+  "stage31/RELEASE1_EXECUTION.md": "866addb9e57dd4511f909c5f95e5266036ccb82e2fb4c5bca8ddf076cb832f53",
+  "stage31/isr31/release1.py": "7216b6f43c4c371738ffbc3b4fdd1a746fffc19272b4a66246e280ede0e9ecea",
+  "stage31/isr31/qm.py": "fe8e1a4d9c4be45c82f656691dff3306d4ffaec80c1d72e7d2bcf2cbb314bcd0",
+  "stage31/isr31/units.py": "42c4eb1784c107486a396c56ac5d12e42ed369130987990137ecfe18749d6f0c",
+  "stage31/tools/memmon.sh": "c4407cc28c2e1e9bec85ce8ac8685de2d454bc35f045082b6574de34eebc154e",
+  "stage31/run/pilot/APPROVAL.json": "3026924c20a0f2f97024cd2645ba29e848be765de10c275a1febd9fe5d97538b",
+  "stage31/run/tests/REGRESSION.json": "1c5026b03657a795f8ee42f6f08e13464f3b6d1d1f1c7301eb3fa1e08a33b1b6",
+  "stage31/run/tests/DRYRUN.json": "f1ca7012fda17cdd99d2a8622344c36e94d3dbf3f4b6992e35ad0fedfc6c7653",
+  "stage31/isr31/isr_setup_wrapper.py": "be733751a6da62925d01a6a70c5df2da5e8e6c3721e3e8601e6f5d10224d4e1b",
+  "stage31/isr31/reference.py": "d4f90b4f4c5dd7a6b09ab4d0b379ab5feec11f750f4f9802ca5ab5ec77a52ecd",
+  "stage31/tests/test_pipeline_dryrun.py": "15081795985d41b6bc395918af07b9658293a67fcdec7e1abddd6ce9696324ff"
+ },
+ "revised": "2026-10-22T11:04:20: release1.py gains the explicit STOP_SMOKE_CHECK point (section 3) before any QM had run",
+ "revisions": [
+  "2026-10-22T11:36:30: smoke-test fixes (wrapper main guard; setup thread pinning) - section 5",
+  "2026-10-22T13:02:33: AC-wait scheduler fix + phase-completeness guard + test D15 - section 6",
+  "2026-10-22T13:35:15: battery-aware launch policy (operational scheduler amendment) + tests D15-D19 - section 7"
+ ]
+}
