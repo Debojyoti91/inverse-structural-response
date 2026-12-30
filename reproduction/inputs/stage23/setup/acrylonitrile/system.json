@@ -1,0 +1,101 @@
+{
+ "name": "acrylonitrile",
+ "app": "B",
+ "symbols": [
+  "C",
+  "C",
+  "C",
+  "N",
+  "H",
+  "H",
+  "H"
+ ],
+ "value0": {
+  "gap": 6.170141159924417,
+  "ip": 10.719585653156244
+ },
+ "react_atom": null,
+ "react_atom_label": null,
+ "E_R0_neutral_Eh": -170.8607702644863,
+ "n_modes": 15,
+ "lowest_freq_cm1": 233.47811657984914,
+ "freqs_cm1": [
+  233.47811657984914,
+  341.692588181697,
+  573.5742271748303,
+  708.2943821676948,
+  885.149471884684,
+  994.5750391019077,
+  1000.5620654422631,
+  1105.9675100125307,
+  1314.2242923999315,
+  1439.0752128961042,
+  1676.2601976485362,
+  2326.4020230628785,
+  3174.102544869444,
+  3196.37855956072,
+  3274.9768193489326
+ ],
+ "n_modes_below_200_cm1": 0,
+ "rigid_body_freqs_cm1": [
+  -0.03221363587430272,
+  0.33660985408152494,
+  1.1487929781775046,
+  -1.201782956499525,
+  -2.218665461884698,
+  3.4047461330219857
+ ],
+ "hessian_asymmetry": 1.5937597076849378e-05,
+ "translation_invariance": {
+  "gap": 2.579466052274919e-06,
+  "ip_analytic": 9.778081322511356e-07
+ },
+ "kappa": {
+  "gap": 36.19527344042263,
+  "ip": 8.295509854537688
+ },
+ "conditioning": {
+  "singular_values_whitened": [
+   0.24418244281215057,
+   0.02145464103014522
+  ],
+  "singular_values_normalised": [
+   1.405211644697053,
+   0.15931174974810372
+  ],
+  "kappa_n": 8.820514788889758,
+  "cond_G": 129.5347714685527,
+  "K_metric_cosine": 0.9746197663921975,
+  "label": "CONDITIONING_WARNING",
+  "rank": 2
+ },
+ "F_num": {
+  "gap": 6.696802667960355e-08,
+  "ip": 3.712291742793422e-11
+ },
+ "F_num_ok": {
+  "gap": true,
+  "ip": true
+ },
+ "stencil_points": 42,
+ "stencil_continuity_failures": [],
+ "max_density_change_vs_R0": 0.006235677679316322,
+ "min_occ_overlap_vs_R0": 0.9997525057192201,
+ "mean_point_wall_s": 5.225468493643261,
+ "cost_per_scf_alloc_core_h": 0.0029524330424253275,
+ "checks": {
+  "H1_no_imaginary": true,
+  "H2_hessian_asymmetry": true,
+  "D2_translation_invariance": true,
+  "D4_stencil_continuity": true,
+  "F_num_resolvable": true
+ },
+ "state_checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": true,
+  "S3_cation_reference": true,
+  "S4_cation_state_gap": true
+ },
+ "all_pass": true,
+ "written": "2026-10-20T13:27:02"
+}

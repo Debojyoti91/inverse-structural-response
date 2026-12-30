@@ -1,0 +1,115 @@
+{
+ "name": "1,2,3-triazine",
+ "app": "C",
+ "symbols": [
+  "N",
+  "N",
+  "N",
+  "C",
+  "C",
+  "C",
+  "H",
+  "H",
+  "H"
+ ],
+ "value0": {
+  "gap": 5.010459429163928,
+  "ip": 9.827055491249672,
+  "fminus": 0.24576935
+ },
+ "react_atom": 1,
+ "react_atom_label": "N2",
+ "E_R0_neutral_Eh": -280.3485864967679,
+ "n_modes": 21,
+ "lowest_freq_cm1": 309.04653668247704,
+ "freqs_cm1": [
+  309.04653668247704,
+  363.30194720458974,
+  664.4664781059645,
+  677.3363317062596,
+  781.7862714692515,
+  820.6129159925001,
+  991.7401865872404,
+  998.3097742106884,
+  1011.0506064598715,
+  1012.6948687095928,
+  1093.5585167723593,
+  1101.7032266106396,
+  1136.8874536324035,
+  1220.2993100900162,
+  1385.0861580148398,
+  1432.226274977687,
+  1592.4474681490428,
+  1594.9869989146512,
+  3191.142264964041,
+  3196.984522032866,
+  3221.689901256417
+ ],
+ "n_modes_below_200_cm1": 0,
+ "rigid_body_freqs_cm1": [
+  -0.045322806822412576,
+  1.1536464168348308,
+  -1.348405475807467,
+  -1.424112645491386,
+  2.586057728488113,
+  4.017408113052444
+ ],
+ "hessian_asymmetry": 2.257182574014602e-05,
+ "translation_invariance": {
+  "gap": 0.00014239845720770089,
+  "ip_analytic": 9.956607484939595e-07,
+  "fminus": 0.0015205213658513559,
+  "ip_fd": 8.77658914693795e-05
+ },
+ "kappa": {
+  "fminus": 0.06637426238469141,
+  "ip": 34.63072415348732
+ },
+ "conditioning": {
+  "singular_values_whitened": [
+   0.21631605247940283,
+   0.008138600765012173
+  ],
+  "singular_values_normalised": [
+   1.2290613425125039,
+   0.6995771696827748
+  ],
+  "kappa_n": 1.7568631393014513,
+  "cond_G": 706.444434623313,
+  "K_metric_cosine": -0.5105917836586381,
+  "label": "WELL_CONDITIONED",
+  "rank": 2
+ },
+ "F_num": {
+  "gap": 3.062672160325519e-08,
+  "ip": 8.043298776052415e-11,
+  "fminus": 0.0
+ },
+ "F_num_ok": {
+  "fminus": true,
+  "ip": true
+ },
+ "stencil_points": 54,
+ "stencil_continuity_failures": [],
+ "max_density_change_vs_R0": 0.005116318135314433,
+ "min_occ_overlap_vs_R0": 0.999752628327475,
+ "mean_point_wall_s": 36.422143507886815,
+ "cost_per_scf_alloc_core_h": 0.008718381148797494,
+ "checks": {
+  "H1_no_imaginary": true,
+  "H2_hessian_asymmetry": true,
+  "D2_translation_invariance": true,
+  "D4_stencil_continuity": true,
+  "F_num_resolvable": true,
+  "D3_ip_fd_vs_analytic": true
+ },
+ "state_checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": true,
+  "S3_cation_reference": true,
+  "S4_cation_state_gap": true
+ },
+ "all_pass": true,
+ "written": "2026-10-21T02:18:59",
+ "ip_fd_vs_analytic_rel": 0.0004865253272568447
+}

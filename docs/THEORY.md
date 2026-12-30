@@ -152,3 +152,40 @@ For a prescribed one-coordinate translation `s`, `ΔF(s) = k s + ½ k₂ s²` (I
 ISR-2 adds `k₂`). The derivatives are central differences of independently evaluated fields (a
 Richardson combination of two steps for `k`). They are fixed before the endpoint evaluations and
 never fitted to them. `isr.directional`.
+
+## v2 additions (Science manuscript)
+
+### Energy-metric overlap and selectivity (Eqs. 2–4)
+
+For gradients `a`, `b` on the allowed subspace, `c(a,b) = aᵀH⁻¹b / √(χ_a χ_b)`. Driving `a` through a single
+restrained coordinate with gradient `b` costs `ΔE*/r` with retention `r = c²` (Eq. 3). Changing `a` by `d`
+while holding `b` fixed costs `ΔE_{A|B} = ΔE_A / (1 − c²)` (Eq. 4): the selectivity penalty `Π`. The
+residual gradient `a − (aᵀH⁻¹b / χ_b) b` is H⁻¹-orthogonal to `b`; its susceptibility is `χ_a(1 − c²)`.
+Signed mode contributions to the cross term are `J_a,k J_b,k / K_k` and sum to `aᵀH⁻¹b`.
+
+### Gradient transfer (Eq. 5)
+
+The least-strain displacement for target `a` changes `b` by `c(a,b)·√(χ_b/χ_a)` per unit of `a`. Cartesian
+alignment of `a` and `b` does not imply energy-metric alignment (KSI: Cartesian cosine 0.978, energy-metric
+cosine 0.638).
+
+### Constrained stationary points
+
+At a constrained DFT endpoint with constraint Jacobian `A` (rows: gap and IP gradients), the projected
+Lagrangian Hessian is `B = Zᵀ(H_E − λ_gap H_G − λ_IP H_I)Z` with `Z` an orthonormal basis of `ker A`.
+The endpoint is a local minimum if `λ_min(B) > 3u`, a saddle if `λ_min(B) < −3u`, otherwise unresolved;
+`u` is the archived curvature resolution `max(step spread, |assembled − direct|, |vᵀ(H_E − H_E^val)v|,
+‖asym‖₂ bound, 2e-5 Eh/bohr²)`. At a saddle the observed strain ratio is an upper bound on the minimum.
+
+### Matrix-free solution
+
+`H⁻¹g` is obtained by conjugate gradients with Hessian–vector products from central differences of the
+energy gradient (`Hv ≈ [∇E(x+hv) − ∇E(x−hv)]/2h`, archived `h = 0.005` bohr). The direction is then normalised
+to the target (Eq. S7) and closed against the full property by a secant loop (at most four closures).
+The residual `ρ = Hu − g` is reported as the force imbalance of the normalised step.
+
+### Vibronic analysis of a vertical ionisation (Table 2)
+
+With mass-weighted normal modes `L`, curvatures `K_k` and IP gradient `g`, `J = Lᵀ(g/√m)`,
+`λ_k = J_k²/(2K_k)`, `S_k = λ_k/ħω_k`; the 0 K band is the product of independent Poisson progressions in `S_k`.
+

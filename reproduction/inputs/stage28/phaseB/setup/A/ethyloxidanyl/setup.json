@@ -1,0 +1,100 @@
+{
+ "name": "ethyloxidanyl",
+ "app": "A",
+ "symbols": [
+  "C",
+  "C",
+  "H",
+  "O",
+  "H",
+  "H",
+  "H",
+  "H"
+ ],
+ "n_modes": 18,
+ "value0": {
+  "omega": 1.1181328007172109,
+  "eta": 7.642481586768136
+ },
+ "S2_R0": 0.7539702038686631,
+ "D2_rel": 7.897620227231691e-05,
+ "flagged": [],
+ "point_classes": {
+  "m01_plus": "NO_EVENT",
+  "m01_minus": "NO_EVENT",
+  "m02_plus": "NO_EVENT",
+  "m02_minus": "NO_EVENT",
+  "m03_plus": "NO_EVENT",
+  "m03_minus": "NO_EVENT",
+  "m04_plus": "NO_EVENT",
+  "m04_minus": "NO_EVENT",
+  "m05_plus": "NO_EVENT",
+  "m05_minus": "NO_EVENT",
+  "m06_plus": "NO_EVENT",
+  "m06_minus": "NO_EVENT",
+  "m07_plus": "NO_EVENT",
+  "m07_minus": "NO_EVENT",
+  "m08_plus": "NO_EVENT",
+  "m08_minus": "NO_EVENT",
+  "m09_plus": "NO_EVENT",
+  "m09_minus": "NO_EVENT",
+  "m10_plus": "NO_EVENT",
+  "m10_minus": "NO_EVENT",
+  "m11_plus": "NO_EVENT",
+  "m11_minus": "NO_EVENT",
+  "m12_plus": "NO_EVENT",
+  "m12_minus": "NO_EVENT",
+  "m13_plus": "NO_EVENT",
+  "m13_minus": "NO_EVENT",
+  "m14_plus": "NO_EVENT",
+  "m14_minus": "NO_EVENT",
+  "m15_plus": "NO_EVENT",
+  "m15_minus": "NO_EVENT",
+  "m16_plus": "NO_EVENT",
+  "m16_minus": "NO_EVENT",
+  "m17_plus": "NO_EVENT",
+  "m17_minus": "NO_EVENT",
+  "m18_plus": "NO_EVENT",
+  "m18_minus": "NO_EVENT"
+ },
+ "r0_check": {
+  "omega_diff_eV": -1.9569013076647934e-11,
+  "eta_diff_eV": -1.5631940186722204e-13,
+  "S2": 0.7539702038686773,
+  "converged": true,
+  "evaluation_id": "qm_00000",
+  "internal_stable": true
+ },
+ "lowest_freq_cm1": 71.36353316623955,
+ "n_modes_below_200_cm1": 1,
+ "kappa_eV2": {
+  "omega": 0.24240759625870786,
+  "eta": 7.803549115620434
+ },
+ "conditioning_omega_eta": {
+  "singular_values_whitened": [
+   0.10324122227044874,
+   0.014401964768926407
+  ],
+  "singular_values_normalised": [
+   1.2646514867422858,
+   0.6329744205578345
+  ],
+  "kappa_n": 1.997950384199981,
+  "cond_G": 51.388126748826245,
+  "K_metric_cosine": 0.599343382919474,
+  "label": "WELL_CONDITIONED",
+  "rank": 2
+ },
+ "checks": {
+  "D2_b_omega_stencil_vs_tier1": true,
+  "D4_no_flagged_stencil_points": true,
+  "R0_regression": true,
+  "R0_internally_stable": true
+ },
+ "all_pass": true,
+ "stencil_points": 36,
+ "new_QM_scf": 40,
+ "nbf_aug": 114,
+ "written": "2026-10-21T01:56:05"
+}

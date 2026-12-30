@@ -1,0 +1,108 @@
+{
+  "unit_id": "REF_vinylacetylene",
+  "configuration": {
+    "functional": "b3lyp",
+    "dispersion": "d3bj",
+    "basis": "aug-cc-pvdz",
+    "grid_level": 5,
+    "scf_conv_tol_Eh": 1e-10,
+    "scf_conv_tol_grad": 1e-07,
+    "scf_max_cycle": 200,
+    "neutral_charge": 0,
+    "neutral_spin_2S": 0,
+    "neutral_method": "RKS",
+    "cation_charge": 1,
+    "cation_spin_2S": 1,
+    "cation_method": "UKS"
+  },
+  "symbols": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "H",
+    "H",
+    "H",
+    "H"
+  ],
+  "points": {
+    "endpoint": {
+      "geometry_A": [
+        [
+          -0.0096090567,
+          0.0052243438,
+          -0.0
+        ],
+        [
+          1.3339046431,
+          -0.0150087899,
+          -0.0
+        ],
+        [
+          2.1193503514,
+          -1.2056177662,
+          -0.0
+        ],
+        [
+          2.8213131729,
+          -2.1978870808,
+          -0.0
+        ],
+        [
+          3.4278112842,
+          -3.0784167482,
+          -0.0
+        ],
+        [
+          -0.5936464215,
+          -0.9146922312,
+          -0.0
+        ],
+        [
+          -0.5511860687,
+          0.9502933757,
+          -0.0
+        ],
+        [
+          1.8890462984,
+          0.9268054371,
+          -0.0
+        ]
+      ],
+      "neutral_E_Eh": -154.76202785035542,
+      "cation_E_Eh": -154.4191916608273,
+      "state": {
+        "neutral_converged": true,
+        "cation_converged": true,
+        "S2_cation": 0.7644525761683791,
+        "hole_from_homo": 0,
+        "neutral_occupied_overlap": 0.9999999999999536,
+        "cation_occupied_overlap": 0.9999999999999968,
+        "hole_overlap": 0.9999999999999994
+      },
+      "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/REF_vinylacetylene/reference_N.out",
+      "neutral_sha256": "6728a7bac937d9a198483c06691b11de0a065ec658407ef33f1bc4ec043d75d7",
+      "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/REF_vinylacetylene/reference_C_minao.out",
+      "cation_sha256": "09fd862db149b9af21fdb58e2ade29680aaa9ecd700d1cac05a0592c75a354f5"
+    }
+  },
+  "status": "DONE",
+  "input_sha256": "14fa8d14f5ca4e0e11b3e464efaeda57370c15d8862c904a74c769d0087be4b0",
+  "stability": {
+    "neutral_internal_stable": true,
+    "neutral_external_stable": true,
+    "cation_internal_stable": true
+  },
+  "cation_state_gap_eV": 1.088608477088072,
+  "neutral_repeat_energy_difference_Eh": -1.3926637620897964e-12,
+  "cation_same_root_energy_difference_Eh": 2.842170943040401e-14,
+  "n_scf": 6,
+  "actual_process_cpu_s": 310.74670000000003,
+  "worker_completed_UTC": "2026-10-27T01:21:38.255031+00:00",
+  "wall_s": 83.5354474170017,
+  "threads": 4,
+  "started_UTC": "2026-10-27T01:20:14.921130+00:00",
+  "completed_UTC": "2026-10-27T01:21:38.456573+00:00",
+  "worker_returncode": 0,
+  "allocated_core_h": 0.09281716379666856
+}

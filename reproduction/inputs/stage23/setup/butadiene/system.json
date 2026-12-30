@@ -1,0 +1,113 @@
+{
+ "name": "butadiene",
+ "app": "B",
+ "symbols": [
+  "C",
+  "C",
+  "C",
+  "C",
+  "H",
+  "H",
+  "H",
+  "H",
+  "H",
+  "H"
+ ],
+ "value0": {
+  "gap": 5.400458957452314,
+  "ip": 8.859164387243274
+ },
+ "react_atom": null,
+ "react_atom_label": null,
+ "E_R0_neutral_Eh": -156.0229057573822,
+ "n_modes": 24,
+ "lowest_freq_cm1": 181.95413990682843,
+ "freqs_cm1": [
+  181.95413990682843,
+  301.6251828644825,
+  520.0904230151989,
+  542.0684109051224,
+  780.5050375852329,
+  902.9347281611493,
+  949.4013556687768,
+  950.6002007578959,
+  999.8619065583157,
+  1001.43706378812,
+  1050.4116675087475,
+  1226.8741871384918,
+  1313.165466946926,
+  1316.8721578865582,
+  1409.3357476280858,
+  1468.7010836726515,
+  1650.5308241971331,
+  1706.3401368779507,
+  3149.3199607950514,
+  3154.0124058447477,
+  3158.192662598976,
+  3163.53114527292,
+  3248.7036358204236,
+  3249.015265987479
+ ],
+ "n_modes_below_200_cm1": 1,
+ "rigid_body_freqs_cm1": [
+  -0.015686816744637847,
+  -0.042181836371462576,
+  0.18516514902584338,
+  1.7115757681450294,
+  5.203890022476438,
+  5.88536883102204
+ ],
+ "hessian_asymmetry": 2.4092372746641186e-05,
+ "translation_invariance": {
+  "gap": 1.6103193824890853e-11,
+  "ip_analytic": 5.965159387641081e-12
+ },
+ "kappa": {
+  "gap": 33.742804804178064,
+  "ip": 8.393138365406974
+ },
+ "conditioning": {
+  "singular_values_whitened": [
+   0.23548507564646737,
+   0.03810386722703497
+  ],
+  "singular_values_normalised": [
+   1.38519514231144,
+   0.28501652183126197
+  ],
+  "kappa_n": 4.860052088950533,
+  "cond_G": 38.193430286276026,
+  "K_metric_cosine": 0.9187655822832097,
+  "label": "CONDITIONING_WARNING",
+  "rank": 2
+ },
+ "F_num": {
+  "gap": 1.6306471728455563e-08,
+  "ip": 6.187152904655704e-12
+ },
+ "F_num_ok": {
+  "gap": true,
+  "ip": true
+ },
+ "stencil_points": 60,
+ "stencil_continuity_failures": [],
+ "max_density_change_vs_R0": 0.005036994213714715,
+ "min_occ_overlap_vs_R0": 0.999822302492316,
+ "mean_point_wall_s": 10.604513688882191,
+ "cost_per_scf_alloc_core_h": 0.005507697626396462,
+ "checks": {
+  "H1_no_imaginary": true,
+  "H2_hessian_asymmetry": true,
+  "D2_translation_invariance": true,
+  "D4_stencil_continuity": true,
+  "F_num_resolvable": true
+ },
+ "state_checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": true,
+  "S3_cation_reference": true,
+  "S4_cation_state_gap": true
+ },
+ "all_pass": true,
+ "written": "2026-10-20T13:32:58"
+}

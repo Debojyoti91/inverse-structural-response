@@ -1,26 +1,31 @@
 # Code and data availability; third-party attribution
 
-## Proposed statements for the manuscript (insert the identifiers after deposition)
+> **v2 note (2.0.0).** This page describes the v1.0.0 release. For v2, the Level-2 inputs for the
+> manuscript are in `reproduction/inputs/` (provenance in `reproduction/INPUT_PROVENANCE.csv`) and are explained in
+> `docs/SCIENCE_REPRODUCTION.md`. Third-party values that cannot be redistributed under the proposed data licence are
+> withheld from the public files and listed, with retrieval instructions, in `docs/THIRD_PARTY_DATA.md`. Code is
+> MIT and original data CC BY 4.0 (`LICENSE`, `LICENSE-DATA`).
+
+## Statements drafted for the v1.0.0 manuscript (historical)
 
 **Code availability.** The inverse-structural-response software, analysis and figure-generation
-scripts, regression tests and reproduction instructions are available at [GitHub URL — to be
-created by the authors] and archived at [Zenodo DOI — to be assigned] (release v1.0.0). Figures and
+scripts, regression tests and reproduction instructions are available at
+https://github.com/Debojyoti91/inverse-structural-response (release v1.0.0). Figures and
 manuscript numbers can be regenerated from the released source data without quantum-chemical
 calculations.
 
 **Data availability.** Source data for all main and Extended Data figures and tables, frozen
 prediction records, input structures, derivative arrays used in the reproduced analyses, and
-validation records are provided with the code release [Zenodo DOI — to be assigned]. Raw
-quantum-chemical outputs not included in the release (about 27 GB) are listed with SHA-256 hashes in the
-release provenance records and are available from the authors [or: a separate data deposit — authors
-to decide]. The KSI structure was taken from PDB entry 5KP4.
+validation records are provided with the code release. Raw quantum-chemical outputs not included in
+the release (about 27 GB) are listed with SHA-256 hashes in the release provenance records and are
+available from the author. The KSI structure was taken from PDB entry 5KP4.
 
 ## What is and is not redistributed
 
 | Item | Redistributed? | Note |
 |---|---|---|
-| Source code written for this project (`src/`, `tests/`, `tools/`, `figures/*.py`, `benchmarks/*/*.py`) | yes, under the proposed licence | ownership confirmation pending (`docs/RELEASE_INSTRUCTIONS.md`) |
-| Archived research records (JSON/CSV/MD/XYZ, selected logs, NumPy arrays) | yes, under the proposed data licence | verbatim copies; hashes in `provenance/ARCHIVE_TO_RELEASE_MAP.csv` |
+| Source code written for this project (`src/`, `tests/`, `tools/`, `figures/*.py`, `benchmarks/*/*.py`) | yes, MIT | copyright (c) 2026 Debojyoti Das |
+| Archived research records (JSON/CSV/MD/XYZ, selected logs, NumPy arrays) | yes, CC BY 4.0 | verbatim copies; hashes in `provenance/ARCHIVE_TO_RELEASE_MAP.csv` |
 | Manuscript and SI `.docx` | **no** | only figure renditions and table transcriptions derived from them |
 | Publisher PDFs (Wu & Boxer 2016 and SI) | **no** | cited by DOI. `ksi_release/.../sources/SOURCES.md` records retrieval and hashes |
 | Numerical values from Wu & Boxer (2016), SI Table S5 | yes (facts, cited) | `PUBLISHED_TABLE_S5.csv` with DOI and page reference |

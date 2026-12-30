@@ -1,0 +1,100 @@
+{
+ "name": "222trifluoro_1hydroxyethyl",
+ "app": "A",
+ "symbols": [
+  "C",
+  "C",
+  "O",
+  "F",
+  "F",
+  "F",
+  "H",
+  "H"
+ ],
+ "n_modes": 18,
+ "value0": {
+  "omega": 1.007686514364413,
+  "eta": 5.662558167702015
+ },
+ "S2_R0": 0.7534967030667836,
+ "D2_rel": 0.0006614637586611793,
+ "flagged": [],
+ "point_classes": {
+  "m01_plus": "NO_EVENT",
+  "m01_minus": "NO_EVENT",
+  "m02_plus": "NO_EVENT",
+  "m02_minus": "NO_EVENT",
+  "m03_plus": "NO_EVENT",
+  "m03_minus": "NO_EVENT",
+  "m04_plus": "NO_EVENT",
+  "m04_minus": "NO_EVENT",
+  "m05_plus": "NO_EVENT",
+  "m05_minus": "NO_EVENT",
+  "m06_plus": "NO_EVENT",
+  "m06_minus": "NO_EVENT",
+  "m07_plus": "NO_EVENT",
+  "m07_minus": "NO_EVENT",
+  "m08_plus": "NO_EVENT",
+  "m08_minus": "NO_EVENT",
+  "m09_plus": "NO_EVENT",
+  "m09_minus": "NO_EVENT",
+  "m10_plus": "NO_EVENT",
+  "m10_minus": "NO_EVENT",
+  "m11_plus": "NO_EVENT",
+  "m11_minus": "NO_EVENT",
+  "m12_plus": "NO_EVENT",
+  "m12_minus": "NO_EVENT",
+  "m13_plus": "NO_EVENT",
+  "m13_minus": "NO_EVENT",
+  "m14_plus": "NO_EVENT",
+  "m14_minus": "NO_EVENT",
+  "m15_plus": "NO_EVENT",
+  "m15_minus": "NO_EVENT",
+  "m16_plus": "NO_EVENT",
+  "m16_minus": "NO_EVENT",
+  "m17_plus": "NO_EVENT",
+  "m17_minus": "NO_EVENT",
+  "m18_plus": "NO_EVENT",
+  "m18_minus": "NO_EVENT"
+ },
+ "r0_check": {
+  "omega_diff_eV": -5.134559444286424e-12,
+  "eta_diff_eV": 2.6645352591003757e-13,
+  "S2": 0.7534967030667836,
+  "converged": true,
+  "evaluation_id": "qm_00000",
+  "internal_stable": true
+ },
+ "lowest_freq_cm1": 81.00887515229996,
+ "n_modes_below_200_cm1": 1,
+ "kappa_eV2": {
+  "omega": 3.3884849082153976,
+  "eta": 71.76027574226104
+ },
+ "conditioning_omega_eta": {
+  "singular_values_whitened": [
+   0.311812957355049,
+   0.06528425382941493
+  ],
+  "singular_values_normalised": [
+   1.1207971847355866,
+   0.8624463291641881
+  ],
+  "kappa_n": 1.299555864330446,
+  "cond_G": 22.81242359426583,
+  "K_metric_cosine": 0.25618632931121676,
+  "label": "WELL_CONDITIONED",
+  "rank": 2
+ },
+ "checks": {
+  "D2_b_omega_stencil_vs_tier1": true,
+  "D4_no_flagged_stencil_points": true,
+  "R0_regression": true,
+  "R0_internally_stable": true
+ },
+ "all_pass": true,
+ "stencil_points": 36,
+ "new_QM_scf": 40,
+ "nbf_aug": 156,
+ "written": "2026-10-21T01:51:25"
+}

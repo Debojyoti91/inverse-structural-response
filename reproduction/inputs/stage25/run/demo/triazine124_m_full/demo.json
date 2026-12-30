@@ -1,0 +1,151 @@
+{
+ "tag": "triazine124_m_full",
+ "molecule": "triazine124",
+ "app": "C",
+ "actuator": "Angle(N1-N2-C3)",
+ "variant": "full",
+ "sign": -1,
+ "prediction": {
+  "clamp_change": -0.04470538500380223,
+  "clamp_target_value": 115.63240841801517,
+  "clamp_R0_value": 118.19383830024049,
+  "harmonic_retention": 0.7955813062255238,
+  "predicted_property_change": -0.01,
+  "predicted_dE_kcal": 0.38003027967935066,
+  "predicted_constraint_force_Eh_per_unit": -0.027093683454931662
+ },
+ "optimisation": {
+  "wall_s": 156.73756217956543,
+  "cpu_s": 570.228967,
+  "steps": 12
+ },
+ "constrained_point": {
+  "props": {
+   "gap": 4.479121377626656,
+   "ip": 9.453725296027784,
+   "fminus": 0.18321963
+  },
+  "delta": {
+   "gap": 0.03888982860310719,
+   "ip": 0.044316784550920474,
+   "fminus": -0.010004440000000003
+  },
+  "E_Eh": -280.3731111171697,
+  "dE_kcal": 0.38483212925292937,
+  "hole_from_homo": 0,
+  "S2_cation": 0.7558186743462301,
+  "grad_max_atom_nN": 1.5207658558372756,
+  "grad_rms_Eh_bohr": 0.004627646684199552,
+  "clamp_value": 115.63246608451013,
+  "constraint_force_lambda_Eh_per_unit": -0.027626479589671207,
+  "constraint_force_per_atom_nN": {
+   "N1": 0.8995146568184402,
+   "N2": 1.5202879842425105,
+   "C3": 0.8967845987720287
+  },
+  "residual_force_max_atom_nN": 0.004592899969047118
+ },
+ "eckart_residual_max_atom_A": 1.2754290987323004e-16,
+ "structure_vs_R0": {
+  "rms_displacement_A": 0.011624620399032906,
+  "max_atom_displacement_A": 0.025219064522869268,
+  "max_abs_pair_distance_change_A": 0.032004739120016,
+  "max_abs_covalent_bond_change_A": 0.005565046798622575,
+  "shortest_pair_distance_A": 1.0906027152515876,
+  "max_abs_angle_change_deg": 2.561372215730331,
+  "max_abs_dihedral_change_deg": 1.1357746811230101e-11,
+  "max_abs_out_of_plane_change_deg": 1.3497906124695032e-12,
+  "n_dihedral_primitives": 13,
+  "connectivity_preserved": true,
+  "geometry_valid": true,
+  "geometry_flags": {
+   "short_contact": false,
+   "excessive_motion": false,
+   "bond_breaking": false
+  }
+ },
+ "admissibility": {
+  "gate2": "PASS",
+  "gate2_reasons": [],
+  "rule": "TR23",
+  "fractions": {
+   "bond": 0.1113009359724515,
+   "angle": 0.5122744431460662,
+   "torsion": 7.571831207486734e-13
+  },
+  "stage14_envelope_diagnostic": {
+   "gate2": "PASS",
+   "gate2_reasons": [],
+   "domain_fractions": {
+    "rms_displacement_A": 0.12965039774931117,
+    "max_atom_displacement_A": 0.2133588106237152,
+    "max_abs_dihedral_change_deg": 3.723190730702675e-13
+   }
+  }
+ },
+ "strain_harmonic_of_Q": {
+  "dE_harm_Eh": 0.0006106799324488687,
+  "dE_harm_kcal_mol": 0.3832074431933451,
+  "dE_over_kT298": 0.6469067081026152,
+  "strain_class": "THERMAL(<=kT)",
+  "max_atom_holding_force_Eh_bohr": 0.01837244555756811,
+  "max_atom_holding_force_nN": 1.51365498967607,
+  "energy_share_below_200_cm1": 0.0,
+  "energy_share_below_500_cm1": 1.8643201538587182e-22,
+  "top_modes": [
+   {
+    "mode": 3,
+    "freq_cm1": 634.8551562251429,
+    "energy_share": 0.28610030605050935
+   },
+   {
+    "mode": 4,
+    "freq_cm1": 727.4088756970107,
+    "energy_share": 0.24033757196847688
+   },
+   {
+    "mode": 10,
+    "freq_cm1": 1068.8966375792795,
+    "energy_share": 0.20332362955310548
+   }
+  ]
+ },
+ "certification": {
+  "accepted": true,
+  "failures": [],
+  "category": "CERTIFIED",
+  "achieved_delta": {
+   "fminus": -0.010004590000000008,
+   "ip": 0.044316788861820555
+  },
+  "closure_error": {
+   "fminus": -4.590000000007435e-06
+  },
+  "dE_QM_Eh": 0.0006132697825478317,
+  "energy_ratio": 1.004240928776843,
+  "root_check": {
+   "dE_neutral_fresh_minus_cont_Eh": 1.1368683772161603e-13,
+   "dE_cation_fresh_minus_cont_Eh": 1.8189894035458565e-12,
+   "prop_diff": {
+    "gap": 4.375509821130663e-08,
+    "ip": 4.640376971565274e-11,
+    "fminus": -1.4999999997655777e-07
+   }
+  },
+  "stability": {
+   "neutral": {
+    "internal_stable": true,
+    "external_stable": true
+   },
+   "cation": {
+    "internal_stable": true
+   }
+  },
+  "n_scf": 6,
+  "cost": {
+   "wall_s": 207.48974585533142,
+   "cpu_s": 781.9300270000001
+  }
+ },
+ "written": "2026-10-20T16:04:26"
+}

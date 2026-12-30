@@ -1,0 +1,86 @@
+{
+ "name": "methyldisulfanyl_sulfanyl",
+ "app": "A",
+ "symbols": [
+  "S",
+  "S",
+  "C",
+  "H",
+  "H",
+  "H"
+ ],
+ "n_modes": 12,
+ "value0": {
+  "omega": 1.1750644901014626,
+  "eta": 5.674100974783568
+ },
+ "S2_R0": 0.7539923883992508,
+ "D2_rel": 0.0003848228164175595,
+ "flagged": [],
+ "point_classes": {
+  "m01_plus": "NO_EVENT",
+  "m01_minus": "NO_EVENT",
+  "m02_plus": "NO_EVENT",
+  "m02_minus": "NO_EVENT",
+  "m03_plus": "NO_EVENT",
+  "m03_minus": "NO_EVENT",
+  "m04_plus": "NO_EVENT",
+  "m04_minus": "NO_EVENT",
+  "m05_plus": "NO_EVENT",
+  "m05_minus": "NO_EVENT",
+  "m06_plus": "NO_EVENT",
+  "m06_minus": "NO_EVENT",
+  "m07_plus": "NO_EVENT",
+  "m07_minus": "NO_EVENT",
+  "m08_plus": "NO_EVENT",
+  "m08_minus": "NO_EVENT",
+  "m09_plus": "NO_EVENT",
+  "m09_minus": "NO_EVENT",
+  "m10_plus": "NO_EVENT",
+  "m10_minus": "NO_EVENT",
+  "m11_plus": "NO_EVENT",
+  "m11_minus": "NO_EVENT",
+  "m12_plus": "NO_EVENT",
+  "m12_minus": "NO_EVENT"
+ },
+ "r0_check": {
+  "omega_diff_eV": 2.9212499086384014e-10,
+  "eta_diff_eV": -5.6754601018838e-13,
+  "S2": 0.7539923883992472,
+  "converged": true,
+  "evaluation_id": "qm_00000",
+  "internal_stable": true
+ },
+ "lowest_freq_cm1": 123.08641151501331,
+ "n_modes_below_200_cm1": 1,
+ "kappa_eV2": {
+  "omega": 15.385993742933968,
+  "eta": 18.653486203945192
+ },
+ "conditioning_omega_eta": {
+  "singular_values_whitened": [
+   0.2136560315159873,
+   0.017940164388964005
+  ],
+  "singular_values_normalised": [
+   1.4092077505209786,
+   0.11888446438287967
+  ],
+  "kappa_n": 11.853590440400016,
+  "cond_G": 141.83306186228006,
+  "K_metric_cosine": -0.9858664841283958,
+  "label": "ILL_CONDITIONED",
+  "rank": 2
+ },
+ "checks": {
+  "D2_b_omega_stencil_vs_tier1": true,
+  "D4_no_flagged_stencil_points": true,
+  "R0_regression": true,
+  "R0_internally_stable": true
+ },
+ "all_pass": true,
+ "stencil_points": 24,
+ "new_QM_scf": 28,
+ "nbf_aug": 104,
+ "written": "2026-10-21T10:28:47"
+}

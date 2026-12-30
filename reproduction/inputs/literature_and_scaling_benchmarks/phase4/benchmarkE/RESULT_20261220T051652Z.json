@@ -1,0 +1,119 @@
+{
+ "sources": {
+  "T1": {
+   "file": "literature/zenodo_21536068_extracted/01_Electronic_Calculations/Anthracene/02_vertical_at_t1geom/T1/ANTRA_FREQ_T1.log",
+   "sha256": "04f863b22501428d665ae9d4f62faafda3035e2964f0623df44647cb9accab92"
+  },
+  "S0": {
+   "file": "literature/zenodo_21536068_extracted/01_Electronic_Calculations/Anthracene/02_vertical_at_t1geom/S0/ANTRA_FORCE_S0.log",
+   "sha256": "c7c695ab369cad67a2d6221b11c65f985a6b427fa333f9d45d0428dc263674c8"
+  },
+  "S1": {
+   "file": "literature/zenodo_21536068_extracted/01_Electronic_Calculations/Anthracene/02_vertical_at_t1geom/S1/ANTRA_FORCE_S1.log",
+   "sha256": "99b5107be9084de3f7757cccf91e28792386d241da2d9adc8cf1bb269b5ed950"
+  }
+ },
+ "E_published_Eh": {
+  "T1": -539.243135986,
+  "S0": -539.308157835,
+  "S1": -539.184960116
+ },
+ "dEres0_kcal": -4.29591668129916,
+ "published_SI_TableS5_step0_dEres_kcal": -4.295913,
+ "freq_cm1_lowest5": [
+  80.64903611015272,
+  114.32076052383958,
+  235.13985854419545,
+  236.61480569578944,
+  252.3259886763444
+ ],
+ "n_imag": 0,
+ "gT1_norm_nN": 0.039999622507951006,
+ "reference_point_control_route_t2": {
+  "published_F_ext_nN_step1": 1.962615,
+  "reproduced_F_cart_nN": 1.9610653123655133,
+  "published_final_geometry_vs_reproduced_step_max_dev_A": 6.451964811095634e-05,
+  "published_endpoint_QM_dEres_kcal_SI_S5": 0.005771,
+  "published_endpoint_QM_from_logs_kcal": 0.005770577092069271,
+  "published_endpoint_dE_T1_kcal": 1.4344759898896648,
+  "published_endpoint_F_cart_from_T1_gradient_nN": 1.8902195217497022
+ },
+ "solutions_target_0": {
+  "minforce_massweighted": {
+   "kind": "minforce_massweighted",
+   "target_kcal": 0.0,
+   "model_dEres_kcal": -5.442777079728289e-16,
+   "F_cart_nN": 1.9610653123655133,
+   "f_massweighted_norm_au": 0.0069701446660178435,
+   "E_def_T1_model_kcal": 1.462554340383566,
+   "max_atom_disp_A": 0.04840272143167089,
+   "rms_disp_A": 0.03497559861648692,
+   "mechanical_sensitivity_kcal_per_nN": 2.190603573583818
+  },
+  "isr_min_energy": {
+   "kind": "isr_min_energy",
+   "target_kcal": 0.0,
+   "model_dEres_kcal": 0.0,
+   "F_cart_nN": 2.7326169034801757,
+   "f_massweighted_norm_au": 0.009586314628138819,
+   "E_def_T1_model_kcal": 0.38193397067229323,
+   "max_atom_disp_A": 0.010516597383041467,
+   "rms_disp_A": 0.00621814470872225,
+   "mechanical_sensitivity_kcal_per_nN": 1.5720888924561707
+  },
+  "minforce_cartesian": {
+   "kind": "minforce_cartesian",
+   "target_kcal": 0.0,
+   "model_dEres_kcal": 1.6328331239184867e-15,
+   "F_cart_nN": 1.7215672113632061,
+   "f_massweighted_norm_au": 0.012047705910070029,
+   "E_def_T1_model_kcal": 2.0563897966207967,
+   "max_atom_disp_A": 0.06703685058101079,
+   "rms_disp_A": 0.04365819093403188,
+   "mechanical_sensitivity_kcal_per_nN": 2.495352288858639
+  }
+ },
+ "comparisons": {
+  "cos_force_isr_vs_minforce_mw": 0.7359320783330536,
+  "cos_disp_isr_vs_minforce_mw": 0.760596107013244,
+  "cos_disp_minforce_mw_vs_published_step": 0.9999997206074815,
+  "cos_disp_isr_vs_published_step": 0.7606106577464361,
+  "F_ratio_isr_over_minforce_mw": 1.3934349285817447,
+  "E_ratio_isr_over_minforce_mw": 0.2611417300037742
+ },
+ "published_costs_from_logs": {
+  "T1_freq_TDA": {
+   "timings": [
+    {
+     "cpu_h": 20.389583333333334,
+     "wall_h": 1.739
+    }
+   ],
+   "nproc": "12",
+   "mem": "16GB",
+   "version": "ES64L-G16RevB.01"
+  },
+  "S0_force": {
+   "timings": [
+    {
+     "cpu_h": 0.24308333333333335,
+     "wall_h": 0.020416666666666666
+    }
+   ],
+   "nproc": "12",
+   "mem": "16GB",
+   "version": "ES64L-G16RevB.01"
+  },
+  "S1_force_TDA": {
+   "timings": [
+    {
+     "cpu_h": 1.9597777777777778,
+     "wall_h": 0.17127777777777778
+    }
+   ],
+   "nproc": "12",
+   "mem": "16GB",
+   "version": "ES64L-G16RevB.01"
+  }
+ }
+}

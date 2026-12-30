@@ -1,0 +1,69 @@
+{
+ "name": "cyano_methyl_aminyl",
+ "app": "A",
+ "symbols": [
+  "C",
+  "N",
+  "C",
+  "N",
+  "H",
+  "H",
+  "H"
+ ],
+ "n_modes": 15,
+ "value0": {
+  "omega": 1.2821660819671432,
+  "eta": 7.539460751495837
+ },
+ "S2_R0": 0.7719471386603196,
+ "W_dir": "stage17/run/radicals/cyano_methyl_aminyl",
+ "eta0_source": "stage16/radicals/cyano_methyl_aminyl/tier1.json",
+ "D2_rel": 0.0006827288851953491,
+ "D3_rel": 0.0013990189875285196,
+ "D3_projected_eV": {
+  "scalar_p": {
+   "omega": 4.881443980693368e-06,
+   "eta": 5.002288696762819e-05
+  },
+  "scalar_m": {
+   "omega": 4.881443980693368e-06,
+   "eta": 5.002288696762819e-05
+  },
+  "coupled_p": {
+   "omega": 5.4238309943101945e-06,
+   "eta": 4.5079768506520994e-05
+  },
+  "coupled_m": {
+   "omega": 5.4238309943101945e-06,
+   "eta": 4.5079768506520994e-05
+  }
+ },
+ "flagged": [],
+ "r0_check": {
+  "omega_diff_eV": -4.8196557855817446e-11,
+  "eta_diff_eV": 2.5135449277513544e-12,
+  "S2": 0.771947138660309,
+  "converged": true,
+  "evaluation_id": "qm_00000",
+  "internal_stable": true
+ },
+ "lowest_freq_cm1": 44.8873617888114,
+ "n_modes_below_200_cm1": 1,
+ "kappa_Eh": {
+  "omega": 0.001235824056063926,
+  "eta": 0.015284775186567328
+ },
+ "K_cosine_omega_eta": -0.5625609691248861,
+ "checks": {
+  "D1_W_omega_reassembles_stored": true,
+  "D2_b_omega_stencil_vs_frozen": true,
+  "D3_b_eta_two_scale": true,
+  "D4_no_flagged_stencil_points": true,
+  "R0_regression": true,
+  "R0_internally_stable": true
+ },
+ "all_pass": true,
+ "stencil_points_reused": 900,
+ "new_QM_scf": 1,
+ "written": "2026-10-20T13:25:25"
+}

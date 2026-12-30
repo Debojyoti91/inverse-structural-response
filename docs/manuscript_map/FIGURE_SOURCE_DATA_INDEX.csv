@@ -1,0 +1,36 @@
+figure,panel,panel_type,numerical_source_in_release,level2_rows,image_regenerated,notes
+Fig. 1,A,schematic,none,0,no,artwork; no data
+Fig. 1,B,schematic,reproduction/m01_framework.py + MODULE_INPUTS.csv,1,no,model surface in normalised coordinates; only the strain identities are checked
+Fig. 1,C,regenerated (analytic),reproduction/m01_framework.py + MODULE_INPUTS.csv,3,no,curves are closed-form
+Fig. 2,A,rendered from coordinates,reproduction/m02_triazine.py + MODULE_INPUTS.csv,2,no,arrows enlarged for clarity; image not regenerated
+Fig. 2,B,regenerated data,reproduction/m02_triazine.py + MODULE_INPUTS.csv,9,no,
+Fig. 2,C,regenerated data,reproduction/m02_triazine.py + MODULE_INPUTS.csv,4,no,
+Fig. 2,D,regenerated data,reproduction/m02_triazine.py + MODULE_INPUTS.csv,7,no,
+Fig. 2,E,regenerated data,reproduction/m08_benchmarks.py + MODULE_INPUTS.csv,6,no,experimental value is a literature reference
+Fig. 2,F,regenerated data,reproduction/m08_benchmarks.py + MODULE_INPUTS.csv,6,no,IR estimate is a literature reference
+Fig. 2,G,regenerated data,reproduction/m09_spectroscopy.py + MODULE_INPUTS.csv,22,no,windowed first moment; not the full relaxation energy; line-shape and edge effects unquantified (stated in the manuscript)
+Fig. 2,H,regenerated data,reproduction/m09_spectroscopy.py + MODULE_INPUTS.csv,22,no,measured areas from a third-party digitised spectrum (restricted-review copy only; public derivative gives extraction instructions)
+Fig. 3,A,rendered from coordinates,none,0,no,image not regenerated
+Fig. 3,B,regenerated data,reproduction/m03_restraints.py + MODULE_INPUTS.csv,27,no,
+Fig. 3,C,regenerated data,reproduction/m03_restraints.py + MODULE_INPUTS.csv,27,no,
+Fig. 4,A,regenerated data,reproduction/m04_selectivity.py + MODULE_INPUTS.csv,17,no,MMN QM value is an upper bound (constrained saddle)
+Fig. 4,B,rendered from coordinates,reproduction/m04_selectivity.py + MODULE_INPUTS.csv,3,no,curvatures validated; arrows and curves not regenerated as images
+Fig. 4,C,schematic,none,0,no,schematic
+Fig. 4,D,regenerated data,reproduction/m04_selectivity.py + MODULE_INPUTS.csv,6,no,
+Fig. 5,A,rendered from coordinates,none,0,no,structural rendering; no numerical content beyond atom counts
+Fig. 5,B,rendered from coordinates,none,0,no,link atoms are not physical protein hydrogens
+Fig. 5,C,rendered from coordinates,none,0,no,displacement field from archived x_R1; image not regenerated
+Fig. 5,D,regenerated data,reproduction/m07_ksi.py + MODULE_INPUTS.csv,14,no,
+Fig. 5,E,regenerated data,reproduction/m07_ksi.py + MODULE_INPUTS.csv,4,no,values compared with data/Fig5E.csv of the authoritative package
+Fig. 5,F,regenerated data,reproduction/m07_ksi.py + MODULE_INPUTS.csv,20,no,
+fig. S1,A,schematic,none,0,no,schematic
+fig. S1,B,regenerated data,reproduction/m08_benchmarks.py + MODULE_INPUTS.csv,29,no,
+fig. S1,C,regenerated data,reproduction/m08_benchmarks.py + MODULE_INPUTS.csv,29,no,anthracene literature logs are third-party and not redistributed
+fig. S1,D,regenerated data,reproduction/m08_benchmarks.py + MODULE_INPUTS.csv,21,no,
+fig. S2,A,regenerated data,reproduction/m07_ksi.py + MODULE_INPUTS.csv,3,no,
+fig. S2,B,regenerated data,reproduction/m07_ksi.py + MODULE_INPUTS.csv,20,no,
+fig. S2,C,regenerated data,reproduction/m07_ksi.py + MODULE_INPUTS.csv,20,no,
+fig. S2,D,regenerated data,reproduction/m07_ksi.py + MODULE_INPUTS.csv,14,no,
+fig. S2,E,regenerated data,reproduction/m07_ksi.py + MODULE_INPUTS.csv,14,no,
+fig. S3,A,third-party (excluded),none,0,no,CC BY-NC third-party figure; vertices withheld from the public Data S1 derivative; tools/extract_butadiene_pes_trace.py regenerates them
+fig. S3,B,regenerated data,reproduction/m09_spectroscopy.py + MODULE_INPUTS.csv,2,no,measured areas are archived extractions (class 4)

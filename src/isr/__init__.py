@@ -7,7 +7,11 @@ Core relations (positive-definite Hessian ``H`` on the active subspace, property
     E_min    = dP^2 / (2 chi)
     Var(P)   = k_B T chi               (classical harmonic basin, linearised observable)
 
-See ``docs/THEORY.md`` and ``docs/CONVENTIONS.md``.
+Version 2 adds electronic selectivity and constrained-stationarity tests (``isr.selectivity``),
+matrix-free solution with Hessian-vector products (``isr.matrix_free``), gradient-transfer
+diagnostics (``isr.transfer``), vertical-gradient vibronic analysis (``isr.spectroscopy``) and small
+observable definitions (``isr.observables``). See ``docs/THEORY.md``, ``docs/CONVENTIONS.md`` and
+``docs/API.md``. No module imports or calls an electronic-structure package.
 """
 from .constraints import (
     CoordinateRetention,
@@ -44,7 +48,22 @@ from .linalg import ISRError, NotPositiveDefiniteError, SPDSolver, Uncontrollabl
 from .modes import NormalModes, normal_modes, translation_rotation_basis, vibrational_projector
 from .multiproperty import compliance_matrix, gradient_cosine, multi_property_response, selective_cost_factor
 from .second_order import generalized_spectrum, response_poles, second_order_analysis
+from . import matrix_free, observables, selectivity, spectroscopy, transfer
+from .matrix_free import conjugate_gradient, finite_difference_hvp, normalize_to_target
+from .observables import bond_axis_field, shortest_cartesian_strain_ratio, thermal_property_rms
+from .selectivity import (
+    classify_constrained_stationary_point,
+    curvature_resolution,
+    energy_metric_cosine,
+    lagrangian_curvature_terms,
+    projected_lagrangian_hessian,
+    selectivity_penalty,
+    selectivity_penalty_from_cosine,
+    tangent_basis,
+)
+from .spectroscopy import mode_relaxation, poisson_sticks, stick_first_moment, trace_first_moment
+from .transfer import recovered_fraction, slope_fraction, transfer_terms
 
-__version__ = "1.0.0"
+__version__ = "2.0.0"
 
 __all__ = [name for name in dir() if not name.startswith("_")]

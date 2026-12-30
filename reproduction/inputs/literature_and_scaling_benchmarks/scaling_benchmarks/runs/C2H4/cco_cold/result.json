@@ -1,0 +1,118 @@
+{
+ "mode": "cco",
+ "system": "C2H4",
+ "natm": 6,
+ "start": "2026-12-20T06:58:34.970727+00:00",
+ "criteria_sha256": {
+  "scaling_protocol.md": "c4648f6e6bf03070df7f4b2fbe55435275c4621b95c181f6c81adcb9c5f1eebd",
+  "scaling_criteria.yaml": "aca0623d54bef2cbe10829d7d79d0940bba3d92468118e6f8a19511b5b514541"
+ },
+ "targets": [
+  {
+   "target_meV": 50.0,
+   "converged": true,
+   "iterations": 3,
+   "history": [
+    {
+     "it": 0,
+     "E": -78.53555494127444,
+     "c_meV": -50.00000000000056,
+     "lag_grad_max": 3.162396885884272e-06,
+     "admissible": true
+    },
+    {
+     "it": 1,
+     "E": -78.53541300443773,
+     "c_meV": 0.4673294859911275,
+     "lag_grad_max": 0.0020112567015796398,
+     "admissible": true
+    },
+    {
+     "it": 2,
+     "E": -78.53543530734272,
+     "c_meV": 0.004996320454960354,
+     "lag_grad_max": 0.0007091739787227882,
+     "admissible": true
+    },
+    {
+     "it": 3,
+     "E": -78.53543843582734,
+     "c_meV": 0.0014212330814952947,
+     "lag_grad_max": 0.00022974761135484404,
+     "admissible": true
+    }
+   ],
+   "final_error_meV": 0.0014212330814952947,
+   "E_def_kcal": 0.07310827173614644,
+   "admissible": true
+  },
+  {
+   "target_meV": -50.0,
+   "converged": true,
+   "iterations": 3,
+   "history": [
+    {
+     "it": 0,
+     "E": -78.53555494127444,
+     "c_meV": 50.00000000000056,
+     "lag_grad_max": 3.162396885884272e-06,
+     "admissible": true
+    },
+    {
+     "it": 1,
+     "E": -78.53541778311877,
+     "c_meV": 0.461600774482947,
+     "lag_grad_max": 0.0020432758708624765,
+     "admissible": true
+    },
+    {
+     "it": 2,
+     "E": -78.53543593817291,
+     "c_meV": 0.004572088696963355,
+     "lag_grad_max": 0.0007084134598801067,
+     "admissible": true
+    },
+    {
+     "it": 3,
+     "E": -78.53543900297234,
+     "c_meV": 0.0014225165773630863,
+     "lag_grad_max": 0.00023238715878238502,
+     "admissible": true
+    }
+   ],
+   "final_error_meV": 0.0014225165773630863,
+   "E_def_kcal": 0.07275238287923008,
+   "admissible": true
+  }
+ ],
+ "status": "complete",
+ "cost": {
+  "by_stage": {
+   "reference_energy": {
+    "n_scf": 2,
+    "n_grad": 0,
+    "n_hess": 0,
+    "wall_s": 0.4445199966430664,
+    "cpu_s": 2.2434900000000004
+   },
+   "cco": {
+    "n_scf": 14,
+    "n_grad": 14,
+    "n_hess": 0,
+    "wall_s": 4.065327405929565,
+    "cpu_s": 20.666158999999997
+   }
+  },
+  "total": {
+   "n_scf": 16,
+   "n_grad": 14,
+   "n_hess": 0,
+   "wall_s": 4.509847402572632,
+   "cpu_s": 22.909648999999998,
+   "core_h_alloc": 0.015032824675242105
+  },
+  "peak_rss_MB": 892.960768,
+  "threads": 12
+ },
+ "end": "2026-12-20T06:58:39.490496+00:00"
+}

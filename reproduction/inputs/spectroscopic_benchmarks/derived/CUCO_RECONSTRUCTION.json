@@ -1,0 +1,135 @@
+{
+ "cuco_b3lyp": {
+  "level": "B3LYP-D3(0)/def2-TZVPD",
+  "r_CuC_A": 1.9112651571320263,
+  "r_CO_A": 1.1143239586111597,
+  "compliance_cm_per_N": {
+   "MC|MC": 0.7009157786104242,
+   "MC|CO": -0.005090009406525742,
+   "CO|CO": 0.04699936958236083
+  },
+  "compliance_rel_dev_vs_archived_isr": {
+   "MC|MC": -1.6886558181772315e-06,
+   "MC|CO": 5.82072593642291e-05,
+   "CO|CO": -2.6781608619685926e-07
+  },
+  "archived_hessian_freq_cm1": 2311.715319292275,
+  "isotopologues": {
+   "63Cu12C16O": {
+    "GF_full_compliance_cm1": 2311.867178407679,
+    "hessian_normal_mode_cm1": 2311.867301654651,
+    "GF_diagonal_compliance_only_cm1": 2320.5945096848836
+   },
+   "65Cu12C16O": {
+    "GF_full_compliance_cm1": 2311.8633696929287,
+    "hessian_normal_mode_cm1": 2311.8634930242765,
+    "GF_diagonal_compliance_only_cm1": 2320.588788477302
+   },
+   "63Cu13C16O": {
+    "GF_full_compliance_cm1": 2258.968533770873,
+    "hessian_normal_mode_cm1": 2258.968623416412,
+    "GF_diagonal_compliance_only_cm1": 2267.1858591447253
+   },
+   "63Cu12C18O": {
+    "GF_full_compliance_cm1": 2258.1061629593623,
+    "hessian_normal_mode_cm1": 2258.1063270078316,
+    "GF_diagonal_compliance_only_cm1": 2267.0835473325455
+   },
+   "isotope-averaged (63.546, 12.011, 15.999)": {
+    "GF_full_compliance_cm1": 2311.1228666579655,
+    "hessian_normal_mode_cm1": 2311.122989634699,
+    "GF_diagonal_compliance_only_cm1": 2319.8442147427104
+   },
+   "integer mass numbers (63, 12, 16) = archived PySCF atom_mass_list convention": {
+    "GF_full_compliance_cm1": 2311.715195928822,
+    "hessian_normal_mode_cm1": 2311.715319293294,
+    "GF_diagonal_compliance_only_cm1": 2320.4431505225784
+   }
+  },
+  "dev_GF63_vs_neon_pct": 3.467023738259889,
+  "dev_hessian63_vs_neon_pct": 3.4670292541465697,
+  "signed_dev_cm1": 77.46717840767906,
+  "archived_minus_GF63_cm1": -0.1518591154040223,
+  "archived_minus_integer_mass_hessian_cm1": -1.019088813336566e-09,
+  "archived_minus_isotope_avg_hessian_cm1": 0.5923296575761015,
+  "Cu_isotope_shift_63_65_cm1": 0.0038087147504484165,
+  "source_sha256": {
+   "hessian_fd_graded.npy": "0b86f0355a44cf98156da4f5b75137c71588dd9686d9e64d173c16dd46e23797",
+   "geometry_bohr.npy": "0f244cbca70b4a652179bd85d638a9a27838a1d30bd4e931eeb32c9f86b7d2e0",
+   "result.json": "70cf6acc61275d5519612edfa711f5ac6922172a204c5d5a9d496e9998764b2f"
+  }
+ },
+ "cuco_tpssh": {
+  "level": "TPSSh/def2-TZVPD",
+  "r_CuC_A": 1.8757203012455625,
+  "r_CO_A": 1.119788543310462,
+  "compliance_cm_per_N": {
+   "MC|MC": 0.594915640296976,
+   "MC|CO": -0.006212645209081831,
+   "CO|CO": 0.04869857261001097
+  },
+  "compliance_rel_dev_vs_archived_isr": {
+   "MC|MC": -4.996756585273765e-05,
+   "MC|CO": -0.00017580728167465587,
+   "CO|CO": 1.5478410597680181e-06
+  },
+  "archived_hessian_freq_cm1": 2273.1324969372854,
+  "isotopologues": {
+   "63Cu12C16O": {
+    "GF_full_compliance_cm1": 2273.2821370003176,
+    "hessian_normal_mode_cm1": 2273.281026235147,
+    "GF_diagonal_compliance_only_cm1": 2285.414799620816
+   },
+   "65Cu12C16O": {
+    "GF_full_compliance_cm1": 2273.276970819526,
+    "hessian_normal_mode_cm1": 2273.275859282749,
+    "GF_diagonal_compliance_only_cm1": 2285.4064026466676
+   },
+   "63Cu13C16O": {
+    "GF_full_compliance_cm1": 2221.0353611247574,
+    "hessian_normal_mode_cm1": 2221.0345623182116,
+    "GF_diagonal_compliance_only_cm1": 2232.4538473865014
+   },
+   "63Cu12C18O": {
+    "GF_full_compliance_cm1": 2220.7794981870784,
+    "hessian_normal_mode_cm1": 2220.7779919787117,
+    "GF_diagonal_compliance_only_cm1": 2233.26861434435
+   },
+   "isotope-averaged (63.546, 12.011, 15.999)": {
+    "GF_full_compliance_cm1": 2272.5478280704906,
+    "hessian_normal_mode_cm1": 2272.5467198479437,
+    "GF_diagonal_compliance_only_cm1": 2284.671955979505
+   },
+   "integer mass numbers (63, 12, 16) = archived PySCF atom_mass_list convention": {
+    "GF_full_compliance_cm1": 2273.133608816132,
+    "hessian_normal_mode_cm1": 2273.132496938287,
+    "GF_diagonal_compliance_only_cm1": 2285.26714295007
+   }
+  },
+  "dev_GF63_vs_neon_pct": 1.7401600877335,
+  "dev_hessian63_vs_neon_pct": 1.7401103757226366,
+  "signed_dev_cm1": 38.88213700031747,
+  "archived_minus_GF63_cm1": -0.14964006303216593,
+  "archived_minus_integer_mass_hessian_cm1": -1.0018084140028805e-09,
+  "archived_minus_isotope_avg_hessian_cm1": 0.5857770893417182,
+  "Cu_isotope_shift_63_65_cm1": 0.0051661807915479585,
+  "source_sha256": {
+   "hessian_fd_graded.npy": "20532a6b6a836bf4e329dbf6107fc2a1af7f38ef8a6cd06f634428c24899d5dc",
+   "geometry_bohr.npy": "fc7aa46da62fa9c1b0e7f3c9d451c551e38817f40b72ac745c90a9b39f423d1b",
+   "result.json": "9ea8f58f4e5702e092f57e529e04e3f9bc5818b648a95a3670a8306351e64142"
+  }
+ },
+ "free_CO_context": {
+  "omega_e": 2169.81358,
+  "omega_e_x_e": 13.28831,
+  "nu_0_1": 2143.23696,
+  "omega_e_minus_nu01": 26.57661999999982,
+  "relative": 0.012400224751629805,
+  "source": "NIST WebBook CO diatomic constants (Huber & Herzberg 1979)"
+ },
+ "experiment": {
+  "neon_cm1": 2234.4,
+  "argon_tentative_cm1": 2174.4,
+  "source": "Zhou & Andrews, J. Chem. Phys. 111, 4548 (1999); NIST WebBook B1000276"
+ }
+}

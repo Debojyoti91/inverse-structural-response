@@ -1,0 +1,72 @@
+{
+ "name": "vinylacetylene",
+ "app": "B",
+ "symbols": [
+  "C",
+  "C",
+  "C",
+  "C",
+  "H",
+  "H",
+  "H",
+  "H"
+ ],
+ "E_neutral_Eh": -154.7620278503557,
+ "neutral_converged": true,
+ "neutral_stability": {
+  "internal_stable": true,
+  "external_stable": true
+ },
+ "frontier": {
+  "homo": 13,
+  "lumo": 14,
+  "e_homo_eV": -6.954624925867868,
+  "e_lumo_eV": -1.3270452675450903,
+  "gap_eV": 5.627579658322777,
+  "homo_minus_homo1_eV": 0.8415566236363381,
+  "lumo1_minus_lumo_eV": 1.098905686757585
+ },
+ "neutral_grad_rms_Eh_bohr": 3.144816671827798e-06,
+ "cation_states": {
+  "minao": {
+   "E_Eh": -154.41919166082738,
+   "converged": true,
+   "S2": 0.7644525761683774,
+   "hole_from_homo": 0,
+   "hole_beta_population": 0.0004254437406129787
+  },
+  "koopmans_homo": {
+   "E_Eh": -154.41919166082687,
+   "converged": true,
+   "S2": 0.7644525773385471,
+   "hole_from_homo": 0,
+   "hole_beta_population": 0.0004254408674836216
+  },
+  "mom_homo1": {
+   "E_Eh": -154.37918603718066,
+   "converged": true,
+   "S2": 0.7520529861658485,
+   "hole_from_homo": 1,
+   "hole_beta_population": 0.003303847420216575
+  }
+ },
+ "cation_errors": {},
+ "cation_ref": "minao",
+ "cation_state_gap_eV": 1.08860847706255,
+ "cation_stability": {
+  "internal_stable": true
+ },
+ "ip0_eV": 9.329047972358063,
+ "cation_grad_converged": true,
+ "F_num": {
+  "gap": 1.4203141773805328e-08,
+  "ip": 2.9388976297114595e-11
+ },
+ "checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": true,
+  "S3_cation_reference": true,
+  "S4_cation_state_gap": true
+ },
+ "pass": true
+}

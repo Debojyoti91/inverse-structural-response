@@ -1,0 +1,107 @@
+{
+ "name": "1,2,5-thiadiazole",
+ "app": "C",
+ "symbols": [
+  "S",
+  "N",
+  "C",
+  "C",
+  "N",
+  "H",
+  "H"
+ ],
+ "value0": {
+  "gap": 5.720939974717781,
+  "ip": 10.196080347474762,
+  "fminus": 0.40416552000000006
+ },
+ "react_atom": 0,
+ "react_atom_label": "S1",
+ "E_R0_neutral_Eh": -585.139256759797,
+ "n_modes": 15,
+ "lowest_freq_cm1": 513.0000317267599,
+ "freqs_cm1": [
+  513.0000317267599,
+  619.514215254212,
+  680.7459287526601,
+  720.9111544799102,
+  788.1500356054107,
+  854.8500240395233,
+  907.9961423218688,
+  921.6349599741417,
+  1048.833291402969,
+  1244.9515818045286,
+  1307.3404684441675,
+  1395.5229210306582,
+  1520.0206837862916,
+  3212.278570499804,
+  3227.16409305409
+ ],
+ "n_modes_below_200_cm1": 0,
+ "rigid_body_freqs_cm1": [
+  0.05447196122819152,
+  0.9492384609109233,
+  -1.309388923442132,
+  2.5950882741594286,
+  -3.2823823908973484,
+  -5.507778842802008
+ ],
+ "hessian_asymmetry": 4.2279625443871064e-05,
+ "translation_invariance": {
+  "gap": 2.7271576902456464e-05,
+  "ip_analytic": 3.7737491684946016e-07,
+  "fminus": 0.00010253220512171722,
+  "ip_fd": 4.9970719147292014e-05
+ },
+ "kappa": {
+  "fminus": 0.1516955728017077,
+  "ip": 5.727526667619968
+ },
+ "conditioning": {
+  "singular_values_whitened": [
+   0.08802182485017479,
+   0.013860827408508528
+  ],
+  "singular_values_normalised": [
+   1.1163769340482164,
+   0.8681604351299962
+  ],
+  "kappa_n": 1.2859108626403286,
+  "cond_G": 40.3276044194497,
+  "K_metric_cosine": -0.2462974588748957,
+  "label": "WELL_CONDITIONED",
+  "rank": 2
+ },
+ "F_num": {
+  "gap": 8.536243267798227e-08,
+  "ip": 1.2374305809311408e-11,
+  "fminus": 1.0000000000287557e-07
+ },
+ "F_num_ok": {
+  "fminus": true,
+  "ip": true
+ },
+ "stencil_points": 42,
+ "stencil_continuity_failures": [],
+ "max_density_change_vs_R0": 0.012662113065444956,
+ "min_occ_overlap_vs_R0": 0.9986697273167074,
+ "mean_point_wall_s": 18.353886042322433,
+ "cost_per_scf_alloc_core_h": 0.004651928673345576,
+ "checks": {
+  "H1_no_imaginary": true,
+  "H2_hessian_asymmetry": true,
+  "D2_translation_invariance": true,
+  "D4_stencil_continuity": true,
+  "F_num_resolvable": true,
+  "D3_ip_fd_vs_analytic": true
+ },
+ "state_checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": true,
+  "S3_cation_reference": true,
+  "S4_cation_state_gap": true
+ },
+ "all_pass": true,
+ "written": "2026-10-21T10:48:18",
+ "ip_fd_vs_analytic_rel": 5.0285832678516786e-05
+}

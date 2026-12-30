@@ -1,0 +1,287 @@
+#INFO: **** input file is <ARCHIVE_ROOT>/stage23/scripts/s23_run.py ****
+"""Stage 23 orchestration (STAGE23_CRITERIA.md section 8). rl_cdftrsp python, run from stage23/scripts.
+
+  setupA <name> | setup <name> [workers threads]   setup units (budget-checked with the cost model)
+  gate                                             cost re-projection gate G-COST after the acrylonitrile setup -> run/COST_GATE.json
+  challenges <name>                                the four ISR challenges of one molecule (scalar +-, coupled +-)
+  cco <name>                                       the conventional comparison of one molecule (coupled +Delta; scalar +Delta if ill-conditioned)
+  ledger                                           cost totals"""
+import json, os, sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import s23_core as X        # noqa: E402
+import s23_engine as G      # noqa: E402
+import s23_estimate as EST  # noqa: E402
+
+ORDER_SETUP = ("ethyl", "cyano_methyl_aminyl", "acrylonitrile", "butadiene", "imidazole", "triazine124")
+CCO_SET = EST.CCO_SET
+
+
+def calib():
+    """Measured/modelled allocated cost of the acrylonitrile stencil (the first pure-RKS stencil), applied to the RKS factor."""
+    row = next((r for r in X.ledger_rows() if r["unit"] == "setup_acrylonitrile_stencil"), None)
+    if row is None:
+        return None
+    fr, fg, fa, _ = EST.CASES["central"]
+    u = 138 * (EST.NBF["acrylonitrile"] / 165) ** 3.2
+    model = fa * (fg * fr * 0.65 * u + fr * 0.35 * u) / 3600 * row["n_points"]
+    return row["alloc_core_h"] / model
+
+
+def projection(f_rks: float, drop_c_cco=False) -> dict:
+    fr, fg, fa, tmw = EST.CASES["central"]
+    EST.CASES["calibrated"] = (fr * f_rks, fg, fa, tmw)
+    done_setups = {n for n in ORDER_SETUP if (X.SETUP / n / "system.json").exists() or (X.SETUP / n / "SETUP_INVALID.json").exists() or (X.SETUP / "A" / n / "setup.json").exists()}
+    rem = 0.0
+    items = {}
+    for n in ORDER_SETUP:
+        e = EST.est(n, "calibrated")
+        part = (0 if n in done_setups else e["setup"]) + e["challenges"] + (e["cco"] if n in CCO_SET and not (drop_c_cco and EST.APP[n] == "C") else 0)
+        items[n] = part
+        rem += part
+    del EST.CASES["calibrated"]
+    return {"spent": X.spent(), "remaining_projected": rem, "total_projected": X.spent() + rem, "per_molecule_remaining": items}
+
+
+def gate():
+    f = calib()
+    if f is None:
+        raise SystemExit("acrylonitrile stencil not in the ledger")
+    p0 = projection(f)
+    dec = {"f_rks_measured_over_model": f, "projection": p0, "rule": "GO if total_projected <= STOP_ALLOC; else R1 drop the C conventional comparison; else STOP before C setups"}
+    if p0["total_projected"] <= X.STOP_ALLOC:
+        dec["decision"] = "GO"
+    else:
+        p1 = projection(f, drop_c_cco=True)
+        dec["projection_R1"] = p1
+        dec["decision"] = "GO_R1_NO_C_CCO" if p1["total_projected"] <= X.STOP_ALLOC else "STOP_BEFORE_C_SETUPS"
+    dec["written"] = X.now()
+    X.wjson(X.RUN / "COST_GATE.json", dec)
+    print(json.dumps({k: dec[k] for k in ("f_rks_measured_over_model", "decision")}), round(p0["total_projected"], 2))
+    return dec
+
+
+def setup_guard(name):
+    """Pre-unit budget rule for a setup: projected central (calibrated if available) cost of this setup must fit."""
+    f = calib() or 1.0
+    fr, fg, fa, tmw = EST.CASES["central"]
+    EST.CASES["calibrated"] = (fr * f, fg, fa, tmw)
+    e = EST.est(name, "calibrated")["setup"]
+    del EST.CASES["calibrated"]
+    return X.budget_ok(e), e
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1]
+    if cmd in ("setupA", "setup"):
+        import s23_setup as U
+        name = sys.argv[2]
+        g = X.RUN / "COST_GATE.json"
+        if EST.APP.get(name) == "C" and g.exists() and X.rjson(g)["decision"] == "STOP_BEFORE_C_SETUPS":
+            print(name, "NOT_RUN: cost gate STOP_BEFORE_C_SETUPS"); sys.exit(0)
+        ok, proj = setup_guard(name)
+        if not ok and not ((X.SETUP / name / "system.json").exists() or (X.SETUP / "A" / name / "setup.json").exists()):
+            X.wjson(X.SETUP / name / "NOT_RUN_BUDGET.json", {"name": name, "projected": proj, "spent": X.spent(), "written": X.now()})
+            print(name, "NOT_RUN_BUDGET", proj); sys.exit(0)
+        if cmd == "setupA":
+            r = U.setupA(name)
+            print(name, "all_pass", r["all_pass"], r["checks"], flush=True)
+        else:
+            U.setup(name, int(sys.argv[3]) if len(sys.argv) > 3 else 4, int(sys.argv[4]) if len(sys.argv) > 4 else 4)
+    elif cmd == "gate":
+        gate()
+    elif cmd == "challenges":
+        name = sys.argv[2]
+        for kind in ("scalar", "coupled"):
+            for sign in (+1, -1):
+                r = G.challenge(name, kind, sign)
+                print(name, kind, sign, r["outcome"], flush=True)
+    elif cmd == "cco":
+        name = sys.argv[2]
+        g = X.RUN / "COST_GATE.json"
+        if EST.APP[name] == "C" and g.exists() and X.rjson(g)["decision"] != "GO":
+            X.wjson(X.RUN / "cco" / f"{name}_NOT_RUN.json", {"name": name, "reason": "cost gate " + X.rjson(g)["decision"], "written": X.now()})
+            print(name, "CCO NOT_RUN (cost gate)"); sys.exit(0)
+        ch = X.RUN / "challenges" / f"{name}_coupled_p" / "challenge.json"
+        kind = "scalar" if ch.exists() and X.rjson(ch)["outcome"] == "ILL_CONDITIONED" else "coupled"
+        r = G.cco(name, kind, +1)
+        print(name, "CCO", kind, r["outcome"], r.get("iterations"), flush=True)
+    elif cmd == "ledger":
+        rows = X.ledger_rows()
+        by = {}
+        for r in rows:
+            by.setdefault(r["kind"], [0, 0, 0])
+            by[r["kind"]][0] += r["alloc_core_h"]; by[r["kind"]][1] += r["cpu_core_h"]; by[r["kind"]][2] += max(r["n_scf"], 0)
+        print(json.dumps({k: [round(v[0], 3), round(v[1], 3), v[2]] for k, v in by.items()}), "total alloc", round(X.spent(), 3))
+#INFO: ******************** input file end ********************
+
+
+System: uname_result(system='Darwin', node='<HOST>', release='25.6.0', version='Darwin Kernel Version 25.6.0: Fri Jul 31 19:19:08 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T6050', machine='arm64')  Threads 4
+Python 3.11.17 (main, Oct  6 2026, 23:54:59) [Clang 21.1.8 ]
+numpy 2.4.6  scipy 1.17.1  h5py 3.16.0
+Date: Tue Oct 20 14:05:04 2026
+PySCF version 2.14.0
+PySCF path  <CONDA_ENV>/lib/python3.11/site-packages/pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 9
+[INPUT] num. electrons = 41
+[INPUT] charge = 1
+[INPUT] spin (= nelec alpha-beta = 2S) = 1
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = Angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 N      0.008281442589   1.353707391450  -0.000000000000 AA    0.015649658409   2.558136222640  -0.000000000001 Bohr   0.0
+[INPUT]  2 N      1.172938397152   0.690772789808   0.000000000001 AA    2.216532331603   1.305371387039   0.000000000001 Bohr   0.0
+[INPUT]  3 C      1.091350923106  -0.649323132911   0.000000000000 AA    2.062354350461  -1.227042887547   0.000000000001 Bohr   0.0
+[INPUT]  4 N     -0.018035990784  -1.402198821177  -0.000000000000 AA   -0.034083082967  -2.649771744213  -0.000000000000 Bohr   0.0
+[INPUT]  5 C     -1.156279533901  -0.723491822747  -0.000000000000 AA   -2.185051642513  -1.367201398354  -0.000000000000 Bohr   0.0
+[INPUT]  6 C     -1.137645197894   0.681990166360  -0.000000000000 AA   -2.149837850947   1.288774634067  -0.000000000001 Bohr   0.0
+[INPUT]  7 H      2.052017910774  -1.167741520030  -0.000000000004 AA    3.877751854065  -2.206711657139  -0.000000000007 Bohr   0.0
+[INPUT]  8 H     -2.096737250787  -1.281433041809   0.000000000004 AA   -3.962259159162  -2.421557495987   0.000000000007 Bohr   0.0
+[INPUT]  9 H     -2.056890358597   1.270670569085   0.000000000004 AA   -3.886959446007   2.401219370115   0.000000000007 Bohr   0.0
+
+nuclear repulsion = 210.12541747252
+number of shells = 63
+number of NR pGTOs = 243
+number of NR cGTOs = 165
+basis = aug-cc-pvdz
+ecp = {}
+CPU time:      1549.94
+
+
+******** <class 'pyscf.dft.uks.UKS'> ********
+method = UKS
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-10
+SCF conv_tol_grad = 1e-07
+SCF max_cycles = 200
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /var/folders/pr/my_tw50x33n52vp_0r898ryw0000gp/T/tmpfsy712as
+max_memory 12000 MB (current use 0 MB)
+number electrons alpha = 21  beta = 20
+XC library pyscf.dft.libxc version 7.1.2
+    S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques,  SoftwareX 7, 1–5 (2018)
+XC functionals = b3lyp
+    P. J. Stephens, F. J. Devlin, C. F. Chabalowski, and M. J. Frisch,  J. Phys. Chem. 98, 11623 (1994)
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x11e0e20c0>
+grids dens level: 5
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x11e0e1f80>
+small_rho_cutoff = 0
+tot grids = 325896
+Calc dispersion correction with DFTD3.
+Parameters: xc=b3lyp, version=d3bj, atm=False
+init E= -281.360599515858
+  alpha nocc = 21  HOMO = -0.260042659673084  LUMO = -0.128334347193545
+  beta  nocc = 20  HOMO = -0.308232184223627  LUMO = -0.260042659673084
+
+WARN: HOMO -0.260042659673084 >= LUMO -0.260042659673084
+
+cycle= 1 E= -279.980171900463  delta_E= 1.38  |g|= 0.292  |ddm|= 5.41
+  alpha nocc = 21  HOMO = -0.558293909977507  LUMO = -0.395438918743848
+  beta  nocc = 20  HOMO = -0.598380983639276  LUMO = -0.489472448867969
+  HOMO = -0.558293909978  LUMO = -0.489472448868  gap/eV = 1.87273
+cycle= 2 E= -279.835317315617  delta_E= 0.145  |g|= 0.62  |ddm|= 1.32
+  alpha nocc = 21  HOMO = -0.547290899735642  LUMO = -0.358639753827596
+  beta  nocc = 20  HOMO = -0.583007850325417  LUMO = -0.452015955599095
+  HOMO = -0.547290899736  LUMO = -0.452015955599  gap/eV = 2.59256
+cycle= 3 E= -279.987250066216  delta_E= -0.152  |g|= 0.277  |ddm|= 0.914
+  alpha nocc = 21  HOMO = -0.539713023539263  LUMO = -0.33663555764148
+  beta  nocc = 20  HOMO = -0.559795268187279  LUMO = -0.441641531726683
+  HOMO = -0.539713023539  LUMO = -0.441641531727  gap/eV = 2.66866
+cycle= 4 E= -280.026894001117  delta_E= -0.0396  |g|= 0.0203  |ddm|= 0.328
+  alpha nocc = 21  HOMO = -0.539647675851913  LUMO = -0.33384164097203
+  beta  nocc = 20  HOMO = -0.559821321228165  LUMO = -0.437147885466215
+  HOMO = -0.539647675852  LUMO = -0.437147885466  gap/eV = 2.78916
+cycle= 5 E= -280.026956356358  delta_E= -6.24e-05  |g|= 0.0218  |ddm|= 0.0649
+  alpha nocc = 21  HOMO = -0.540347630146474  LUMO = -0.334412745630109
+  beta  nocc = 20  HOMO = -0.559959664873454  LUMO = -0.436962955693716
+  HOMO = -0.540347630146  LUMO = -0.436962955694  gap/eV = 2.81324
+cycle= 6 E= -280.027208818154  delta_E= -0.000252  |g|= 0.00676  |ddm|= 0.0327
+  alpha nocc = 21  HOMO = -0.540386259224956  LUMO = -0.333966142811868
+  beta  nocc = 20  HOMO = -0.560093860018319  LUMO = -0.436549777384392
+  HOMO = -0.540386259225  LUMO = -0.436549777384  gap/eV = 2.82553
+cycle= 7 E= -280.027231924917  delta_E= -2.31e-05  |g|= 0.00613  |ddm|= 0.0177
+  alpha nocc = 21  HOMO = -0.54014393977881  LUMO = -0.333872603864312
+  beta  nocc = 20  HOMO = -0.559822532953897  LUMO = -0.436144463263988
+  HOMO = -0.540143939779  LUMO = -0.436144463264  gap/eV = 2.82997
+cycle= 8 E= -280.027249175478  delta_E= -1.73e-05  |g|= 0.00366  |ddm|= 0.00912
+  alpha nocc = 21  HOMO = -0.540130232926387  LUMO = -0.333864469700701
+  beta  nocc = 20  HOMO = -0.559827862731448  LUMO = -0.436147231553566
+  HOMO = -0.540130232926  LUMO = -0.436147231554  gap/eV = 2.82952
+cycle= 9 E= -280.027257417904  delta_E= -8.24e-06  |g|= 0.0018  |ddm|= 0.00697
+  alpha nocc = 21  HOMO = -0.540153925911718  LUMO = -0.333869135179218
+  beta  nocc = 20  HOMO = -0.559932872497828  LUMO = -0.436205051433501
+  HOMO = -0.540153925912  LUMO = -0.436205051434  gap/eV = 2.82859
+cycle= 10 E= -280.027259694034  delta_E= -2.28e-06  |g|= 0.000586  |ddm|= 0.00365
+  alpha nocc = 21  HOMO = -0.540060803369642  LUMO = -0.333827338529783
+  beta  nocc = 20  HOMO = -0.559921862384423  LUMO = -0.436179849351964
+  HOMO = -0.54006080337  LUMO = -0.436179849352  gap/eV = 2.82674
+cycle= 11 E= -280.027260028382  delta_E= -3.34e-07  |g|= 0.00025  |ddm|= 0.00218
+  alpha nocc = 21  HOMO = -0.540070219263427  LUMO = -0.333839021332176
+  beta  nocc = 20  HOMO = -0.559938140884135  LUMO = -0.436185968313731
+  HOMO = -0.540070219263  LUMO = -0.436185968314  gap/eV = 2.82683
+cycle= 12 E= -280.027260047962  delta_E= -1.96e-08  |g|= 0.000144  |ddm|= 0.000393
+  alpha nocc = 21  HOMO = -0.540055330080394  LUMO = -0.333831875228041
+  beta  nocc = 20  HOMO = -0.559935073264921  LUMO = -0.436183936365187
+  HOMO = -0.54005533008  LUMO = -0.436183936365  gap/eV = 2.82648
+cycle= 13 E= -280.027260067833  delta_E= -1.99e-08  |g|= 3.25e-05  |ddm|= 0.000492
+  alpha nocc = 21  HOMO = -0.540059272635012  LUMO = -0.333834927816227
+  beta  nocc = 20  HOMO = -0.55993741296399  LUMO = -0.436186463798157
+  HOMO = -0.540059272635  LUMO = -0.436186463798  gap/eV = 2.82652
+cycle= 14 E= -280.027260068903  delta_E= -1.07e-09  |g|= 1.22e-05  |ddm|= 8.49e-05
+  alpha nocc = 21  HOMO = -0.540058214560659  LUMO = -0.33383331056985
+  beta  nocc = 20  HOMO = -0.559935174994197  LUMO = -0.436184823075659
+  HOMO = -0.540058214561  LUMO = -0.436184823076  gap/eV = 2.82654
+cycle= 15 E= -280.027260069288  delta_E= -3.85e-10  |g|= 9.99e-06  |ddm|= 4.45e-05
+  alpha nocc = 21  HOMO = -0.540058656431184  LUMO = -0.333833123622148
+  beta  nocc = 20  HOMO = -0.559935057495279  LUMO = -0.436184533230361
+  HOMO = -0.540058656431  LUMO = -0.43618453323  gap/eV = 2.82656
+cycle= 16 E= -280.027260069457  delta_E= -1.69e-10  |g|= 6.54e-06  |ddm|= 2.98e-05
+  alpha nocc = 21  HOMO = -0.540059313536178  LUMO = -0.333833890755432
+  beta  nocc = 20  HOMO = -0.559935335620971  LUMO = -0.436185150383691
+  HOMO = -0.540059313536  LUMO = -0.436185150384  gap/eV = 2.82656
+cycle= 17 E= -280.027260069527  delta_E= -6.96e-11  |g|= 2.94e-06  |ddm|= 1.99e-05
+  alpha nocc = 21  HOMO = -0.540059459091093  LUMO = -0.333833610800174
+  beta  nocc = 20  HOMO = -0.559934989388439  LUMO = -0.43618475757207
+  HOMO = -0.540059459091  LUMO = -0.436184757572  gap/eV = 2.82657
+cycle= 18 E= -280.027260069557  delta_E= -2.97e-11  |g|= 1.64e-06  |ddm|= 1.82e-05
+  alpha nocc = 21  HOMO = -0.540059346567844  LUMO = -0.333833578655272
+  beta  nocc = 20  HOMO = -0.559934880799439  LUMO = -0.436184657091246
+  HOMO = -0.540059346568  LUMO = -0.436184657091  gap/eV = 2.82657
+cycle= 19 E= -280.027260069559  delta_E= -2.61e-12  |g|= 1.03e-06  |ddm|= 5.71e-06
+  alpha nocc = 21  HOMO = -0.54005939555844  LUMO = -0.333833631605002
+  beta  nocc = 20  HOMO = -0.559934958669184  LUMO = -0.436184747796261
+  HOMO = -0.540059395558  LUMO = -0.436184747796  gap/eV = 2.82657
+cycle= 20 E= -280.02726006956  delta_E= -6.25e-13  |g|= 4.27e-07  |ddm|= 1.73e-06
+  alpha nocc = 21  HOMO = -0.54005938077913  LUMO = -0.333833629217689
+  beta  nocc = 20  HOMO = -0.559934956140387  LUMO = -0.436184745435476
+  HOMO = -0.540059380779  LUMO = -0.436184745435  gap/eV = 2.82657
+cycle= 21 E= -280.02726006956  delta_E= -2.84e-13  |g|= 2e-07  |ddm|= 1.15e-06
+  alpha nocc = 21  HOMO = -0.54005936894344  LUMO = -0.333833631590453
+  beta  nocc = 20  HOMO = -0.559934949041863  LUMO = -0.436184733597714
+  HOMO = -0.540059368943  LUMO = -0.436184733598  gap/eV = 2.82657
+cycle= 22 E= -280.027260069561  delta_E= -1.14e-12  |g|= 1.75e-07  |ddm|= 3.98e-07
+  alpha nocc = 21  HOMO = -0.540059371141597  LUMO = -0.333833637600544
+  beta  nocc = 20  HOMO = -0.559934955693399  LUMO = -0.436184741757221
+  HOMO = -0.540059371142  LUMO = -0.436184741757  gap/eV = 2.82657
+cycle= 23 E= -280.02726006956  delta_E= 1.48e-12  |g|= 6.41e-08  |ddm|= 2.69e-07
+  alpha nocc = 21  HOMO = -0.540059362694613  LUMO = -0.333833636139802
+  beta  nocc = 20  HOMO = -0.559934945622803  LUMO = -0.436184740339097
+  HOMO = -0.540059362695  LUMO = -0.436184740339  gap/eV = 2.82657
+Extra cycle  E= -280.027260069561  delta_E= -9.66e-13  |g|= 1.12e-07  |ddm|= 2.22e-07
+converged SCF energy = -280.027260069561  <S^2> = 0.75585155  2S+1 = 2.005843

@@ -1,0 +1,418 @@
+{
+ "job": "VA_PAIRED_POS",
+ "molecule": "vinylacetylene",
+ "kind": "coupled",
+ "rows": [
+  "gap",
+  "ip"
+ ],
+ "targets_delta_eV": [
+  0.1,
+  0.0
+ ],
+ "targets_absolute_eV": [
+  5.727579658322776,
+  9.329047972358063
+ ],
+ "value0": {
+  "gap": 5.627579658322777,
+  "ip": 9.329047972358063
+ },
+ "status": "CONVERGED_EXACT_KKT",
+ "n_evaluations": 42,
+ "restarts": 0,
+ "E_R0_job_Eh": -154.76202785035744,
+ "E_R0_archived_Eh": -154.7620278503557,
+ "surrogate": false,
+ "written": "2026-12-28T02:06:25",
+ "final_eval": 41,
+ "final_coords_A": [
+  [
+   0.010072501203595603,
+   -0.0025890165581268143,
+   4.0293413218868765e-06
+  ],
+  [
+   1.3364858383120461,
+   0.0019199817766414476,
+   -3.374802726670578e-07
+  ],
+  [
+   2.055350433435536,
+   -1.2222050586877604,
+   -9.142974587132721e-06
+  ],
+  [
+   2.799098551942158,
+   -2.181722599068214,
+   -1.1487418700098232e-05
+  ],
+  [
+   3.4301915036840622,
+   -3.066729079760597,
+   1.4941081825809019e-05
+  ],
+  [
+   -0.5596922686744972,
+   -0.9379985071440426,
+   -4.0177459552473646e-06
+  ],
+  [
+   -0.544691483951513,
+   0.9423973225266674,
+   5.634959363019393e-06
+  ],
+  [
+   1.9101691271486105,
+   0.9376274972154316,
+   3.80237004453388e-07
+  ]
+ ],
+ "E_final_Eh": -154.76020956225258,
+ "dE_Eh": 0.0018182881048574018,
+ "dE_kcal": 1.1409930122595249,
+ "achieved_delta_eV": {
+  "gap": 0.09999932695817293,
+  "ip": -3.0224938107892285e-07
+ },
+ "constraint_residual_eV": [
+  -6.730418267153482e-07,
+  -3.0224938107892285e-07
+ ],
+ "verification": {
+  "lambda_Eh_per_eV": [
+   0.0347566978013605,
+   -0.06858748115388992
+  ],
+  "lagr_grad_rms": 6.527171477801898e-06,
+  "lagr_grad_max": 1.2775847778512782e-05,
+  "lagr_grad_max_atom": 1.585842078940157e-05,
+  "energy_grad_rms": 0.009379243340133382,
+  "jacobian_singular_values_eV_per_bohr": [
+   7.466979731528922,
+   0.44269997701362385
+  ],
+  "jacobian_condition": 16.866907881721282,
+  "jacobian_rank": 2,
+  "constraint_residual_eV": [
+   -6.730418267153482e-07,
+   -3.0224938107892285e-07
+  ],
+  "dim_tangent": 16,
+  "gap_estimate_Eh[R0_FD_energy_hessian]": 4.282541446767295e-09,
+  "gap_bound_Eh[R0_FD_energy_hessian]": 7.002450188479338e-08,
+  "tangent_curvature_min[R0_FD_energy_hessian]": 0.005475736309220971,
+  "tangent_curvature_eigs[R0_FD_energy_hessian]": [
+   0.005475736309220971,
+   0.00938323402703836,
+   0.03534979851833781,
+   0.037766725240325136,
+   0.052561707056544116,
+   0.05752439644746874,
+   0.10048396445896014,
+   0.10578099623620783,
+   0.10803189126304621,
+   0.1987692568630001,
+   0.2248213917706634,
+   0.29652734837964534,
+   0.47029943015824394,
+   0.7924451386387014,
+   0.9870337262896514,
+   1.981144581063837
+  ],
+  "remaining_newton_step_max_atom_A[R0_FD_energy_hessian]": 0.00025716494733803543,
+  "gap_estimate_Eh[BFGS_lagrangian_hessian]": 2.780598366931181e-09,
+  "gap_bound_Eh[BFGS_lagrangian_hessian]": 4.3459250389986515e-08,
+  "tangent_curvature_min[BFGS_lagrangian_hessian]": 0.008822878997333632,
+  "tangent_curvature_eigs[BFGS_lagrangian_hessian]": [
+   0.008822878997333632,
+   0.013259549616336836,
+   0.03936056606063573,
+   0.05507842362758374,
+   0.08727690823821796,
+   0.10080233243476137,
+   0.13914407813122784,
+   0.16276375247889244,
+   0.1738862850226364,
+   0.2540184967586707,
+   0.35808879619789574,
+   0.40286464615670864,
+   0.526056170176239,
+   0.8517951503784497,
+   1.1281488189006135,
+   2.3899634448682763
+  ],
+  "remaining_newton_step_max_atom_A[BFGS_lagrangian_hessian]": 0.00015890901040774554,
+  "target_residual_energy_correction_Eh": 2.6621876502954834e-09,
+  "verification": 3,
+  "eval": 41,
+  "trigger": "broyden_converged",
+  "dE_Eh": 0.0018182881048574018,
+  "gap_estimate_over_dE": 2.35526011269988e-06,
+  "fd": {
+   "n_fd_scf": 36,
+   "fd_failures": [],
+   "wall_s": 91.2098639011383,
+   "fd_dir": "checkpoints/VA_PAIRED_POS/fd_v3_a667364345f771e9"
+  },
+  "exact_jacobian_cart": {
+   "gap": [
+    3.1051297206077852,
+    0.11179397718744931,
+    -2.7085881145443715e-05,
+    -3.7926424328053168,
+    1.113085285435766,
+    5.880546596293954e-06,
+    2.0857739754882663,
+    -3.258291211207649,
+    -2.0097113289306688e-05,
+    -1.3913303216906918,
+    1.9414082114906257,
+    4.5106437925676745e-05,
+    0.0038357820774402363,
+    -0.0037107411071413674,
+    -2.208317215486154e-05,
+    0.03457657935683408,
+    -0.059936875151247744,
+    1.6092626275865327e-06,
+    0.019886319218773728,
+    0.06510902534154775,
+    1.5080095175079035e-05,
+    -0.06522962225309241,
+    0.09054232801064996,
+    1.589824264644408e-06
+   ],
+   "ip": [
+    1.2100691123849678,
+    0.19292501971638623,
+    1.9892840182072605e-07,
+    -1.7613168223383322,
+    0.5162250669422989,
+    1.1810493753656415e-06,
+    1.256542349796985,
+    -1.606764433594236,
+    7.730372691254042e-06,
+    -0.5799198150347594,
+    0.7554903299353412,
+    -8.738188830078837e-06,
+    -0.11861752750068137,
+    0.14908101254215955,
+    9.708603020390805e-07,
+    0.04084902167716024,
+    0.02772151003962328,
+    -1.6952327234877469e-06,
+    0.008344104986142228,
+    -0.028554638677687396,
+    -3.1223086597786613e-07,
+    -0.05594994128955942,
+    -0.006122570176619932,
+    6.646458102570935e-07
+   ]
+  },
+  "broyden_vs_exact_rel": {
+   "gap": 0.0004264439516127566,
+   "ip": 0.0004449438364926901
+  },
+  "exact_criteria": {
+   "constraints": true,
+   "lagr_rms": true,
+   "lagr_max": true,
+   "gap_preferred": true,
+   "fd_clean": true
+  },
+  "exact_converged": true
+ },
+ "cost": {
+  "n_energy_property_evaluations": 42,
+  "n_scf_total_optimisation": 192,
+  "wall_s": 523.9534890651703,
+  "threads": 4
+ },
+ "certification": {
+  "app": "B",
+  "route": "final_cco_VA_PAIRED_POS",
+  "rows": [
+   "gap",
+   "ip"
+  ],
+  "targets": [
+   0.1,
+   0.0
+  ],
+  "achieved_delta": {
+   "gap": 0.0999991714377888,
+   "ip": -2.804489476204708e-07
+  },
+  "closure_error": {
+   "gap": -8.285622112025326e-07,
+   "ip": -2.804489476204708e-07
+  },
+  "dE_QM_Eh": 0.0018182878432924099,
+  "dE_harm_Eh": 0.0017935191153707153,
+  "energy_ratio": 1.013810127647608,
+  "structure": {
+   "rms_displacement_A": 0.03235281023132489,
+   "max_atom_displacement_A": 0.06607793258062296,
+   "max_abs_pair_distance_change_A": 0.09810939253149309,
+   "max_abs_covalent_bond_change_A": 0.017782631103715252,
+   "shortest_pair_distance_A": 1.086975061951419,
+   "max_abs_angle_change_deg": 2.053339440074417,
+   "max_abs_dihedral_change_deg": 0.0004491302244470037,
+   "max_abs_out_of_plane_change_deg": 0.00035119844520740625,
+   "n_dihedral_primitives": 4,
+   "connectivity_preserved": true,
+   "geometry_valid": true,
+   "geometry_flags": {
+    "short_contact": false,
+    "excessive_motion": false,
+    "bond_breaking": false
+   }
+  },
+  "gate2_realised": {
+   "gate2": "PASS",
+   "gate2_reasons": [],
+   "rule": "TR23",
+   "fractions": {
+    "bond": 0.35565262207430504,
+    "angle": 0.4106678880148834,
+    "torsion": 2.994201496313358e-05
+   },
+   "stage14_envelope_diagnostic": {
+    "gate2": "PASS",
+    "gate2_reasons": [],
+    "domain_fractions": {
+     "rms_displacement_A": 0.3608336935585627,
+     "max_atom_displacement_A": 0.5590337853765773,
+     "max_abs_dihedral_change_deg": 1.4722968528283196e-05
+    }
+   }
+  },
+  "stability": {
+   "neutral": {
+    "internal_stable": true,
+    "external_stable": true
+   },
+   "cation": {
+    "internal_stable": true
+   }
+  },
+  "path": [
+   {
+    "s": 0.5,
+    "props": {
+     "gap": 5.677898396346299,
+     "ip": 9.329887016857965
+    },
+    "frontier": {
+     "homo": 13,
+     "lumo": 14,
+     "e_homo_eV": -6.9512597012530435,
+     "e_lumo_eV": -1.2733613049067454,
+     "gap_eV": 5.677898396346299,
+     "homo_minus_homo1_eV": 0.8365781878562203,
+     "lumo1_minus_lumo_eV": 1.030123009649857
+    },
+    "S2_cation": 0.7640668880202259,
+    "continuity": {
+     "homo_track": {
+      "index": 13,
+      "overlap": 0.9997729722895071,
+      "margin": 0.9878482392463845
+     },
+     "lumo_track": {
+      "index": 14,
+      "overlap": 0.9998208718837183,
+      "margin": 0.9928256381411096
+     },
+     "neutral_occupied_overlap": 0.9873869221647413,
+     "cation_occupied_overlap": [
+      0.9873905443914327,
+      0.9874001605743086
+     ],
+     "hole_overlap": 0.999772972289508,
+     "hole_from_homo": 0,
+     "neutral_density_change": 0.05820647209078035,
+     "cation_density_change": 0.05926368943534208,
+     "failures": []
+    },
+    "converged": true,
+    "E_neutral": -154.7615765734345,
+    "E_cation": -154.41870954958952
+   },
+   {
+    "s": 1.0,
+    "props": {
+     "gap": 5.727578829760565,
+     "ip": 9.329047691909116
+    },
+    "frontier": {
+     "homo": 13,
+     "lumo": 14,
+     "e_homo_eV": -6.946415163817895,
+     "e_lumo_eV": -1.2188363340573296,
+     "gap_eV": 5.727578829760565,
+     "homo_minus_homo1_eV": 0.830441799711815,
+     "lumo1_minus_lumo_eV": 0.9572171239928254
+    },
+    "S2_cation": 0.763691572804774,
+    "continuity": {
+     "homo_track": {
+      "index": 13,
+      "overlap": 0.9997707272304704,
+      "margin": 0.9876442542645245
+     },
+     "lumo_track": {
+      "index": 14,
+      "overlap": 0.9998210109522084,
+      "margin": 0.9929066272484214
+     },
+     "neutral_occupied_overlap": 0.9873854926057081,
+     "cation_occupied_overlap": [
+      0.9873881527691979,
+      0.9873982432461491
+     ],
+     "hole_overlap": 0.9997707272304707,
+     "hole_from_homo": 0,
+     "neutral_density_change": 0.05820168873685291,
+     "cation_density_change": 0.05926031848015045,
+     "failures": []
+    },
+    "converged": true,
+    "E_neutral": -154.76020956251242,
+    "E_cation": -154.4173733832904
+   }
+  ],
+  "root_check": {
+   "dE_neutral_fresh_minus_cont_Eh": 5.115907697472721e-13,
+   "dE_cation_fresh_minus_cont_Eh": -2.2737367544323206e-13,
+   "prop_diff": {
+    "gap": 4.500114947347811e-09,
+    "ip": -2.0108359422010835e-11
+   }
+  },
+  "endpoint_props": {
+   "gap": 5.727578829760565,
+   "ip": 9.329047691909116
+  },
+  "fresh_props": {
+   "gap": 5.72757883426068,
+   "ip": 9.329047691889008
+  },
+  "hole_endpoint": {
+   "hole_mo": 13,
+   "hole_from_homo": 0,
+   "hole_beta_population": 0.000658842101481295,
+   "next_lowest_population": 0.993412316145552
+  },
+  "mwfn_endpoint": null,
+  "n_scf": 6,
+  "cost": {
+   "wall_s": 79.48747181892395,
+   "cpu_s": 296.3766989999999
+  },
+  "failures": [],
+  "accepted": true,
+  "category": "CERTIFIED"
+ },
+ "finished": "2026-12-28T02:07:45"
+}

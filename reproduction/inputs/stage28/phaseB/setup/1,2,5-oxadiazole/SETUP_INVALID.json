@@ -1,0 +1,11 @@
+{
+ "name": "1,2,5-oxadiazole",
+ "reason": "R0 state definition failed",
+ "checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": false,
+  "S3_cation_reference": false,
+  "S4_cation_state_gap": false
+ },
+ "written": "2026-10-21T02:06:00"
+}

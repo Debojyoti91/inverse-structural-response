@@ -76,3 +76,16 @@ Python 3.11.17 (conda-forge, macOS arm64); PySCF 2.14.0 with pyscf-dispersion 1.
 geomeTRIC 1.1.1; NumPy 2.4.6; SciPy 1.17.1; matplotlib 3.11.2; Multiwfn 2026.7.15 (Hirshfeld
 populations; separate installation); RDKit 2024.09.6 (structure depictions only). The settings by
 study are in Supplementary Table S1 and `source_data/manuscript_table_transcriptions/SupplementaryTableS1.csv`.
+
+## v2 conventions
+
+- Selectivity Hessians and gradients: hartree, bohr (Cartesian); curvature resolution floor 2e-5 Eh/bohr².
+- KSI susceptibility χ in (MV/cm)²/(kJ/mol); fields in MV/cm (1 a.u. = 5142.20674763 MV/cm); MD/MM
+  coordinates in nm in some archived records, field gradients per bohr.
+- Spectroscopy: isotopic masses (¹H 1.00782503223, ¹²C 12.0 u); 1 Eh = 27.211386245988 eV; frequencies
+  ω = √(K/1822.888486209) × 219474.6313632 cm⁻¹ with K in Eh/(bohr² u); sticks pruned below 1e-6 relative intensity, up to
+  6 quanta per mode, 0.8 eV above the origin.
+- Compliance unit conversion (Table 1, cm/N): bohr/(Eh/bohr) × 0.529177210903e-8 / 8.2387235038e-8.
+- CG stopping: the archived prototype stops when the relative residual is strictly below the level; the
+  QM runner stops at `<=`. `conjugate_gradient(strict=...)` reproduces either.
+

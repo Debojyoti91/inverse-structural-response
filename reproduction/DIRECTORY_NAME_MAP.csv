@@ -1,0 +1,7 @@
+released_directory,original_archive_directory,scientific_content
+literature_and_scaling_benchmarks,nature_chemistry_benchmarks_20261219,"literature benchmarks (published reference values, anthracene resonance, CuCO+ compliance) and molecular-size scaling / matrix-free timing runs"
+spectroscopic_benchmarks,ISR_PAPER1_EXPERIMENTAL_BENCHMARKS,"CuCO+, water and butadiene spectroscopic reconstructions (derived values only; no third-party traces)"
+paired_selectivity_constrained_minima,ISR_PAPER1_FINAL_SELECTIVITY_CLOSURE,"paired gap/IP constrained minima, endpoint Hessians and MMN saddle analysis"
+ksi_pocket_field_gradients,KSI_ISR_Angewandte_Fresh_Gradient_Preparation,"KSI pocket electric-field gradients and transferred-gradient tests"
+ksi_mm_extension_inventory,KSI_ISR_Angewandte_MM_Extension,"KSI molecular-mechanics extension inventory"
+ksi_isolated_cluster_model,KSI_ISR_Angewandte_Final_Existing_Data_Audit_20261224,"isolated KSI active-site cluster model audit"

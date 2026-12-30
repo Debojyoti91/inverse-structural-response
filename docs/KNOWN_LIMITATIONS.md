@@ -1,6 +1,47 @@
 # Known limitations and open items
 
-## 1. Manuscript version used
+## v2.0.0 (Science manuscript)
+
+1. **Manuscript version.** Locations and printed values are checked against the authoritative LaTeX package
+   (`ISR_LaTeX_Spectroscopy_Revision.zip`, SHA-256 2004e3ad…7851b), which resolves rc.1 item 1. The package is not
+   redistributed.
+2. **MMN selectivity.** The paired MMN endpoint is a constrained saddle, with one negative projected Lagrangian
+   curvature of −0.00562 ± 0.00020 Eh/bohr². 18.685 is an upper bound on the minimum strain ratio, not a
+   minimum-to-minimum ratio. ISR-2 for MMN has no data.
+3. **Second-order ISR did not predict the MMN instability** from the reference geometry.
+4. **KSI.** The pocket test is coupled QM/MM on 56 atoms with 3857 atoms fixed, alongside whole-complex MM with
+   implicit solvent. There is no whole-protein coupled QM/MM and no experimental validation of the computed
+   fields. Normal modes, density grids and electrostatic-potential grids for some Fig. 5 panels were never stored
+   and are not generated here.
+5. **Butadiene PES.**
+   - 0.141 eV vs 0.166 ± 0.007 eV is a windowed first-moment comparison within 0.63 eV of the origin. The ~85 % is
+     not the fraction of the complete relaxation energy recovered, and the ±0.007 eV is background sensitivity in
+     one digitised spectrum.
+   - The model reproduces the dominant C=C intensity and underestimates two weaker features (×2.5, ×2.9).
+   - The effect of line shapes and edge treatment is unquantified, as the manuscript states (status class 8,
+     `PES.edge`).
+   - The 147-vertex trace is third-party (CC BY-NC) and is not redistributed. `tools/extract_butadiene_pes_trace.py`
+     regenerates it from the publisher's file.
+6. **Shortest-Cartesian survey (resolved).** The 25 combinations in 10 molecules are recomputed from the
+   archived systems: 1.098–2.235, median 1.267. rc.1 had only 18 combinations; the remaining inputs are now released.
+7. **Archived quadratic estimator (acrolein).** The archived 4.45/0.53 meV contributions are verified against the
+   archive only. An independent re-derivation gives 4.40/0.16. This is documented, not corrected.
+8. **Matrix-free QM costs** (core-hours, memory) are archived run records (class 3), and reproducing them is
+   Level 3. CG iteration counts on the ill-conditioned KSI cluster vary by up to two iterations across BLAS builds.
+   - Table S11A prints 0.630 core-h for the C12H14 cold start, but the run record gives 0.6337 (documented
+     discrepancy).
+   - Data S1 D19 and D20 are stored rounded (documented discrepancies).
+9. **Reverse coverage.** Every number printed in the authoritative main text, SI and tables was triaged
+   (`01_MANUSCRIPT_RECONCILIATION/work/UNCOVERED_TRIAGE.csv` in the release-candidate workspace). Numbers that no
+   Level-2 row checks are listed there with the archived record or Data S1 cell that holds them. Locating a
+   value in a record is not reproduction.
+10. **Removed claims.** The seven-case aggregate error statistics removed from the manuscript are not reinstated.
+11. **Licences.** MIT for code and CC BY 4.0 for original data, copyright (c) 2026 Debojyoti Das.
+    Third-party material is excluded or attributed (`docs/THIRD_PARTY_DATA.md`).
+
+## v1.0.0 (Nature-format manuscript; retained for the historical record)
+
+### 1. Manuscript version used
 
 The requested files `ISR_Nature_Manuscript_L21_Corrected.docx` and
 `ISR_Supplementary_Information_L21_Corrected.docx` were **not found** on the preparation machine, in two
@@ -19,7 +60,7 @@ be re-checked against them.
 
 The manuscript files are not redistributed in this repository.
 
-## 2. Scientific scope (from the manuscript; unchanged)
+### 2. Scientific scope (from the manuscript; unchanged)
 
 - ISR is local. It requires a positive-definite Hessian at a verified minimum, a fixed electronic
   state and a linear or quadratic property expansion. Satisfying the expansion is not the same as
@@ -46,7 +87,7 @@ The manuscript files are not redistributed in this repository.
 - Fluctuation identities are analytical consequences of the harmonic model. No ensemble, MD or
   MACE-POLAR study has been performed.
 
-## 3. Incomplete or excluded studies (not counted as evidence)
+### 3. Incomplete or excluded studies (not counted as evidence)
 
 | Study | Location | Status |
 |---|---|---|
@@ -54,7 +95,7 @@ The manuscript files are not redistributed in this repository.
 | KSI "experimental benchmark" variants (`ISR_Experimental_Crystal_Benchmark`, `KSI_ISR_Experimental_Benchmark`, `KSI_ISR_Experimental_Geometry_Benchmark`) | archive only | archived verdicts NOT BENCHMARKABLE; not in the manuscript; not released |
 | `KSI_INTACT_ISR/` (intact-protein study) | archive only | being written to during release preparation (files modified 2026-11-30 20:36); in progress, not in the manuscript, untouched and not released |
 
-## 4. Reproducibility qualifications
+### 4. Reproducibility qualifications
 
 - **Figure 5 and Supplementary Fig. 1 manuscript renditions** are regenerated by
   `figures/Figure5/figure5_publication.py` and `figures/SupplementaryFigure1/structures.py` (RDKit required).
@@ -88,7 +129,7 @@ The manuscript files are not redistributed in this repository.
   hard-coded paths, and some are authorisation-gated. Raw QM outputs, checkpoints, densities and
   stencil files of most stages are archive-only (27.5 GB).
 
-## 5. Release metadata still requiring author confirmation
+### 5. Release metadata still requiring author confirmation
 
 Author list, affiliations, ORCID, funding, licence ownership and approval, DOI and repository URL
 (see `CITATION.cff`, `LICENSE`, `docs/RELEASE_INSTRUCTIONS.md`). Nothing was invented.

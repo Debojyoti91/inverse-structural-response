@@ -1,0 +1,115 @@
+{
+ "name": "imidazole",
+ "app": "C",
+ "symbols": [
+  "N",
+  "C",
+  "N",
+  "C",
+  "C",
+  "H",
+  "H",
+  "H",
+  "H"
+ ],
+ "value0": {
+  "gap": 5.974261372175587,
+  "ip": 8.956948053329683,
+  "fminus": 0.20312003
+ },
+ "react_atom": 4,
+ "react_atom_label": "C5",
+ "E_R0_neutral_Eh": -226.2614032200077,
+ "n_modes": 21,
+ "lowest_freq_cm1": 550.0703353886948,
+ "freqs_cm1": [
+  550.0703353886948,
+  645.259198021254,
+  680.70691778631,
+  735.4278772779803,
+  819.1747292603641,
+  868.3025284197151,
+  909.274847310906,
+  945.121607364939,
+  1072.9512129317307,
+  1093.0123187614481,
+  1141.312237573169,
+  1170.1726292762855,
+  1278.084742776752,
+  1364.7293432013544,
+  1435.317300134129,
+  1495.1902781918675,
+  1553.1180162107867,
+  3261.9924115530457,
+  3266.8066019140556,
+  3293.4558063685195,
+  3666.227016878422
+ ],
+ "n_modes_below_200_cm1": 0,
+ "rigid_body_freqs_cm1": [
+  0.022802610288298438,
+  -0.36028125575643893,
+  1.7930538108735417,
+  2.3197685381997553,
+  -2.472204369636806,
+  -3.0666736198768834
+ ],
+ "hessian_asymmetry": 2.3663477467385884e-05,
+ "translation_invariance": {
+  "gap": 2.0549165077154816e-05,
+  "ip_analytic": 1.4923658887513712e-06,
+  "fminus": 9.282182792894153e-05,
+  "ip_fd": 3.490661257969466e-05
+ },
+ "kappa": {
+  "fminus": 0.05471977621116444,
+  "ip": 13.400724511778597
+ },
+ "conditioning": {
+  "singular_values_whitened": [
+   0.1345326970977385,
+   0.00852651995550181
+  ],
+  "singular_values_normalised": [
+   1.0616393504115322,
+   0.9343028896764577
+  ],
+  "kappa_n": 1.1362903423954627,
+  "cond_G": 248.94996657812823,
+  "K_metric_cosine": 0.12707811034222052,
+  "label": "WELL_CONDITIONED",
+  "rank": 2
+ },
+ "F_num": {
+  "gap": 2.4399137821262684e-07,
+  "ip": 1.8561458713967113e-11,
+  "fminus": 0.0
+ },
+ "F_num_ok": {
+  "fminus": true,
+  "ip": true
+ },
+ "stencil_points": 54,
+ "stencil_continuity_failures": [],
+ "max_density_change_vs_R0": 0.0054900894535058285,
+ "min_occ_overlap_vs_R0": 0.9997539411982883,
+ "mean_point_wall_s": 26.626378589206272,
+ "cost_per_scf_alloc_core_h": 0.006928389406007994,
+ "checks": {
+  "H1_no_imaginary": true,
+  "H2_hessian_asymmetry": true,
+  "D2_translation_invariance": true,
+  "D4_stencil_continuity": true,
+  "F_num_resolvable": true,
+  "D3_ip_fd_vs_analytic": true
+ },
+ "state_checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": true,
+  "S3_cation_reference": true,
+  "S4_cation_state_gap": true
+ },
+ "all_pass": true,
+ "written": "2026-10-20T13:43:18",
+ "ip_fd_vs_analytic_rel": 2.9984479981529744e-05
+}

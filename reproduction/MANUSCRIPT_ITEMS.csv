@@ -1,0 +1,76 @@
+item_id,kind,figure_or_table,panel_or_row,description,panel_type,match_tokens,limitations
+F1A,figure,Fig. 1,A,workflow and predicted collective motion (network drawing),schematic,,artwork; no data
+F1B,figure,Fig. 1,B,schematic harmonic surface with three paths to one target,schematic,Fig.1B,model surface in normalised coordinates; only the strain identities are checked
+F1C,figure,Fig. 1,C,relative strain of driving (1/r) and holding (1/(1-r)) versus r,regenerated (analytic),Fig.1C,curves are closed-form
+F2A,figure,Fig. 2,A,triazine opposing angle changes; displacement arrows,rendered from coordinates,Fig.2A,arrows enlarged for clarity; image not regenerated
+F2B,figure,Fig. 2,B,six vibrations carry 90.0% of the susceptibility,regenerated data,Fig.2B,
+F2C,figure,Fig. 2,C,ISR lines and DFT symbols for +0.010 e at N2 (angle response),regenerated data,Fig.2C,
+F2D,figure,Fig. 2,D,restored response on opening N1-N2-C3; added strain,regenerated data,Fig.2D,
+F2E,figure,Fig. 2,E,CuCO+ harmonic C-O frequencies and neon fundamental,regenerated data,Fig.2E,experimental value is a literature reference
+F2F,figure,Fig. 2,F,fraction of water vibrational polarizability along the bisector,regenerated data,Fig.2F,IR estimate is a literature reference
+F2G,figure,Fig. 2,G,butadiene PES first moment over 0.63 eV,regenerated data,Fig.2G,windowed first moment; not the full relaxation energy; line-shape and edge effects unquantified (stated in the manuscript)
+F2H,figure,Fig. 2,H,butadiene PES areas relative to origin,regenerated data,Fig.2H,measured areas from a third-party digitised spectrum (restricted-review copy only; public derivative gives extraction instructions)
+F3A,figure,Fig. 3,A,highest-retention distances in acrolein and vinylacetylene,rendered from coordinates,Fig.3A,image not regenerated
+F3B,figure,Fig. 3,B,IP shifts after relaxation for each restraint,regenerated data,Fig.3,
+F3C,figure,Fig. 3,C,strain at the same geometries (log scale),regenerated data,Fig.3,
+F4A,figure,Fig. 4,A,strain ratio for a 100 meV gap increase at fixed IP,regenerated data,Fig.4A,MMN QM value is an upper bound (constrained saddle)
+F4B,figure,Fig. 4,B,unstable mode at the planar MMN saddle; quadratic energy curves,rendered from coordinates,Fig.4B,curvatures validated; arrows and curves not regenerated as images
+F4C,figure,Fig. 4,C,ideal Hueckel pairing keeps the midpoint fixed,schematic,,schematic
+F4D,figure,Fig. 4,D,HOMO/LUMO and midpoint shifts at the paired minima,regenerated data,Fig.4D,
+F5A,figure,Fig. 5,A,KSI dimer with 19-NT; 56 optimised pocket atoms,rendered from coordinates,Fig.5A,structural rendering; no numerical content beyond atom counts
+F5B,figure,Fig. 5,B,hydrogen bonds linking chain B fragments; boundary sites,rendered from coordinates,Fig.5B,link atoms are not physical protein hydrogens
+F5C,figure,Fig. 5,C,projected ISR displacements for +2 MV/cm (x60),rendered from coordinates,Fig.5C,displacement field from archived x_R1; image not regenerated
+F5D,figure,Fig. 5,D,angles between local and transferred pocket gradients,regenerated data,Fig.5D,
+F5E,figure,Fig. 5,E,loss of susceptibility on clamping the exterior of a 122-atom pocket (exterior field derivatives included / zeroed),regenerated data,Fig.5E,values compared with data/Fig5E.csv of the authoritative package
+F5F,figure,Fig. 5,F,harmonic strain for the embedded field at the MM and QM/MM minima of the 56-atom pocket; QM/MM points,regenerated data,Fig.5F,
+FS1A,figure,fig. S1,A,constraint line touching energy and force contours,schematic,,schematic
+FS1B,figure,fig. S1,B,anthracene direct evaluations at minimum-force structure,regenerated data,fig.S1;tableS1,
+FS1C,figure,fig. S1,C,anthracene ISR structure evaluations,regenerated data,fig.S1;tableS1,anthracene literature logs are third-party and not redistributed
+FS1D,figure,fig. S1,D,ISR vs literature procedures ratios,regenerated data,Table1,
+FS2A,figure,fig. S2,A,harmonic strain saved by motion beyond the pocket (MM),regenerated data,fig.S2A,
+FS2B,figure,fig. S2,B,harmonic costs at pocket minima,regenerated data,fig.S2B,
+FS2C,figure,fig. S2,C,embedded field change and QM/MM minus harmonic strain,regenerated data,fig.S2C,
+FS2D,figure,fig. S2,D,pocket field slopes per step,regenerated data,fig.S2D,
+FS2E,figure,fig. S2,E,susceptibility of the screened additive field per gradient,regenerated data,fig.S2E,
+FS3A,figure,fig. S3,A,gas-phase photoelectron spectrum (Holland et al.),third-party (excluded),,CC BY-NC third-party figure; vertices withheld from the public Data S1 derivative; tools/extract_butadiene_pes_trace.py regenerates them
+FS3B,figure,fig. S3,B,band areas from integration and Gaussian fits,regenerated data,fig.S3,measured areas are archived extractions (class 4)
+T1A,table,Table 1,A,computational benchmarks: CuCO+ Cu-C compliance and water polarizability,table,Table1A,
+T1B,table,Table 1,B,"anthracene, water gap and 1-fluoro-2-butyne comparisons",table,Table1B,
+T1C,table,Table 1,C,"spectroscopic tests: CuCO+ C-O frequencies, water bisector fraction and butadiene first moment",table,Table1C,
+TS1,table,table S1,all rows,singlet-triplet resonance in anthracene,table,tableS1,
+TS2A,table,table S2A,all rows,electronic target attainment in the primary panel; compatibility,table,tableS2A,
+TS2B,table,table S2B,all rows,selective deformation energies relative to single-target cost,table,tableS2B,MMN QM ratio is an upper bound
+TS2C,table,table S2C,all rows,endpoint energies and stationarity,table,tableS2C,
+TS2D,table,table S2D,all rows,stability on the constraint surface,table,tableS2D,
+TS2E,table,table S2E,all rows,frontier levels and paired shifts,table,tableS2E,
+TS2F,table,table S2F,all rows,origins of the negative curvature in MMN,table,tableS2F,
+TS3,table,table S3,all rows,electronic changes at the predicted ring geometries,table,tableS3,
+TS4,table,table S4,all rows,ring angle as a structural constraint,table,tableS4,
+TS5,table,table S5,all rows,IP changes for the two leading coordinate choices,table,tableS5,
+TS6,table,table S6,all rows,electronic curvature and branching in methylaminyl,table,tableS6,
+TS7,table,table S7,all rows,direct field and energy tests for the isolated cluster,table,tableS7,
+TS8,table,table S8,all rows,field response at fixed mechanical model,table,tableS8,
+TS9,table,table S9,all rows,predicted costs for motion confined to 56 pocket atoms,table,tableS9,
+TS10,table,table S10,all rows,literature comparisons at matched definitions,table,tableS10,
+TS11A,table,table S11,A,allocated core-hours,table,tableS11A;tableS11,QM costs are archived run records (Level 3 to regenerate)
+TS11B,table,table S11,B,peak memory and electronic accuracy,table,tableS11B;tableS11,
+TS12,table,table S12,all rows,outcomes for nine matched requests (SQP vs ISR),table,tableS12,
+TS13,table,table S13,all rows,spectroscopic comparisons for CuCO+ and water,table,tableS13,
+TS14,table,table S14,-,vibrational structure of the first photoelectron band of butadiene (provisional Table 2),table,tableS14,measured areas are archived extractions from a third-party spectrum (class 4)
+DS1.Index,data,Data S1,Index,workbook index,data sheet,,authoritative Data S1 (sha256 2fa43a3c...)
+DS1.Fig1,data,Data S1,Fig 1,model for Fig. 1B-C,data sheet,Fig.1B;Fig.1C,authoritative sheet
+DS1.Fig2,data,Data S1,Fig 2,source data Fig. 2,data sheet,Fig.2A;Fig.2B;Fig.2C;Fig.2D;Fig.2E;Fig.2F;Fig.2G;Fig.2H,authoritative sheet
+DS1.Fig3,data,Data S1,Fig 3,source data Fig. 3,data sheet,Fig.3;Fig.3A,authoritative sheet
+DS1.Fig4,data,Data S1,Fig 4,source data Fig. 4,data sheet,Fig.4A;Fig.4B;Fig.4D,authoritative sheet
+DS1.Fig5,data,Data S1,Fig 5,source data Fig. 5,data sheet,Fig.5D;Fig.5E;Fig.5F,authoritative sheet
+DS1.FigS1,data,Data S1,Fig S1,source data fig. S1,data sheet,fig.S1;Table1,authoritative sheet
+DS1.FigS2,data,Data S1,Fig S2,source data fig. S2,data sheet,fig.S2A;fig.S2B;fig.S2C;fig.S2D;fig.S2E,authoritative sheet
+DS1.Curves,data,Data S1,Curves,curve data,data sheet,Fig.1C;tableS6,authoritative sheet; content not inspected cell by cell
+DS1.GasKSI,data,Data S1,Gas-phase KSI,isolated active-site model,data sheet,tableS7,authoritative sheet
+DS1.Selectivity,data,Data S1,Selectivity,electronic selectivity,data sheet,tableS2A;tableS2B;tableS2C;tableS2D;tableS2E;tableS2F,authoritative sheet
+DS1.S10,data,Data S1,S10 Benchmarks,literature benchmarks,data sheet,tableS10;Table1,authoritative sheet
+DS1.S11,data,Data S1,S11 Performance,cost and accuracy,data sheet,tableS11;tableS11A;tableS11B;tableS12;DS1:S11 Performance,authoritative sheet; D19 and D20 stored rounded (documented discrepancies DS1.S11.D19/D20)
+DS1.Pocket,data,Data S1,KSI pocket,embedded pocket,data sheet,tableS8;tableS9,authoritative sheet
+DS1.Spectroscopy,data,Data S1,Spectroscopy,CuCO+ and water,data sheet,tableS13,authoritative sheet
+DS1.BDPES,data,Data S1,Butadiene PES,butadiene PES,data sheet,tableS14;fig.S3,authoritative sheet; B59:F205 holds 147 digitised third-party vertices (withheld from the public derivative)
+Fig5E.csv,data,data/Fig5E.csv,all rows,Fig. 5E source data of the authoritative package (2 rows),data file,Fig.5E,checked at binary64 precision (KSI.fig5E.*)

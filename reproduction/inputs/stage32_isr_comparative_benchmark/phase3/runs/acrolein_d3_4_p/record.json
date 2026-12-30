@@ -1,0 +1,232 @@
+{
+  "unit_id": "acrolein_d3_4_p",
+  "configuration": {
+    "functional": "b3lyp",
+    "dispersion": "d3bj",
+    "basis": "aug-cc-pvdz",
+    "grid_level": 5,
+    "scf_conv_tol_Eh": 1e-10,
+    "scf_conv_tol_grad": 1e-07,
+    "scf_max_cycle": 200,
+    "neutral_charge": 0,
+    "neutral_spin_2S": 0,
+    "neutral_method": "RKS",
+    "cation_charge": 1,
+    "cation_spin_2S": 1,
+    "cation_method": "UKS"
+  },
+  "symbols": [
+    "C",
+    "C",
+    "C",
+    "O",
+    "H",
+    "H",
+    "H",
+    "H"
+  ],
+  "points": {
+    "half": {
+      "geometry_A": [
+        [
+          0.0041175436133366345,
+          0.0036589078753251057,
+          5.882724449420845e-15
+        ],
+        [
+          1.344494751496326,
+          0.006788748967646259,
+          1.0732435518436614e-14
+        ],
+        [
+          2.1076916141077207,
+          -1.2613175719608232,
+          2.8784116533234065e-14
+        ],
+        [
+          3.297982813199936,
+          -1.3339004537564052,
+          5.6004054185107483e-14
+        ],
+        [
+          1.4694552268107863,
+          -2.1823201945669917,
+          1.944785412269601e-14
+        ],
+        [
+          -0.5534395028039389,
+          -0.9358370413116757,
+          1.5092317347398623e-14
+        ],
+        [
+          -0.5786422926040632,
+          0.9245976689507858,
+          -4.442457165697396e-15
+        ],
+        [
+          1.9272275192091477,
+          0.9305959225340785,
+          6.4564021716049605e-15
+        ]
+      ],
+      "neutral_E_Eh": -191.94813012633463,
+      "cation_E_Eh": -191.58187416407557,
+      "state": {
+        "neutral_converged": true,
+        "cation_converged": true,
+        "S2_cation": 0.7586460348360831,
+        "hole_from_homo": 0,
+        "neutral_occupied_overlap": 0.9906941049750058,
+        "cation_occupied_overlap": 0.9906706167314249,
+        "hole_overlap": 0.9991237707770737
+      },
+      "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/half_N.out",
+      "neutral_sha256": "4e2fd5914df04d7245eb35678e7bde94ae3a545626518efca233799da16c579d",
+      "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/half_C.out",
+      "cation_sha256": "43ce533d06f8f804c9a48cc68051dbdccab8bf02ffb58a2692b9156f797e2b52"
+    },
+    "endpoint": {
+      "geometry_A": [
+        [
+          0.007412251226673269,
+          0.0024031896506502117,
+          1.176544889884169e-14
+        ],
+        [
+          1.3470956491926518,
+          0.009844750235292517,
+          2.1464871036873228e-14
+        ],
+        [
+          2.115691196115441,
+          -1.2612704959216463,
+          5.756823306646813e-14
+        ],
+        [
+          3.2821915025998725,
+          -1.3373455863128103,
+          1.1200810837021497e-13
+        ],
+        [
+          1.4646155182215728,
+          -2.177656604733983,
+          3.889570824539202e-14
+        ],
+        [
+          -0.545732469507878,
+          -0.9398622275233512,
+          3.018463469479725e-14
+        ],
+        [
+          -0.5796327889081264,
+          0.9206483520015715,
+          -8.884914331394792e-15
+        ],
+        [
+          1.9272488836182955,
+          0.935539357468157,
+          1.2912804343209921e-14
+        ]
+      ],
+      "neutral_E_Eh": -191.94551400598326,
+      "cation_E_Eh": -191.57933600186809,
+      "state": {
+        "neutral_converged": true,
+        "cation_converged": true,
+        "S2_cation": 0.7584434945226128,
+        "hole_from_homo": 0,
+        "neutral_occupied_overlap": 0.9907033804115613,
+        "cation_occupied_overlap": 0.9906793545562307,
+        "hole_overlap": 0.9991209776071537
+      },
+      "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/endpoint_N.out",
+      "neutral_sha256": "ff88a26cc942587df01be6308f04193896b317d40f6e2d77deeecd0ec2bef711",
+      "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/endpoint_C.out",
+      "cation_sha256": "1a5444aec77df73b61cab0c151a19c7cfe0424d845cbef2bffb9e2e5ec82b18d"
+    },
+    "fresh": {
+      "geometry_A": [
+        [
+          0.007412251226673269,
+          0.0024031896506502117,
+          1.176544889884169e-14
+        ],
+        [
+          1.3470956491926518,
+          0.009844750235292517,
+          2.1464871036873228e-14
+        ],
+        [
+          2.115691196115441,
+          -1.2612704959216463,
+          5.756823306646813e-14
+        ],
+        [
+          3.2821915025998725,
+          -1.3373455863128103,
+          1.1200810837021497e-13
+        ],
+        [
+          1.4646155182215728,
+          -2.177656604733983,
+          3.889570824539202e-14
+        ],
+        [
+          -0.545732469507878,
+          -0.9398622275233512,
+          3.018463469479725e-14
+        ],
+        [
+          -0.5796327889081264,
+          0.9206483520015715,
+          -8.884914331394792e-15
+        ],
+        [
+          1.9272488836182955,
+          0.935539357468157,
+          1.2912804343209921e-14
+        ]
+      ],
+      "neutral_E_Eh": -191.94551400598337,
+      "cation_E_Eh": -191.57933600186718,
+      "state": {
+        "neutral_converged": true,
+        "cation_converged": true,
+        "S2_cation": 0.7584434908372089,
+        "hole_from_homo": 0,
+        "neutral_occupied_overlap": 0.9999999999999448,
+        "cation_occupied_overlap": 0.999999999999942,
+        "hole_overlap": 0.9999999999999993
+      },
+      "neutral_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/fresh_N.out",
+      "neutral_sha256": "31d6973494df2c7295b9c12ee127dbe015d46a1423f88a6f83cc63157fb7870b",
+      "cation_log": "stage32_isr_comparative_benchmark/phase3/runs/acrolein_d3_4_p/fresh_C.out",
+      "cation_sha256": "697d21171d6fad1b5817e2f32dd840f6a29e44d16cf4b346fb0555dc8037e64d"
+    }
+  },
+  "status": "DONE",
+  "input_sha256": "f76e464f6ce7011ffacd9921fceb72bf44cafd181dd3ae4e899943cc2b01ec7b",
+  "optimization": {
+    "steps": 8,
+    "convergence_energy_Eh": 2.692559064598754e-09,
+    "convergence_grms_Eh_bohr": 1.1222889766692044e-05,
+    "convergence_gmax_Eh_bohr": 2.4165293491448565e-05,
+    "convergence_drms_A": 0.0002132311566950561,
+    "convergence_dmax_A": 0.0004603450621911833,
+    "converged": true
+  },
+  "stability": {
+    "neutral_internal_stable": true,
+    "neutral_external_stable": true,
+    "cation_internal_stable": true
+  },
+  "n_scf": 15,
+  "actual_process_cpu_s": 496.99855,
+  "worker_completed_UTC": "2026-10-27T01:42:23.165626+00:00",
+  "wall_s": 135.61185916700197,
+  "threads": 4,
+  "started_UTC": "2026-10-27T01:40:07.958331+00:00",
+  "completed_UTC": "2026-10-27T01:42:23.570128+00:00",
+  "worker_returncode": 0,
+  "allocated_core_h": 0.15067984351889108
+}

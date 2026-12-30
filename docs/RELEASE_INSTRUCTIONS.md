@@ -1,5 +1,10 @@
 # Release instructions (for the authors)
 
+> **v2 note (2.0.0).** These are the v1.0.0 steps, kept for the record. v2.0.0 is published as a single
+> commit on top of v1.0.0 (`f47bdb6`); the intermediate release-candidate history is kept privately because it
+> contains third-party values that are withheld from the public release. The author, licence and copyright
+> rows below are resolved in v2.0.0 (sole author; MIT and CC BY 4.0, copyright (c) 2026 Debojyoti Das).
+
 The repository was prepared locally and committed on branch `main`. **Nothing has been pushed and no
 remote repository exists.**
 

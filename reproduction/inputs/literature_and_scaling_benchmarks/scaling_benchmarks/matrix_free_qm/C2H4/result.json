@@ -1,0 +1,199 @@
+{
+ "system": "C2H4",
+ "natm": 6,
+ "start": "2026-12-20T10:48:39.779927+00:00",
+ "hvp_step_bohr": 0.005,
+ "levels": [
+  0.01,
+  0.001
+ ],
+ "cg_history": [
+  {
+   "it": 1,
+   "rel_residual": 0.20577639678069998,
+   "kappa": 0.012098062278003474,
+   "pAp": 0.02503392910518172,
+   "n_grad_cum": 4,
+   "wall_cum": 1.1244688034057617
+  },
+  {
+   "it": 2,
+   "rel_residual": 0.03321262244637174,
+   "kappa": 0.01445226196423263,
+   "pAp": 0.0002306660982512588,
+   "n_grad_cum": 6,
+   "wall_cum": 1.5279896259307861
+  },
+  {
+   "it": 3,
+   "rel_residual": 0.0004755611918827408,
+   "kappa": 0.01470216879204999,
+   "pAp": 1.4862462231901285e-06,
+   "n_grad_cum": 8,
+   "wall_cum": 1.9136145114898682
+  }
+ ],
+ "dense_kappa": 0.014700914309734112,
+ "levels_result": [
+  {
+   "level": 0.01,
+   "reached": true,
+   "cg_iterations": 3,
+   "n_hvp": 3,
+   "kappa": 0.01470216879204999,
+   "kappa_rel_dev_vs_dense": 8.533362547707023e-05,
+   "targets": [
+    {
+     "target_meV": 50,
+     "converged": true,
+     "closures": 0,
+     "history": [
+      {
+       "alpha": 1.0,
+       "error_meV": 0.40918741533036135,
+       "admissible": true
+      }
+     ],
+     "final_error_meV": 0.40918741533036135,
+     "E_def_kcal": 0.0734199938564728
+    },
+    {
+     "target_meV": -50,
+     "converged": true,
+     "closures": 0,
+     "history": [
+      {
+       "alpha": 1.0,
+       "error_meV": 0.40367039648428665,
+       "admissible": true
+      }
+     ],
+     "final_error_meV": 0.40367039648428665,
+     "E_def_kcal": 0.07072179582371965
+    }
+   ],
+   "cost": {
+    "setup_and_cg_wall_s": 1.9136145114898682,
+    "validation_wall_s": 0.770867109298706,
+    "total_wall_s": 2.684481620788574,
+    "core_h_alloc": 0.008948272069295247,
+    "n_grad": 8,
+    "n_scf": 13,
+    "n_grad_setup_cg": 8
+   }
+  },
+  {
+   "level": 0.001,
+   "reached": true,
+   "cg_iterations": 3,
+   "n_hvp": 3,
+   "kappa": 0.01470216879204999,
+   "kappa_rel_dev_vs_dense": 8.533362547707023e-05,
+   "targets": [
+    {
+     "target_meV": 50,
+     "converged": true,
+     "closures": 0,
+     "history": [
+      {
+       "alpha": 1.0,
+       "error_meV": 0.4091874161037555,
+       "admissible": true
+      }
+     ],
+     "final_error_meV": 0.4091874161037555,
+     "E_def_kcal": 0.07341999383863791
+    },
+    {
+     "target_meV": -50,
+     "converged": true,
+     "closures": 0,
+     "history": [
+      {
+       "alpha": 1.0,
+       "error_meV": 0.4036703945508014,
+       "admissible": true
+      }
+     ],
+     "final_error_meV": 0.4036703945508014,
+     "E_def_kcal": 0.07072179587722432
+    }
+   ],
+   "cost": {
+    "setup_and_cg_wall_s": 1.9136145114898682,
+    "validation_wall_s": 0.7711746692657471,
+    "total_wall_s": 2.6847891807556152,
+    "core_h_alloc": 0.008949297269185384,
+    "n_grad": 8,
+    "n_scf": 13,
+    "n_grad_setup_cg": 8
+   }
+  }
+ ],
+ "peak_rss_MB": 858.832896,
+ "cost_all": {
+  "by_stage": {
+   "reference_energy": {
+    "n_scf": 1,
+    "n_grad": 0,
+    "n_hess": 0,
+    "wall_s": 0.18284082412719727,
+    "cpu_s": 0.835976
+   },
+   "property_gradient": {
+    "n_scf": 2,
+    "n_grad": 2,
+    "n_hess": 0,
+    "wall_s": 0.5577490329742432,
+    "cpu_s": 2.7407540000000004
+   },
+   "hvp_cg": {
+    "n_scf": 6,
+    "n_grad": 6,
+    "n_hess": 0,
+    "wall_s": 1.1730246543884277,
+    "cpu_s": 6.272294999999999
+   }
+  },
+  "total": {
+   "n_scf": 9,
+   "n_grad": 8,
+   "n_hess": 0,
+   "wall_s": 1.9136145114898682,
+   "cpu_s": 9.849025,
+   "core_h_alloc": 0.006378715038299561
+  },
+  "peak_rss_MB": 858.832896,
+  "threads": 12
+ },
+ "dense_reference": {
+  "cost": {
+   "n_scf": 44,
+   "n_grad": 38,
+   "n_hess": 1,
+   "wall_s": 13.831057786941528,
+   "cpu_s": 69.48315000000001,
+   "core_h_alloc": 0.04610352595647176
+  },
+  "peak_rss_MB": 1478.639616,
+  "hessian": "FD fallback",
+  "targets": [
+   {
+    "target_meV": 50.0,
+    "final_error_meV": 0.40919205492164573,
+    "closures": 0,
+    "E_def_kcal": 0.0734200964606061,
+    "kappa": 0.014700914309734112
+   },
+   {
+    "target_meV": -50.0,
+    "final_error_meV": 0.403652904242934,
+    "closures": 0,
+    "E_def_kcal": 0.0707217356933815,
+    "kappa": 0.014700914309734112
+   }
+  ]
+ },
+ "status": "complete",
+ "end": "2026-12-20T10:48:43.243414+00:00"
+}

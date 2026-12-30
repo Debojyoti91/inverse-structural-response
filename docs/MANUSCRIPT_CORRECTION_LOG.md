@@ -49,3 +49,44 @@ All other 94 manuscript numbers checked in `validation/NUMERICAL_REPRODUCTION_RE
 precision. Every main and supplementary table and figure number referenced in the reproducibility map is present
 in the *Final_Response* documents (6 figures, Table 1, Extended Data Figs 1–10, Supplementary Fig. 1,
 Supplementary Tables S1–S29).
+
+---
+
+## v2.0.0-rc.2: authoritative LaTeX package
+
+The entries above concern the v1 drafts. For v2, the manuscript was audited against the authoritative LaTeX package
+`ISR_LaTeX_Spectroscopy_Revision.zip` (SHA-256 `2004e3ad2b09b85a9a033f41d246c84e6f4d137983289838584f1fc2bcd7851b`).
+Every quantity in the Level-2 ledger was compared at printed precision. The package itself is not edited.
+
+**MC-1 does not carry over.** The Wu–Boxer ISR-2 mean-absolute-error sentence does not appear in the authoritative
+version.
+
+### Corrections
+
+**V2-C1, table S11A (`tables/S16.tex`).**
+- C₁₂H₁₄, constrained, cold start: change `0.630` to **`0.634`** core-h.
+- The run record `C12H14/cco_cold/result.json` gives 0.633720204035441. The scaling-equivalence audit reports 0.634
+  for the same run.
+- The main text ("0.63 core-hours") is correct.
+- Level-2 check: `MF.C12.cold_S11`.
+
+**V2-C2, Data S1 'S11 Performance'.**
+- D19 is stored as 0.63 and displays 0.630. Change it to 0.633720204035441 (displays 0.634).
+- D20 is stored as 1.72 and displays 1.720. Change it to 1.7187721784909566 (displays 1.719).
+- D14 and D15 are stored rounded but display correctly.
+- Level-2 checks: `DS1.S11.D19` and `DS1.S11.D20`.
+
+**V2-C4, Data S1 'Spectroscopy'!G76:G85.**
+- The label "Open source" is inaccurate for most of the ten spectroscopic sources.
+- Replace it with the access route or licence of each source; see `docs/THIRD_PARTY_DATA.md`.
+
+### Optional clarifications
+
+**V2-C3, SI frontier-orbital paragraph.** Define the "π subset": butadiene, vinylacetylene, acrylonitrile and MMN.
+Acrolein's HOMO is the oxygen lone pair (0.891).
+
+**V2-C5, caption of table S12.** The three later-campaign rows already exclude the reference-derivative setup.
+
+No conclusion changes. The nine statements that rc.1 could not verify are all supported by archived records
+(`reproduction/statements.py`). The exact replacement text and the unified diffs are in the release candidate's
+`PROPOSED_MANUSCRIPT_CORRECTIONS.md` and `.patch` (not part of this repository).

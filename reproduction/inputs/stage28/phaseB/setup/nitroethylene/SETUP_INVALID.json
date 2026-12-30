@@ -1,0 +1,11 @@
+{
+ "name": "nitroethylene",
+ "reason": "R0 state definition failed",
+ "checks": {
+  "S1_neutral_converged_stable": true,
+  "S2_frontier_spacing": true,
+  "S3_cation_reference": false,
+  "S4_cation_state_gap": true
+ },
+ "written": "2026-10-21T02:03:38"
+}

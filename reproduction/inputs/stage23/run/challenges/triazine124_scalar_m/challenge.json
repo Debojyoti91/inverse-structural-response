@@ -1,0 +1,221 @@
+{
+ "tag": "triazine124_scalar_m",
+ "name": "triazine124",
+ "app": "C",
+ "kind": "scalar",
+ "rows": [
+  "fminus"
+ ],
+ "targets": [
+  -0.01
+ ],
+ "attempts": [
+  {
+   "route": "isr1",
+   "fraction": 1.0,
+   "targets": [
+    -0.01
+   ],
+   "Q": [
+    1.5556823646765921e-12,
+    -1.2335668303550731e-12,
+    0.13460797344700887,
+    -0.058916725637075285,
+    6.1329259605735055e-12,
+    1.3049302953363147e-12,
+    2.385048659164152e-11,
+    4.4446964872805224e-11,
+    -0.052125265410120865,
+    0.05576945355810322,
+    0.042538743753121645,
+    0.019999356127843062,
+    0.02030924896406934,
+    -0.005509494743979688,
+    0.003197304399927246,
+    -0.010170990175655072,
+    0.020617370029609717,
+    0.04497571730900793,
+    0.000731033940259067,
+    0.0009707257436110787,
+    -0.002716597750985791
+   ],
+   "predicted_dE_Eh": 0.0004818173849360828,
+   "first_order_pred": {
+    "fminus": -0.009999999999999998,
+    "ip": 0.012086682769247693
+   },
+   "second_order_pred": null,
+   "gate2": {
+    "gate2": "PASS",
+    "gate2_reasons": [],
+    "rule": "TR23",
+    "fractions": {
+     "bond": 0.133736653246741,
+     "angle": 0.405767269165208,
+     "torsion": 2.0996749785149552e-11
+    },
+    "stage14_envelope_diagnostic": {
+     "gate2": "PASS",
+     "gate2_reasons": [],
+     "domain_fractions": {
+      "rms_displacement_A": 0.10098603909251017,
+      "max_atom_displacement_A": 0.175053276983543,
+      "max_abs_dihedral_change_deg": 1.0324438307295582e-11
+     }
+    }
+   },
+   "strain": {
+    "dE_harm_Eh": 0.0004818173849360828,
+    "dE_harm_kcal_mol": 0.3023449737852968,
+    "dE_over_kT298": 0.5103997721780539,
+    "strain_class": "THERMAL(<=kT)",
+    "max_atom_holding_force_Eh_bohr": 0.01594372311537715,
+    "max_atom_holding_force_nN": 1.3135592630815094,
+    "energy_share_below_200_cm1": 0.0,
+    "energy_share_below_500_cm1": 1.8583332853101063e-23,
+    "top_modes": [
+     {
+      "mode": 3,
+      "freq_cm1": 634.8551562251429,
+      "energy_share": 0.2867938656537871
+     },
+     {
+      "mode": 18,
+      "freq_cm1": 1600.7353370524531,
+      "energy_share": 0.20355147101957904
+     },
+     {
+      "mode": 10,
+      "freq_cm1": 1068.8966375792795,
+      "energy_share": 0.139554287492441
+     }
+    ]
+   },
+   "admissible_isr2": null,
+   "isr2_reasons": null,
+   "outcome": "CERTIFIED",
+   "QM": true,
+   "failures": [],
+   "category": "CERTIFIED",
+   "achieved_delta": {
+    "fminus": -0.009843240000000003,
+    "ip": 0.0052618602651097746
+   },
+   "closure_error": {
+    "fminus": 0.0001567599999999971
+   },
+   "dE_QM_Eh": 0.0004815619491864709,
+   "energy_ratio": 0.9994698494541748,
+   "n_scf": 6,
+   "cost": {
+    "wall_s": 326.8705749511719,
+    "cpu_s": 1205.282606
+   },
+   "result": "stage23/run/challenges/triazine124_scalar_m/isr1/s23_result.json"
+  }
+ ],
+ "written": "2026-10-20T14:09:02",
+ "isr1_full_candidate": {
+  "Q": [
+   1.5556823646765921e-12,
+   -1.2335668303550731e-12,
+   0.13460797344700887,
+   -0.058916725637075285,
+   6.1329259605735055e-12,
+   1.3049302953363147e-12,
+   2.385048659164152e-11,
+   4.4446964872805224e-11,
+   -0.052125265410120865,
+   0.05576945355810322,
+   0.042538743753121645,
+   0.019999356127843062,
+   0.02030924896406934,
+   -0.005509494743979688,
+   0.003197304399927246,
+   -0.010170990175655072,
+   0.020617370029609717,
+   0.04497571730900793,
+   0.000731033940259067,
+   0.0009707257436110787,
+   -0.002716597750985791
+  ],
+  "predicted_dE_Eh": 0.0004818173849360828,
+  "first_order_pred": {
+   "fminus": -0.009999999999999998,
+   "ip": 0.012086682769247693
+  },
+  "second_order_pred": null,
+  "gate2": {
+   "gate2": "PASS",
+   "gate2_reasons": [],
+   "rule": "TR23",
+   "fractions": {
+    "bond": 0.133736653246741,
+    "angle": 0.405767269165208,
+    "torsion": 2.0996749785149552e-11
+   },
+   "stage14_envelope_diagnostic": {
+    "gate2": "PASS",
+    "gate2_reasons": [],
+    "domain_fractions": {
+     "rms_displacement_A": 0.10098603909251017,
+     "max_atom_displacement_A": 0.175053276983543,
+     "max_abs_dihedral_change_deg": 1.0324438307295582e-11
+    }
+   }
+  },
+  "strain": {
+   "dE_harm_Eh": 0.0004818173849360828,
+   "dE_harm_kcal_mol": 0.3023449737852968,
+   "dE_over_kT298": 0.5103997721780539,
+   "strain_class": "THERMAL(<=kT)",
+   "max_atom_holding_force_Eh_bohr": 0.01594372311537715,
+   "max_atom_holding_force_nN": 1.3135592630815094,
+   "energy_share_below_200_cm1": 0.0,
+   "energy_share_below_500_cm1": 1.8583332853101063e-23,
+   "top_modes": [
+    {
+     "mode": 3,
+     "freq_cm1": 634.8551562251429,
+     "energy_share": 0.2867938656537871
+    },
+    {
+     "mode": 18,
+     "freq_cm1": 1600.7353370524531,
+     "energy_share": 0.20355147101957904
+    },
+    {
+     "mode": 10,
+     "freq_cm1": 1068.8966375792795,
+     "energy_share": 0.139554287492441
+    }
+   ]
+  },
+  "structure": {
+   "rms_displacement_A": 0.009054537359169538,
+   "max_atom_displacement_A": 0.020691340911969714,
+   "max_abs_pair_distance_change_A": 0.02642854213830681,
+   "max_abs_covalent_bond_change_A": 0.00668683266233705,
+   "shortest_pair_distance_A": 1.0915842990938658,
+   "max_abs_angle_change_deg": 2.02883634582604,
+   "max_abs_dihedral_change_deg": 3.149512467772433e-10,
+   "max_abs_out_of_plane_change_deg": 1.5279709267514534e-10,
+   "n_dihedral_primitives": 13,
+   "connectivity_preserved": true,
+   "geometry_valid": true,
+   "geometry_flags": {
+    "short_contact": false,
+    "excessive_motion": false,
+    "bond_breaking": false
+   }
+  },
+  "alt_gradient_first_order": {
+   "ip": 0.012086469701981876
+  }
+ },
+ "accepted": {
+  "route": "isr1",
+  "fraction": 1.0
+ },
+ "outcome": "ISR1_CERTIFIED"
+}

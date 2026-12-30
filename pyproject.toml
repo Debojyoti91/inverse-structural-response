@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "inverse-structural-response"
-version = "1.0.0"
-description = "Inverse structural response (ISR): local maps from electronic-property targets to collective nuclear displacements, compliance and harmonic energetic cost."
+version = "2.0.0"
+description = "Inverse structural response (ISR): least-strain collective displacements for electronic targets, selectivity penalties, nonlinear and matrix-free solution, and constrained-stationarity tests."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "PROPOSED: MIT (pending author and institutional confirmation; see LICENSE)" }
-authors = [{ name = "Author list to be confirmed (see CITATION.cff)" }]
-keywords = ["inverse structural response", "compliance", "normal modes", "conceptual DFT", "electronic structure"]
+license = { text = "MIT" }
+authors = [{ name = "Debojyoti Das" }]
+keywords = ["inverse structural response", "compliance", "normal modes", "electronic selectivity", "matrix-free", "QM/MM", "electronic structure"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Scientific/Engineering :: Chemistry",
@@ -21,15 +21,22 @@ dependencies = ["numpy>=1.24", "scipy>=1.10"]
 [project.optional-dependencies]
 test = ["pytest>=7"]
 figures = ["matplotlib>=3.7", "pillow>=9"]
+# v1 (historical Nature manuscript) table/figure regeneration only:
+legacy = ["pandas>=2.0", "matplotlib>=3.7", "pillow>=9"]
 structures = ["rdkit>=2024.9"]
 all = ["pytest>=7", "matplotlib>=3.7", "pillow>=9"]
+# Level 3 (original electronic-structure workflow; never installed or imported by default):
+# recorded versions: pyscf 2.14.0, pyscf-dispersion 1.5.0, geometric 1.1.1 (local campaigns); Multiwfn 2026.7.15 (external binary);
+# HPC (KSI) software versions are recorded in the campaign logs. See docs/LEVEL3_ELECTRONIC_STRUCTURE.md.
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 markers = [
+    "science: reproduces Science manuscript (v2) numbers from released inputs (no quantum chemistry)",
     "regression: reproduces archived manuscript results from released inputs (no quantum chemistry)",
     "slow: takes more than a few seconds",
 ]

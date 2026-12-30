@@ -1,0 +1,5 @@
+direction,role,D_new,resolved,D_DFT,h,D_uncertainty,informative,sign_ok,rel_error,passes
+FULL,required check (previously failed direction),2.279096894426216,True,2.279231907786272,0.1,0.0011402873719691291,True,True,5.923634167928081e-05,True
+POCKET,required check (previously failed direction),2.891024387413286,True,2.8911805224814024,0.1,0.0011402873719691291,True,True,5.400391532185843e-05,True
+H1_DONOR,held-out,-1.0673293777572876,True,-1.0686723472829485,0.5,0.00022805747439382586,True,True,0.0012566709797210151,True
+H2_CAP,held-out,-0.04097327949167813,False,,,,,,,False

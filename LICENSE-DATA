@@ -1,14 +1,22 @@
-PROPOSED DATA LICENSE — DRAFT PENDING CONFIRMATION
-===================================================
-Proposed: Creative Commons Attribution 4.0 International (CC BY 4.0),
-https://creativecommons.org/licenses/by/4.0/legalcode
+DATA LICENSE
+============
+Copyright (c) 2026 Debojyoti Das.
 
-Scope (once confirmed): source data, archived records, structures, derivative arrays and figures
-created by the authors in source_data/, benchmarks/, figures/ and provenance/.
+The original scientific data in this repository are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode
 
-Excluded third-party material, which remains under its own terms:
+Scope: original data created by the author in source_data/, benchmarks/, figures/,
+provenance/ and reproduction/inputs/ (computed Hessians, gradients, geometries, run records and derived
+quantities), and the derived measurements made by the author from published spectra (band areas, height
+ratios, fitted origins and first moments).
+
+Excluded third-party material, which keeps its own terms (see docs/THIRD_PARTY_DATA.md):
 - PDB entries 5KP4 and 1OH0 (wwPDB, CC0 1.0): cite the entries.
-- Numerical values cited from Wu & Boxer, J. Am. Chem. Soc. 138, 11890 (2016) and from the NIST
-  Chemistry WebBook / Hunter & Lias (1998): cite the original sources.
-
-Copyright holder(s): [TO BE CONFIRMED BY THE AUTHORS]
+- Values cited from Borgman et al. 2025 and Jodra et al. 2023 (J. Chem. Theory Comput.; CC BY 4.0):
+  attribution required.
+- Values cited from articles without an open licence (IOP, AIP, AAAS and ACS journals, among them
+  Wu & Boxer, J. Am. Chem. Soc. 138, 11890 (2016)) and from the NIST Chemistry WebBook / Hunter & Lias
+  (1998; NIST SRD terms): individual cited values with their source; not relicensed here.
+- Holland et al., Phys. Chem. Chem. Phys. 26, 15130 (2024; CC BY-NC) and Bettens et al., Chem. Sci. (2020;
+  CC BY-NC 3.0): not redistributed in the public files. The butadiene trace vertices and the Bettens rows
+  are withheld; docs/THIRD_PARTY_DATA.md explains how to retrieve them from the sources.

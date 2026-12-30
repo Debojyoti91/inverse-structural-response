@@ -1,0 +1,569 @@
+{
+ "rows": [
+  {
+   "background": "B0 zero of calculated trace",
+   "band": "+0.03 shoulder",
+   "height_ratio": 0.09263835257919203,
+   "window_area_ratio": 0.03824250746864257,
+   "gauss_area_ratio": 0.0719059980227937
+  },
+  {
+   "background": "B0 zero of calculated trace",
+   "band": "nu9+ (+0.060)",
+   "height_ratio": 0.16921853264585343,
+   "window_area_ratio": 0.2009356169730953,
+   "gauss_area_ratio": 0.19982543652682197
+  },
+  {
+   "background": "B0 zero of calculated trace",
+   "band": "2nu9+/nu8+ (+0.125)",
+   "height_ratio": 0.06856650654101415,
+   "window_area_ratio": 0.055565866019715235,
+   "gauss_area_ratio": 0.1200592277487195
+  },
+  {
+   "background": "B0 zero of calculated trace",
+   "band": "nu6+/nu7+ (+0.155)",
+   "height_ratio": 0.31874554433505764,
+   "window_area_ratio": 0.3327473516548871,
+   "gauss_area_ratio": 0.37416512063338764
+  },
+  {
+   "background": "B0 zero of calculated trace",
+   "band": "nu4+ (+0.196)",
+   "height_ratio": 0.6105016397658184,
+   "window_area_ratio": 0.6593653814255896,
+   "gauss_area_ratio": 0.5747479943523771
+  },
+  {
+   "background": "B0 zero of calculated trace",
+   "band": "first_moment_minus_E00_eV",
+   "height_ratio": null,
+   "window_area_ratio": 0.17294764849050498,
+   "gauss_area_ratio": null,
+   "E00_fit_eV": 9.071818164157927,
+   "origin_fwhm_meV": 21.23356230157404
+  },
+  {
+   "background": "B1 linear through band edges",
+   "band": "+0.03 shoulder",
+   "height_ratio": 0.08181907573680683,
+   "window_area_ratio": 0.03438190622431338,
+   "gauss_area_ratio": 0.06414137795435147
+  },
+  {
+   "background": "B1 linear through band edges",
+   "band": "nu9+ (+0.060)",
+   "height_ratio": 0.15927810715671747,
+   "window_area_ratio": 0.1793343920058175,
+   "gauss_area_ratio": 0.1823992437099923
+  },
+  {
+   "background": "B1 linear through band edges",
+   "band": "2nu9+/nu8+ (+0.125)",
+   "height_ratio": 0.057361080107695556,
+   "window_area_ratio": 0.044423600263720504,
+   "gauss_area_ratio": 0.08177482008011873
+  },
+  {
+   "background": "B1 linear through band edges",
+   "band": "nu6+/nu7+ (+0.155)",
+   "height_ratio": 0.3104828944208019,
+   "window_area_ratio": 0.3236789671601509,
+   "gauss_area_ratio": 0.37317235970720825
+  },
+  {
+   "background": "B1 linear through band edges",
+   "band": "nu4+ (+0.196)",
+   "height_ratio": 0.605664937192686,
+   "window_area_ratio": 0.651492585472994,
+   "gauss_area_ratio": 0.5874575793274254
+  },
+  {
+   "background": "B1 linear through band edges",
+   "band": "first_moment_minus_E00_eV",
+   "height_ratio": null,
+   "window_area_ratio": 0.15942140404025734,
+   "gauss_area_ratio": null,
+   "E00_fit_eV": 9.071840508870018,
+   "origin_fwhm_meV": 20.897671487899935
+  },
+  {
+   "background": "B2 constant = trace minimum",
+   "band": "+0.03 shoulder",
+   "height_ratio": 0.08529397534037654,
+   "window_area_ratio": 0.035645141754507184,
+   "gauss_area_ratio": 0.0666900906895998
+  },
+  {
+   "background": "B2 constant = trace minimum",
+   "band": "nu9+ (+0.060)",
+   "height_ratio": 0.1624940115945071,
+   "window_area_ratio": 0.18646592247544747,
+   "gauss_area_ratio": 0.18828400704725307
+  },
+  {
+   "background": "B2 constant = trace minimum",
+   "band": "2nu9+/nu8+ (+0.125)",
+   "height_ratio": 0.061027286684989086,
+   "window_area_ratio": 0.04812844692545126,
+   "gauss_area_ratio": 0.09439737922322287
+  },
+  {
+   "background": "B2 constant = trace minimum",
+   "band": "nu6+/nu7+ (+0.155)",
+   "height_ratio": 0.31323132656725855,
+   "window_area_ratio": 0.3268208674027436,
+   "gauss_area_ratio": 0.3726941365254265
+  },
+  {
+   "background": "B2 constant = trace minimum",
+   "band": "nu4+ (+0.196)",
+   "height_ratio": 0.6073489575915263,
+   "window_area_ratio": 0.6544551531642467,
+   "gauss_area_ratio": 0.5813208209570327
+  },
+  {
+   "background": "B2 constant = trace minimum",
+   "band": "first_moment_minus_E00_eV",
+   "height_ratio": null,
+   "window_area_ratio": 0.1645531146822582,
+   "gauss_area_ratio": null,
+   "E00_fit_eV": 9.071833714827731,
+   "origin_fwhm_meV": 21.003063321871966
+  }
+ ],
+ "summary": {
+  "+0.03 shoulder": {
+   "assignment": "unassigned shoulder / hot or sequence structure",
+   "isr_modes": [],
+   "exp_area_ratio_central": 0.051834503685701354,
+   "exp_area_ratio_min": 0.03438190622431338,
+   "exp_area_ratio_max": 0.0719059980227937,
+   "exp_area_ratio_halfrange": 0.01876204589924016,
+   "exp_height_ratio_central": 0.08658380121879179,
+   "exp_height_ratio_min": 0.08181907573680683,
+   "exp_height_ratio_max": 0.09263835257919203,
+   "isr_pred_S_sum_isotopic": null,
+   "isr_pred_S_sum_archived_masses": null,
+   "isr_pred_S_mode_separate": {}
+  },
+  "nu9+ (+0.060)": {
+   "assignment": "cation a_g nu9 CCC deformation 511 +/- 2 cm-1",
+   "isr_modes": [
+    3
+   ],
+   "exp_area_ratio_central": 0.1895407697897379,
+   "exp_area_ratio_min": 0.1793343920058175,
+   "exp_area_ratio_max": 0.2009356169730953,
+   "exp_area_ratio_halfrange": 0.010800612483638908,
+   "exp_height_ratio_central": 0.16366355046569267,
+   "exp_height_ratio_min": 0.15927810715671747,
+   "exp_height_ratio_max": 0.16921853264585343,
+   "isr_pred_S_sum_isotopic": 0.0658736546541459,
+   "isr_pred_S_sum_archived_masses": 0.06599979436839115,
+   "isr_pred_S_mode_separate": {
+    "3": 0.0658736546541459
+   }
+  },
+  "2nu9+/nu8+ (+0.125)": {
+   "assignment": "2nu9 / nu8 (923)",
+   "isr_modes": [],
+   "exp_area_ratio_central": 0.07405822337682468,
+   "exp_area_ratio_min": 0.044423600263720504,
+   "exp_area_ratio_max": 0.1200592277487195,
+   "exp_area_ratio_halfrange": 0.0378178137424995,
+   "exp_height_ratio_central": 0.06231829111123293,
+   "exp_height_ratio_min": 0.057361080107695556,
+   "exp_height_ratio_max": 0.06856650654101415,
+   "isr_pred_S_sum_isotopic": null,
+   "isr_pred_S_sum_archived_masses": null,
+   "isr_pred_S_mode_separate": {}
+  },
+  "nu6+/nu7+ (+0.155)": {
+   "assignment": "cation a_g nu7 C-C 1259 / nu6 CH bend 1281 (unresolved)",
+   "isr_modes": [
+    12,
+    13
+   ],
+   "exp_area_ratio_central": 0.350546467180634,
+   "exp_area_ratio_min": 0.3236789671601509,
+   "exp_area_ratio_max": 0.37416512063338764,
+   "exp_area_ratio_halfrange": 0.02524307673661838,
+   "exp_height_ratio_central": 0.31415325510770603,
+   "exp_height_ratio_min": 0.3104828944208019,
+   "exp_height_ratio_max": 0.31874554433505764,
+   "isr_pred_S_sum_isotopic": 0.14040021279963444,
+   "isr_pred_S_sum_archived_masses": 0.14233416640499805,
+   "isr_pred_S_mode_separate": {
+    "12": 0.015085273083925287,
+    "13": 0.12531493971570914
+   }
+  },
+  "nu4+ (+0.196)": {
+   "assignment": "cation a_g nu4 C=C stretch 1620 +/- 2 cm-1 (+ nu5 1479 shoulder)",
+   "isr_modes": [
+    18,
+    16
+   ],
+   "exp_area_ratio_central": 0.6181399191166109,
+   "exp_area_ratio_min": 0.5747479943523771,
+   "exp_area_ratio_max": 0.6593653814255896,
+   "exp_area_ratio_halfrange": 0.04230869353660627,
+   "exp_height_ratio_central": 0.6078385115166769,
+   "exp_height_ratio_min": 0.605664937192686,
+   "exp_height_ratio_max": 0.6105016397658184,
+   "isr_pred_S_sum_isotopic": 0.5929948119419602,
+   "isr_pred_S_sum_archived_masses": 0.5909453961217219,
+   "isr_pred_S_mode_separate": {
+    "18": 0.57235640467123,
+    "16": 0.02063840727073026
+   },
+   "exp_lambda_eV_from_area_ratio_x_1620cm1": 0.12415612347380273,
+   "exp_lambda_halfrange_eV": 0.008497887316925119,
+   "combination_nu9+nu67_ratio_estimate": 0.06644284723649047,
+   "exp_S_CC_range_incl_overlap": [
+    0.5083051471158866,
+    0.6593653814255896
+   ],
+   "exp_S_CC_central_incl_overlap": 0.5838352642707381,
+   "exp_S_CC_halfrange_incl_overlap": 0.07553011715485153
+  },
+  "first_moment": {
+   "exp_central_eV": 0.16564072240434016,
+   "exp_min_eV": 0.15942140404025734,
+   "exp_max_eV": 0.17294764849050498,
+   "exp_halfrange_eV": 0.006763122225123819,
+   "isr_lambda_total_eV": 0.1542210731392751,
+   "isr_pred_first_moment_same_window_eV": 0.14121952835422855,
+   "window_upper_eV_above_E00": 0.6281692040481079,
+   "isr_lambda_C=C_mode18_eV": 0.12102086660003045
+  },
+  "resolved_fundamentals_share": {
+   "exp_lambda_eV": {
+    "nu9+ (+0.060)": 0.012008530870936915,
+    "nu6+/nu7+ (+0.155)": 0.05519702288866593,
+    "nu4+ (+0.196)": 0.12415612347380273
+   },
+   "isr_lambda_eV": {
+    "nu9+ (+0.060)": 0.00424247458729238,
+    "nu6+/nu7+ (+0.155)": 0.022635825941507585,
+    "nu4+ (+0.196)": 0.12476718693795943
+   },
+   "exp_share_C=C_among_three": 0.6488034870344932,
+   "isr_share_C=C_among_three": 0.8227556851324596,
+   "note": "nu6/nu7 interval taken as 1270 cm-1 (mean of 1259 and 1281); nu4 window includes the nu5 shoulder, so ISR mode 16 is added"
+  },
+  "E00_vs_Hou2008_IE_meV": 2.3707959518919353,
+  "digitisation": {
+   "x_calibration_rms_meV": 0.06954009770786151,
+   "point_spacing_meV": 4.795171364029089,
+   "n_points": 147
+  },
+  "fits": {
+   "B0 zero of calculated trace": {
+    "components": [
+     {
+      "height": 107.0352460272194,
+      "centre_eV": 9.071818164157927,
+      "sigma_eV": 0.00901714043722356,
+      "area": 2.4192769043908693
+     },
+     {
+      "height": 10.709683431697512,
+      "centre_eV": 9.102632499941887,
+      "sigma_eV": 0.006480136141501785,
+      "area": 0.1739605203037203
+     },
+     {
+      "height": 17.797754553412663,
+      "centre_eV": 9.1328043955519,
+      "sigma_eV": 0.010836304557128891,
+      "area": 0.483433063499164
+     },
+     {
+      "height": 6.083043947537379,
+      "centre_eV": 9.187544766437705,
+      "sigma_eV": 0.01904891468638773,
+      "area": 0.29045651685148044
+     },
+     {
+      "height": 32.34126521535981,
+      "centre_eV": 9.227875271230493,
+      "sigma_eV": 0.011166110978317514,
+      "area": 0.9052090347769782
+     },
+     {
+      "height": 63.909192155094054,
+      "centre_eV": 9.269320065506383,
+      "sigma_eV": 0.008679801270295242,
+      "area": 1.3904745485816798
+     },
+     {
+      "height": 8.231471413307782,
+      "centre_eV": 9.321418814100504,
+      "sigma_eV": 0.039999999999999904,
+      "area": 0.8253295594565614
+     },
+     {
+      "height": 6.849844581722736,
+      "centre_eV": 9.387348752153677,
+      "sigma_eV": 0.009272611731727533,
+      "area": 0.15921087422741972
+     },
+     {
+      "height": 18.571764154568548,
+      "centre_eV": 9.425956174995791,
+      "sigma_eV": 0.011679266506777352,
+      "area": 0.5436991608008106
+     },
+     {
+      "height": 18.61147680663838,
+      "centre_eV": 9.467258426417592,
+      "sigma_eV": 0.010412996939817057,
+      "area": 0.485787695498182
+     },
+     {
+      "height": 3.508438748270468,
+      "centre_eV": 9.5012313870637,
+      "sigma_eV": 0.01152507166251579,
+      "area": 0.10135553433112408
+     },
+     {
+      "height": 4.013588234915302,
+      "centre_eV": 9.534211168681184,
+      "sigma_eV": 0.013866584048727985,
+      "area": 0.1395057915155963
+     },
+     {
+      "height": 4.670362256219981,
+      "centre_eV": 9.582013856007169,
+      "sigma_eV": 0.015365991284250318,
+      "area": 0.17988754075189808
+     },
+     {
+      "height": 5.809796981129572,
+      "centre_eV": 9.623106404764354,
+      "sigma_eV": 0.011285174827606987,
+      "area": 0.1643460166191877
+     },
+     {
+      "height": 2.325072592793275,
+      "centre_eV": 9.660448436843417,
+      "sigma_eV": 0.01246867679660926,
+      "area": 0.07266860423774106
+     },
+     {
+      "height": 1.650310253575564,
+      "centre_eV": 9.680450858097347,
+      "sigma_eV": 0.02607592572773754,
+      "area": 0.1078686559786496
+     }
+    ],
+    "rms_residual": 2.3792858136987443
+   },
+   "B1 linear through band edges": {
+    "components": [
+     {
+      "height": 106.16662935669808,
+      "centre_eV": 9.071840508870018,
+      "sigma_eV": 0.008874499527730565,
+      "area": 2.361684254520994
+     },
+     {
+      "height": 9.466590275397163,
+      "centre_eV": 9.102660496519949,
+      "sigma_eV": 0.006383760789142016,
+      "area": 0.15148168237807189
+     },
+     {
+      "height": 16.633974791489873,
+      "centre_eV": 9.132990395685777,
+      "sigma_eV": 0.010331393287338517,
+      "area": 0.43076942190642625
+     },
+     {
+      "height": 4.9629627196640405,
+      "centre_eV": 9.188600502645595,
+      "sigma_eV": 0.0155242448662238,
+      "area": 0.19312630499950362
+     },
+     {
+      "height": 31.892069982548765,
+      "centre_eV": 9.227726024755864,
+      "sigma_eV": 0.011024493869444787,
+      "area": 0.8813152861429583
+     },
+     {
+      "height": 63.828996175689866,
+      "centre_eV": 9.269349184589915,
+      "sigma_eV": 0.008671423497332248,
+      "area": 1.3873893152965984
+     },
+     {
+      "height": 6.943834074085037,
+      "centre_eV": 9.321418814100504,
+      "sigma_eV": 0.03485224603114225,
+      "area": 0.6066246307759648
+     },
+     {
+      "height": 6.461239480545194,
+      "centre_eV": 9.387038224357198,
+      "sigma_eV": 0.009131297205886988,
+      "area": 0.1478898099141089
+     },
+     {
+      "height": 17.463885263989862,
+      "centre_eV": 9.425854780353786,
+      "sigma_eV": 0.011212539883492906,
+      "area": 0.49083418745737717
+     },
+     {
+      "height": 17.408690413433117,
+      "centre_eV": 9.467290273031114,
+      "sigma_eV": 0.009923231426984178,
+      "area": 0.43302119704983094
+     },
+     {
+      "height": 2.295883425817835,
+      "centre_eV": 9.5012313870637,
+      "sigma_eV": 0.010779953641325973,
+      "area": 0.06203783883548493
+     },
+     {
+      "height": 2.6808306563704147,
+      "centre_eV": 9.533654882540102,
+      "sigma_eV": 0.01244887478780187,
+      "area": 0.08365452048570618
+     },
+     {
+      "height": 3.329743519935349,
+      "centre_eV": 9.582117141592448,
+      "sigma_eV": 0.012802090743815551,
+      "area": 0.10685174470088847
+     },
+     {
+      "height": 4.740635071823346,
+      "centre_eV": 9.623011860077366,
+      "sigma_eV": 0.010407133465979426,
+      "area": 0.12366807011862496
+     },
+     {
+      "height": 1.0488629190094971,
+      "centre_eV": 9.647764913175633,
+      "sigma_eV": 0.0055266745087656,
+      "area": 0.01453023217254976
+     },
+     {
+      "height": 2.5920248165452615,
+      "centre_eV": 9.666792342796638,
+      "sigma_eV": 0.007885489929136137,
+      "area": 0.051233941828305644
+     }
+    ],
+    "rms_residual": 2.2274958264416442
+   },
+   "B2 constant = trace minimum": {
+    "components": [
+     {
+      "height": 106.44390469247502,
+      "centre_eV": 9.071833714827731,
+      "sigma_eV": 0.008919255699792749,
+      "area": 2.3797938957014706
+     },
+     {
+      "height": 9.86436108169622,
+      "centre_eV": 9.102652715242808,
+      "sigma_eV": 0.006418621388135261,
+      "area": 0.15870867072688707
+     },
+     {
+      "height": 17.015668264011147,
+      "centre_eV": 9.132941675188865,
+      "sigma_eV": 0.010505430025751513,
+      "area": 0.4480771306292655
+     },
+     {
+      "height": 5.300763392446246,
+      "centre_eV": 9.188203971092591,
+      "sigma_eV": 0.016907170401997806,
+      "area": 0.22464630684564263
+     },
+     {
+      "height": 32.01824808873382,
+      "centre_eV": 9.227767535042323,
+      "sigma_eV": 0.011051071959640422,
+      "area": 0.8869352310669404
+     },
+     {
+      "height": 63.740337572265574,
+      "centre_eV": 9.26933883336637,
+      "sigma_eV": 0.008658664875020728,
+      "area": 1.3834237411577142
+     },
+     {
+      "height": 7.312725551550869,
+      "centre_eV": 9.321418814100504,
+      "sigma_eV": 0.03771715915026807,
+      "area": 0.6913662627399104
+     },
+     {
+      "height": 6.485361213738184,
+      "centre_eV": 9.387221522312938,
+      "sigma_eV": 0.009083539660376358,
+      "area": 0.147665561387927
+     },
+     {
+      "height": 17.82055103571209,
+      "centre_eV": 9.425902710835901,
+      "sigma_eV": 0.011370154623195228,
+      "area": 0.5078990889175773
+     },
+     {
+      "height": 17.81439295820317,
+      "centre_eV": 9.467279013412499,
+      "sigma_eV": 0.010103405199646198,
+      "area": 0.4511580729456425
+     },
+     {
+      "height": 2.715829284004601,
+      "centre_eV": 9.5012313870637,
+      "sigma_eV": 0.011057940981453015,
+      "area": 0.07527775674216762
+     },
+     {
+      "height": 3.1458919095452607,
+      "centre_eV": 9.533916007073616,
+      "sigma_eV": 0.013069207556385538,
+      "area": 0.10305830275605302
+     },
+     {
+      "height": 3.7866784377991904,
+      "centre_eV": 9.582150206494745,
+      "sigma_eV": 0.013930940518372915,
+      "area": 0.1322296348887977
+     },
+     {
+      "height": 5.1986013282186345,
+      "centre_eV": 9.623119221141048,
+      "sigma_eV": 0.010672593158277175,
+      "area": 0.13907414604520715
+     },
+     {
+      "height": 0.721642144536626,
+      "centre_eV": 9.645298271644355,
+      "sigma_eV": 0.004782149432997439,
+      "area": 0.0086503756103523
+     },
+     {
+      "height": 2.796380200354556,
+      "centre_eV": 9.666160465772244,
+      "sigma_eV": 0.012199334829427155,
+      "area": 0.08551106275368678
+     }
+    ],
+    "rms_residual": 2.2719092272901413
+   }
+  }
+ }
+}

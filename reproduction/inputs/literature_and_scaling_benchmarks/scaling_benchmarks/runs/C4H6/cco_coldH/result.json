@@ -1,0 +1,97 @@
+{
+ "mode": "cco",
+ "system": "C4H6",
+ "natm": 10,
+ "start": "2026-12-20T07:00:10.333931+00:00",
+ "criteria_sha256": {
+  "scaling_protocol.md": "c4648f6e6bf03070df7f4b2fbe55435275c4621b95c181f6c81adcb9c5f1eebd",
+  "scaling_criteria.yaml": "aca0623d54bef2cbe10829d7d79d0940bba3d92468118e6f8a19511b5b514541"
+ },
+ "targets": [
+  {
+   "target_meV": 50.0,
+   "converged": true,
+   "iterations": 1,
+   "history": [
+    {
+     "it": 0,
+     "E": -155.89218691037385,
+     "c_meV": -50.0000000216556,
+     "lag_grad_max": 5.034871137815855e-06,
+     "admissible": true
+    },
+    {
+     "it": 1,
+     "E": -155.89204172637758,
+     "c_meV": 0.176327791255096,
+     "lag_grad_max": 3.810148100225844e-05,
+     "admissible": true
+    }
+   ],
+   "final_error_meV": 0.176327791255096,
+   "E_def_kcal": 0.09110433305935281,
+   "admissible": true
+  },
+  {
+   "target_meV": -50.0,
+   "converged": true,
+   "iterations": 1,
+   "history": [
+    {
+     "it": 0,
+     "E": -155.89218691037385,
+     "c_meV": 49.999999978345535,
+     "lag_grad_max": 5.034871137815855e-06,
+     "admissible": true
+    },
+    {
+     "it": 1,
+     "E": -155.89204464353517,
+     "c_meV": 0.17778084570987973,
+     "lag_grad_max": 3.808284091170403e-05,
+     "admissible": true
+    }
+   ],
+   "final_error_meV": 0.17778084570987973,
+   "E_def_kcal": 0.08927378903605199,
+   "admissible": true
+  }
+ ],
+ "status": "complete",
+ "cost": {
+  "by_stage": {
+   "reference_energy": {
+    "n_scf": 2,
+    "n_grad": 0,
+    "n_hess": 0,
+    "wall_s": 1.5100347995758057,
+    "cpu_s": 10.661319
+   },
+   "hessian": {
+    "n_scf": 1,
+    "n_grad": 0,
+    "n_hess": 1,
+    "wall_s": 12.671141147613525,
+    "cpu_s": 93.608391
+   },
+   "cco": {
+    "n_scf": 6,
+    "n_grad": 6,
+    "n_hess": 0,
+    "wall_s": 5.2223734855651855,
+    "cpu_s": 34.51164899999999
+   }
+  },
+  "total": {
+   "n_scf": 9,
+   "n_grad": 6,
+   "n_hess": 1,
+   "wall_s": 19.403549432754517,
+   "cpu_s": 138.781359,
+   "core_h_alloc": 0.06467849810918172
+  },
+  "peak_rss_MB": 2484.043776,
+  "threads": 12
+ },
+ "end": "2026-12-20T07:00:29.745853+00:00"
+}
